@@ -11,6 +11,7 @@ which sit beside this file.
 | `references/spine-and-score.md` | **Before starting work on a book, and before calling one finished.** The spine (does it say something, in an order a reader can follow?), the ten-row rubric, the maturity ladder, and the defect classes no script can catch. |
 | `references/gotchas.md` | A build fails, a page looks wrong, or you are about to edit a `templates/pdf/*.latex`. Every silent failure this repo has hit, plus a symptom → cause → fix table. |
 | `references/chapter-template.md` | You are restructuring or tightening a book's chapters for print: the 11-section house template, what stays verbatim, the dedupe rules, the per-chapter checks, the fan-out that worked, and why the H1's own chapter numbering must stay unified (never splice the real source-book range into it). |
+| `references/extend-and-review.md` | You are **adding chapters to a finished book**, renumbering, porting the Revelation-style covers, or running independent review rounds. The recipe, the renumber checklist, the error taxonomy for new chapters, and measured convergence data. |
 | `references/scripture-sources.md` | You are writing or converting Scripture text: ai-eden.com URL patterns and quirks, the RCUV caveat, NASB-1995 sourcing on biblehub, CUV by the chapter, disclosure when a fallback source is used. |
 
 ## Start here: what is this book for?
