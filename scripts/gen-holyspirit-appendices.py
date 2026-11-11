@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Generate 96 (reading plan), 98 (indices) and 99 (references ledger) for books/bible/holySpirit
+from passages.json and the chapter files themselves, so appendices cannot drift from the book."""
+import glob, json, os, re, subprocess, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+B = os.path.join(ROOT, "books/bible/holySpirit")
+HEAD = "---\ntitle: 聖靈研讀\nsubtitle: The Spirit Who Glorifies Christ\nauthor: PubHub 三書精讀系統\ndate: 2026年11月\npublisher: 三書精讀出版系統\n---\n\n"
+P = json.load(open(B + "/passages.json", encoding="utf-8"))
+files = {os.path.basename(f)[:2]: f for f in sorted(glob.glob(B + "/[0-9][0-9]-*.md"))}
+titles = {}
+for nn, f in files.items():
+    m = re.search(r"^# (.+)$", open(f, encoding="utf-8").read(), flags=re.M)
+    titles[nn] = m.group(1) if m else nn
+VOL = [("一 氣息與水面", 1, 2), ("二 臨到與離去", 3, 6), ("三 應許", 7, 12), ("四 聖靈與基督", 13, 19),
+       ("五 保惠師", 20, 23), ("六 圈子擴大", 24, 30), ("七 住在裏面", 31, 41), ("八 靈與新婦", 42, 44)]
+
+# ---- 96 reading plan
+o = [HEAD, "# 附錄：四十四日讀經計劃 (Reading Plan)\n\n每日一章；早晨讀經文與領受要點，晚上讀「今天的祭壇」。\n"]
+for name, a, b in VOL:
+    o.append(f"\n## 卷{name}\n\n| 日 | 章 | 經文 |\n|:--:|------------------|------------------------------|\n")
+    for n in range(a, b + 1):
+        k = f"{n:02d}"
+        o.append(f"| {n} | {titles[k].split(' (')[0]} | {P[k]['ref']} |\n")
+open(B + "/96-appendix-reading-plan.md", "w", encoding="utf-8").write("".join(o))
+
+# ---- 98 indices
+counts = subprocess.run([sys.executable, os.path.join(ROOT, "scripts/count-holyspirit-words.py")], capture_output=True, text=True).stdout
+o = [HEAD, "# 附錄：聖靈經節總表與數字 (Indices)\n\n## 一、各章經文\n\n| 章 | 題 | 經文 |\n|:--:|------------------|------------------------------|\n"]
+for k in sorted(P):
+    o.append(f"| {int(k)} | {titles[k].split(' (')[0]} | {P[k]['ref']} |\n")
+o.append("""
+## 二、不單獨成章、但書中提到的經節
+
+徒 5:3-4、7:51、15:28；羅 5:5、15:13；林前 6:19；加 3:2-5、4:6；多 3:5-6；來 6:4；雅 4:5；猶 19-20；約壹 3:24、5:6-8。
+
+## 三、數字與計法
+
+以下由 `scripts/count-holyspirit-words.py` 重算（OSHB 詞元 7307；MorphGNT 詞元 πνεῦμα；和合本字串計數）：
+
+""" + "\n".join(("\n**" + l.strip("= ").strip() + "**\n") if l.startswith("==") else "- " + l.strip() for l in counts.splitlines() if l.strip()) + """
+
+兩個數字（378 與 379）只是計法下的結果，本書不作任何數字神學。
+""")
+open(B + "/98-appendix-indices.md", "w", encoding="utf-8").write("".join(o))
+
+# ---- 99 references ledger
+quote = re.compile(r'^> "(.+?)"\s*$', re.M)
+rows, tot = [], {}
+SRC = {"摩根": "Morgan", "歐文": "Owen (Burder)", "加爾文": "Calvin", "區利羅": "Cyril", "貴格利": "Gregory", "巴西流": "Basil", "麥克阿瑟": "MacArthur"}
+for k, f in files.items():
+    t = open(f, encoding="utf-8").read()
+    sec = t[t.find("## 歷代注疏"):t.find("## 詩篇與聖詩")]
+    n = {}
+    for h in re.split(r"\n### ", sec)[1:]:
+        title = h.split("\n", 1)[0]
+        c = len(re.findall(r'^> "', h, flags=re.M))
+        for key, nm in SRC.items():
+            if key in title and c:
+                n[nm] = n.get(nm, 0) + c
+    for nm, c in n.items():
+        tot[nm] = tot.get(nm, 0) + c
+    rows.append((int(k), n))
+rows.sort()
+led = "\n".join(f"| {k} | " + "、".join(f"{nm} {c}" for nm, c in n.items()) + " |" for k, n in rows if n)
+o = [HEAD, "# 附錄：引用出處總表 (Sources and Verification)\n\n"]
+o.append("""## 一、引文的核對方法
+
+- **經文**：中文取 ai-eden.com 和合本資料庫（1919 字形與譯名），NASB 1995 取 biblehub.com 並逐節與 ai-eden.com 比對（60 章，無差異）；和合本另與信望愛（bible.fhl.net）逐節對校，差異全為現代／舊式字形、譯名（如約但／約旦、撒瑪利亞／撒馬利亞）與標點，無字句差異。生成程序：`scripts/inject-holyspirit-scripture.py`。
+- **注疏引文**（加英文引號者）：逐字對本地公有領域語料，用 `scripts/verify-citations.py`；OCR 先經 `normalize-ocr-source.py` 與只修非字詞錯誤的 `fix-ocr-common.py`。因 OCR 頁碼、註腳穿插句中而逐條接受的 4 處，記在 `books/bible/holySpirit/.citation-accept`。
+- **麥克阿瑟**：講章逐字稿取自 gty.org（伺服器端渲染頁面的 `div.expand--content`，存檔後以字串複製取句，不經改寫），`scripts/verify-sermon-quotes.py` 逐條對其所屬講章核對。逐字稿的標點（直引號與彎引號混用、句間雙空格）照原樣保留。每章至多引一至兩句；第 2、7-10 章的相關句子出自論別段的講章，沒有採用。第 27 章那句（「不要從使徒行傳建立聖靈的教義」）是他本人的立場，本書並陳，不作本書結論。
+- **歐文**：本書使用的歐文文本是 G. Burder 的節本（*Pneumatologia*, abridged, Philadelphia: Towar & Hogan），不是歐文原稿；凡引歐文處均已註明。
+- **聖詩**：全取《軍旅聖詩集》（*The Army and Navy Hymnal*, 1920）的 Wikisource 校對頁，`scripts/verify-holyspirit-hymns.py` 逐行對校。兩處（第 22、25 章）對校不符，原因是該校對頁本身的 OCR 錯字（「lead use」「guity」），本書印的是正確的字。
+- **原文計數**：OSHB、MorphGNT（SBLGNT），`scripts/count-holyspirit-words.py`。
+- **老弟兄的話**：只用倉庫已有出處者，列於〈全書領受總綱〉；表外沒有任何話歸給他。
+
+## 二、語料
+
+| 作品 | 檔案 | 版本 |
+|---|---|---|
+| 摩根《The Spirit of God》 | `docs/sources/holyspirit/morgan-spirit-of-god-1900.txt` | 1900，Fleming H. Revell；archive.org 掃描 OCR |
+| 加爾文《約翰福音注釋》第 1-2 冊 | `calvin-john-vol1/2.txt` | Pringle 譯，Calvin Translation Society, 1847 |
+| 加爾文《使徒行傳注釋》第 1-2 冊 | `calvin-acts-vol1/2.txt` | Fetherstone 譯、Beveridge 編，1844 |
+| 區利羅、貴格利 | `npnf2-07-cyril-gregory.txt` | NPNF 二輯第 7 冊，1894 |
+| 巴西流 | `npnf2-08-basil.txt` | NPNF 二輯第 8 冊，1895 |
+| 歐文《Pneumatologia》（節本） | `owen-pneumatologia.txt` | Burder 節本 |
+| 麥克阿瑟講章 | gty.org 各講章（編號見各章引文） | 逐字稿，非書面著作 |
+| 聖詩 | `army-navy-hymnal-wikisource-pages.json`、`hymns-an1920.json` | 1920 |
+
+## 三、各章注疏引文數（加引號、逐字核對）
+
+| 章 | 引文 |
+|:--:|------|
+""" + led + "\n\n合計：" + "；".join(f"{k} {v}" for k, v in sorted(tot.items())) + f"；共 {sum(tot.values())} 條。\n")
+o.append("""
+## 四、仍未完成（誠實清單）
+
+1. **麥克阿瑟引文只有 29 條、分布在 28 章**：第 3、4、5、6、11、12、16、29 章（出 31、民 11、士／撒上／詩 51、賽 63、珥 2、亞 4、太 12、徒 13／16）與第 42-44 章（啟示錄）尚未找講章，不引；第 2、7-10 章只有論別段講章中的順帶引述，沒有採用。
+2. **第 42-44 章沒有歷代注疏引文**：本地語料中沒有論這幾節啟示錄的段落。
+3. **有爭議題目的本書立場**（聖靈的洗、方言與神蹟是否延續、舊約信徒是否重生、約 20:22 與徒 2 章）：目前是並陳各派加上「傾向」，**待作者逐項確認**。他人立場（斯托得、鄧恩、勞埃德·瓊斯、瓦菲爾德、格魯登、五旬節派）只作綜述，沒有引號，也沒有逐頁核對原書。
+4. **老弟兄沒有以聖靈為專題的查經記錄**；本書是方法論的應用。
+5. **七十士譯本**：第 2、23 章關於創 2:7 與約 20:22 用同一動詞的說法，依通行本文，未逐字核對。
+6. **約 7:38 的「取水禮」背景**（第 19 章）：沒有存語料，未作確認。
+7. **已做一輪、尚未再做**：已有一輪獨立校對（四位分段讀者，約 130 項已修）；修正後沒有第二輪獨立複審；精簡輪未做；評分表尚未外部覆核。
+8. **聖詩**的中譯是編者所譯，未經獨立校對。
+""")
+open(B + "/99-appendix-references.md", "w", encoding="utf-8").write("".join(o))
+print("ok", sum(tot.values()), tot)
