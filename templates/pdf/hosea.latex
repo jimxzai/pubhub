@@ -294,7 +294,7 @@
 % `pdfinfo` reports "Metadata Stream: no": the document properties exist only
 % in the legacy /Info dictionary, which modern cataloguing, DAM and preflight
 % tools increasingly ignore. Must load after hyperref.
-\usepackage{hyperxmp}
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   colorlinks=true,
   linkcolor=ChapterStone,

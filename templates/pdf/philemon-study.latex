@@ -233,7 +233,7 @@
 
 %% XMP metadata packet — required by distribution pipelines; plain hyperref
 %% writes only the old DocInfo dictionary.
-\usepackage{hyperxmp}
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   pdflang={zh-Hant},
   pdfmetalang={zh-Hant},

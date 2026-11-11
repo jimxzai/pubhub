@@ -326,7 +326,7 @@
 % `pdfinfo` reports "Metadata Stream: no": the document properties exist only
 % in the legacy /Info dictionary, which modern cataloguing, DAM and preflight
 % tools increasingly ignore. Must load after hyperref.
-\usepackage{hyperxmp}
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   colorlinks=true,
   linkcolor=ChapterRoyal,
@@ -340,7 +340,7 @@
   % that the primary language is Traditional Chinese.
   pdftitle={$title$$if(subtitle)$ — $subtitle$$endif$},
   pdfauthor={$author$},
-  pdfsubject={四福音合參：神的計劃與耶穌的一生，三十七站，從道成肉身到再來},
+  pdfsubject={四福音合參：神的計劃與耶穌的一生，四十四站，從道成肉身到再來},
   pdfkeywords={福音合參, 耶穌生平, Gospel Harmony, 四福音, 聖經研讀, Bible Study, 和合本, NASB, 查經},
   pdfcreator={XeLaTeX + pandoc (PubHub 三書精讀出版系統)},
   pdflang={zh-TW}
@@ -713,19 +713,19 @@ in the plan of God? Then read with one question: at this station, whom do I see 
 % picture-level `scale` (node sizes ignore `scale` without `transform shape`,
 % which silently collides boxes while the coordinates shrink).
 \begin{tikzpicture}[every node/.style={align=center}]
-  \node[font=\footnotesize\bfseries,color=ChapterRoyal] at (0,3.7) {全書九卷 \;Nine Volumes, 37 Stations};
+  \node[font=\footnotesize\bfseries,color=ChapterRoyal] at (0,3.7) {全書九卷 \;Nine Volumes, 44 Stations};
 
   \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v1) at (-4.4,2.5) {卷一 \textperiodcentered\ 道成肉身\\[-0.1em]{\tiny\color{LightGray}站 1–3}};
   \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v2) at (0,2.5) {卷二 \textperiodcentered\ 預備與呼召\\[-0.1em]{\tiny\color{LightGray}站 4–5}};
   \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v3) at (4.4,2.5) {卷三 \textperiodcentered\ 初期事工\\[-0.1em]{\tiny\color{LightGray}站 6–10}};
 
-  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v4) at (-4.4,0.9) {卷四 \textperiodcentered\ 國度的憲章與記號\\[-0.1em]{\tiny\color{LightGray}站 11–14}};
-  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v5) at (0,0.9) {卷五 \textperiodcentered\ 光與牧者\\[-0.1em]{\tiny\color{LightGray}站 15–19}};
-  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v6) at (4.4,0.9) {卷六 \textperiodcentered\ 定意上耶路撒冷\\[-0.1em]{\tiny\color{LightGray}站 20–24}};
+  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v4) at (-4.4,0.9) {卷四 \textperiodcentered\ 國度的憲章與記號\\[-0.1em]{\tiny\color{LightGray}站 11–16}};
+  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v5) at (0,0.9) {卷五 \textperiodcentered\ 光與牧者\\[-0.1em]{\tiny\color{LightGray}站 17–21}};
+  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v6) at (4.4,0.9) {卷六 \textperiodcentered\ 定意上耶路撒冷\\[-0.1em]{\tiny\color{LightGray}站 22–26}};
 
-  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v7) at (-4.4,-0.7) {卷七 \textperiodcentered\ 樓上與園中\\[-0.1em]{\tiny\color{LightGray}站 25–29}};
-  \node[draw=JesusRed,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v8) at (0,-0.7) {卷八 \textperiodcentered\ 十架與復活\\[-0.1em]{\tiny\color{LightGray}站 30–34}};
-  \node[draw=GloryGold!70!black,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v9) at (4.4,-0.7) {卷九 \textperiodcentered\ 教會與再來\\[-0.1em]{\tiny\color{LightGray}站 35–37}};
+  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v7) at (-4.4,-0.7) {卷七 \textperiodcentered\ 樓上與園中\\[-0.1em]{\tiny\color{LightGray}站 27–31}};
+  \node[draw=JesusRed,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v8) at (0,-0.7) {卷八 \textperiodcentered\ 十架與復活\\[-0.1em]{\tiny\color{LightGray}站 32–36}};
+  \node[draw=GloryGold!70!black,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v9) at (4.4,-0.7) {卷九 \textperiodcentered\ 教會與再來\\[-0.1em]{\tiny\color{LightGray}站 37–44}};
 
   \draw[->,color=ScriptureGold,thick] (v1.east) -- (v2.west);
   \draw[->,color=ScriptureGold,thick] (v2.east) -- (v3.west);

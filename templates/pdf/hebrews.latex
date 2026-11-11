@@ -270,7 +270,7 @@
 % hyperxmp turns the hypersetup keys below into a real XMP packet. Without it
 % hyperref writes the /Info dictionary only, which modern cataloguing and
 % preflight tools no longer read. Must be loaded AFTER hyperref.
-\usepackage{hyperxmp}
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 
 \hypersetup{
   colorlinks=true,

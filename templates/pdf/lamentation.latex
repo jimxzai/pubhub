@@ -223,7 +223,7 @@
 \usepackage{hyperref}
 % hyperxmp turns the hypersetup keys below into a real XMP packet (must load
 % after hyperref) — otherwise pdfinfo reports no Title/Author/Subject at all.
-\usepackage{hyperxmp}
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   colorlinks=true,
   linkcolor=ChapterAsh,

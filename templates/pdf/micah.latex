@@ -342,7 +342,7 @@
 %% HYPERLINKS
 %% ============================================
 \usepackage{hyperref}
-\usepackage{hyperxmp}
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   colorlinks=true,
   linkcolor=ChapterBlue,

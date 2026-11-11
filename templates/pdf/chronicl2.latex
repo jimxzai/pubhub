@@ -278,7 +278,7 @@
 \usepackage{hyperref}
 % hyperxmp turns the hypersetup keys below into a real XMP packet. Without it
 % `pdfinfo` reports "Metadata Stream: no". Must load after hyperref.
-\usepackage{hyperxmp}
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   colorlinks=true,
   linkcolor=ChapterPurple,
