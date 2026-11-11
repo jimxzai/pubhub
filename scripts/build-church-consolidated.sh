@@ -166,6 +166,7 @@ done
 # ============================================================
 # 跋 — afterword (skipped silently until written)
 # ============================================================
+add_front "$INPUT_DIR/998-return-four-teachers.md"
 add_front "$INPUT_DIR/999-afterword.md"
 
 # ============================================================
