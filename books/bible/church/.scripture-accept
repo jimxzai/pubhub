@@ -1,0 +1,10 @@
+# Reviewed fhl(unv) vs ai-eden CUV differences; the house text is fhl's. One verse per line: "<book> <ch>:<v>  # reason".
+弗 1:5  # fhl「按著自己的意旨」= sibling books/bible/ephisian (2 uses); ai-eden prints「自己意旨」
+# (not a difference) 弗 1:11「行做萬事」: lint-scripture-text flags 做/作; fhl and ai-eden both print 做, so it stays.
+# (not a difference) 珥 2:28／徒 2:17「老年人要做異夢」: lint flags 做/作; fhl and ai-eden both print 做, so it stays.
+# (not a difference) 約 15:5「你們就不能做甚麼」: lint flags 做/作; fhl and ai-eden both print 做, so it stays.
+# (not a difference) 約 13:7, 13:15「我所做的／做了榜樣」: lint flags 做/作; fhl (after VERSE_FIX at 13:15) and ai-eden both print 做.
+徒 4:35  # ai-eden prints only「照各人所需用的分給各人」(truncated); fhl is the full CUV verse, as in sibling books/bible/acts
+弗 5:30  # only the wording of the textual-variant note differs (fhl「有古卷加：…」, ai-eden「有古卷在此有…」); main text identical
+帖前 4:14  # ai-eden prints 「將他與耶穌一同帶來」; fhl 「將他們」 is the CUV wording (plural 那已經睡了的人) and matches sibling books/bible/thessanlonian1
+猶 4  # ai-eden drops 作 (「變放縱情慾的機會」); fhl 「變作」 is the CUV wording
