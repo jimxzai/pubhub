@@ -33,9 +33,9 @@ publisher: 三書精讀出版系統
 > Our Shield and Defender, the Ancient of Days, \
 > Pavilioned in splendor, and girded with praise.
 >
-> 敬拜王，祂是至上的榮耀， \
+> 敬拜王，祂是在天上全然榮耀， \
 > 感恩歌頌祂的能力與慈愛； \
-> 祂是我們的盾牌與保衛者，萬古常存的主， \
+> 祂是我們的盾牌與保衛者，亙古常在者， \
 > 以榮光為帳幕，以讚美為腰帶。
 
 ---

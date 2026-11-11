@@ -33,9 +33,9 @@ publisher: 三書精讀出版系統
 > Peace, perfect peace, by thronging duties pressed: \
 > To do the will of Jesus,—this is rest.
 >
-> 完全的平安，在這罪惡幽暗的世界： \
+> 平安，完全的平安，在這罪惡幽暗的世界： \
 > 耶穌的血，在裏面低語平安。 \
-> 完全的平安，在重重責任的壓力下： \
+> 平安，完全的平安，在重重責任的壓力下： \
 > 去行耶穌的旨意——這就是安息。
 
 ---

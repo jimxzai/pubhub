@@ -33,9 +33,9 @@ publisher: 三書精讀出版系統
 > By almighty love anointed, \
 > Thou hast full atonement made.
 >
-> 逾越節的羔羊，神所預定， \
-> 我們的罪都放在你身上； \
-> 你被全能的愛所膏， \
+> 逾越節的羔羊，神所設立， \
+> 我們的罪都歸在你身上； \
+> 你受全能之愛的膏立， \
 > 已經成就了完全的贖罪。
 
 ---
@@ -131,6 +131,15 @@ publisher: 三書精讀出版系統
 
 摩根用「停」（rested）來說，與賽 11:2 的 נוּחַ 同一個畫面；這是他的措辭，不是路 4:18 的字面（路 4:18 說「主的靈在我身上」）。
 
+### 麥克阿瑟 (John MacArthur)
+
+論賽 42:1（麥克阿瑟講耶穌受洗時引用）：
+
+> "Listen to 42:1, Isaiah 42:1, “Behold my Servant, whom I uphold, my Chosen One whom my soul delights, I have put my Spirit upon Him.” Those are prophecies. The Messiah would have the full presence power of the Holy Spirit."
+> — John MacArthur, "The Significance of Jesus’ Baptism" (sermon 41-3)
+>
+> 中譯：聽賽 42:1：『看哪，我的僕人，我所扶持、我所揀選、我心裏所喜悅的。我已將我的靈賜給他。』這些都是預言。彌賽亞將擁有聖靈完全的同在與能力。
+
 ## 詩篇與聖詩 (Psalm & Hymn)
 
 ### 哥林多後書 1:21-22（並讀）
@@ -139,7 +148,7 @@ publisher: 三書精讀出版系統
 
 ### Hail, Thou Once Despised Jesus（見上「配詩」）
 
-巴克威爾（Bakewell）寫「被全能的愛所膏」，這個「膏」不在原詩的經文背景，是詩人用「受膏者」的名字寫的一句話。
+巴克威爾（Bakewell）寫「受全能之愛的膏立」，這個「膏」不在原詩的經文背景，是詩人用「受膏者」的名字寫的一句話。
 
 ---
 

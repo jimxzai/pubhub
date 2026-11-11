@@ -33,7 +33,7 @@ publisher: 三書精讀出版系統
 > Till we cast our crown before thee, \
 > Lost in wonder, love and praise.
 >
-> 從榮耀變成榮耀， \
+> 榮上加榮地被改變， \
 > 直到我們在天上就位， \
 > 直到我們把冠冕放在你面前， \
 > 在讚歎、愛慕與頌讚中忘了自己。
@@ -121,7 +121,7 @@ publisher: 三書精讀出版系統
 > "He calls the new covenant the “ministry of the Spirit.”  The Law, written on stone, was a killer, but written on the heart by the Holy Spirit, is a life-giver and produces righteousness."
 > — John MacArthur, "The Glory of the New Covenant, Part 4" (sermon 47-18)
 >
-> 中譯：祂稱新約為『聖靈的職事』。刻在石版上的律法是殺人的；但由聖靈寫在心上，就是賜生命的，並且產生義。
+> 中譯：他（保羅）稱新約為『聖靈的職事』。刻在石版上的律法是殺人的；但由聖靈寫在心上，就是賜生命的，並且產生義。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 
@@ -131,7 +131,7 @@ publisher: 三書精讀出版系統
 
 ### Love Divine, All Love Excelling（見上「配詩」）
 
-「從榮耀變成榮耀」——衛斯理的詩句是 3:18 的回聲；他唱的是天上的就位，保羅說的是今生的變化。
+「榮上加榮地被改變」——衛斯理的詩句是 3:18 的回聲；他唱的是天上的就位，保羅說的是今生的變化。
 
 ---
 
@@ -191,7 +191,7 @@ publisher: 三書精讀出版系統
 | 結 36:26 | 「新靈放在你們裏面」（見第 9 章） |
 | 耶 31:33 | 「寫在他們心上」 |
 | 林後 3:17 | 「主就是那靈」 |
-| 約 6:63 | 「叫人活的乃是靈」 |
+| 約 6:63 | 「叫人活著的乃是靈」 |
 | 林後 4:6 | 光從黑暗裏照出來 |
 
 *本章研讀整合：老弟兄「字句叫人死，精義（聖靈）叫人活」（見全書領受總綱）、加爾文《約翰福音注釋》。*

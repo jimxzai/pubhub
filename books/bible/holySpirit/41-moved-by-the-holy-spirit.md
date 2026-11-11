@@ -32,7 +32,7 @@ publisher: 三書精讀出版系統
 > My spirit pants for thee, O living Word!
 >
 > 越過聖經的頁面，我尋求你，主； \
-> 我的靈渴慕你，啊，活的道！
+> 我的靈切慕你，啊，活的道！
 
 ---
 

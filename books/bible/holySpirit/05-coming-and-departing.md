@@ -34,9 +34,9 @@ publisher: 三書精讀出版系統
 > Still support and comfort me:
 >
 > 除你以外，我沒有別的避難所； \
-> 我無助的靈魂懸在你身上； \
+> 我無助的靈魂倚靠在你身上； \
 > 啊，不要，不要撇下我一人！ \
-> 仍然扶持我、安慰我；
+> 求你仍然扶持我、安慰我；
 
 ---
 
@@ -121,7 +121,7 @@ publisher: 三書精讀出版系統
 1. **臨到是為了一件事**（士 14:6；撒上 10:6；16:13）——撕裂獅子、說預言、治理百姓，各有各的事，靈都在那件事上。
 2. **臨到與品格是兩回事**（士 14-16）——參孫有靈，也有許多過失。舊約的「靈臨到」是能力的賜予，不是對一個人屬靈狀況的認可。
 3. **靈可以離開，人可以不知道**（士 16:20；撒上 16:14）——離開不一定有聲響。
-4. **大衛的禱告是這一步的回答**（詩 51:10-12）——他沒有說「我已經有了」，他說「求你不要收回」。**舊約的信徒是向神要靈的人。**
+4. **大衛的禱告是這一步的回答**（詩 51:10-12）——他沒有說「我已經有了」，他說「求你不要收回」。**大衛是向神要靈的人。**
 
 ---
 
@@ -146,6 +146,15 @@ publisher: 三書精讀出版系統
 > 中譯：但在每一件事上，行動都是在同一位靈的推動之下。
 
 摩根說的「三件事」，是撕裂獅子、說預言、治理百姓。他把「臨到」歸為能力的賜予，不討論得救。本書同意這個區分。
+
+### 麥克阿瑟 (John MacArthur)
+
+論參孫（士 14:6 一帶；麥克阿瑟講參孫時說到靈臨到他身上的事）：
+
+> "There were times in his life when the Spirit of the Lord came upon him, and he had strength that was supernatural. And it was always related. Every time, in the scripture in the book of Judges, we read about the exploits of Samson, they’re always against the Philistines – always against the Philistines."
+> — John MacArthur, "Gideon and Samson: Stories of Weakness and Strength" (sermon 80-390)
+>
+> 中譯：在他一生中，有些時候耶和華的靈降在他身上，他就有超自然的力量。而且這總是有關連的。聖經士師記裏記載參孫的事蹟，每一次都是對付非利士人——總是對付非利士人。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 

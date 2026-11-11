@@ -35,7 +35,7 @@ publisher: 三書精讀出版系統
 >
 > 「不要懼怕，我與你同在，不要驚惶； \
 > 因為我是你的神，我仍要幫助你： \
-> 我要加添你的力量，幫助你，使你站立得穩， \
+> 我要堅固你，幫助你，使你站立得穩， \
 > 被我公義、全能的手所扶持。」
 
 ---
@@ -108,6 +108,15 @@ publisher: 三書精讀出版系統
 
 這是節本的字句；原文的引號是引撒迦利亞書 4:6。歐文把這一節與「舊約的靈賜給人能力」並讀，是第二卷「臨到」與第三卷「應許」之間的橋。
 
+### 麥克阿瑟 (John MacArthur)
+
+論亞 4:1-10（麥克阿瑟講啟 1:4 的『七靈』時，把這段與七靈連在一起）：
+
+> "You say, “Well now, could this be a reference to the Holy Spirit?” Yes, it could be, because right in the middle of this passage is this statement, “Not by might, nor by power, but” – what? – by My Spirit,” verse 6."
+> — John MacArthur, "Back to the Future, Part 2" (sermon 66-2)
+>
+> 中譯：你會說：『那麼，這會是指聖靈嗎？』是的，可能是，因為這段經文正中間有這句話：『不是倚靠勢力，不是倚靠才能，乃是倚靠』——倚靠甚麼？——『我的靈』，第 6 節。
+
 ## 詩篇與聖詩 (Psalm & Hymn)
 
 ### 啟示錄 5:6（並讀）
@@ -116,7 +125,7 @@ publisher: 三書精讀出版系統
 
 ### How Firm a Foundation（見上「配詩」）
 
-「我要加添你的力量，幫助你，使你站立得穩」——詩的聲音，用第一人稱說話：加力的是神，不是人。這是撒迦利亞書 4:6 在聖詩裏的樣子。
+「我要堅固你，幫助你，使你站立得穩」——詩的聲音，用第一人稱說話：加力的是神，不是人。這是撒迦利亞書 4:6 在聖詩裏的樣子。
 
 ---
 

@@ -12,7 +12,7 @@ publisher: 三書精讀出版系統
 
 - **經文**：中文取 ai-eden.com 和合本資料庫（1919 字形與譯名），NASB 1995 取 biblehub.com 並逐節與 ai-eden.com 比對（60 章，無差異）；和合本另與信望愛（bible.fhl.net）逐節對校，差異全為現代／舊式字形、譯名（如約但／約旦、撒瑪利亞／撒馬利亞）與標點，無字句差異。生成程序：`scripts/inject-holyspirit-scripture.py`。
 - **注疏引文**（加英文引號者）：逐字對本地公有領域語料，用 `scripts/verify-citations.py`；OCR 先經 `normalize-ocr-source.py` 與只修非字詞錯誤的 `fix-ocr-common.py`。因 OCR 頁碼、註腳穿插句中而逐條接受的 4 處，記在 `books/bible/holySpirit/.citation-accept`。
-- **麥克阿瑟**：講章逐字稿取自 gty.org（伺服器端渲染頁面的 `div.expand--content`，存檔後以字串複製取句，不經改寫），`scripts/verify-sermon-quotes.py` 逐條對其所屬講章核對。逐字稿的標點（直引號與彎引號混用、句間雙空格）照原樣保留。每章至多引一至兩句；第 2、7-10 章的相關句子出自論別段的講章，沒有採用。第 27 章那句（「不要從使徒行傳建立聖靈的教義」）是他本人的立場，本書並陳，不作本書結論。
+- **麥克阿瑟**：講章逐字稿取自 gty.org（伺服器端渲染頁面的 `div.expand--content`，存檔後以字串複製取句，不經改寫），`scripts/verify-sermon-quotes.py` 逐條對其所屬講章核對。逐字稿的標點（直引號與彎引號混用、句間雙空格）照原樣保留。每章至多引一至兩句；第 2、7、8、9、12 章的引句出自論別段經文的講章（約 20 章、路 4 章、啟 1:4），第 14 章出自論路 4 章試探的講章但描述的是約旦河上的降臨，第 16 章出自論可 3:20-35（太 12 的平行段）的講章；都只取他直接論及該節經文的句子，並在各章引言裏寫明。第 27 章那句（「不要從使徒行傳建立聖靈的教義」）是他本人的立場，本書並陳，不作本書結論。
 - **歐文**：本書使用的歐文文本是 G. Burder 的節本（*Pneumatologia*, abridged, Philadelphia: Towar & Hogan），不是歐文原稿；凡引歐文處均已註明。
 - **聖詩**：全取《軍旅聖詩集》（*The Army and Navy Hymnal*, 1920）的 Wikisource 校對頁，`scripts/verify-holyspirit-hymns.py` 逐行對校。兩處（第 22、25 章）對校不符，原因是該校對頁本身的 OCR 錯字（「lead use」「guity」），本書印的是正確的字。
 - **原文計數**：OSHB、MorphGNT（SBLGNT），`scripts/count-holyspirit-words.py`。
@@ -36,21 +36,21 @@ publisher: 三書精讀出版系統
 | 章 | 引文 |
 |:--:|------|
 | 1 | Basil 1、Gregory 1、Morgan 2、MacArthur 1 |
-| 2 | Morgan 1、Owen (Burder) 1 |
+| 2 | Morgan 1、Owen (Burder) 1、MacArthur 1 |
 | 3 | Gregory 1、Morgan 2 |
 | 4 | Morgan 1 |
-| 5 | Morgan 2 |
+| 5 | Morgan 2、MacArthur 1 |
 | 6 | Owen (Burder) 1 |
-| 7 | Cyril 2、Gregory 2 |
-| 8 | Calvin 1、Morgan 1 |
-| 9 | Owen (Burder) 1 |
+| 7 | Cyril 1、Gregory 1、MacArthur 1 |
+| 8 | Calvin 1、Morgan 1、MacArthur 1 |
+| 9 | Owen (Burder) 1、MacArthur 1 |
 | 10 | Morgan 1 |
-| 11 | Gregory 1、Morgan 2 |
-| 12 | Owen (Burder) 1 |
+| 11 | Gregory 1、Morgan 2、MacArthur 1 |
+| 12 | Owen (Burder) 1、MacArthur 1 |
 | 13 | Cyril 2、MacArthur 1 |
 | 14 | Calvin 2、Morgan 1、MacArthur 1 |
 | 15 | Morgan 2、MacArthur 1 |
-| 16 | Owen (Burder) 2 |
+| 16 | Owen (Burder) 2、MacArthur 1 |
 | 17 | Calvin 2、MacArthur 1 |
 | 18 | Calvin 2、MacArthur 1 |
 | 19 | Calvin 2、MacArthur 1 |
@@ -76,14 +76,17 @@ publisher: 三書精讀出版系統
 | 39 | Owen (Burder) 2、MacArthur 1 |
 | 40 | Owen (Burder) 1、MacArthur 1 |
 | 41 | Owen (Burder) 2、MacArthur 1 |
+| 42 | MacArthur 1 |
+| 43 | MacArthur 1 |
+| 44 | MacArthur 1 |
 
-合計：Basil 2；Calvin 32；Cyril 4；Gregory 5；MacArthur 29；Morgan 30；Owen (Burder) 17；共 119 條。
+合計：Basil 2；Calvin 32；Cyril 3；Gregory 4；MacArthur 40；Morgan 30；Owen (Burder) 17；共 128 條。
 
 ## 四、仍未完成（誠實清單）
 
-1. **麥克阿瑟引文只有 29 條、分布在 28 章**：第 3、4、5、6、11、12、16、29 章（出 31、民 11、士／撒上／詩 51、賽 63、珥 2、亞 4、太 12、徒 13／16）與第 42-44 章（啟示錄）尚未找講章，不引；第 2、7-10 章只有論別段講章中的順帶引述，沒有採用。
-2. **第 42-44 章沒有歷代注疏引文**：本地語料中沒有論這幾節啟示錄的段落。
-3. **有爭議題目的本書立場**（聖靈的洗、方言與神蹟是否延續、舊約信徒是否重生、約 20:22 與徒 2 章）：目前是並陳各派加上「傾向」，**待作者逐項確認**。他人立場（斯托得、鄧恩、勞埃德·瓊斯、瓦菲爾德、格魯登、五旬節派）只作綜述，沒有引號，也沒有逐頁核對原書。
+1. **麥克阿瑟引文共 40 條、分布在 39 章**：第 3、4、6、10、29 章（出 31、民 11、賽 63、結 37、徒 13／16）沒有引——gty.org 沒有逐節講解這幾段的講章，或我們沒有找到可核對的逐字稿；第 10 章結 37 他只在別處順帶提及，不採用。第 2、7、8、9、12 章的引句出自論別段經文的講章，第 14、16 章出自論平行或相關經文的講章，只取他直接談到該節經文的句子，並在各章引言裏寫明。
+2. **第 42-44 章沒有摩根、教父、加爾文、歐文的引文**：本地語料中沒有論這幾節啟示錄的段落；這三章只有各一條麥克阿瑟引文。
+3. **有爭議題目的本書立場**（聖靈的洗、方言與神蹟是否延續、舊約信徒是否重生、約 20:22 與徒 2 章）：四題的本書立場已由作者於 2026-11-10 確認（聖靈的洗與重生同時、充滿是反覆的命令；方言與神蹟並陳、只照林前 12-14 本文讀；舊約信徒已有聖靈的工作、內住與賜下是新約的新事；約 20:22 是預嘗與印證、五旬節是賜下），其他讀法仍並陳。他人立場（斯托得、鄧恩、勞埃德·瓊斯、瓦菲爾德、格魯登、五旬節派）只作綜述，沒有引號，也沒有逐頁核對原書。
 4. **老弟兄沒有以聖靈為專題的查經記錄**；本書是方法論的應用。
 5. **七十士譯本**：第 2、23 章關於創 2:7 與約 20:22 用同一動詞的說法，依通行本文，未逐字核對。
 6. **約 7:38 的「取水禮」背景**（第 19 章）：沒有存語料，未作確認。

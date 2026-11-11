@@ -34,8 +34,8 @@ publisher: 三書精讀出版系統
 > I'll nev er, no, never, no never forsake.'
 >
 > 「靠在耶穌身上得安息的人， \
-> 我必不，必不撇給他的仇敵； \
-> 那人縱使全地獄起來想搖動他， \
+> 我必不，必不丟棄他，任他落在仇敵手中； \
+> 那人縱使整個地獄極力動搖他， \
 > 我永不，絕不，絕不撇下他。」
 
 ---
@@ -117,6 +117,15 @@ publisher: 三書精讀出版系統
 
 這兩句都是節本的字句。第二句說明為甚麼這個罪不能得赦免：不是神吝嗇，是這一位靈就是使基督的血對人有效的那一位。
 
+### 麥克阿瑟 (John MacArthur)
+
+論太 12:24-32（這篇講章的經文是平行的可 3:20-35，麥克阿瑟在那裏講『褻瀆聖靈』）：
+
+> "So, if you say, “Jesus is satanic,” you have just blasphemed the Holy Spirit, because it’s the Holy Spirit doing His work through Him. The Holy Spirit came upon Him at His baptism. The Holy Spirit led Him from there into the wilderness to be tempted, was with Him through his temptation. The Holy Spirit then anointed Him to preach. And away He went, preaching and doing all His ministry."
+> — John MacArthur, "The Unforgivable Sin" (sermon 41-16)
+>
+> 中譯：所以，你若說『耶穌是屬撒但的』，你就是褻瀆了聖靈，因為這是聖靈藉著祂在做工。聖靈在祂受洗的時候降在祂身上；聖靈領祂從那裏進入曠野受試探，在祂受試探的時候與祂同在；聖靈又膏祂傳道。於是祂就去了，傳道，做祂的一切事工。
+
 ## 詩篇與聖詩 (Psalm & Hymn)
 
 ### 希伯來書 10:29
@@ -125,7 +134,7 @@ publisher: 三書精讀出版系統
 
 ### How Firm a Foundation（見上「配詩」）
 
-「那人縱使全地獄起來想搖動他，我永不撇下他」——詩的聲音是第一人稱的神。這是這段經文的反面：法利賽人把神的靈與鬼聯在一起；詩人說，那些靠在耶穌身上的，連全地獄也搖動不了。
+「整個地獄極力動搖他，我永不，絕不，絕不撇下他」——詩的聲音是第一人稱的神。這是這段經文的反面：法利賽人把神的靈與鬼聯在一起；詩人說，那些靠在耶穌身上的，連全地獄也搖動不了。
 
 ---
 

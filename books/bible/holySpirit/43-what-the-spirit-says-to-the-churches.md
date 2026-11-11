@@ -33,8 +33,8 @@ publisher: 三書精讀出版系統
 > Day by day his sweet voice soundeth, \
 > Saying, 'Christian, follow me.'
 >
-> 耶穌呼召我們；越過喧嘩， \
-> 越過我們人生狂暴不安的海， \
+> 耶穌呼召我們；越過我們人生 \
+> 那狂暴不安之海的喧嘩， \
 > 日復一日，祂甘甜的聲音響起， \
 > 說：「基督徒，跟從我。」
 
@@ -157,9 +157,18 @@ publisher: 三書精讀出版系統
 
 ### 歷代注疏的說明
 
-本章沒有可核對的逐字注疏引文：本書的本地語料（摩根、區利羅、貴格利、巴西流、加爾文、歐文）沒有論這幾節啟示錄的段落，本書寧可不引，也不把沒有出處的話加上引號。
+本章沒有摩根、區利羅、貴格利、巴西流、加爾文、歐文的引文：本書的本地語料沒有論這幾節啟示錄的段落，本書寧可不引，也不把沒有出處的話加上引號；本章只有上面一條麥克阿瑟的講章引文。
 
 這七封信的證據，在信本身：每一封都有同一句。
+
+### 麥克阿瑟 (John MacArthur)
+
+論啟 2:11（七封信每封結尾的同一句話）：
+
+> "“He who has an ear let him hear what the Spirit says to the churches.” That appears in all these letters. Listen closely and hear what I’m saying. Christ said it; John wrote it; the messenger delivered it; and the Holy Spirit is pressing it to the heart. Hear what the Spirit says. You say, I thought this was Christ teaching? It is. I thought this was John’s writing? It is. I thought the messenger delivered this? He did. But it is the Spirit who presses it to the heart and says, “Listen and obey it.”"
+> — John MacArthur, "Smyrna: The Suffering Church" (sermon 66-7)
+>
+> 中譯：『有耳的，就應當聽聖靈對眾教會所說的話。』這句話出現在每一封信裏。要仔細聽我所說的。基督說了，約翰寫了，使者傳達了，而聖靈把它按在人心上。要聽聖靈所說的。你會說，我以為這是基督的教導？是的。我以為這是約翰寫的？是的。我以為這是使者傳達的？祂傳了。但把它按在人心上、說『要聽，要遵行』的，是聖靈。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 

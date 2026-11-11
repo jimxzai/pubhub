@@ -33,7 +33,7 @@ publisher: 三書精讀出版系統
 > My richest gain I count but loss, \
 > And pour contempt on all my pride.
 >
-> 當我默想那奇妙的十字架， \
+> 當我仰望那奇妙的十字架， \
 > 榮耀之君曾在上面受死， \
 > 我最大的所得都算為損失， \
 > 並且鄙視我一切的驕傲。

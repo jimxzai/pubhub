@@ -33,10 +33,10 @@ publisher: 三書精讀出版系統
 > There's a kindness in his justice, \
 > Which is more than liberty
 >
-> 神的憐憫有一種寬廣， \
+> 神的憐憫有寬廣， \
 > 如同大海的寬廣； \
 > 祂的公義裏有一種恩慈， \
-> 比自由更寬廣
+> 勝過自由。
 
 ---
 
@@ -146,7 +146,7 @@ publisher: 三書精讀出版系統
 
 ### There's a Wideness in God's Mercy（見上「配詩」）
 
-「神的憐憫有一種寬廣，如同大海的寬廣」——費伯（Faber）的詩，唱的是使徒行傳 10-11 章的主題：神不偏待人。
+「神的憐憫有寬廣，如同大海的寬廣」——費伯（Faber）的詩，唱的是使徒行傳 10-11 章的主題：神不偏待人。
 
 ---
 

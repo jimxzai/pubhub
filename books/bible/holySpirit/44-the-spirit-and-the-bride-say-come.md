@@ -35,7 +35,7 @@ publisher: 三書精讀出版系統
 >
 > 讚美神，萬福都從祂流出； \
 > 讚美祂，地上一切受造之物； \
-> 讚美祂，天上的眾軍； \
+> 讚美祂，天使眾軍； \
 > 讚美父、子、聖靈。
 
 ---
@@ -125,9 +125,18 @@ publisher: 三書精讀出版系統
 
 ### 歷代注疏的說明
 
-本章沒有可核對的逐字注疏引文：本書的本地語料（摩根、區利羅、貴格利、巴西流、加爾文、歐文）沒有論這幾節啟示錄的段落，本書寧可不引，也不把沒有出處的話加上引號。
+本章沒有摩根、區利羅、貴格利、巴西流、加爾文、歐文的引文：本書的本地語料沒有論這幾節啟示錄的段落，本書寧可不引，也不把沒有出處的話加上引號；本章只有上面一條麥克阿瑟的講章引文。
 
 本章的見證，是整本書：從創 1:2 的水面，到啟 22:17 的「來」。
+
+### 麥克阿瑟 (John MacArthur)
+
+論啟 22:17：
+
+> "The first part is the Spirit and the bride calling for Christ to come. The second part is calling unbelievers to come to Christ. Now, look at it with that in mind. “And the Spirit and the bride say, ‘Come.’” That’s fairly clear – the Holy Spirit and the Church."
+> — John MacArthur, "God's Last Invitation, Part 1" (sermon 66-86)
+>
+> 中譯：第一部分是聖靈與新婦呼求基督來。第二部分是呼召未信的人來到基督面前。帶著這一點來看：『聖靈和新婦都說：來！』這相當清楚——就是聖靈和教會。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 

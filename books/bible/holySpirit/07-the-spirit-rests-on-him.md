@@ -34,7 +34,7 @@ publisher: 三書精讀出版系統
 > And wonders of his love,
 >
 > 祂以真理與恩典治理世界， \
-> 叫萬民都來經歷 \
+> 叫萬邦都來經歷 \
 > 祂公義的榮耀， \
 > 與祂慈愛的奇妙，
 
@@ -115,6 +115,15 @@ publisher: 三書精讀出版系統
 > 中譯：要有七靈停在祂身上。
 
 貴格利引用的是「七靈」的讀法，與啟示錄的「七靈」並讀；區利羅引用的是賽 11:2 的字面。兩處並看，可以看見教父怎樣把這一節讀成基督的預告。
+
+### 麥克阿瑟 (John MacArthur)
+
+論賽 11:2（麥克阿瑟講啟 1:4 的『七靈』時回到這節）：
+
+> "Another is, that back in Isaiah, chapter 11 and verse 2, there is a wonderful statement about the Holy Spirit there. It says, “And the Spirit of the Lord will rest on Him, the spirit of wisdom and understanding, the spirit of counsel and strength, the spirit of knowledge and of the fear of the Lord.” There you have seven aspects of the Holy Spirit. He is the Spirit of the Lord, the spirit of wisdom, the spirit of understanding, the spirit of counsel, the spirit of strength, the spirit of knowledge, and the spirit of the fear of the Lord. That’s seven-fold ministry of the Spirit."
+> — John MacArthur, "Back to the Future, Part 2" (sermon 66-2)
+>
+> 中譯：另一個是，回到以賽亞書第 11 章第 2 節，那裏有一句關於聖靈的奇妙的話。經上說：『耶和華的靈必住在他身上，就是使他有智慧和聰明的靈，謀略和能力的靈，知識和敬畏耶和華的靈。』這裏有聖靈的七個方面：祂是耶和華的靈，是智慧的靈，是聰明的靈，是謀略的靈，是能力的靈，是知識的靈，是敬畏耶和華的靈。這是聖靈七重的職事。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 

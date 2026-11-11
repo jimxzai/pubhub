@@ -40,7 +40,7 @@ publisher: 三書精讀出版系統
 > 幫助我們歌頌你的名， \
 > 幫助我們讚美： \
 > 父啊，全然榮耀， \
-> 勝過一切， \
+> 凱旋得勝，勝過萬有， \
 > 來，作我們的王， \
 > 亙古常在者。
 
@@ -147,9 +147,18 @@ publisher: 三書精讀出版系統
 
 ### 歷代注疏的說明
 
-本章沒有可核對的逐字注疏引文：本書的本地語料（摩根、區利羅、貴格利、巴西流、加爾文、歐文）沒有論這幾節啟示錄的段落，本書寧可不引，也不把沒有出處的話加上引號。
+本章沒有摩根、區利羅、貴格利、巴西流、加爾文、歐文的引文：本書的本地語料沒有論這幾節啟示錄的段落，本書寧可不引，也不把沒有出處的話加上引號；本章只有上面一條麥克阿瑟的講章引文。
 
 本章的材料，主要是經文自己：四處「七靈」與四處「在靈裏」。這本身已經足夠構成一個圖。
+
+### 麥克阿瑟 (John MacArthur)
+
+論啟 1:4 的『七靈』：
+
+> "Well, several possible answers to that. One is that seven is the number of fullness, and so He is identifying the fullness of the Holy Spirit."
+> — John MacArthur, "Back to the Future, Part 2" (sermon 66-2)
+>
+> 中譯：有幾個可能的答案。其一，七是完全的數字，所以祂是在指明聖靈的豐滿。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 

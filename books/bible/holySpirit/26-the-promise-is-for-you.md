@@ -33,7 +33,7 @@ publisher: 三書精讀出版系統
 > Now to be thine, yea, thine alone, \
 > O Lamb of God, I come, I come.
 >
-> 我就這樣來，你那未曾知曉的愛 \
+> 我就這樣來，你那不為我所知的愛 \
 > 已經拆毀一切的牆； \
 > 如今要作你的人，單單作你的， \
 > 神的羔羊啊，我來了，我來了。
@@ -124,7 +124,7 @@ publisher: 三書精讀出版系統
 > "Now notice verse 39, and this carries it on from there, “For the promise” – that is the promise of the Spirit as a response to salvation in Christ – “is unto you” – that’s them standing right there that day – “and to your children and to all that are afar off.” Who do you think the afar offs are?"
 > — John MacArthur, "Peter's Sermon:  The Appeal and Results" (sermon 1708)
 >
-> 中譯：現在注意第 39 節，由此接下去：『因為這應許』——就是在基督裏得救以後賜聖靈的應許——『是給你們的』——就是那天站在那裏的人——『和你們的兒女，並一切在遠方的人』。你以為這些『遠方的人』是誰呢？
+> 中譯：現在注意第 39 節，由此接下去：『因為這應許』——就是對在基督裏得救的回應而賜聖靈的應許——『是給你們的』——就是那天站在那裏的人——『和你們的兒女，並一切在遠方的人』。你以為這些『遠方的人』是誰呢？
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 
@@ -134,13 +134,13 @@ publisher: 三書精讀出版系統
 
 ### Just As I Am, Without One Plea（見上「配詩」）
 
-「你那未曾知曉的愛，已經拆毀一切的牆」——艾利特（Elliott）寫的是一個個人的來；使徒行傳 2:39 的「一切在遠方的人」，是它的更大回聲。
+「你那不為我所知的愛，已經拆毀一切的牆」——艾利特（Elliott）寫的是一個個人的來；使徒行傳 2:39 的「一切在遠方的人」，是它的更大回聲。
 
 ---
 
 ## 老弟兄查經 (Reading with the Elder Brother)
 
-**精義一句話**：聖靈的應許從來沒有關上門——只要是「主所召來的」，遠近都在裏面。
+**精義一句話**：聖靈的應許沒有關上門——只要是「主所召來的」，遠近都在裏面。
 
 ### 全經連線
 
