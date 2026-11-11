@@ -105,12 +105,14 @@ publisher: 三書精讀出版系統
 
 ### 摩根 (G. Campbell Morgan)
 
-摩根論「叫聖靈擔憂」（他講的是弗 4:30，與賽 63:10 同一個動作的新約說法）：
+摩根論「叫聖靈擔憂」（他講的是弗 4:30；把它與賽 63:10 連起來，是本書的連結，不是他的）：
 
 > "The second peril is that of grieving the Holy Spirit. There is no word in the New Testament that more clearly and beautifully reveals the tenderness of the heart of God."
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 20 "Resist Not, Grieve Not, Quench Not"
 >
 > 中譯：第二個危險，是叫聖靈擔憂。新約裏沒有一個字，比這個字更清楚、更美地顯出神心的柔軟。
+
+摩根在同一章把新約的三個警告，分給三種處境的人（以下是綜述，不加引號）：「抗拒」（徒 7:51）是還沒有重生的人的危險，可能出於眼瞎，不一定是故意；「叫聖靈擔憂」（弗 4:30）是已經重生、聖靈住在裏面的信徒的危險；「消滅聖靈的感動」（帖前 5:19）是蒙聖靈賜下事奉恩賜的人的危險（見第 35 章）。他又說，聖靈的擔憂，不是為祂自己，而是祂的恩典旨意被攔阻：信徒不順服，聖徒成全的日子就延後，神國的來臨也跟著延後。
 
 ### 歐文 (John Owen)
 

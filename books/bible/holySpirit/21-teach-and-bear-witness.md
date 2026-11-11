@@ -151,6 +151,15 @@ publisher: 三書精讀出版系統
 >
 > 中譯：聖靈成了父的使者；祂工作的範圍，是子的名。這位聖靈成了神關於子的使者，為子的工作與教訓作證。因著子與父完全合一，聖靈是子的賜予。
 
+摩根論見證的規則（出自第 17 章論聖靈的能力，用兩個短句說出）：
+
+> "The Holy Spirit witnesses of Jesus only. Only the Holy Spirit witnesses of Jesus."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 17 "The Power of the Spirit"
+>
+> 中譯：聖靈只為耶穌作見證。也只有聖靈為耶穌作見證。
+
+他緊接著說：聖靈為自己沒有話要說；許多人在等候聖靈本身的彰顯，必定失望，因為祂完全得著一個人的時候，顯明的不是祂自己，而是耶穌；他稱聖靈是啟示者的啟示者。這是他對約 15:26 與 16:13-14 的綜述，與本書的主線同一個方向。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約 15:26：

@@ -57,7 +57,7 @@ publisher: 三書精讀出版系統
 | 18 | Morgan 1、Calvin 2、MacArthur 1 |
 | 19 | Morgan 1、Calvin 2、MacArthur 1 |
 | 20 | Morgan 1、Calvin 2、Owen (Burder) 1、MacArthur 1 |
-| 21 | Calvin 2、Morgan 2、MacArthur 1 |
+| 21 | Calvin 2、Morgan 3、MacArthur 1 |
 | 22 | Morgan 1、Calvin 2、Owen (Burder) 1、MacArthur 1 |
 | 23 | Morgan 1、Calvin 2、MacArthur 1 |
 | 24 | Calvin 2、Morgan 2、MacArthur 1 |
@@ -82,7 +82,7 @@ publisher: 三書精讀出版系統
 | 43 | Morgan 1、MacArthur 1 |
 | 44 | Morgan 1、MacArthur 1 |
 
-合計：Basil 2；Calvin 32；Cyril 3；Gregory 4；MacArthur 44；Morgan 71；Owen (Burder) 17；Warfield 1；共 174 條。
+合計：Basil 2；Calvin 32；Cyril 3；Gregory 4；MacArthur 44；Morgan 72；Owen (Burder) 17；Warfield 1；共 175 條。
 
 ## 四、仍未完成（誠實清單）
 
