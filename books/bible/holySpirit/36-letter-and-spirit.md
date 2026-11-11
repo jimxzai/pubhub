@@ -103,6 +103,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論「轄制」與「自由」（他在導論裏針對當時各種沒有根據的系統說話，不是解林後 3 章；與 3:17「主的靈在哪裏，那裏就有自由」同屬一條線）：
+
+> "With the revival of interest there have been launched a number of wholly unauthorized systems, which have brought bondage where the Spirit would have brought liberty."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 1 "Signs of the Times"
+>
+> 中譯：隨著對這題目興趣的復興，出現了許多全然沒有根據的系統，帶來了轄制，而聖靈所要帶來的本是自由。
+
 ### 加爾文 (John Calvin)
 
 加爾文在約翰福音 16:8，順帶引用了這一節：

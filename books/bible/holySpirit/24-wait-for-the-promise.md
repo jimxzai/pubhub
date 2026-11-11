@@ -142,6 +142,13 @@ publisher: 三書精讀出版系統
 
 摩根的解釋：贖罪完成，是賜聖靈的條件（見第 19 章）。「等候」的理由，不是門徒還沒有準備好，是工作還沒有完成。這是他的立場，本書列為一種讀法。
 
+摩根論使徒行傳 1 章的等候：
+
+> "It is somewhat remarkable that commentators almost without exception seem to have taken it for granted that the ten days of waiting were spent in prayer for the Holy Spirit. Neither in the command of Jesus, nor in the chronicled facts, is there any warrant for imagining that such was the case. They were waiting."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 12 "Pentecost"
+>
+> 中譯：可注意的是，注釋者幾乎無一例外地以為，這十天的等候是用來為聖靈禱告。無論是耶穌的命令或所記載的事實，都沒有根據這樣想像。他們只是在等候。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論徒 1:8：

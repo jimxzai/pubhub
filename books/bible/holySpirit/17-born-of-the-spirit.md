@@ -103,6 +103,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論約 3 章「從靈生的」：
+
+> "In the words born of the Spirit the Master claims the essential act as Divine, and most clearly does He show that work to be beyond our comprehension."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 18 "Ye Must Be Born Anew"
+>
+> 中譯：在「從聖靈生的」這句話裏，主宣告這根本的行動是神的作為；並且最清楚地顯明，這工作是我們無法理解的。
+
 ### 加爾文 (John Calvin)
 
 加爾文在約翰福音 3:5，首先排除幾種讀法，然後說出他的理解，並指出尼哥底母該知道的是甚麼：

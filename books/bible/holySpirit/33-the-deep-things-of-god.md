@@ -121,6 +121,13 @@ publisher: 三書精讀出版系統
 >
 > 中譯：保羅常用的「屬血氣的人」與「屬靈的人」，總是被放在對立的位置上。他教導：屬血氣的不能領會屬靈的。
 
+摩根論聖靈是啟示的靈（他的出發點是林前 2:10-11）：
+
+> "Seeing that the Spirit of God is the seat of Divine consciousness, He is also the Spirit of revelation. As it is the Spirit of God Who knows the things of God, it must of necessity be the Spirit Who unveils and reveals those things, as much as is necessary and possible, to those outside the marvellous and mysterious circle of the Deity."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 3 "The Relation of the Spirit to the Trinity"
+>
+> 中譯：既然神的靈是神聖意識的所在，祂也就是啟示的靈。既然是神的靈知道神的事，也就必然是這位靈，把這些事揭示、啟示給那神聖奧祕圈子以外的人，只要是必要而可能的。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論心思的能力：
@@ -156,6 +163,8 @@ publisher: 三書精讀出版系統
 ## 老弟兄查經 (Reading with the Elder Brother)
 
 **精義一句話**：聖靈參透神深奧的事，所以人要知道神的事，不是靠更多的方法，是靠這位靈——老弟兄說：「屬靈的事情是奧祕的事情，必須依靠聖靈。不是讀經法，而是我們屬靈生活。」（老弟兄 2024/7/11 查經筆記，見 `books/bible/pauline-epistles/2-timothy/02-christs-soldier.md`；倉庫註明這句出自談服事過勞〔BURN OUT〕的上下文，不是專論林前 2 章，本書借的是這句話的重心，不借它的上下文）
+
+**老弟兄週四查經筆記**（2024/2/22，`Logos_meditation/church/Thursday.md` 第 757 行；原為簡體速記，本書轉為繁體，字句不改）：「若非聖靈的啟示，沒有人能夠明白聖經和耶穌基督講的，也沒有人能夠明白聖經。這是基本的屬靈原則。」
 
 ### 全經連線
 

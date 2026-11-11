@@ -115,6 +115,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論那「否認基督」的靈（約壹 4:1-6 的背景）：
+
+> "It is the spirit which denies God, not necessarily with the blatant blasphemy of public speech, but it may be with all cultured correctness of life. It is that which denies God, that which denies Christ."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 14 "The Spirit in the World"
+>
+> 中譯：那是否認神的靈，不一定出於公開的褻瀆之言，也可能出於一個文化修養端正的生活。那就是否認神的，就是否認基督的。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論試驗諸靈：

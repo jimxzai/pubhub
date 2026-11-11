@@ -110,6 +110,22 @@ publisher: 三書精讀出版系統
 
 這是摩根論自然，不是論以西結 37 章。本書把它放在這裏，因為它與創 1:2、2:7 並讀，可以說明：同一位靈，從混沌中取出秩序，也從骸骨中取出活人。這是並排，不是摩根自己的結論。
 
+摩根論創造中聖靈是「更新的氣」（他講的是自然界的冬與春，與結 37 章的氣息使枯骨復活同屬一條線）：
+
+> "Again, the Spirit is the Breath of renewal. Through death He ever leads to life."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 4 "The Spirit in Creation"
+>
+> 中譯：再者，聖靈是更新的氣。祂藉著死，總是帶人進入生命。
+
+### 麥克阿瑟 (John MacArthur)
+
+論結 37 章（麥克阿瑟講約 20:22 時回頭引這個山谷，並把它讀作以色列民族將來的復活）：
+
+> "In that famous valley of dry bones in Ezekiel 37, which is a picture of the future corpse of Israel lying like dry bones in the desert, you remember God shows up and says to the prophet, “Breathe on them.” And the breath of God comes and all the dry bones come alive, and that is the future salvation and resurrection of the nation Israel."
+> — John MacArthur, "Conclusive Evidence of Christ’s Resurrection" (sermon 43-113)
+>
+> 中譯：在結 37 那個著名的枯骨谷——那是以色列民族將來如同枯骨躺在曠野的一幅圖畫——你記得神出現，對先知說：『向他們吹氣。』神的氣息一來，所有的枯骨就活了；那是以色列這個民族將來的得救與復活。
+
 ## 詩篇與聖詩 (Psalm & Hymn)
 
 ### 羅馬書 8:11

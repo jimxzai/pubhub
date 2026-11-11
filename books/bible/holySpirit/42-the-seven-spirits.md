@@ -151,6 +151,15 @@ publisher: 三書精讀出版系統
 
 本章的材料，主要是經文自己：四處「七靈」與四處「在靈裏」。這本身已經足夠構成一個圖。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論三位位格被啟示的次序（他講的是三一，沒有解啟示錄的「七靈」；〈啟示的次序與組織〉也引了這一句）：
+
+> "Then there came the revelation of the Son; and lastly, as the consummation of His mission, came the revelation of the personality of the Spirit."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 3 "The Relation of the Spirit to the Trinity"
+>
+> 中譯：然後有子的啟示；最後，作為祂使命的完成，有聖靈位格的啟示。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論啟 1:4 的『七靈』：

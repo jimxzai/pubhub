@@ -125,6 +125,13 @@ publisher: 三書精讀出版系統
 
 摩根在後面說，今天許多基督徒的生活與這串果子不相稱，他的解釋是「未被聖靈充滿」。這是他的診斷，本書列為一種讀法。
 
+摩根論愛與喜樂的源頭：
+
+> "Perpetual love and perennial joy are only possible where the Spirit of God abides at the centre of being"
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 17 "The Power of the Spirit"
+>
+> 中譯：永遠的愛與長久的喜樂，只有在神的靈住在生命的中心的地方，才有可能。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論加 5 章：

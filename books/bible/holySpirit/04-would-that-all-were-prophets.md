@@ -124,6 +124,13 @@ publisher: 三書精讀出版系統
 
 這是摩根的連結。使徒行傳 2:17-18 彼得引用的是約珥書，不是民數記；兩處的連結是歷代讀者的讀法，不是經文直接說的。
 
+摩根概括舊約聖靈作工的方式，並指出與五旬節的分別（民 11 章的願望正落在這條線上）：
+
+> "It is not stated that He came upon, nor that He came mightily upon the whole nation; nor, again, is it affirmed that He abode in or filled the whole nation. In that fact lies the difference between the old dispensation and the new."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 6 "From the Fall to the Messiah"
+>
+> 中譯：經上沒有說祂臨到整個國民，也沒有說祂大大地臨到整個國民；又沒有說祂住在整個國民裏面、充滿整個國民。舊約時代與新約時代的分別，就在這一點。
+
 ## 詩篇與聖詩 (Psalm & Hymn)
 
 ### 詩篇 51:11-12

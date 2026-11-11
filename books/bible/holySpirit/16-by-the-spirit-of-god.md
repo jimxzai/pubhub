@@ -101,6 +101,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論主所說的、關於聖靈最嚴肅的警告（他綜述馬太、馬可、路加三卷福音書，非專解太 12 章）：
+
+> "First, the most solemn warning ever uttered in the hearing of men had reference to the Holy Spirit. In the Gospels of Matthew, Mark, and Luke, Christ affirms that His own words may be rejected, that His own Person may be spoken against, and that these things shall be forgiven to the sons of men; but that they who refuse the teaching of the Spirit can find no forgiveness, because the final apostasy of such, the final turning of the back upon the work and mission of the Spirit, constitutes what our Lord speaks of as eternal sin."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 2 "The Personality of the Spirit"
+>
+> 中譯：第一，人耳所聽過最嚴肅的警告，是關於聖靈的。在馬太、馬可、路加三卷福音書裏，基督確認：人可以棄絕祂的話，可以說祂這個人的不是，這些都可以得赦免；但拒絕聖靈教導的人，就找不到赦免，因為這種人最終的背道，最終向聖靈的工作與使命轉過背去，構成了我們的主所說的永遠的罪。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）從這段經文，證明聖靈是一位位格：

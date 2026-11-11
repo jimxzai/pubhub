@@ -144,6 +144,13 @@ publisher: 三書精讀出版系統
 >
 > 中譯：作見證的能力，照基督的預言與彼得的證詞，是藉著聖靈的降臨。
 
+摩根論聖靈作父的使者、為子作見證：
+
+> "The Spirit became the Messenger of the Father; and His sphere of work was to be the name of the Son. This Spirit became God’s Messenger concerning the Son, vindicating His work and His teaching. By virtue of the perfect union of the Son with the Father, the Spirit is the gift of the Son."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 8 "The Coming of the Spirit"
+>
+> 中譯：聖靈成了父的使者；祂工作的範圍，是子的名。這位聖靈成了神關於子的使者，為子的工作與教訓作證。因著子與父完全合一，聖靈是子的賜予。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約 15:26：
@@ -168,6 +175,8 @@ publisher: 三書精讀出版系統
 ## 老弟兄查經 (Reading with the Elder Brother)
 
 **精義一句話**：聖靈不是來讓我們說新話，是來叫我們想起基督說過的話——所以越讀基督的話，越讓聖靈有可以想起的東西。
+
+**老弟兄週四查經筆記**（2025/2/20，`Logos_meditation/church/Thursday.md` 第 91 行；原為簡體速記，本書轉為繁體，字句不改）：「聖靈要講的呢，都是耶穌，解釋耶穌。那是在約翰福音 14 章那裡講的，16 章那裡講的。」（這一條是口語逐字稿式的片段，標點為本書所加。）
 
 ### 全經連線
 

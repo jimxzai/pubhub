@@ -126,6 +126,13 @@ publisher: 三書精讀出版系統
 
 摩根與貴格利的讀法不同：一個縮到「凡信的」，一個放寬到「整個人類」。兩者都是詮釋，約珥書自己的字是「凡有血氣的」。本書並陳，不裁定；關鍵是約 1:14 的「道成了肉身」：基督親自穿上了「血氣」之身，使這句話有了一個基督的落點。
 
+摩根論先知預言聖靈的來臨，舉約珥書（他引的是彼得在五旬節的引用）：
+
+> "An instance of these foretellings is the prophecy of Joel, which Peter quoted upon the Day of Pentecost, to emphasize the historic value of what men saw passing around them."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 6 "From the Fall to the Messiah"
+>
+> 中譯：這些預言的一個例子，是約珥書的預言，彼得在五旬節引用它，為要強調眾人眼前所見的歷史分量。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論珥 2:28-32 與徒 2:16-18（五旬節彼得引用約珥）：

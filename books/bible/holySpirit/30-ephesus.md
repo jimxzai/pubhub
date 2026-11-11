@@ -113,6 +113,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論以弗所的十二個人：
+
+> "These people were not Christians, they were not born again; they were the disciples of Jesus as He was heralded by John. It was therefore necessary for them to receive the Holy Spirit, in order that they might pass from that region of water baptism into the region of the baptism of the Holy Spirit."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 15 "The Baptism of the Spirit"
+>
+> 中譯：這些人不是基督徒，他們沒有重生；他們是約翰所預告的那位耶穌的門徒。所以他們必須領受聖靈，好叫他們從水的洗的領域，進入聖靈的洗的領域。
+
 ### 加爾文 (John Calvin)
 
 加爾文在使徒行傳 19:2，處理「聖靈」在這裏指的是甚麼：

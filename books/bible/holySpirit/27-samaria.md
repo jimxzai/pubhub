@@ -101,6 +101,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論撒瑪利亞人與使徒（他的讀法：那些人當時並未重生，後來才真正相信、領受聖靈；這是摩根自己的讀法，本書並陳）：
+
+> "As to the others, Peter unfolded to them the full meaning of the Gospel message, and those that heard it received the Holy Spirit. None of them had received the Spirit, and therefore none of them were born again."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 15 "The Baptism of the Spirit"
+>
+> 中譯：至於其他的人，彼得向他們解明福音信息的完整意思，聽見的人就領受了聖靈。他們沒有一個領受過聖靈，所以他們沒有一個是重生了的。
+
 ### 加爾文 (John Calvin)
 
 加爾文在使徒行傳 8:14，從教會合一的角度，解釋為甚麼聖靈在這裏要使徒來：

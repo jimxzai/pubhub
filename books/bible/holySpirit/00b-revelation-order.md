@@ -44,6 +44,15 @@ publisher: 三書精讀出版系統
 >
 > 中譯：舊約公開地宣告父，更隱約地宣告子；新約彰顯了子，暗示了聖靈的神性；現在聖靈自己住在我們中間，把祂自己更清楚地顯給我們。
 
+摩根在《The Spirit of God》論三位一體時，也把靈放在最後被顯明的位置：
+
+### 摩根：位格的啟示，靈在最後
+
+> "Then there came the revelation of the Son; and lastly, as the consummation of His mission, came the revelation of the personality of the Spirit."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 3 "The Relation of the Spirit to the Trinity," p. 145
+>
+> 中譯：然後有子的啟示；最後，作為祂使命的完成，有聖靈位格的啟示。
+
 貴格利排的是父、子、靈三位被認識的次序；他給的理由是：神照人承受得起的分量顯明自己。本書的八步，排的是**同一位靈**在聖經裏怎樣被賜給人的次序；排法不同，原則同一：啟示是有次序的，次序本身就是信息。
 
 ---
@@ -90,6 +99,15 @@ publisher: 三書精讀出版系統
 
 「我必將我的靈放在你們裏面」（結 36:27）。**應許的重點是方向的改變：從「臨到」變成「放在裏面」。**「以後，我要將我的靈澆灌凡有血氣的」（珥 2:28）把對象從少數人擴到所有人。
 
+### 摩根：舊約與新約的分別
+
+> "It is not stated that He came upon, nor that He came mightily upon the whole nation; nor, again, is it affirmed that He abode in or filled the whole nation. In that fact lies the difference between the old dispensation and the new."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 6 "From the Fall to the Messiah"
+>
+> 中譯：經上沒有說祂臨到整個國民，也沒有說祂大大地臨到整個國民；又沒有說祂住在整個國民裏面、充滿整個國民。舊約時代與新約時代的分別，就在這一點。
+
+這句話與本書第二步（臨到）、第三步（應許）的分界相合：舊約的靈臨到個人，新約的應許是對所有人。摩根在這裏說的是整個國民；本書不把它讀成「舊約信徒沒有聖靈的工作」（見第六節）。
+
 ### 第四步：停留
 
 賽 11:2 說：「耶和華的靈必住在他身上」，用的是民數記 11:25 同一個動詞 **נוּחַ**。七十個長老那裏，靈「停」下，他們說了預言，「以後卻沒有再說」（民 11:25）。耶西的根那裏，同一個動詞，卻沒有加上這句尾巴。
@@ -107,11 +125,23 @@ publisher: 三書精讀出版系統
 >
 > 中譯：在那禱告裏，主沒有提到聖靈。原因在於：為聖靈而作的禱告，要等祂的受難成了事實，才能獻上。
 
-這是摩根的解釋，經文本身沒有說明；它與約翰福音 7:39 的次序相合，但本書不把它當作定論。
+這是摩根的解釋，經文本身沒有說明；它與約翰福音 7:39 的次序相合，但本書不把它當作定論。他在論基督事工的一章，也說了同一個意思：
+
+> "Jesus, anointed by the Spirit, led by the Spirit, full of the Spirit, was waiting to communicate to other men that fulness which resided in Himself, but He was unable to do this until the Cross was an accomplished fact."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 7 "During the Mission of the Messiah"
+>
+> 中譯：耶穌受聖靈膏立、被聖靈引導、被聖靈充滿，祂等著把祂自己裏面的那豐滿，傳給別的人；但在十字架成為既成事實之前，祂不能這樣做。
 
 ### 第六步：擴大
 
 使徒行傳 1:8 是這一步的地圖：「在耶路撒冷、猶太全地，和撒瑪利亞，直到地極」。2 章是猶太人，8 章是撒瑪利亞人，10 章是外邦人哥尼流一家，19 章是以弗所約翰的門徒。**每一次圈子往外一步，都有同一位聖靈臨到。**
+
+摩根論主復活前夕的教訓，說行傳與書信是那裏的根與原則開花結果：
+
+> "There is much of glory and beauty revealed in the Acts and in the Epistles, which is the blossoming into flower and fruit of that which is here in root and principle."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 11 "The Results of the Spirit's Coming"
+>
+> 中譯：在使徒行傳與書信裏所顯明的許多榮耀與美，是這裏的根與原則開花結果。
 
 ### 第七步：住下
 
@@ -176,6 +206,20 @@ publisher: 三書精讀出版系統
 | 舊約信徒有沒有重生 | 約 3:10 尼哥底母不明白／詩 51:11 | 舊約信徒已有聖靈的工作；內住與賜下，是新約的新事（約 14:17「與你們同在，也要在你們裏面」） |
 
 **以上立場，作者已於 2026 年 11 月 10 日確認為本書立場。**他人的立場，本書只作綜述，不加引號，也未逐頁核對原書。老弟兄對聖靈的洗有一句有出處的話（2024/5/9 查經筆記）：「受洗歸入耶穌（聖靈的洗，不是水洗，不是歸入教會）」；其餘題目，倉庫沒有他的記錄，本書不替他說。
+
+### 摩根：聖靈的洗與重生
+
+本書在第一題採的立場，與摩根相同；這只是說他的讀法與本書一致，不是本書的根據（根據是林前 12:13、羅 8:9）：
+
+> "The baptism of the Spirit is the primary blessing; it is, in short, the blessing of regeneration. When a man is baptized with the Spirit, he is born again."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 15 "The Baptism of the Spirit"
+>
+> 中譯：聖靈的洗是首要的祝福；簡單說，就是重生的祝福。人受了聖靈的洗，他就重生了。
+
+> "All that is necessary for fuller realization of the Divine life becomes the birthright and property of believers directly they are born again of the Spirit of God."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 1 "Signs of the Times"
+>
+> 中譯：一切使神聖生命得以更充分實現的，在信徒從神的靈重生的那一刻起，就成為他們的產業與所有。
 
 ---
 

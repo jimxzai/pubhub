@@ -119,6 +119,13 @@ publisher: 三書精讀出版系統
 
 第二句是摩根說聖靈臨在整個受造界，作更新的力量；這一句本身沒有提創 1:2。把它與創 1:2 運行在水面上的靈連起來，是本書這一章的主題線，不是摩根這句話的內容，保羅也沒有明說。
 
+摩根論聖靈在受造之物中的代求：
+
+> "The Spirit Who created, preserves, energizes, and moves through all nature, is in nature as an intercessory Force—as a Force administering, by processes which are beyond analysis, the great work of the Christ Himself; and this ministry will eventuate in the removal of the curse from nature, and its consequent renewal, glorious and perfect."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 4 "The Spirit in Creation"
+>
+> 中譯：那位創造、保存、賜力、運行於一切自然之中的聖靈，在自然界作為一股代求的力量，以那超乎分析的方式，施行基督自己的大工；這項職事最後要使咒詛從自然中除去，使自然得到榮耀而完全的更新。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論羅 8:26：

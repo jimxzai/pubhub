@@ -97,6 +97,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論門徒需要的能力（他沒有引亞 4:6，這句與「不是倚靠勢力，乃是倚靠我的靈」的主題相通）：
+
+> "They needed some new power, and this is exactly what the Master promised them when He spoke of the coming of the Holy Spirit."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 17 "The Power of the Spirit"
+>
+> 中譯：他們需要新的能力；這正是主說到聖靈要來的時候所應許他們的。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論舊約裏聖靈賜人能力，舉了所羅巴伯：

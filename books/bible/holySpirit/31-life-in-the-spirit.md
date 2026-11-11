@@ -112,6 +112,13 @@ publisher: 三書精讀出版系統
 >
 > 中譯：那些曾被說「肉體的心思是與神為仇」的人，被聖靈重生，被聖靈內住，就仰望神的面，呼叫：阿爸，父。
 
+摩根論住在信徒裏面的聖靈，與創造和啟示的聖靈是同一位：
+
+> "That Divine Spirit Who worked in creation, who was the Spirit of revelation and of service through every age, dwells now in each believer."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 19 "Be Filled with the Spirit"
+>
+> 中譯：那位在創造中作工、在歷代作啟示與服事之靈的神聖者，現在住在每一位信徒裏面。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論聖靈使人向神有兒女的喜樂：
@@ -145,6 +152,8 @@ publisher: 三書精讀出版系統
 ## 老弟兄查經 (Reading with the Elder Brother)
 
 **精義一句話**：成聖不是更努力，是不離開；住在基督裏面的人，聖靈住在他裏面——兩個「住」，是一件事。
+
+**老弟兄週四查經筆記**（2024/2/8，`Logos_meditation/church/Thursday.md` 第 864 行；原為簡體速記，本書轉為繁體，字句不改）：「聖靈對人的帶領是個人借著神的話，重生新生命，成為聖靈的律，肉體的抵抗。」
 
 ### 全經連線
 

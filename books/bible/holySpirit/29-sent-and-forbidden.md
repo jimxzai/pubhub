@@ -115,6 +115,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論使徒行傳裏「被聖靈充滿」與服事的關係（他沒有專解徒 13、16 章的差派與禁止）：
+
+> "Twice in the case of the deacons, and also in the case of Barnabas, it is evident that the condition for service is that men should be full of the Spirit—not that there should be a special gift, but that they should be living the life that is Spirit-filled. Where that is so, they are fit for the office of deacon; where that is so, they are fit, as was Barnabas, for visiting the churches and for administering spiritual comfort. But from the other instances of Peter and Paul, it is equally clear that the term is used with reference to a special filling for a special work."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 16 "The Filling of the Spirit"
+>
+> 中譯：在執事的兩處，以及巴拿巴的一處，顯然服事的條件是人要被聖靈充滿；不是要有特別的恩賜，而是要活出被聖靈充滿的生命。這樣的人就適合作執事；這樣的人，就像巴拿巴，適合去探訪眾教會、施予屬靈的安慰。但從彼得與保羅的另外幾處也同樣清楚：這個詞也用來指為著某一特定工作的特別充滿。
+
 ### 加爾文 (John Calvin)
 
 加爾文在使徒行傳 13:2 與 16:6，說明聖靈的引導與教會選立的關係：
@@ -135,6 +144,22 @@ publisher: 三書精讀出版系統
 > 中譯：因為，肯受教的心與順從的意念，不是從祂的靈來的，又是從哪裏來的呢？
 
 第三句，是加爾文處理「為甚麼聖靈禁止在亞西亞講道，卻開路往馬其頓」的方式：他不從人的功德解釋，只把它放回神的靈。這是他的立場；經文本身沒有說原因。
+
+### 麥克阿瑟 (John MacArthur)
+
+論徒 13:2-4（這篇講道的主題是安提阿教會，這句講到差派）：
+
+> "Verse 2 says, “They ministered to the Lord, fasted, the Holy Spirit said, ‘Separate Me Barnabas and Saul for the work under which I’ve called them.’ When they had fasted and prayed and laid their hands on them, sent them away.” And here you see the whole church is involved in commissioning them."
+> — John MacArthur, "Satanic Opposition to a Spirit-Filled Church, Part 1" (sermon 1741)
+>
+> 中譯：第 2 節說：『他們事奉主、禁食的時候，聖靈說：要為我分派巴拿巴和掃羅，去做我召他們所做的工。他們禁食禱告，又按手在他們頭上，就打發他們去了。』在這裏你看見，整個教會都參與了差派他們。
+
+論徒 16:6：
+
+> "They were forbidden by the Holy Spirit to preach the Word in Asia."
+> — John MacArthur, "Evangelism the Right Way" (sermon 1755)
+>
+> 中譯：聖靈禁止他們在亞西亞傳道。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 

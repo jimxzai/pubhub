@@ -115,6 +115,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論基督被聖靈膏立與其工作的關係（他的出發點是各福音書，非專解來 9:14）：
+
+> "Jesus, anointed by the Spirit, led by the Spirit, full of the Spirit, was waiting to communicate to other men that fulness which resided in Himself, but He was unable to do this until the Cross was an accomplished fact."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 7 "During the Mission of the Messiah"
+>
+> 中譯：耶穌受聖靈膏立、被聖靈引導、被聖靈充滿，祂等著把祂自己裏面的那豐滿，傳給別的人；但在十字架成為既成事實之前，祂不能這樣做。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論基督怎樣藉著聖靈獻上自己：

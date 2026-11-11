@@ -147,6 +147,13 @@ publisher: 三書精讀出版系統
 
 摩根說的「三件事」，是撕裂獅子、說預言、治理百姓。他把「臨到」歸為能力的賜予，不討論得救。本書同意這個區分。
 
+摩根論舊約聖靈臨到個人的方式，舉參孫、掃羅與大衛：
+
+> "The Spirit of God came mightily upon Samson, and he slew a lion. Saul joined a company of the prophets; the Spirit of God came mightily upon him, and he prophesied."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 6 "From the Fall to the Messiah"
+>
+> 中譯：神的靈大大地臨到參孫，他就撕裂了獅子。掃羅加入一群先知，神的靈大大地臨到他，他就說預言。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論參孫（士 14:6 一帶；麥克阿瑟講參孫時說到靈臨到他身上的事）：

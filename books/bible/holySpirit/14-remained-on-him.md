@@ -136,6 +136,13 @@ publisher: 三書精讀出版系統
 >
 > 中譯：這是同一位神，以祂三重位格的顯現。
 
+摩根論基督的預備工作與聖靈（他的下文講約旦河上的膏立）：
+
+> "The whole of this preparatory work of Jesus Christ was accomplished under the guidance and in the power of the Spirit."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 7 "During the Mission of the Messiah"
+>
+> 中譯：耶穌基督這整個預備的工作，都是在聖靈的引導與能力之下完成的。
+
 ### 麥克阿瑟 (John MacArthur)
 
 這篇講道講的是路 4 章的試探，但這一句描述的是約旦河上的降臨：

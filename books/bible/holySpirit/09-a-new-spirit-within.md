@@ -99,6 +99,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論重生的必要（講約 3 章的「必須重生」，與結 36:26 的新靈同屬一條線）：
+
+> "There is neither light, nor life, nor love, nor liberty save in the power of the regeneration of the Holy Spirit."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 18 "Ye Must Be Born Anew"
+>
+> 中譯：若不靠聖靈重生的能力，就沒有光，沒有生命，沒有愛，也沒有自由。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論舊約有沒有說過重生的事，談到這一類應許，也談到尼哥底母：

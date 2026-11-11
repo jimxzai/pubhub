@@ -101,6 +101,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論聖靈向世人的工作，講「義」的一面（約 16:8-11）：
+
+> "If the revelation of sin be that of a new centre, the revelation of righteousness is, consequently, that of a new possibility."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 14 "The Spirit in the World"
+>
+> 中譯：如果罪的啟示是一個新的中心，那麼義的啟示，就隨之成為一個新的可能。
+
 ### 加爾文 (John Calvin)
 
 加爾文在約翰福音 16:7 與 16:10，說這個「有益」的意思，並指出我們心裏的毛病：
@@ -152,6 +161,8 @@ publisher: 三書精讀出版系統
 ## 老弟兄查經 (Reading with the Elder Brother)
 
 **精義一句話**：聖靈從來不為自己作見證——祂不憑自己說，祂要榮耀基督；這是判斷一切「靈的作為」的尺。
+
+**老弟兄週四查經筆記**（2024/7/11，`Logos_meditation/church/Thursday.md` 第 352 行；原為簡體速記，本書轉為繁體，字句不改）：「證明耶穌基督為中心。所有的都是指著耶穌基督講的，需要聖靈來解釋來開啟。」
 
 ### 全經連線
 

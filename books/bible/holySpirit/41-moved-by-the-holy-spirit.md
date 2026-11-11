@@ -111,6 +111,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論聖靈是啟示的靈，與聖經的默示（他的出發點是三位一體）：
+
+> "In that great fact, beyond perfect comprehension, lies the secret of the inspiration of Scripture, and of the presence and work of the Spirit in the Church and in the world."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 3 "The Relation of the Spirit to the Trinity"
+>
+> 中譯：在這個大事實裏——它超過我們完全的理解——藏著聖經默示的奧祕，也藏著聖靈在教會與世界中的同在與工作的奧祕。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論「被聖靈感動」的意思：

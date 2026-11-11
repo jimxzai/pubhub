@@ -93,7 +93,7 @@ publisher: 三書精讀出版系統
 | וְנִשְׁמַת שַׁדַּי תְּחַיֵּנִי | 伯 33:4 | 「全能者的氣使我得生」；與上句為平行句 |
 | הָרוּחַ | 傳 12:7 | 「靈（氣）」，歸於賜它的神 |
 
-**計法與一個說明。**希伯來文的詞形與詞元按 OSHB 查證（創 2:7 含 נשמה，不含 רוח）。新約 ἐμφυσάω（吹氣）在 MorphGNT（SBLGNT）只有約 20:22 一處。約 20:22 與創 2:7 在七十士譯本用同一個動詞，這一點依通行的七十士譯本本文，本書沒有存七十士譯本語料，未逐字核對。
+**計法與一個說明。**希伯來文的詞形與詞元按 OSHB 查證（創 2:7 含 נשמה，不含 רוח）。新約 ἐμφυσάω（吹氣）在 MorphGNT（SBLGNT）只有約 20:22 一處。約 20:22 的 ἐνεφύσησεν（ἐμφυσάω）與創 2:7 七十士譯本的動詞是同一個字（依 Rahlfs 1935 本文：καὶ ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς）；結 37:9 七十士譯本命令風「吹」（ἐμφύσησον）用的也是同一個動詞，但結 37:9 的「氣息」在七十士譯本是 πνεῦμα，不是 πνοή。新約只有約 20:22 一處用這個動詞（MorphGNT）。七十士譯本取自 Rahlfs 1935（github.com/eliranwong/LXX-Rahlfs-1935），這是一個校勘本，另有異文時以他本為準。
 
 ---
 
@@ -122,6 +122,13 @@ publisher: 三書精讀出版系統
 > 中譯：這一切都是藉著神的那一口大吹氣，才能得著最高的實現；那是聖靈的工作，人就因此成了活的魂。
 
 這是摩根的讀法：他把創 2:7 的氣算作聖靈的工作。經文本身用的是 נְשָׁמָה，所以這是他的詮釋，不是經文的字面。
+
+摩根論人在創造中的位格，講創 2:7 的吹氣：
+
+> "God made man of the dust of the earth—a material basis—and breathed into him the breath of lives, thus creating a spiritual being. Through that inbreathing by God, the conscious side of man’s nature was born, and he became a living soul."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 5 "The Spirit in Relation to Unfallen Man"
+>
+> 中譯：神用地上的塵土造人，作為物質的根基，又把生命的氣息吹進他裏面，造成一個屬靈的存有。藉著神這一吹，人的意識這一面才誕生，他就成了有靈的活人。
 
 ### 歐文 (John Owen)
 

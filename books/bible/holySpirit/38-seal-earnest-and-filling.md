@@ -143,6 +143,13 @@ publisher: 三書精讀出版系統
 
 摩根把「印記」等同於「聖靈的洗」，把「充滿」當作信徒的責任。這是他的立場，也是本書的立場（2026-11-10 作者確認）；另有人把聖靈的洗放在重生之後。
 
+摩根論「被聖靈充滿」是對所有重生之人的命令（弗 5:18）：
+
+> "Not merely for an elect few, but for all those born of the Spirit, the will of God is that they should be filled with the Spirit. And the necessity for this filling is proved by the fact that, apart from it, there can be no full Christian life, and no powerful Christian service."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 19 "Be Filled with the Spirit"
+>
+> 中譯：不只是少數蒙揀選的人，而是所有從聖靈生的人，神的旨意是要他們被聖靈充滿。而這充滿的必要，從這件事可以證明：離開了它，就沒有完全的基督徒生活，也沒有有能力的基督徒服事。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論「憑據」：

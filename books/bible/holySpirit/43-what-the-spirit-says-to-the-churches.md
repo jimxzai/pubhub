@@ -161,6 +161,15 @@ publisher: 三書精讀出版系統
 
 這七封信的證據，在信本身：每一封都有同一句。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論教會靠聖靈、不靠定義而維持（他沒有解啟 2-3 章，這段是教會論的基礎）：
+
+> "The catholic Church is not bounded by loose ropes of sand, it is not maintained in order by small definitions, but by the Spirit, Who is the Conservator of its orthodoxy and the Inspiration of its service."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 13 "The Spirit in the Church"
+>
+> 中譯：普世的教會不是被一道鬆散的沙繩圈住，也不是靠小小的定義維持秩序，而是靠聖靈，祂是教會正統的守護者，也是教會服事的靈感。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論啟 2:11（七封信每封結尾的同一句話）：

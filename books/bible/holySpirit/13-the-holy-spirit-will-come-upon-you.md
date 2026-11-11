@@ -115,6 +115,15 @@ publisher: 三書精讀出版系統
 
 第二句，是區利羅替天使加的台詞：加百列只是報信的，作的是聖靈。這是教父的講道修辭，不是路加的字句。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論耶穌作為完全的人，與聖靈的關係（他講的是基督的存在本身，沒有單獨解路 1:35）：
+
+> "Christ’s very existence as a Man was due to the miraculous power of the Holy Spirit. The whole of His perfect Being, spirit, soul, and body, was the creation of the Spirit of God."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 5 "The Spirit in Relation to Unfallen Man"
+>
+> 中譯：基督作為一個人的存在，本是因聖靈奇妙的能力。祂完全的整個人，靈、魂、體，都是神的靈所造。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論路 1:35：

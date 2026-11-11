@@ -103,6 +103,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論「叫聖靈擔憂」（他講的是弗 4:30，與賽 63:10 同一個動作的新約說法）：
+
+> "The second peril is that of grieving the Holy Spirit. There is no word in the New Testament that more clearly and beautifully reveals the tenderness of the heart of God."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 20 "Resist Not, Grieve Not, Quench Not"
+>
+> 中譯：第二個危險，是叫聖靈擔憂。新約裏沒有一個字，比這個字更清楚、更美地顯出神心的柔軟。
+
 ### 歐文 (John Owen)
 
 歐文（Burder 節本）論被憂傷的聖靈，給了一個很實際的提醒：
@@ -113,6 +122,15 @@ publisher: 三書精讀出版系統
 > 中譯：要記得：祂只是被憂傷的時候，仍然繼續供給我們一切復原所需的方法。
 
 這是節本的字句。擔憂與離開不同；歐文把「憂傷」放在仍然有回頭路的那一側，與賽 63:11 百姓的回頭相合。
+
+### 麥克阿瑟 (John MacArthur)
+
+論弗 4:30（這篇講道講的是以弗所書 4 章，那裏的「擔憂」與本章賽 63:10 是同一個詞）：
+
+> "What makes Him grieve is when you, as a believer, don’t exchange the old for the new. The Holy Spirit is grieved when He sees lying instead of the truth, when He sees anger instead of forgiveness, when He sees stealing instead of sharing, and when He hears corruption instead of graciousness."
+> — John MacArthur, "Principles of New Life" (sermon 1930)
+>
+> 中譯：使祂擔憂的，是你作為信徒，沒有把舊的換成新的。聖靈擔憂，是看見說謊而不說真話，看見發怒而不饒恕，看見偷竊而不分享，聽見敗壞的話而不是恩慈的話。
 
 ## 詩篇與聖詩 (Psalm & Hymn)
 

@@ -101,6 +101,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論人如何藉聖靈的洗進入基督的教會（他的論點與本書立場一致：聖靈的洗是歸入基督）：
+
+> "Christ is the Door of the Church; and men through belief in Him pass thereinto, the Spirit baptizing them into living union with Him."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 12 "Pentecost"
+>
+> 中譯：基督是教會的門；人藉著信祂進到裏面，聖靈把他們施洗，歸入與祂活的聯合。
+
 ### 加爾文 (John Calvin)
 
 加爾文在使徒行傳 2:38，把彼得的這幾句話看作基督教的一個簡本：

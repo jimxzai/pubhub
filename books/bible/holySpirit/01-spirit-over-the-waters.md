@@ -147,6 +147,13 @@ publisher: 三書精讀出版系統
 >
 > 中譯：藉著聖靈在混沌之上的孵育，光出現了。這就是神在創造中運作的不變次序。
 
+摩根論創造中的聖靈，把創 1:2 的運行連到整個自然：
+
+> "The Spirit of God brooded over the chaos and brought forth the cosmos."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 4 "The Spirit in Creation"
+>
+> 中譯：神的靈孵育在混沌之上，從混沌中帶出秩序。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論創 1:2 的「運行」：

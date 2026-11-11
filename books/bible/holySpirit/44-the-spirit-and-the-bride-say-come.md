@@ -129,6 +129,15 @@ publisher: 三書精讀出版系統
 
 本章的見證，是整本書：從創 1:2 的水面，到啟 22:17 的「來」。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論聖靈在教會中的三種功用：讚美、禱告、預言（他講的是教會，沒有解啟 22:17）：
+
+> "All these functions are fulfilled by the abiding of the Spirit in the Church. The incense of praise is offered by the inspiration of the Spirit; the intercession of prayer is maintained by the whole company of those who pray in the Holy Spirit ; the work of prophecy, in its fullest meaning of forth-telling, is carried forward by such as are witnesses, in co-operation with the Holy Spirit, to the eternal verities of God."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 13 "The Spirit in the Church"
+>
+> 中譯：這一切的功用，都是藉著聖靈住在教會裏面而成就。讚美的馨香，是出於聖靈的感動而獻上；禱告的代求，是由所有在聖靈裏禱告的人共同維持；預言（就其最完整的「說出來」的意義），是由那些與聖靈同工、為神永恆的真理作見證的人推展。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論啟 22:17：

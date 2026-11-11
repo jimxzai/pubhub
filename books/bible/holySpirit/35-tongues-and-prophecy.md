@@ -149,7 +149,18 @@ publisher: 三書精讀出版系統
 >
 > 中譯：但是領悟與重生的靈仍然有效，並且永遠有效。
 
-這是加爾文在十六世紀的立場。與此相對，延續論（五旬節派與靈恩派傳統，也有改革宗內的開放派）主張方言、預言與醫治今天仍在，只是須以聖經檢驗，並照林前 14 章的次序進行。這是對這一派主張的綜述，沒有引號，本書沒有逐頁核對其原書。本書並陳，不表態；只照 12-14 章本文的四把尺讀。
+這是加爾文在十六世紀的立場。與此相對，延續論（五旬節派與靈恩派傳統，也有改革宗內的開放派，如格魯登，他把聖靈的洗看作信主時的事，但主張恩賜今天仍在）主張方言、預言與醫治今天仍在，只是須以聖經檢驗，並照林前 14 章的次序進行。這是對這一派主張的綜述，沒有引號，本書沒有逐頁核對其原書。本書並陳，不表態；只照 12-14 章本文的四把尺讀。
+
+### 沃菲爾德 (B. B. Warfield)
+
+沃菲爾德（Princeton，1851-1921）是二十世紀初「停止論」最有系統的辯護者。他在《偽神蹟》（1918）第一講〈神蹟恩賜的停止〉裏，把恩賜看作使徒身分的憑證：
+
+> "They were part of the credentials of the Apostles as the authoritative agents of God in founding the church. Their function thus confined them to distinctively the Apostolic Church, and they necessarily passed away with it."
+> — B. B. Warfield, *Counterfeit Miracles* (New York: Charles Scribner's Sons, 1918), Lecture I, "The Cessation of the Charismata"（頁碼未對掃描本確認，僅標明講次）
+>
+> 中譯：它們是使徒作為神所差遣、建立教會的權威代理人的憑證之一。所以它們的功用把它們限於使徒的教會，並且必然隨使徒的教會一同過去。
+
+這是停止論的論證方式：恩賜屬於使徒的憑證，不是每一個信徒的常態。延續論者（如格魯登）同意恩賜須以聖經檢驗，卻不接受「恩賜隨使徒而止」這個前提；本書在此並陳兩邊，不裁決。
 
 ### 摩根 (G. Campbell Morgan)
 
@@ -161,6 +172,13 @@ publisher: 三書精讀出版系統
 > 中譯：在這視覺與聽覺的雙重神蹟之外，還有那奇妙賜下的方言恩賜；藉著它，受了洗的男男女女，說出了不是他們自己的別種語言。
 
 摩根讀五旬節的方言為別種語言（徒 2:6 說各人「聽見門徒用眾人的鄉談說話」）；本書所引的那一段，沒有提到林前 14 章。本書把兩者分開看：徒 2 是人聽見自己的鄉談；林前 14 章是「沒有人聽出來」（14:2）。兩處的關係，歷代讀者的看法不同。
+
+摩根論五旬節的舌頭與火（他的詮釋是：舌頭是人的工具，火是神的能力）：
+
+> "Tongues, diversities of gifts; fire, the one Spirit. Tongues, the human instrument; fire, the Divine energy."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 17 "The Power of the Spirit"
+>
+> 中譯：舌頭，是恩賜的多樣；火，是同一位聖靈。舌頭，是人這邊的工具；火，是神聖的能力。
 
 ### 麥克阿瑟 (John MacArthur)
 

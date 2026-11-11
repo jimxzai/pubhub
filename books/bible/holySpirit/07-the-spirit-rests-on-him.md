@@ -116,6 +116,15 @@ publisher: 三書精讀出版系統
 
 貴格利引用的是「七靈」的讀法，與啟示錄的「七靈」並讀；區利羅引用的是賽 11:2 的字面。兩處並看，可以看見教父怎樣把這一節讀成基督的預告。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論舊約先知書所看見的另一個日子（他泛論以賽亞與以西結的預言，沒有單獨解賽 11 章）：
+
+> "But they were men of vision; and beyond the clouds and the mists they saw the gleam of another day, and they foretold the coming of the Spirit in plenitude and in power."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 6 "From the Fall to the Messiah"
+>
+> 中譯：但他們是有異象的人；他們越過雲霧，看見另一個日子的光，就預言聖靈要豐豐富富、帶著能力來臨。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論賽 11:2（麥克阿瑟講啟 1:4 的『七靈』時回到這節）：

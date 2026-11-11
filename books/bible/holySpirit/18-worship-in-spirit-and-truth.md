@@ -99,6 +99,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論被聖靈充滿的人的敬拜（他沒有專講約 4:24，這段講的是被靈充滿的人整個生命朝向敬拜）：
+
+> "That Spirit will turn all the forces of his life into the one direction of true worship. He will employ every power for that purpose for which it was created, and enable a man to worship in the beauty of holiness perpetually."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 5 "The Spirit in Relation to Unfallen Man"
+>
+> 中譯：那靈要把他生命所有的力量，轉到真實敬拜這一個方向上。祂要使他的每一種能力，都用在創造他的那個目的上，使人能夠在聖潔的榮美中，持續不斷地敬拜。
+
 ### 加爾文 (John Calvin)
 
 加爾文在約翰福音 4:24，一方面講敬拜，一方面提醒讀者不要強用這節經文：

@@ -113,6 +113,22 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論哥尼流家（他視此為「通常的情形」）：
+
+> "When they believed, it was the whole Gospel, and the Spirit fell upon them straightway. There was no second blessing."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 12 "Pentecost"
+>
+> 中譯：他們信的時候，聽見的是完整的福音，聖靈就立刻降在他們身上。沒有第二次的祝福。
+
+摩根記彼得向耶路撒冷教會的述說：
+
+> "Peter, in giving an account of the conversion of Cornelius, declared that these men were baptized with the Spirit when, as he preached, they believed on Christ."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 15 "The Baptism of the Spirit"
+>
+> 中譯：彼得敘述哥尼流的歸主時，宣告這些人是在他傳道、他們信基督的時候，受了聖靈的洗。
+
 ### 加爾文 (John Calvin)
 
 加爾文在使徒行傳 10:44，說明聖靈與傳道的關係：

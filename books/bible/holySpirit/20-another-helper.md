@@ -103,6 +103,15 @@ publisher: 三書精讀出版系統
 > 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
 > 各條出處與核校方式，見卷末《附錄：引用出處總表》。麥克阿瑟（John MacArthur）的引文取自 gty.org 講章逐字稿，逐條核校（講章編號附於各條）；沒有對應講章的章節不引。
 
+### 摩根 (G. Campbell Morgan)
+
+摩根論保惠師的使命（約 14:16-17）：
+
+> "First, that the mission of the Spirit is to abide with the people of God. The children of God have no need to pray that the Spirit may be given to them: that He may be with you for ever."
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 10 "The Mission of the Spirit"
+>
+> 中譯：首先，聖靈的使命，是與神的子民同在。神的兒女不必求聖靈賜給他們；「叫他永遠與你們同在」。
+
 ### 加爾文 (John Calvin)
 
 加爾文解釋「另一位保惠師」，把基督與聖靈的分工說得很清楚：
