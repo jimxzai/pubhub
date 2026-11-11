@@ -124,7 +124,7 @@ publisher: 三書精讀出版系統
 
 摩根的第二句是整個「臨到」那一步的總結。本書的第二卷，就是把這句話放到每一個人身上去看。
 
-摩根數算舊約說「聖靈充滿」的地方，說這個詞只用在會幕的工作上（這是摩根的說法；申 34:9 說約書亞「被智慧的靈充滿」，本書不把他的話當作舊約全部用例的總括）：
+摩根數算舊約說「聖靈充滿」的地方，說這個詞只用在會幕的工作上（這是摩根的說法；申 34:9 說約書亞「被智慧的靈充滿」，本書不把他的話當作舊約全部用例的總括；另外，摩根在同一頁也用「內住」來說這些舊約人物，本書的立場則是舊約有聖靈的工作、內住是新約的新事，用詞有別）：
 
 > "Once again, the Spirit filled certain men; and that expression is only used in connection with the work of the making of the Tabernacle."
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 6 "From the Fall to the Messiah"

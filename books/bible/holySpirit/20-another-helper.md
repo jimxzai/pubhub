@@ -105,7 +105,7 @@ publisher: 三書精讀出版系統
 
 ### 摩根 (G. Campbell Morgan)
 
-摩根論保惠師的使命（約 14:16-17）：
+摩根論保惠師的使命（約 14:16-17）。「不必求聖靈賜給他們」是他對五旬節之後的教會說的，不是說五旬節之前不必等候（參第 24 章）：
 
 > "First, that the mission of the Spirit is to abide with the people of God. The children of God have no need to pray that the Spirit may be given to them: that He may be with you for ever."
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 10 "The Mission of the Spirit"

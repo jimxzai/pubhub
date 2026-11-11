@@ -136,7 +136,7 @@ publisher: 三書精讀出版系統
 >
 > 中譯：這是同一位神，以祂三重位格的顯現。
 
-摩根論基督的預備工作與聖靈（他的下文講約旦河上的膏立）：
+摩根論基督整個預備的工作與聖靈（他在這句之後才講，膏立發生在約旦河受洗的時候，所以這句不能讀成受洗以前聖靈已經以同樣的方式住在祂身上）：
 
 > "The whole of this preparatory work of Jesus Christ was accomplished under the guidance and in the power of the Spirit."
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 7 "During the Mission of the Messiah"

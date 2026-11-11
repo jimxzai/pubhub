@@ -125,13 +125,6 @@ publisher: 三書精讀出版系統
 
 第二句是摩根的神學區分：在三位一體之內，子被父差，從來不被靈差；在曠野，祂是以人的身分被聖靈引導。這是摩根的立場，本書列為一種讀法。
 
-摩根論基督的童年與成長（拿撒勒的年日）：
-
-> "As Christ passed through childhood and the earlier years of His life, and into those of His mature manhood, all were directed by the Spirit of God."
-> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 5 "The Spirit in Relation to Unfallen Man"
->
-> 中譯：基督度過童年與早年，進入成熟的壯年，這一切都是神的靈所引導的。
-
 ### 麥克阿瑟 (John MacArthur)
 
 論路 4:18：

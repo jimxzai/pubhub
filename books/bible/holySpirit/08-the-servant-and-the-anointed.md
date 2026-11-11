@@ -131,13 +131,6 @@ publisher: 三書精讀出版系統
 
 摩根用「停」（rested）來說，與賽 11:2 的 נוּחַ 同一個畫面；這是他的措辭，不是路 4:18 的字面（路 4:18 說「主的靈在我身上」）。
 
-摩根論聖靈與彌賽亞職分的關係（他引的是路 4:18 的賽 61:1 一段，並與賽 42 章同屬一條線）：
-
-> "As the Spirit bore a close relation to Jesus as perfect and unfallen Man, so also did He to the office and work of the Messiah. At the commencement of His ministry the Lord claimed as His own the sacred anointing of the Holy Spirit for the fulfilment of His mission"
-> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 7 "During the Mission of the Messiah"
->
-> 中譯：正如聖靈與作為完全無墮落之人的耶穌關係密切，祂與彌賽亞的職分和工作的關係也是如此。主在祂事工之初，宣稱聖靈神聖的膏立是祂自己的，為要完成祂的使命。
-
 ### 麥克阿瑟 (John MacArthur)
 
 論賽 42:1（麥克阿瑟講耶穌受洗時引用）：

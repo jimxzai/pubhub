@@ -153,14 +153,14 @@ publisher: 三書精讀出版系統
 
 ### 沃菲爾德 (B. B. Warfield)
 
-沃菲爾德（Princeton，1851-1921）是二十世紀初「停止論」最有系統的辯護者。他在《偽神蹟》（1918）第一講〈神蹟恩賜的停止〉裏，把恩賜看作使徒身分的憑證：
+沃菲爾德（Princeton，1851-1921）是二十世紀初「停止論」的重要辯護者。他在《偽神蹟》（1918）第一講〈神蹟恩賜的停止〉裏，把恩賜看作使徒身分的憑證：
 
 > "They were part of the credentials of the Apostles as the authoritative agents of God in founding the church. Their function thus confined them to distinctively the Apostolic Church, and they necessarily passed away with it."
 > — B. B. Warfield, *Counterfeit Miracles* (New York: Charles Scribner's Sons, 1918), Lecture I, "The Cessation of the Charismata"（頁碼未對掃描本確認，僅標明講次）
 >
 > 中譯：它們是使徒作為神所差遣、建立教會的權威代理人的憑證之一。所以它們的功用把它們限於使徒的教會，並且必然隨使徒的教會一同過去。
 
-這是停止論的論證方式：恩賜屬於使徒的憑證，不是每一個信徒的常態。延續論者（如格魯登）同意恩賜須以聖經檢驗，卻不接受「恩賜隨使徒而止」這個前提；本書在此並陳兩邊，不裁決。
+這是停止論的論證方式：恩賜屬於使徒的憑證，不是每一個信徒的常態。延續論者（如格魯登）同意恩賜須以聖經檢驗，卻不接受「恩賜隨使徒而止」這個前提；本書在此並陳兩邊，不裁決。要說清楚的是：本書收存的原始文本裏，有逐字引文的只有停止論一方（加爾文、沃菲爾德）；延續論一方沒有收存可逐字核對的原文，所以上面對它的敘述只是不加引號的綜述，並陳在引文分量上是不對稱的，不是兩邊同等分量。
 
 ### 摩根 (G. Campbell Morgan)
 

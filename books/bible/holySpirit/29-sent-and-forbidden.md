@@ -147,14 +147,14 @@ publisher: 三書精讀出版系統
 
 ### 麥克阿瑟 (John MacArthur)
 
-論徒 13:2-4（這篇講道的主題是安提阿教會，這句講到差派）：
+論徒 13:2-3（這篇講道的主題是安提阿教會，這句講到差派）：
 
 > "Verse 2 says, “They ministered to the Lord, fasted, the Holy Spirit said, ‘Separate Me Barnabas and Saul for the work under which I’ve called them.’ When they had fasted and prayed and laid their hands on them, sent them away.” And here you see the whole church is involved in commissioning them."
 > — John MacArthur, "Satanic Opposition to a Spirit-Filled Church, Part 1" (sermon 1741)
 >
 > 中譯：第 2 節說：『他們事奉主、禁食的時候，聖靈說：要為我分派巴拿巴和掃羅，去做我召他們所做的工。他們禁食禱告，又按手在他們頭上，就打發他們去了。』在這裏你看見，整個教會都參與了差派他們。
 
-論徒 16:6：
+論徒 16:6（這一句是麥克阿瑟在講道中朗讀經文，不是他對經文的解釋）：
 
 > "They were forbidden by the Holy Spirit to preach the Word in Asia."
 > — John MacArthur, "Evangelism the Right Way" (sermon 1755)

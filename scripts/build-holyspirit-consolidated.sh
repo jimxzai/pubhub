@@ -140,6 +140,7 @@ add_volume "卷首 · 定位 (Orientation)" \
 add_front "$INPUT_DIR/00-overview.md"
 add_front "$INPUT_DIR/00a-holyspirit-position.md"
 add_front "$INPUT_DIR/00b-revelation-order.md"
+add_front "$INPUT_DIR/00c-morgan-reading-guide.md"
 
 # ============================================================
 # 正文 · 八卷

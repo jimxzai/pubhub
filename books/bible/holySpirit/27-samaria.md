@@ -108,7 +108,7 @@ publisher: 三書精讀出版系統
 > "As to the others, Peter unfolded to them the full meaning of the Gospel message, and those that heard it received the Holy Spirit. None of them had received the Spirit, and therefore none of them were born again."
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 15 "The Baptism of the Spirit"
 >
-> 中譯：至於其他的人，彼得向他們解明福音信息的完整意思，聽見的人就領受了聖靈。他們沒有一個領受過聖靈，所以他們沒有一個是重生了的。
+> 中譯：至於其他的人，彼得向他們解明福音信息的完整意思，聽見的人就領受了聖靈。（在彼得講解之前）他們沒有一個領受過聖靈，所以他們沒有一個是重生了的。
 
 ### 加爾文 (John Calvin)
 

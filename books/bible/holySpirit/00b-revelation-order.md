@@ -49,7 +49,7 @@ publisher: 三書精讀出版系統
 ### 摩根：位格的啟示，靈在最後
 
 > "Then there came the revelation of the Son; and lastly, as the consummation of His mission, came the revelation of the personality of the Spirit."
-> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 3 "The Relation of the Spirit to the Trinity," p. 145
+> — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 3 "The Relation of the Spirit to the Trinity," p. 40
 >
 > 中譯：然後有子的啟示；最後，作為祂使命的完成，有聖靈位格的啟示。
 
@@ -106,6 +106,8 @@ publisher: 三書精讀出版系統
 >
 > 中譯：經上沒有說祂臨到整個國民，也沒有說祂大大地臨到整個國民；又沒有說祂住在整個國民裏面、充滿整個國民。舊約時代與新約時代的分別，就在這一點。
 
+（這一句同樣引在第 4 章，用來看民 11 章的願望；兩處的用意不同。）
+
 這句話與本書第二步（臨到）、第三步（應許）的分界相合：舊約的靈臨到個人，新約的應許是對所有人。摩根在這裏說的是整個國民；本書不把它讀成「舊約信徒沒有聖靈的工作」（見第六節）。
 
 ### 第四步：停留
@@ -131,6 +133,8 @@ publisher: 三書精讀出版系統
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 7 "During the Mission of the Messiah"
 >
 > 中譯：耶穌受聖靈膏立、被聖靈引導、被聖靈充滿，祂等著把祂自己裏面的那豐滿，傳給別的人；但在十字架成為既成事實之前，祂不能這樣做。
+
+（這一句同樣引在第 40 章，用來看基督藉永遠的靈獻上自己；兩處的用意不同。）
 
 ### 第六步：擴大
 
