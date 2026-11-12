@@ -577,3 +577,15 @@ scripts/lint-templates.sh [template-name ...]
 | `! Undefined control sequence` naming a font command you just added | Ported code calls a macro (`\baskervillefont`) this file never defined | Add a one-line `\newcommand` alias, or fix the call site |
 | PDF builds clean but a cover/background doesn't reach the physical page edge | Background painted to `\textwidth`/`\textheight` instead of `\paperwidth`/`\paperheight` | Repaint using the paper dimensions, via `eso-pic`'s starred shipout hooks |
 | `pdffonts` shows a font row without `yes yes yes` in the emb/sub/uni columns | A font referenced but not embedded — will render wrong on a machine without it installed | Usually a fontspec fallback path skipped `xelatex`'s embedding; check the font name resolves correctly for `\newfontfamily` |
+
+## Added 2026-11-12 (canon)
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| `Undefined key pdfsubtitle` from hyperref | not a hyperref option | drop it; put the edition on the cover, not in metadata |
+| Teacher-note list prints as one paragraph | no blank line between the bold label and the list inside `::: {.teacher}` | add the blank line |
+| check-book-spine reports 13/14 chapters | an orientation file named `00t-…` (or another letter) is counted as a chapter | rename to `00a`–`00d` |
+| ledger FAIL on a book with no commentary | appendix table rows start with a digit | write 「第三課」 in that column |
+| quote passes every checker but is not Scripture | wording differs slightly from CUV | `scripts/check-cuv-quotes.py` |
+| a page holds only 「往下讀」 | last block spills by a line | inline it as `**往下讀**：…` after the prayer, trim a line |
+

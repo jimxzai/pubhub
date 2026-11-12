@@ -41,6 +41,7 @@ CHECKS = [
     ("spine", "check-book-spine.py", "hard"),
     ("markup", "lint-chapter-markup.py", "hard"),
     ("scripture", "lint-scripture-text.py", "review"),
+    ("terms", "lint-terms.py", "review"),
     ("sermons", "verify-sermon-quotes.py", "hard"),
     ("ledger", "check-citation-ledger.py", "hard"),
 ]
