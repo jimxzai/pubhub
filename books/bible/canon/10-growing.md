@@ -29,7 +29,7 @@ date: 2026年11月
 ## 配詩 (Opening Hymn)
 
 > **Take My Life, and Let It Be** \
-> Frances R. Havergal, 1874; stanza 1
+> Frances R. Havergal, 1874; text of *The Army and Navy Hymnal* (1920), stanza 1
 >
 > Take my life, and let it be \
 > Consecrated, Lord, to Thee; \
@@ -127,7 +127,7 @@ date: 2026年11月
 | 原文 | 節 | 意義 |
 |----------------------|--------------|------------------------------------------------------|
 | καρπός | 加 5:22 | 「果子」：單數，指一個整體的生命，不是九樣分開的成績 |
-| μεταμορφούμεθα | 林後 3:18 | 「變成」：現在式，指持續被改變 |
+| μεταμορφούμεθα | 林後 3:18 | 「變成」：被改變（被動：是祂在改變我們） |
 
 ---
 

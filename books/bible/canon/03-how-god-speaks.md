@@ -30,7 +30,7 @@ date: 2026年11月
 > Mary A. Lathbury; text of *The Army and Navy Hymnal* (1920), stanza 1
 >
 > Break thou the bread of life, \
-> Dear lord to me, \
+> Dear Lord to me, \
 > As thou didst break the loaves \
 > Beside the sea; \
 > Beyond the sacred page \
@@ -201,7 +201,7 @@ date: 2026年11月
 **常見問題與答法**
 
 - 「聖經有錯嗎？」——先不辯，帶學員看提後 3:16 的主張，再說具體的難題要一個一個看，不用一次解完。
-- 「為甚麼是這 66 卷？」——入門課不展開；可說舊約在耶穌的時代已確立，新約的確立另有專門的課。
+- 「為甚麼是這 66 卷？」——入門課不展開；可說多數人認為舊約在耶穌的時代已大致確立，新約的確立，本課不展開。
 
 **立場提醒**
 聖經默示的方式（字句默示等）有不同說法；本書只講「神所默示」這個主張，不替任何一說背書。
