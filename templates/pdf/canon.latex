@@ -1,0 +1,561 @@
+% Canon (信仰基石十三課) Template — derived from holyspirit.latex;  (cover/colophon after templates/pdf/revelation.latex via jude.latex)
+% Professional Bible Study Book Layout
+% Bilingual Chinese/English with Hebrew word studies (hebrewfont carries Scale=1.35 so pointed text is legible)
+% Requires XeLaTeX for CJK support
+
+\documentclass[11pt,openany]{book}
+
+%% ============================================
+%% FONT SETUP WITH CJK LINE BREAKING
+%% ============================================
+\usepackage{fontspec}
+
+\setmainfont{Songti SC}[
+  BoldFont=Songti SC,
+  BoldFeatures={FakeBold=2.2},
+  ItalicFont=Kaiti SC
+]
+\setsansfont{PingFang SC}
+\setmonofont{Songti SC}
+
+%% Enable CJK line breaking - critical for Chinese text
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
+
+%% ============================================
+%% GREEK / HEBREW WORD STUDY — ucharclasses, full block coverage
+%% via \setTransitionTo (sets the ENTERING direction only, so
+%% declaration order cannot clobber an earlier block — see
+%% .claude/skills/eat-bible/references/gotchas.md before editing this).
+%% \uckeep carries series/shape (bold/italic) across the font switch.
+%% ============================================
+\usepackage{ucharclasses}
+\newfontfamily\greekfont{Times New Roman}[Script=Greek]
+\newfontfamily\hebrewfont{Times New Roman}[Script=Hebrew, Scale=1.35]
+\newfontfamily\latinrun{Songti SC}[
+  ItalicFont={Times New Roman Italic},
+  BoldFont=Songti SC, BoldFeatures={FakeBold=2.2},
+  BoldItalicFont={Times New Roman Bold Italic}]
+\newfontfamily\cjkrun{Songti SC}[
+  BoldFont=Songti SC, BoldFeatures={FakeBold=2.2}, ItalicFont=Kaiti SC]
+\makeatletter
+\newcommand{\uckeep}[1]{%
+  \edef\uc@sh{\f@shape}\edef\uc@se{\f@series}%
+  #1\fontshape{\uc@sh}\fontseries{\uc@se}\selectfont}
+\makeatother
+
+%% Classical English typeface for the front/back cover — Baskerville for
+%% running text, Didot reserved for the large display title (invoked
+%% explicitly). Matches templates/pdf/revelation.latex's cover convention.
+\newfontfamily\basklatin{Baskerville}[
+  ItalicFont={Baskerville Italic},
+  BoldFont={Baskerville SemiBold},
+  BoldItalicFont={Baskerville SemiBold Italic}
+]
+\newfontfamily\didotfont{Didot}
+\newcommand{\baskervillefont}{\basklatin}
+\newcommand{\ucLatinRun}{\uckeep{\latinrun}}
+\newcommand{\ucCJKRun}{\uckeep{\cjkrun}}
+\newcommand{\ucGreekRun}{\uckeep{\greekfont}}
+\newcommand{\ucHebrewRun}{\uckeep{\hebrewfont}}
+\setTransitionTo{BasicLatin}{\ucLatinRun}
+\setTransitionTo{LatinSupplement}{\ucLatinRun}
+\setTransitionTo{LatinExtendedA}{\ucLatinRun}
+\setTransitionTo{LatinExtendedAdditional}{\ucLatinRun}
+\setTransitionTo{GreekAndCoptic}{\ucGreekRun}
+\setTransitionTo{GreekExtended}{\ucGreekRun}
+\setTransitionTo{Hebrew}{\ucHebrewRun}
+\setTransitionTo{CJKUnifiedIdeographs}{\ucCJKRun}
+\setTransitionTo{CJKUnifiedIdeographsExtensionA}{\ucCJKRun}
+\setTransitionTo{CJKSymbolsAndPunctuation}{\ucCJKRun}
+\setTransitionTo{HalfwidthAndFullwidthForms}{\ucCJKRun}
+\setTransitionTo{GeneralPunctuation}{\ucCJKRun}
+\setTransitionTo{BoxDrawing}{\ucCJKRun}
+\setTransitionTo{Arrows}{\ucCJKRun}
+\setTransitionTo{SuperscriptsAndSubscripts}{\ucCJKRun}
+
+%% ============================================
+%% PAGE GEOMETRY - Fixed margins (more conservative)
+%% ============================================
+\usepackage{geometry}
+\geometry{
+  paperwidth=7in,
+  paperheight=10in,
+  top=0.75in,
+  bottom=0.75in,
+  inner=0.8in,
+  outer=0.65in,
+  marginparwidth=0in,
+  marginparsep=0in
+}
+
+%% ============================================
+%% LINE AND PARAGRAPH SPACING
+%% ============================================
+\linespread{1.06}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.3em}
+
+%% ============================================
+%% COLOR SCHEME - Professional Bible Study
+%% ============================================
+\usepackage{xcolor}
+
+% Primary colors - Deep indigo for the Spirit (night waters of Gen 1:2, Pentecost flame in gold)
+\definecolor{ChapterSea}{RGB}{52,40,104}         % Deep indigo for chapters
+\definecolor{ScriptureGold}{RGB}{165,125,55}      % Gold for scripture refs
+\definecolor{CommentaryBrown}{RGB}{85,60,45}      % Warm brown for commentary
+
+% Box colors
+\definecolor{ScriptureBg}{RGB}{252,250,245}       % Cream for scripture boxes
+\definecolor{GreekBg}{RGB}{245,243,250}           % Light sea-foam for Greek/Hebrew
+\definecolor{ApplicationBg}{RGB}{248,252,248}     % Light green for application
+
+% Text colors
+\definecolor{TextGray}{RGB}{50,50,50}
+\definecolor{LightGray}{RGB}{120,120,120}
+
+%% ============================================
+%% MATH AND SYMBOLS
+%% ============================================
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+%% ============================================
+%% GRAPHICS AND TIKZ FOR DIAGRAMS
+%% ============================================
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows,positioning,fit,backgrounds,calc,decorations.pathmorphing}
+
+%% ============================================
+%% TIKZ COMMANDS FOR DECORATIONS
+%% ============================================
+
+% Cross decoration
+\newcommand{\crosssymbol}{%
+\begin{tikzpicture}[scale=0.15]
+  \draw[color=ScriptureGold,line width=1.5pt] (0,-1) -- (0,1);
+  \draw[color=ScriptureGold,line width=1.5pt] (-0.6,0.4) -- (0.6,0.4);
+\end{tikzpicture}%
+}
+
+% Words of Jesus (echoed in commentary, e.g. Sermon on the Mount parallels)
+\definecolor{JesusRed}{RGB}{155,35,35}
+\newcommand{\jesus}[1]{\textcolor{JesusRed}{#1}}
+
+%% ============================================
+%% FULL-BLEED COVER MACHINERY (front/back cover only)
+%% Matches templates/pdf/revelation.latex's cover convention, retoned to
+%% this book's deep-sea-teal/gold palette instead of Revelation's navy.
+%% ============================================
+\usepackage{eso-pic}
+\usepackage{lettrine}
+\usepackage{pgfornament}
+
+% Cover gradient (near-black teal at top to the book's own
+% ChapterSea at bottom)
+\definecolor{SeaDark}{RGB}{12,8,30}
+\definecolor{SeaLight}{RGB}{52,40,104}
+
+% Full-bleed background, painted in the shipout background hook so it
+% bleeds to the true physical page edge and does not disturb the
+% \geometry text-block margins used by every other page.
+\newcommand{\CoverBackground}{%
+  \AddToShipoutPictureBG*{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \shade[top color=SeaDark,bottom color=SeaLight]
+        ($$(current page.south west)$$) rectangle ($$(current page.north east)$$);
+    \end{tikzpicture}%
+  }%
+}
+
+% Classical book-plate border: two inset hairlines plus a small corner
+% ornament at each corner, painted in the foreground hook.
+\newcommand{\CoverBorder}{%
+  \AddToShipoutPictureFG*{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \draw[color=ScriptureGold,line width=0.5pt]
+        ($$(current page.south west)+(0.45in,0.45in)$$) rectangle ($$(current page.north east)-(0.45in,0.45in)$$);
+      \draw[color=ScriptureGold,line width=0.4pt]
+        ($$(current page.south west)+(0.52in,0.52in)$$) rectangle ($$(current page.north east)-(0.52in,0.52in)$$);
+      \node[color=ScriptureGold] at ($$(current page.south west)+(0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=90] at ($$(current page.north west)+(0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=-90] at ($$(current page.south east)+(-0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=180] at ($$(current page.north east)+(-0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+    \end{tikzpicture}%
+  }%
+}
+
+% A small consistent publisher's device, reused on the front cover and the
+% closing colophon page.
+\newcommand{\publishersmark}[1][ScriptureGold]{%
+  \pgfornament[width=0.4cm,color=#1]{38}%
+}
+
+% A single fleuron, used as a divider accent (flanked by rules) on the
+% full-bleed cover pages and the colophon page. Ornament 70 (a symmetric
+% baroque flourish) reads far more clearly at small sizes than 88 (a bare
+% flourish-with-center-dot that thins to an almost invisible line when used
+% alone with generous surrounding whitespace, as on a colophon page).
+\newcommand{\fleuron}[1][ScriptureGold]{%
+  \pgfornament[width=0.7cm,color=#1]{70}%
+}
+
+% A simple, classical Latin cross with a small gold roundel at the crossing
+% — the book's explicit Christian emblem, reserved for the front cover and
+% colophon (the two pages that frame the reader's first and last impression).
+\newcommand{\coveremblem}[1][CoverGoldBright]{%
+\begin{tikzpicture}[scale=0.24]
+  \draw[color=#1,line width=1.3pt,line cap=round] (0,-1.15) -- (0,1.15);
+  \draw[color=#1,line width=1.3pt,line cap=round] (-0.62,0.45) -- (0.62,0.45);
+  \fill[color=#1] (0,0.45) circle (0.09);
+\end{tikzpicture}%
+}
+
+% Light-on-dark cover text colors (defined once, used on both covers)
+\definecolor{CoverCream}{RGB}{240,238,222}
+\definecolor{CoverGoldBright}{RGB}{200,168,88}
+\definecolor{CoverMuted}{RGB}{190,184,208}
+
+%% ============================================
+%% HYPERLINKS
+%% ============================================
+\usepackage{hyperref}
+% hyperxmp turns the hypersetup keys below into a real XMP packet (must load
+% after hyperref) — otherwise pdfinfo reports no Title/Author/Subject at all.
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
+\hypersetup{
+  colorlinks=true,
+  linkcolor=ChapterSea,
+  urlcolor=ScriptureGold,
+  bookmarks=true,
+  bookmarksnumbered=true,
+  pdftitle={信仰基石十三課 — The Order of the Canon},
+  pdfauthor={$author$},
+  pdfsubject={順著基督自己的行程（約 16:28）讀基督信仰的十三個根基},
+  pdfkeywords={基督信仰, 入門, 十三課, 和合本, NASB, 查經},
+  pdfcreator={XeLaTeX + pandoc},
+  pdflang={zh-Hant}
+}
+
+%% ============================================
+%% TABLES - with proper width control
+%% ============================================
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{calc}
+
+% Set table width to text width - constrain tables
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Pandoc 3.x table support
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\@ifundefined{c@none}{\newcounter{none}}{}
+\makeatother
+% Word-study / cross-reference tables carry dense CJK + Greek/Hebrew; \small
+% keeps long 註解 cells from wrapping to a few characters per line.
+\AtBeginEnvironment{longtable}{\small}
+
+% Style table rules
+\renewcommand{\toprule}{\hline\hline}
+\renewcommand{\midrule}{\hline}
+\renewcommand{\bottomrule}{\hline\hline}
+
+%% ============================================
+%% HEADERS AND FOOTERS
+%% ============================================
+\usepackage{fancyhdr}
+\setlength{\headheight}{22pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[LO]{\small\itshape\color{LightGray}\nouppercase{\rightmark}}
+\fancyhead[RE]{\small\itshape\color{LightGray}\nouppercase{\leftmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ScriptureGold}\leaders\hrule height \headrulewidth\hfill}}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+%% ============================================
+%% SECTION STYLING (manual, without titlesec)
+%% ============================================
+\makeatletter
+% Chapter styling
+\def\@makechapterhead#1{%
+  \vspace*{15pt}%
+  {\parindent \z@ \raggedright \normalfont
+    \ifnum \c@secnumdepth >\m@ne
+      \large\bfseries\color{ChapterSea} 第 \thechapter\ 課
+      \par\nobreak
+      \vskip 8pt
+    \fi
+    \interlinepenalty\@M
+    \LARGE \bfseries\color{ChapterSea} #1\par\nobreak
+    \vskip 12pt
+    {\color{ScriptureGold}\hrule height 1.5pt}
+    \vskip 15pt
+  }}
+\def\@makeschapterhead#1{%
+  \vspace*{15pt}%
+  {\parindent \z@ \raggedright
+    \normalfont
+    \interlinepenalty\@M
+    \LARGE \bfseries\color{ChapterSea} #1\par\nobreak
+    \vskip 8pt
+    {\color{ScriptureGold}\hrule height 1.5pt}
+    \vskip 15pt
+  }}
+
+% Section styling
+\renewcommand\section{\@startsection {section}{1}{\z@}%
+  {-2.5ex \@plus -0.5ex \@minus -.2ex}%
+  {1.5ex \@plus.2ex}%
+  {\normalfont\large\bfseries\color{ChapterSea}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-2ex\@plus -0.5ex \@minus -.2ex}%
+  {1ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries\color{CommentaryBrown}}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {-1.5ex\@plus -0.5ex \@minus -.2ex}%
+  {0.8ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries\color{TextGray}}}
+\makeatother
+
+%% ============================================
+%% SECTION NUMBERING AND TOC DEPTH
+%% secnumdepth=0 — no "3.7.2 ..." numbering on body headings or in running
+%% heads. tocdepth=0 — contents lists chapters only. The build script's
+%% --toc-depth/-V tocdepth do NOT set this on their own; the LaTeX counter
+%% must be set here (see .claude/skills/eat-bible/references/gotchas.md).
+%% ============================================
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{0}
+
+% book class's default \chaptermark prints "Chapter N. <title>" (English word)
+% in the running head, redundant with the Chinese 「第N章」already in the title.
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+% \chapter* (preface, orientation chapters, appendices, afterword) never
+% calls \chaptermark, so without this patch the verso running head keeps
+% showing the last NUMBERED chapter's title on every front/back-matter page.
+\makeatletter
+\apptocmd{\@schapter}{\markboth{#1}{}}{}{\PackageWarning{jude}{could not patch \string\@schapter}}
+\makeatother
+
+%% ============================================
+%% BLOCKQUOTE STYLING - extra room for CJK text
+%% ============================================
+\renewenvironment{quote}{%
+  \par\vspace{0.3\baselineskip}%
+  \list{}{%
+    \leftmargin=0.5em
+    \rightmargin=0.2em
+    \parsep=0pt
+    \itemsep=0pt
+  }%
+  \item\relax
+  \small\color{TextGray}%
+  % paragraph gap inside quotes: separates hymn stanzas and the English/Chinese
+  % halves of a hymn, which otherwise run together at the body 0.3em
+  \setlength{\parskip}{0.6em}%
+}{%
+  \endlist
+  \par\vspace{0.3\baselineskip}%
+}
+
+%% ============================================
+%% WIDOW/ORPHAN AND LINE BREAKING - aggressive for CJK
+%% ============================================
+\widowpenalty=10000
+\clubpenalty=10000
+\tolerance=9999
+\emergencystretch=6em
+\hyphenpenalty=50
+\exhyphenpenalty=50
+\sloppy
+\hbadness=10000
+\hfuzz=2pt
+
+%% ============================================
+%% METADATA
+%% ============================================
+$if(title)$
+\title{$title$}
+$endif$
+$if(author)$
+\author{$author$}
+$endif$
+$if(date)$
+\date{$date$}
+$else$
+\date{\today}
+$endif$
+
+%% ============================================
+%% PANDOC COMPATIBILITY
+%% ============================================
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+%% ============================================
+%% DOCUMENT
+%% ============================================
+%% TEACHER NOTE BOX (used only in the teacher edition)
+\usepackage[framemethod=default]{mdframed}
+\definecolor{TeacherBg}{RGB}{244,241,250}
+\newmdenv[linecolor=ChapterSea,linewidth=0.8pt,backgroundcolor=TeacherBg,innertopmargin=6pt,innerbottommargin=6pt,innerleftmargin=8pt,innerrightmargin=8pt,skipabove=10pt,skipbelow=6pt]{teachernote}
+
+
+%% ============================================
+%% DOCUMENT
+%% ============================================
+\begin{document}
+\frontmatter
+\pagestyle{empty}
+
+\CoverBackground
+\CoverBorder
+\begin{titlepage}
+\thispagestyle{empty}
+\color{CoverCream}
+\begin{center}
+\vspace*{1.6cm}
+\coveremblem[CoverGoldBright]
+\vspace{0.5cm}
+\publishersmark[CoverGoldBright]
+\vspace{0.6cm}
+\fleuron[CoverGoldBright]\hspace{0.3cm}{\color{CoverGoldBright}\rule{1.6in}{0.4pt}}\hspace{0.3cm}\fleuron[CoverGoldBright]
+\vspace{0.8cm}
+
+{\fontsize{34}{40}\selectfont\bfseries\color{CoverCream} 信仰基石十三課}\\[0.3cm]
+{\didotfont\large\itshape\color{CoverGoldBright} The Order of the Canon}
+
+\vspace{0.9cm}
+{\large\color{CoverCream} $edition$}
+
+\vspace{0.6cm}
+$if(author)$
+{\normalsize\color{CoverGoldBright} $author$}
+$endif$
+
+\vspace{0.6cm}
+\begin{minipage}{4.3in}
+\centering
+{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
+\vspace{0.35cm}
+\small\itshape\color{CoverCream}
+我從父出來，到了世界；我又離開世界，往父那裡去。\\[0.2em]
+{\baskervillefont\footnotesize\color{CoverCream} “I came forth from the Father and have come into the world;\\
+I am leaving the world again and going to the Father.” — John 16:28}
+\vspace{0.35cm}
+{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
+\end{minipage}
+
+\vfill
+$if(date)$
+{\small\color{CoverMuted} $date$}
+$endif$
+\vspace{1.2cm}
+\end{center}
+\end{titlepage}
+
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{flushleft}
+\small\color{TextGray}
+$if(copyright)$
+$copyright$
+$else$
+\textbf{信仰基石十三課 / The Order of the Canon}\\
+$edition$\\
+$if(author)$
+作者：$author$\\[0.8em]
+$endif$
+版權所有 \copyright\ 2026 Soli Deo Gloria — 唯獨榮耀神\\[0.8em]
+\textbf{聖經版本 / Bible Versions}\\
+中文：和合本 (CUV)\\
+English: New American Standard Bible 1995 (NASB)
+$endif$
+\end{flushleft}
+\cleardoublepage
+
+\pagestyle{fancy}
+\renewcommand{\contentsname}{目錄 (Contents)}
+{\color{ChapterSea}\tableofcontents}
+\cleardoublepage
+
+\mainmatter
+
+$body$
+
+\backmatter
+\clearpage
+%% BACK COVER — full-bleed, light-on-dark, same style as the front cover
+\CoverBackground
+\CoverBorder
+\thispagestyle{empty}
+\pagestyle{empty}
+\color{CoverCream}
+\vspace*{1.2cm}
+\begin{center}
+{\large\itshape\color{CoverGoldBright} 認識你─獨一的真神，並且認識你所差來的耶穌基督，這就是永生。}\\[0.15cm]
+{\baskervillefont\footnotesize\itshape\color{CoverMuted} “that they may know You, the only true God, and Jesus Christ whom You have sent.” — John 17:3}
+
+\vspace{0.6cm}
+\fleuron[CoverGoldBright]\hspace{0.25cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.25cm}\fleuron[CoverGoldBright]
+\vspace{0.6cm}
+
+{\large\bfseries\color{CoverCream} 關於本書}\qquad{\baskervillefont\itshape\large\color{CoverGoldBright} About This Book}
+
+\vspace{0.4cm}
+\begin{minipage}{4.7in}
+\small\color{CoverCream}
+十三堂課，講基督信仰最基本的根基。順著耶穌自己說的一句話：「我從父出來，到了世界；我又離開世界，往父那裡去。」從祂是誰、祂做成了甚麼，到祂差來聖靈、我們在世上怎樣長大、同行、等候，直到祂再來。每一課，一句話、一節要背的經文、三個要點，最後都回到同一個問題：你看見耶穌了嗎？
+
+\vspace{0.3cm}
+{\baskervillefont\color{CoverCream}\lettrine[lines=3,findent=2pt,nindent=2pt]{\color{CoverGoldBright}T}{}hirteen lessons on the foundations of the Christian faith, one lesson, one chapter, one main topic, following the Lord's own words in John 16:28. Each lesson ends with the same question: do you see Jesus?}
+\end{minipage}
+
+\vspace{0.5cm}
+{\small\bfseries\color{CoverCream} 四步：祂的行程}\qquad{\baskervillefont\itshape\small\color{CoverGoldBright} Four Movements}
+
+\vspace{0.3cm}
+\begin{minipage}{4.5in}
+\small\color{CoverCream}
+\begin{tabular}{@{}cp{3.3in}l@{}}
+一 & 我從父出來 \textit{\baskervillefont\color{CoverCream} I came forth from the Father} & {\tiny\color{CoverMuted} 1–3}\\[0.25em]
+二 & 到了世界 \textit{\baskervillefont\color{CoverCream} and have come into the world} & {\tiny\color{CoverMuted} 4–6}\\[0.25em]
+三 & 我又離開世界 \textit{\baskervillefont\color{CoverCream} I leave the world again} & {\tiny\color{CoverMuted} 7–9}\\[0.25em]
+四 & 往父那裡去 \textit{\baskervillefont\color{CoverCream} and go to the Father} & {\tiny\color{CoverMuted} 10–13}\\
+\end{tabular}
+\end{minipage}
+
+\vspace{0.5cm}
+{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
+
+\vspace{0.25cm}
+{\normalsize\itshape\color{CoverCream} 主耶穌阿，我願你來！}\\
+{\baskervillefont\footnotesize\itshape\color{CoverMuted} “Come, Lord Jesus.” — Revelation 22:20}
+
+\vspace{0.25cm}
+{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
+
+\vspace{0.4cm}
+$if(author)$
+{\small\color{CoverGoldBright} $author$}\\[0.1cm]
+$endif$
+{\footnotesize\color{CoverMuted} $edition$}
+\end{center}
+
+\end{document}
