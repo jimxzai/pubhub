@@ -130,7 +130,7 @@ publisher: 三書精讀出版系統
 
 ### 4. 兩種遺命並存，經文不替它調和 (Two Kinds of Charge, Not Reconciled)
 
-這一章最難的地方，是 2:5-9 的遺命到底是公義還是報復。法勒說，大衛「臨終時既沒有忘記，也沒有饒恕」，我們不該用現代或基督教的標準來衡量他；摩根則說他的話「是預言式的，而不是報復式的」。兩種讀法都有根據，這本書不替你選。**可以確定的是：經文把這一切放在「便堅定了所羅門的國位」（2:46）之前，不是之後。**作者要讀者看見的，是國位怎樣被堅固，不是替人物的每一個決定蓋章。
+這一章最難的地方，是 2:5-9 的遺命到底是公義還是報復。法勒說，大衛「臨終時既沒有忘記，也沒有饒恕」，我們不該用現代或基督信仰的標準來衡量他；摩根則說他的話「是預言式的，而不是報復式的」。兩種讀法都有根據，這本書不替你選。**可以確定的是：經文把這一切放在「便堅定了所羅門的國位」（2:46）之前，不是之後。**作者要讀者看見的，是國位怎樣被堅固，不是替人物的每一個決定蓋章。
 
 ---
 
@@ -170,7 +170,7 @@ publisher: 三書精讀出版系統
 
 > "However that may be, the historian faithfully records that David, on his death-bed, neither forgot nor forgave; and all that we can say is, that it would be unfair to judge him by modern or by Christian principles of conduct."
 >
-> 「不論如何，史家忠實地記下：大衛在臨終的床上既沒有忘記，也沒有饒恕；我們所能說的只是，用現代的、或基督教的行為準則去衡量他，是不公平的。」
+> 「不論如何，史家忠實地記下：大衛在臨終的床上既沒有忘記，也沒有饒恕；我們所能說的只是，用現代的、或基督信仰的行為準則去衡量他，是不公平的。」
 
 > 出處：F. W. Farrar, *The First Book of Kings* (Expositor's Bible, 1893), ch. X "David's Death-bed"
 

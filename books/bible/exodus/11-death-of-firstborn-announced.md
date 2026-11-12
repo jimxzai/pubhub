@@ -120,7 +120,7 @@ publisher: 三書精讀出版系統
 
 **奧古斯丁 (Augustine)**：
 
-奧古斯丁在《論基督教教義》中，正面引用了以色列人「向鄰舍要金器銀器」（11:2）這段經文本身的內容——他不是在解釋這是一次歷史事件，而是用它作為一個神學論證的實例：異教徒的智慧，就像埃及人手中的金銀器皿，本屬誤用之物，但神許可祂的百姓合法地取用它、轉為己用。
+奧古斯丁在《論基督信仰教義》中，正面引用了以色列人「向鄰舍要金器銀器」（11:2）這段經文本身的內容——他不是在解釋這是一次歷史事件，而是用它作為一個神學論證的實例：異教徒的智慧，就像埃及人手中的金銀器皿，本屬誤用之物，但神許可祂的百姓合法地取用它、轉為己用。
 
 > "the Egyptians had not only the idols and heavy burdens which the people of Israel hated and fled from, but also vessels and ornaments of gold and silver, and garments, which the same people when going out of Egypt appropriated to themselves"
 >

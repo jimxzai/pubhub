@@ -124,7 +124,7 @@ publisher: 三書精讀出版系統
 
 ### 4. 道成肉身的奧秘 (Mystery of Incarnation)
 
-「道成了肉身」(*ho logos sarx egeneto*) ——永恆者進入時間，無限者取了有限，這是基督教信仰的核心奧秘。「肉身」(*sarx*) 強調真實的人性，反駁諾斯底主義的幻影說。
+「道成了肉身」(*ho logos sarx egeneto*) ——永恆者進入時間，無限者取了有限，這是基督信仰信仰的核心奧秘。「肉身」(*sarx*) 強調真實的人性，反駁諾斯底主義的幻影說。
 
 ### 5. 恩典與真理 (Grace and Truth)
 

@@ -80,7 +80,7 @@ JFB 對正典地位的說法：
 
 ### 所羅門的三卷書
 
-猶太與基督教的注疏傳統，不約而同把雅歌放在「所羅門三卷書」的最高處。JFB 記下兩種說法：
+猶太與基督信仰的注疏傳統，不約而同把雅歌放在「所羅門三卷書」的最高處。JFB 記下兩種說法：
 
 > "The Jews compared Proverbs to the outer court of Solomon's temple, Ecclesiastes to the holy place, and Canticles to the holy of holies."
 >
@@ -90,7 +90,7 @@ JFB 對正典地位的說法：
 
 > "The Christian fathers, Origen and Theodoret, compared the teachings of Solomon to a ladder with three steps; Ecclesiastes, natural (the nature of sensible things, vain); Proverbs, moral; Canticles, mystical (figuring the union of Christ and the Church)."
 >
-> 「基督教的教父俄利根與狄奧多勒，把所羅門的教導比作有三級的梯子：傳道書是自然的（可感之物的本性，虛空）；箴言是道德的；雅歌是神祕的（預表基督與教會的聯合）。」
+> 「基督信仰的教父俄利根與狄奧多勒，把所羅門的教導比作有三級的梯子：傳道書是自然的（可感之物的本性，虛空）；箴言是道德的；雅歌是神祕的（預表基督與教會的聯合）。」
 >
 > — 同上
 

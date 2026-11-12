@@ -127,7 +127,7 @@ publisher: 三書精讀出版系統
 
 ### 加爾文·改革宗時期 (John Calvin)
 
-加爾文從1:3歸納出一個「真基督教」的簡短定義：活潑有力、不辭勞苦的信心，在愛中服事，以忍耐等候基督顯現：
+加爾文從1:3歸納出一個「真基督信仰」的簡短定義：活潑有力、不辭勞苦的信心，在愛中服事，以忍耐等候基督顯現：
 
 > "From this we may gather a brief definition of true Christianity -- that it is a faith that is lively and full of vigor, so that it spares no labor, when assistance is to be given to one's neighbors"
 > — John Calvin, *Commentary on 1 Thessalonians*, on 1 Thessalonians 1:3

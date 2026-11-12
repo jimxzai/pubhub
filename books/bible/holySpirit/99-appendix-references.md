@@ -15,7 +15,7 @@ publisher: 三書精讀出版系統
 - **麥克阿瑟**：講章逐字稿取自 gty.org（伺服器端渲染頁面的 `div.expand--content`，存檔後以字串複製取句，不經改寫），`scripts/verify-sermon-quotes.py` 逐條對其所屬講章核對。逐字稿的標點（直引號與彎引號混用、句間雙空格）照原樣保留。每章至多引一至兩句；第 2、7、8、9、10、12 章的引句出自論別段經文的講章（約 20 章、路 4 章、啟 1:4），第 6、29 章出自論相關經文的講章（弗 4:30；徒 13 與 16 章），第 14 章出自論路 4 章試探的講章但描述的是約旦河上的降臨，第 16 章出自論可 3:20-35（太 12 的平行段）的講章；都只取他直接論及該節經文的句子，並在各章引言裏寫明。第 27 章那句（「不要從使徒行傳建立聖靈的教義」）是他本人的立場，本書並陳，不作本書結論。
 - **沃菲爾德**：*Counterfeit Miracles*（1918，公有領域）取自 archive.org 的 OCR 全文，只引第一講兩句，講次已標明，頁碼未對掃描本確認。
 - **歐文**：有兩個來源。（一）較早的 17 條取自 G. Burder 的節本（*Pneumatologia*, abridged, Philadelphia: Towar & Hogan），那是節本的措辭，不是歐文本人的文字；後來逐條對歐文原書（Goold 版《歐文全集》第 3 冊）比對，只有第 2 章那一條在原書中找得到，其餘 16 條只見於節本。（二）後來新增 6 條取自原書（*Works*, ed. W. H. Goold, vol. 3，archive.org 掃描 OCR）。節本與原書的引文，引用格式裏各自註明；原書引文的出處只標到卷（Book），沒有標到卷內的章，因為 OCR 的章標題不可靠。
-- **加爾文《基督教要義》**（Beveridge 譯，CCEL 電子書文本）：12 條取自此書（第三卷第 1、2、20 章，第一卷第 7、9 章），節號由編者從文本讀出；在引文總數裏併入「加爾文」，與《約翰福音注釋》《使徒行傳注釋》的引文合計。
+- **加爾文《基督信仰要義》**（Beveridge 譯，CCEL 電子書文本）：12 條取自此書（第三卷第 1、2、20 章，第一卷第 7、9 章），節號由編者從文本讀出；在引文總數裏併入「加爾文」，與《約翰福音注釋》《使徒行傳注釋》的引文合計。
 - **巴西流**：改用 NPNF 二輯第 8 冊《論聖靈》全文，但語料的 OCR 損壞很重（1128 個句子中只有約 91 句通過字典過濾），所以只用了沒有錯字的句子，共 10 條，不是每章都有。
 - **聖詩**：全取《軍旅聖詩集》（*The Army and Navy Hymnal*, 1920）的 Wikisource 校對頁，`scripts/verify-holyspirit-hymns.py` 逐行對校。兩處（第 22、25 章）對校不符，原因是該校對頁本身的 OCR 錯字（「lead use」「guity」），本書印的是正確的字。
 - **原文計數**：OSHB、MorphGNT（SBLGNT），`scripts/count-holyspirit-words.py`。
@@ -30,7 +30,7 @@ publisher: 三書精讀出版系統
 | 加爾文《使徒行傳注釋》第 1-2 冊 | `calvin-acts-vol1/2.txt` | Fetherstone 譯、Beveridge 編，1844 |
 | 區利羅、貴格利 | `npnf2-07-cyril-gregory.txt` | NPNF 二輯第 7 冊，1894 |
 | 巴西流《論聖靈》 | `npnf2-08-basil.txt` | NPNF 二輯第 8 冊，1895；OCR 損壞重 |
-| 加爾文《基督教要義》 | `calvin-institutes.txt` | Beveridge 譯，CCEL 電子書文本 |
+| 加爾文《基督信仰要義》 | `calvin-institutes.txt` | Beveridge 譯，CCEL 電子書文本 |
 | 歐文《Pneumatologia》（節本） | `owen-pneumatologia.txt` | Burder 節本 |
 | 歐文《Pneumatologia》（原書） | `owen-pneumatologia-original.txt` | Goold 版《歐文全集》第 3 冊，archive.org 掃描 OCR |
 | 麥克阿瑟講章 | gty.org 各講章（編號見各章引文） | 逐字稿，非書面著作 |

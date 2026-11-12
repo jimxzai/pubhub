@@ -112,12 +112,12 @@ publisher: 三書精讀出版系統
 
 ### 加爾文 (John Calvin)
 
-加爾文在使徒行傳 2:38，把彼得的這幾句話看作基督教的一個簡本：
+加爾文在使徒行傳 2:38，把彼得的這幾句話看作基督信仰的一個簡本：
 
 > "Wherefore, we have in these few words almost the whole sum of Christianity"
 > — John Calvin, *Commentary upon the Acts of the Apostles*, vol. 1, ed. Henry Beveridge, from the English translation of Christopher Fetherstone (Edinburgh: Calvin Translation Society, 1844), on Acts 2:38
 >
-> 中譯：所以，在這幾句話裏，我們有基督教的幾乎全部大要。
+> 中譯：所以，在這幾句話裏，我們有基督信仰的幾乎全部大要。
 
 > "He putteth baptism in the fourth place, as the seal whereby the promise of grace is confirmed."
 > — John Calvin, *Commentary upon the Acts of the Apostles*, vol. 1, ed. Henry Beveridge, from the English translation of Christopher Fetherstone (Edinburgh: Calvin Translation Society, 1844), on Acts 2:38

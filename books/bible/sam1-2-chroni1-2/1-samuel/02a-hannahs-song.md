@@ -148,7 +148,7 @@ publisher: 三書精讀出版系統
 
 > "The first time that we meet with the name Messiah, or his Anointed. The ancient expositors, both Jewish and Christian, make it to look beyond David, to the Son of David."
 >
-> 中譯：「這是我們第一次遇見『彌賽亞』或『祂的受膏者』這個名字。古代的猶太與基督教注釋家，都認為這句話所指的超越大衛，指向大衛的子孫。」
+> 中譯：「這是我們第一次遇見『彌賽亞』或『祂的受膏者』這個名字。古代的猶太與基督信仰注釋家，都認為這句話所指的超越大衛，指向大衛的子孫。」
 
 他接著論到這句話如何成為全詩歡呼的頂點：
 

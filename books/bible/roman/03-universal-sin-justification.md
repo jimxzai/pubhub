@@ -199,7 +199,7 @@ publisher: 三書精讀出版系統
 
 **約翰·加爾文 (John Calvin, 1509-1564)**：
 
-**稱義是神法庭上的宣告，不是改造**：加爾文在《基督教要義》卷三第11章給稱義下定義時，用的字是「接納」(acceptance) 與「歸算」(imputation)，而不是把人實際改造成義人：
+**稱義是神法庭上的宣告，不是改造**：加爾文在《基督信仰要義》卷三第11章給稱義下定義時，用的字是「接納」(acceptance) 與「歸算」(imputation)，而不是把人實際改造成義人：
 
 > "Thus we simply interpret justification, as the acceptance with which God receives us into his favor as if we were righteous; and we say that this justification consists in the forgiveness of sins and the imputation of the righteousness of Christ"
 >

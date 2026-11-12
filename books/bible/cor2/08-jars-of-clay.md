@@ -149,7 +149,7 @@ vv.8-9的希臘原文以四組分詞構成鮮明的對比句式——θλιβό�
 
 > "First of all, he employs the similitude of a treasure, which is not usually laid up in a splendid and elegantly adorned chest, but rather in some vessel that is mean and worthless... Nay more, it is usual for great treasures to be laid up in earthen pots."（「首先，他用寶貝作比喻——寶貝通常不會被存放在華麗精緻的箱櫃裏，反倒是放在某個卑賤、不值錢的器皿中……而且，把大財寶存放在瓦器裏，本來就是常有的事。」）
 >
-> 論到v.12「死是在我們身上發動，生卻在你們身上發動」，加爾文更直指哥林多人的問題：「他們為自己虛構了一種沒有十字架的基督教」("they contrived to themselves a Christianity without the cross")，不但自己貪圖安逸，還輕看那些不像他們那樣養尊處優的基督僕人。
+> 論到v.12「死是在我們身上發動，生卻在你們身上發動」，加爾文更直指哥林多人的問題：「他們為自己虛構了一種沒有十字架的基督信仰」("they contrived to themselves a Christianity without the cross")，不但自己貪圖安逸，還輕看那些不像他們那樣養尊處優的基督僕人。
 > — John Calvin, *Commentary on 2 Corinthians*, ch. 4, https://www.ccel.org/ccel/calvin/calcom40.x.ii.html
 
 ### 摩根 (G. Campbell Morgan)

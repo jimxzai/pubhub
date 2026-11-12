@@ -138,7 +138,7 @@ publisher: 三書精讀出版系統
 
 *（大意整理自 John MacArthur, The MacArthur Study Bible, 1 Chronicles introduction，非逐字引文。）*
 
-值得說明的是，網路上流傳一篇題為〈The Flaws of a Fad-Driven Church, Part 2〉、刊登於 gty.org（John MacArthur 所創辦之 Grace to You 事工網站）的文章，曾對「雅比斯禱告」在通俗基督教文化中被商品化的現象提出批評，並半帶諷刺地預言出版商日後會有「一整倉庫的雅比斯垃圾」（"warehouses full of Jabez junk"）賣不出去。經核實，這篇文章的作者其實是 Phil Johnson（Grace to You 執行主任、MacArthur 多年的文字編輯同工），而非 MacArthur 本人親自撰寫。其重點不在否定經文本身的價值，而在提醒讀者：把一段兩節經文的禱告，膨脹成一套保證帶來財富與成功的公式化「屬靈定律」，恰恰誤讀了這段經文樸實、懇切、且完全以神為中心的原意。
+值得說明的是，網路上流傳一篇題為〈The Flaws of a Fad-Driven Church, Part 2〉、刊登於 gty.org（John MacArthur 所創辦之 Grace to You 事工網站）的文章，曾對「雅比斯禱告」在通俗基督信仰文化中被商品化的現象提出批評，並半帶諷刺地預言出版商日後會有「一整倉庫的雅比斯垃圾」（"warehouses full of Jabez junk"）賣不出去。經核實，這篇文章的作者其實是 Phil Johnson（Grace to You 執行主任、MacArthur 多年的文字編輯同工），而非 MacArthur 本人親自撰寫。其重點不在否定經文本身的價值，而在提醒讀者：把一段兩節經文的禱告，膨脹成一套保證帶來財富與成功的公式化「屬靈定律」，恰恰誤讀了這段經文樸實、懇切、且完全以神為中心的原意。
 — Phil Johnson, "The Flaws of a Fad-Driven Church, Part 2", gty.org
 
 ### 坎伯·摩根 (G. Campbell Morgan)

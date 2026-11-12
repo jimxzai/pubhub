@@ -136,7 +136,7 @@ publisher: 三書精讀出版系統
 
 ### 教父時期
 
-奧古斯丁在《論基督教教義》第四卷，舉阿摩司為「真正的雄辯」的例子。他稱這位先知是鄉下人，或曾是鄉下人，說他斥責的是這樣一群人：
+奧古斯丁在《論基督信仰教義》第四卷，舉阿摩司為「真正的雄辯」的例子。他稱這位先知是鄉下人，或曾是鄉下人，說他斥責的是這樣一群人：
 
 > "this rustic, or quondam rustic prophet, was denouncing the godless, the proud, the luxurious, and therefore the most neglectful of brotherly love"
 > — Augustine of Hippo, *On Christian Doctrine*, Book IV, ch. 7 (NPNF 1, vol. 2; newadvent.org/fathers)

@@ -122,7 +122,7 @@ publisher: 三書精讀出版系統
 
 ### 約翰·加爾文 (John Calvin, 1509-1564)
 
-*Commentary on Hebrews* 除08章引用《基督教要義》外，貫穿全書：
+*Commentary on Hebrews* 除08章引用《基督信仰要義》外，貫穿全書：
 
 | 論及經文 | 出處 | 出現章 |
 |------|------|------|

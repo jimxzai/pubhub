@@ -137,7 +137,7 @@ publisher: 三書精讀出版系統
 > "Here again the reference must be to the moment when men entered the Church of Christ; and the statement is that then they were baptized in the Holy Spirit."
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 15 "The Baptism of the Spirit"
 >
-> 中譯：這裏所指的，必定是人進入基督教會的那一刻；經文說，就在那時，他們在聖靈裏受了洗。
+> 中譯：這裏所指的，必定是人進入教會的那一刻；經文說，就在那時，他們在聖靈裏受了洗。
 
 要分清一個字：摩根說的「教會」，是林前 12:13 的「一個身體」，就是基督的身體；老弟兄說的「不是歸入教會」（見下〈老弟兄查經〉），針對的是把「歸入教會」當成一個組織的入會手續。兩者不衝突：受聖靈的洗，是歸入基督、成為祂身體的肢體，不是加入某一個教會組織。本書這樣讀兩句話，但沒有老弟兄對林前 12:13 的進一步記錄，這是本書的理解，不替他說。
 

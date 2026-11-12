@@ -240,7 +240,7 @@ K&D 的核心論點是：這是恢復，不是新的開始。榮耀從東而來�
 >
 > — *The Pulpit Commentary: Ezekiel*, on Ezek 44:15-16
 
-**JFB** 取中間立場（不是純字面，但也不只當籠統的屬靈意義），並指出祭祀在基督教時代會與來 10:1-18 相反（基督一次獻上自己，永遠贖了罪；論 43:18-27，轉述）：
+**JFB** 取中間立場（不是純字面，但也不只當籠統的屬靈意義），並指出祭祀在基督信仰時代會與來 10:1-18 相反（基督一次獻上自己，永遠贖了罪；論 43:18-27，轉述）：
 
 > "The fact that the Shekinah glory was not in the second temple proves that it cannot be that temple which is meant in the prophecy."
 >

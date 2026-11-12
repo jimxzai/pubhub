@@ -189,7 +189,7 @@ publisher: PubHub 三書精讀系統
 
 **這場騷亂，暴露了人一旦以物質為中心的真相**：論到底米丟帶頭的暴動，摩根寫道：
 
-> 「這場騷亂顯出，人一旦與神隔絕，就把全部生活都圍著物質打轉。……只要『這道』所擾動的只是人的思想，或者只是改變了他們的一些習慣，那都無關緊要；但當這些改變觸及了工匠們的財富，反對就來了。既得利益者，總是對基督教說著當年鬼魔對基督所說的那句話：『不要管我們！』」（"This uproar shows how men, alienated from God, make all life center around the material. … So long as the preaching of 'the Way' disturbed the thought of men, or even changed some of their habits, it mattered little; but when these changed habits touched the wealth of the craftsmen, opposition resulted. Vested interests are always saying to Christianity what the demons of old said to Christ, 'Let us alone.'"）
+> 「這場騷亂顯出，人一旦與神隔絕，就把全部生活都圍著物質打轉。……只要『這道』所擾動的只是人的思想，或者只是改變了他們的一些習慣，那都無關緊要；但當這些改變觸及了工匠們的財富，反對就來了。既得利益者，總是對基督信仰說著當年鬼魔對基督所說的那句話：『不要管我們！』」（"This uproar shows how men, alienated from God, make all life center around the material. … So long as the preaching of 'the Way' disturbed the thought of men, or even changed some of their habits, it mattered little; but when these changed habits touched the wealth of the craftsmen, opposition resulted. Vested interests are always saying to Christianity what the demons of old said to Christ, 'Let us alone.'"）
 >
 > — G. Campbell Morgan, *The Acts of the Apostles*
 

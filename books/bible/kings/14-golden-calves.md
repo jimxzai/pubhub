@@ -140,7 +140,7 @@ publisher: 三書精讀出版系統
 
 ### 改革宗時期
 
-**加爾文 (John Calvin, 1509-1564)**：加爾文在《基督教要義》論教會的真假時，以耶羅波安為例：
+**加爾文 (John Calvin, 1509-1564)**：加爾文在《基督信仰要義》論教會的真假時，以耶羅波安為例：
 
 > "Jeroboam, when he fabricated the calves against the express prohibition of God, and dedicated an unlawful place for worship, corrupted religion entirely."
 >

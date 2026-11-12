@@ -143,7 +143,7 @@ publisher: 三書精讀出版系統
 > "The resurrection of Christ Himself upon the third day would not be believed by us, if the Christian faith was afraid to encounter Pagan ridicule."
 > — Augustine, Letter 102 (To Deogratias), Question VI, §31, tr. J. G. Cunningham, *Nicene and Post-Nicene Fathers*, 1st series, vol. 1 (Buffalo: Christian Literature Publishing Co., 1887; New Advent 電子版)
 >
-> 中譯：基督自己第三日復活的事，若是基督教信仰害怕面對異教徒的嘲笑，我們也不會相信了。
+> 中譯：基督自己第三日復活的事，若是基督信仰信仰害怕面對異教徒的嘲笑，我們也不會相信了。
 
 他接著把歷史與意義分開，並要先站穩歷史：
 

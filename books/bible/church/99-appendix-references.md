@@ -334,7 +334,7 @@ publisher: 三書精讀出版系統
 - S21 景教流行中國碑頌（zh.wikisource.org，原碑文）；碑的概況：Wikipedia "Xi'an Stele"、Christianity Today 2022（阿羅本 635 貞觀九祀入長安；碑立 781；845 前後掩埋；1620 年代出土，年份各說不一）
 - S22 Robert Morrison 1807（Wikipedia；New World Encyclopedia；Christian History Institute）；Hudson Taylor 創 CIM 1865（Christian History Institute；Christianity Today 1996）
 - S23 和合本：1890 上海大會決議、官話和合譯本 1919 出版、費時約 29 年（find.bible；ubscp.org；JETS 62.3；biblebento.com）
-- S24 三自運動：1950 宣言（約 40 萬人簽名）、1954 北京第一屆全國基督教會議成立全國委員會、1980 中國基督教協會（Wikipedia "Three-Self Patriotic Movement"；Gospel Herald；Global China Center；中國基督教兩會網站）
+- S24 三自運動：1950 宣言（約 40 萬人簽名）、1954 北京第一屆全國教會議成立全國委員會、1980 中國基督教協會（Wikipedia "Three-Self Patriotic Movement"；Gospel Herald；Global China Center；中國基督信仰兩會網站）
 - S25 文革期間（約 1966–1979）教堂普遍關閉、聚會轉入家中；1979 後重開：Christian History Institute "As for Me and My House"；Asia Harvest；China Partnership；Christianity Today（起訖年份各說不一；部分來源立場鮮明）
 - S26 人數估計：Pew 2023（中國調查自認基督徒成年人 2010 年約 2,320 萬、2018 年約 1,990 萬，差異無統計顯著）；Pew 2011（2010 年約 5%、6,700 萬，含各年齡）；中國官方 2010 年登記新教約 2,300 萬、天主教約 570 萬；Asia Harvest 估計 2020 年約 9%（各估計差距極大，本書不採單一數字）
 - S27 Speer 與舊金山華人長老會：Wikipedia "William Speer (minister)"、"Presbyterian Church in Chinatown"；Christianity Today "How American Exclusion Created the Chinese Church"；pccsf.org（教會開堂 1853-11-06 四位會友；另一說 1854 年 6 月獻堂；1860 年前不活躍，日期各說不一）
@@ -365,7 +365,7 @@ publisher: 三書精讀出版系統
 | 1906 | 阿蘇薩街復興（開始日期各說不一） | S18 |
 | 1919 | 《官話和合譯本》出版 | S23 |
 | 1943 年 12 月 17 日 | 《排華法案》廢止 | S29 |
-| 1950 / 1954 / 1980 | 三自宣言／全國基督教會議／中國基督教協會成立 | S24 |
+| 1950 / 1954 / 1980 | 三自宣言／全國教會議／中國基督教協會成立 | S24 |
 | 1965 | 美國移民法廢除國籍配額；CCIC 前身五人查經小組（聖荷西） | S29, S15 |
 | 1971 | CCIC 第一個堂會成立 | S15 |
 

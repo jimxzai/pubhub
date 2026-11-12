@@ -77,7 +77,7 @@ publisher: 三書精讀出版系統
 
 > "The Masoretic pointing of the Hebrew text (the most ancient traditional interpretation) assigns these words to the bride, but the majority of Christian fathers to the king."
 >
-> 「希伯來文本的馬所拉點法（最古老的傳統解釋）把這些話歸給新娘，但大多數基督教教父歸給王。」
+> 「希伯來文本的馬所拉點法（最古老的傳統解釋）把這些話歸給新娘，但大多數基督信仰教父歸給王。」
 >
 > — Barnes, *Notes on the Bible*, on Song 8:5
 

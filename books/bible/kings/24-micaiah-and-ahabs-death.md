@@ -173,7 +173,7 @@ publisher: 三書精讀出版系統
 
 ### 改革宗時期
 
-**加爾文 (John Calvin, 1509-1564)**：加爾文在《基督教要義》論教會會議時，用這一幕作例子：
+**加爾文 (John Calvin, 1509-1564)**：加爾文在《基督信仰要義》論教會會議時，用這一幕作例子：
 
 > "Four hundred prophets were present. But because they had met with no other intention than to flatter the impious king, Satan is sent by the Lord to be a lying spirit in all their mouths. The truth is there unanimously condemned. Micaiah is judged a heretic, is smitten, and cast into prison."
 >

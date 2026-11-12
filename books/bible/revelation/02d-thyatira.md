@@ -149,11 +149,11 @@ publisher: 三書精讀出版系統
 
 ### 摩根 (G. Campbell Morgan)
 
-摩根將推雅推喇教會定位為教會歷史的中心時期——黑暗時代，一個無恥的淫婦篡奪了基督教會的權柄：
+摩根將推雅推喇教會定位為教會歷史的中心時期——黑暗時代，一個無恥的淫婦篡奪了教會的權柄：
 
 > "The letter to the Church in Thyatira covers the central period in the Church's history. It was again a period of persecution. It covered what we speak of as the Dark Ages, in which a shameless harlot had usurped power in the Church of Jesus Christ."
 >
-> 中譯：給推雅推喇教會的信涵蓋的是教會歷史的中心時期。那又是一個逼迫的時期。它涵蓋了我們所說的黑暗時代，其中一個無恥的淫婦篡奪了耶穌基督教會的權柄。
+> 中譯：給推雅推喇教會的信涵蓋的是教會歷史的中心時期。那又是一個逼迫的時期。它涵蓋了我們所說的黑暗時代，其中一個無恥的淫婦篡奪了耶穌教會的權柄。
 > — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄2章, https://www.studylight.org/commentaries/eng/gcm/revelation-2.html
 
 ### 麥克阿瑟 (John MacArthur)

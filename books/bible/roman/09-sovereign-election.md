@@ -200,7 +200,7 @@ publisher: 三書精讀出版系統
 
 **約翰·加爾文 (John Calvin, 1509-1564)**：
 
-**預定的定義，與雅各以掃的例證**：加爾文在《基督教要義》第三卷21-24章與其《羅馬書注釋》中，把羅馬書9章當作無條件揀選教義最重要的聖經根基之一。他先給預定下定義：
+**預定的定義，與雅各以掃的例證**：加爾文在《基督信仰要義》第三卷21-24章與其《羅馬書注釋》中，把羅馬書9章當作無條件揀選教義最重要的聖經根基之一。他先給預定下定義：
 
 > "By predestination we mean the eternal decree of God, by which he determined with himself whatever he wished to happen with regard to every man. All are not created on equal terms, but some are preordained to eternal life, others to eternal damnation"
 >

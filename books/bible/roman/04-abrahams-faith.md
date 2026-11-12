@@ -223,7 +223,7 @@ publisher: 三書精讀出版系統
 >
 > 「同時他也給猶太人一個制止——他們最拿得出手的誇口，莫過於自己是亞伯拉罕的子孫；他們總不敢自稱比這位聖潔的族長更聖潔。既然亞伯拉罕顯然是白白得稱為義，他那些靠律法自稱有義的後裔，就該羞愧得閉口無言了。」（Calvin, *Commentary on Romans*, on 4:1）
 
-在《基督教要義》卷三第11章，他同樣以4:2為據：
+在《基督信仰要義》卷三第11章，他同樣以4:2為據：
 
 > "The conclusion, therefore, is, that he was not justified by works. He then employs another argument from contraries--viz. when reward is paid to works, it is done of debt, not of grace; but the righteousness of faith is of grace: therefore it is not of the merit of works."
 >
@@ -243,7 +243,7 @@ publisher: 三書精讀出版系統
 
 ### 麥克阿瑟 (John MacArthur)
 
-麥克阿瑟講羅馬書 4:1-8 時，把整段的重量放在「算」(*logizomai*) 這個字上：它是記賬的用語，而歸算的義正是全部基督教神學的核心。
+麥克阿瑟講羅馬書 4:1-8 時，把整段的重量放在「算」(*logizomai*) 這個字上：它是記賬的用語，而歸算的義正是全部基督信仰神學的核心。
 
 **「算」是記賬的字**：
 
@@ -255,11 +255,11 @@ publisher: 三書精讀出版系統
 >
 > 「logizomai 是甚麼意思？意思是『記在某人賬上、歸到某人賬上、算為、歸算給某人』。這裏說的是：因為他信，神就把一個亞伯拉罕自己並不擁有的義歸算給他、記在他賬上。這就是全部的要點。」（45-34）
 
-**這是全部基督教神學的核心**：
+**這是全部基督信仰神學的核心**：
 
 > "We are credited with a righteousness we do not have and how? By faith; this is the heart, listen, of all Christian theology."
 >
-> 「一個我們自己沒有的義被記在我們賬上——怎麼記的？藉著信。聽好，這是全部基督教神學的核心。」（45-34）
+> 「一個我們自己沒有的義被記在我們賬上——怎麼記的？藉著信。聽好，這是全部基督信仰神學的核心。」（45-34）
 
 > "Listen, do you know why God can credit righteousness to your account? Because He credited your sin to Christ's account."
 >

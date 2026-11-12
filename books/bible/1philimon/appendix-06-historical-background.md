@@ -109,7 +109,7 @@ subtitle: "Historical Background: Roman Slavery"
 
 ---
 
-## 基督教與廢奴運動
+## 基督信仰與廢奴運動
 
 早期教會的做法：
 - 鼓勵主人善待奴隸

@@ -132,7 +132,7 @@ publisher: 三書精讀出版系統
 
 > "The proclamation of this letter may be gathered round three words—life, law, love... Christianity is a life; its root principle is the supply of the Spirit... There is a law for the culture of the life received, and it is that of the lust of the Spirit within the man... The outcome of such life, yielded to such law, will be love, which is the fruit, the triumph of the Spirit."
 >
-> 「這封信的宣告可以圍繞三個詞來理解——生命、律法、愛……基督教是一種生命，它的根本原則是聖靈的供應……人所領受的這生命，有一個管束它的律，就是聖靈在人裏面的『情慾』（渴慕）……這生命順服這律所結的果子，就是愛——聖靈的果實，聖靈的得勝。」
+> 「這封信的宣告可以圍繞三個詞來理解——生命、律法、愛……基督信仰是一種生命，它的根本原則是聖靈的供應……人所領受的這生命，有一個管束它的律，就是聖靈在人裏面的『情慾』（渴慕）……這生命順服這律所結的果子，就是愛——聖靈的果實，聖靈的得勝。」
 >
 > — G. Campbell Morgan, *Living Messages of the Books of the Bible*〈The Message of Galatians〉
 

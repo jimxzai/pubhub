@@ -74,7 +74,7 @@ publisher: 三書精讀出版系統
 
 > "This was Luther's letter, the letter that found him, and revealed to him the true meaning of Christianity, and made him the flaming prophet of liberty, breaking the chains of cruel oppression from the captive people of God."
 >
-> 「這是路德的書信——這封信找到了他，向他顯明了基督教真正的意義，使他成為自由的烈焰先知，把殘酷壓迫的鎖鏈從神被擄的子民身上打斷。」
+> 「這是路德的書信——這封信找到了他，向他顯明了基督信仰真正的意義，使他成為自由的烈焰先知，把殘酷壓迫的鎖鏈從神被擄的子民身上打斷。」
 
 摩根接著引用瑞士解經家戈德（Godet）的話，把這封信比作大衛手中的那顆石子：
 

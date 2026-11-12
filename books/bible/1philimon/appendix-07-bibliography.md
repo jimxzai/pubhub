@@ -88,7 +88,7 @@ subtitle: "Bibliography & References"
 | 作者 | 書名 | 主題 |
 |------|------|------|
 | C.S. Lewis | *The Problem of Pain* | 苦難的真理 |
-| C.S. Lewis | *Mere Christianity* | 基督教核心信仰 |
+| C.S. Lewis | *Mere Christianity* | 基督信仰核心信仰 |
 | Viktor Frankl | *Man's Search for Meaning* | 苦難中的意義 |
 
 ---
@@ -162,7 +162,7 @@ subtitle: "Bibliography & References"
 |------|------|------|
 | Keith Bradley | *Slavery and Society at Rome* | 羅馬奴隸制度 |
 | Orlando Patterson | *Slavery and Social Death* | 奴隸制的社會學分析 |
-| Jennifer Glancy | *Slavery in Early Christianity* | 早期基督教與奴隸制 |
+| Jennifer Glancy | *Slavery in Early Christianity* | 早期基督信仰與奴隸制 |
 | 烏爾比安 (Ulpian) | 《學說彙纂》(*Digest*) | 羅馬法對奴隸的分類 |
 
 ### 廢奴與社會正義

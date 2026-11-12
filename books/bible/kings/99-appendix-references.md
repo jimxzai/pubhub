@@ -177,7 +177,7 @@ publisher: 三書精讀出版系統
 
 **無教父引文的章（書中均已誠實註明「未能找到」）**：第0章、第2章、第3章、第5章、第8章、第10章、第11章、第16章、第17章、第18章、第20章、第22章、第24章。
 
-**本地快取的原文**：New Advent 教父文本（奧古斯丁《上帝之城》第 16-18 卷、奧古斯丁詩篇講章與約翰福音講章、耶柔米《駁約維尼安》與書信、居普良論著、安波羅修《論職責》、屈梭多模馬太福音／使徒行傳／希伯來書講道），CCEL 加爾文《基督教要義》與聖經注釋，Project Gutenberg #42891（法勒《列王紀上》，Expositor's Bible, 1893），archive.org 邁爾《Elijah and the Secret of His Power》。逐一網址見 `sources/fathers/_urls.tsv`（本機，不入版）。
+**本地快取的原文**：New Advent 教父文本（奧古斯丁《上帝之城》第 16-18 卷、奧古斯丁詩篇講章與約翰福音講章、耶柔米《駁約維尼安》與書信、居普良論著、安波羅修《論職責》、屈梭多模馬太福音／使徒行傳／希伯來書講道），CCEL 加爾文《基督信仰要義》與聖經注釋，Project Gutenberg #42891（法勒《列王紀上》，Expositor's Bible, 1893），archive.org 邁爾《Elijah and the Secret of His Power》。逐一網址見 `sources/fathers/_urls.tsv`（本機，不入版）。
 
 ## 五、聖經版本與核對方式
 

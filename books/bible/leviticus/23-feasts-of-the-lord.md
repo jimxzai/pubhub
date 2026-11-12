@@ -275,7 +275,7 @@ publisher: 三書精讀出版系統
 
 > "the period and perfection of this feast was the pouring out of the Spirit upon the apostles on the day of this feast (Acts ii. 1), in which the law of faith was given, fifty days after Christ our passover was sacrificed for us. And on that day... the apostles, having themselves received the first-fruits of the Spirit, begat three thousand souls, through the word of truth, and presented them, as the first-fruits of the Christian church, to God and the Lamb."
 >
-> 「這節期最終的成全與完美，乃是聖靈澆灌在使徒身上的那一天（徒二1），信心的律法就在那日賜下，正是在我們逾越節的羔羊基督被獻上之後第五十日……那一日，使徒們自己既已領受了聖靈的初熟果子，就藉真理的道生了三千個靈魂，把他們當作基督教會的初熟果子，獻給神和羔羊。」
+> 「這節期最終的成全與完美，乃是聖靈澆灌在使徒身上的那一天（徒二1），信心的律法就在那日賜下，正是在我們逾越節的羔羊基督被獻上之後第五十日……那一日，使徒們自己既已領受了聖靈的初熟果子，就藉真理的道生了三千個靈魂，把他們當作教會的初熟果子，獻給神和羔羊。」
 
 論到23:22嵌入節期中央的拾穗律，亨利提醒：
 

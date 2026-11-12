@@ -158,7 +158,7 @@ publisher: 三書精讀出版系統
 
 ### 改革宗時期
 
-**加爾文 (John Calvin, 1509-1564)**：在《基督教要義》論神的護理時，加爾文把耶羅波安被立為王、百姓背叛大衛家的事當作一個例子：
+**加爾文 (John Calvin, 1509-1564)**：在《基督信仰要義》論神的護理時，加爾文把耶羅波安被立為王、百姓背叛大衛家的事當作一個例子：
 
 > "In this way: The people could not revolt from the family of David without shaking off a yoke divinely imposed on them, and yet God himself was not deprived of the power of thus punishing the ingratitude of Solomon."
 >

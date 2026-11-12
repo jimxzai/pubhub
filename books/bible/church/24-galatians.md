@@ -154,7 +154,7 @@ publisher: 三書精讀出版系統
 
 > "As he stated before, Paul had no small matter in hand, but the chief article of the Christian religion. When this article is endangered, we must not hesitate to resist Peter, or an angel from heaven."
 >
-> 「正如他之前所說，保羅所處理的不是一件小事，是基督教信仰最重要的一條教義。這條教義一旦受到危害，我們就不可猶豫，就算要抵擋彼得，或是天上來的天使，也在所不惜。」
+> 「正如他之前所說，保羅所處理的不是一件小事，是基督信仰信仰最重要的一條教義。這條教義一旦受到危害，我們就不可猶豫，就算要抵擋彼得，或是天上來的天使，也在所不惜。」
 >
 > — Martin Luther, *A Commentary on St. Paul's Epistle to the Galatians*, trans. Graebner (Zondervan, 1939), on Gal 2:11
 

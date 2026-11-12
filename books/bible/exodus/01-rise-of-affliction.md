@@ -117,7 +117,7 @@ publisher: 三書精讀出版系統
 
 > "Christianity spread most when it was persecuted: the blood of the martyrs was the seed of the church."
 >
-> 「基督教在受逼迫時反倒傳得最廣：殉道者的血正是教會的種子。」——亨利以此類比出埃及記1章的現象：埃及人越是苦待以色列人，以色列人越是增多，正如後世教會歷史一再重演的模式。
+> 「基督信仰在受逼迫時反倒傳得最廣：殉道者的血正是教會的種子。」——亨利以此類比出埃及記1章的現象：埃及人越是苦待以色列人，以色列人越是增多，正如後世教會歷史一再重演的模式。
 
 > — Matthew Henry, *Concise Commentary on the Whole Bible*, on Exodus 1:11-14（biblehub.com/commentaries/exodus/1-11.htm）
 
