@@ -139,6 +139,15 @@ publisher: 三書精讀出版系統
 
 這是節本的字句；它處理的是約 14-16 章「給誰」的問題。這一點，也是與停止論有關的讀法的一部分，本書並陳。
 
+### 巴西流 (Basil of Caesarea)
+
+巴西流為聖靈與父、子並列辯護（他針對的是把聖靈降為被造之物的人），說聖靈與神並列，不是權宜，是本性上的交通：
+
+> "But the Spirit is ranked together with God, not on account of the emergency of the moment, but on account of the natural fellowship; is not dragged in by us, but invited by the Lord."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §30
+>
+> 中譯：但聖靈與神並列，不是因為一時的需要，而是因為本性上的交通；祂不是被我們硬拉進來的，而是主所邀請的。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約 14:16：

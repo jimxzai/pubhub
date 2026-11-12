@@ -129,7 +129,9 @@
 | `calvin-acts-vol2.txt` | 加爾文《使徒行傳注釋》第二冊 | OCR（第一冊未取） |
 | `npnf2-07-cyril-gregory.txt` | 耶路撒冷的區利羅、拿先斯的貴格利（NPNF 二輯第七冊） | OCR，雙空格 |
 | `npnf2-08-basil.txt` | 巴西流《論聖靈》等（NPNF 二輯第八冊） | OCR，雙空格 |
-| `owen-pneumatologia.txt` | 歐文《Pneumatologia》（第一冊） | OCR |
+| `owen-pneumatologia.txt` | 歐文《Pneumatologia》（Burder 節本） | OCR |
+| `owen-pneumatologia-original.txt` | 歐文《Pneumatologia》（Goold 版全集第 3 冊） | archive.org 掃描 OCR |
+| `calvin-institutes.txt` | 加爾文《基督教要義》（Beveridge 譯） | CCEL 電子書文本 |
 | `nasb-cache.json` | NASB 1995 章快取（biblehub，逐章與 ai-eden 比對） | 機器 |
 
 麥克阿瑟：gty.org 講道須用 `scripts/verify-sermon-quotes.py` 核對講章；沒有核對到的不加引號。

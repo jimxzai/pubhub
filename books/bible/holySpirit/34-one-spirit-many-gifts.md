@@ -141,6 +141,24 @@ publisher: 三書精讀出版系統
 
 要分清一個字：摩根說的「教會」，是林前 12:13 的「一個身體」，就是基督的身體；老弟兄說的「不是歸入教會」（見下〈老弟兄查經〉），針對的是把「歸入教會」當成一個組織的入會手續。兩者不衝突：受聖靈的洗，是歸入基督、成為祂身體的肢體，不是加入某一個教會組織。本書這樣讀兩句話，但沒有老弟兄對林前 12:13 的進一步記錄，這是本書的理解，不替他說。
 
+### 加爾文 (John Calvin)
+
+加爾文論聖靈是使基督與我們聯合的紐帶（林前 12:13）：
+
+> "The whole comes to this that the Holy Spirit is the bond by which Christ effectually binds us to himself."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 1, §1
+>
+> 中譯：總之，聖靈是那條紐帶，基督藉著祂，有效地把我們與祂自己連結起來。
+
+### 巴西流 (Basil of Caesarea)
+
+巴西流論聖靈與父、子的合一，以「一」為標準（這是他論信仰的基本句，不是專解林前 12 章）：
+
+> "There is one God and Father, one Only-begotten, and one Holy Ghost."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §43
+>
+> 中譯：只有一位神，就是父；只有一位獨生子；也只有一位聖靈。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論林前 12:13：

@@ -128,6 +128,13 @@ publisher: 三書精讀出版系統
 
 加爾文接著說，這節話「比較地」說；不是說信徒在基督死以前一點也沒有聖靈，而是說那恩典還沒有這樣光明。這個回答，是這一節與「舊約信徒有沒有聖靈」之間的一個折衷，本書列為一種讀法。本書的立場（2026-11-10 作者確認）是：舊約的信徒已有聖靈的工作，但內住與賜下是新約的新事，約 7:39 說的正是這個次序（見〈啟示的次序與組織〉第六節）。
 
+加爾文論聖靈為甚麼在經上被稱為水：
+
+> "But since it is his secret irrigation that makes us bud forth and produce the fruits of righteousness, he is repeatedly described as water."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 1, §3
+>
+> 中譯：因為是祂隱祕的灌溉，使我們發芽、結出義的果子，所以經上屢次把祂比作水。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約 7:39：

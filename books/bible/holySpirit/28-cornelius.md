@@ -145,6 +145,15 @@ publisher: 三書精讀出版系統
 
 第二句是加爾文對 10:34 彼得「真看出」的註解：彼得從前被「猶太人獨蒙愛」的成見所困。這是加爾文的讀法。
 
+### 巴西流 (Basil of Caesarea)
+
+巴西流論信與洗：他回答「為甚麼用聖靈的名」這個問題，說對聖靈的信與對父、子的信是同一個信，洗也一樣：
+
+> "Our answer is that the faith in the Spirit is the same as the faith in the Father and the Son ; and in like manner, too, the baptism."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §31
+>
+> 中譯：我們的答案是：對聖靈的信，與對父、對子的信是同一個信；洗也同樣如此。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論徒 10:44：

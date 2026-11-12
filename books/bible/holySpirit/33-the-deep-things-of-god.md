@@ -139,6 +139,15 @@ publisher: 三書精讀出版系統
 
 這是節本的字句；同一句的後半（上面的引文在此截斷）說：「除非它被聖靈更新」（unless it be renewed by the Holy Ghost）。這與林前 2:14 的說明一致。
 
+### 加爾文 (John Calvin)
+
+加爾文論人為甚麼必須有聖靈才能領會神的話（林前 2:10-14）：
+
+> "The word is, in regard to those to whom it is preached, like the sun which shines upon all, but is of no use to the blind. In this matter we are all naturally blind; and hence the word cannot penetrate our mind unless the Spirit, that internal teacher, by his enlightening power make an entrance for it."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 2, §34
+>
+> 中譯：對聽道的人來說，這話就像太陽，照著所有的人，卻對瞎眼的人沒有用處。在這件事上，我們生來都是瞎的；所以這話不能進入我們的心思，除非聖靈那位內在的教師，藉著祂光照的能力，為它開一條進路。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論林前 2:10：

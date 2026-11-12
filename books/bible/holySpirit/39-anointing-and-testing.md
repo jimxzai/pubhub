@@ -142,6 +142,15 @@ publisher: 三書精讀出版系統
 
 第二句是節本論「恩膏」的起點：舊約的人與物用油，信徒的恩膏是聖靈。這與約壹 2:20 的「從那聖者」連起來讀。
 
+### 加爾文 (John Calvin)
+
+加爾文論聖靈與聖經不可分，是辨別「各樣的靈」的準繩（約壹 4:1）：
+
+> "For the Lord has so knit together the certainty of his word and his Spirit, that our minds are duly imbued with reverence for the word when the Spirit shining upon it enables us there to behold the face of God; and, on the other hand, we embrace the Spirit with no danger of delusion when we recognise him in his image, that is, in his word."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book I, ch. 9, §3
+>
+> 中譯：因為主把祂的話與祂的靈的確實性，如此緊緊地織在一起：當聖靈照在這話上，使我們在其中看見神的面，我們的心思就對這話充滿敬畏；另一方面，當我們在祂的形像，也就是在祂的話裏認出聖靈，我們接受祂就沒有受迷惑的危險。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約壹 4:1-6：

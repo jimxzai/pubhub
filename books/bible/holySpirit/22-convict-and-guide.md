@@ -139,6 +139,15 @@ publisher: 三書精讀出版系統
 
 這是節本的字句。歐文把「榮耀我」讀成：賜給教會的聖靈，目的是教會歸榮耀給基督。這與全書的底線一致。
 
+### 巴西流 (Basil of Caesarea)
+
+巴西流在論聖靈的作為時說了一句與約 16:11 相呼應的話（他沒有單獨解釋這一節，這是編者的並讀）：
+
+> "The devil was brought to naught by the presence of the Spirit."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §49
+>
+> 中譯：魔鬼因聖靈的同在而歸於無有。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約 16:8 的『責備』：

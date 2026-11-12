@@ -160,6 +160,15 @@ publisher: 三書精讀出版系統
 >
 > 中譯：然後有子的啟示；最後，作為祂使命的完成，有聖靈位格的啟示。
 
+### 巴西流 (Basil of Caesarea)
+
+巴西流論天上的諸能者從哪裏得著聖潔（他沒有解釋啟示錄的「七靈」，這是他論聖靈作為的一句）：
+
+> "For it is from the Spirit that the powers derive their close relationship to God, their inability to change to evil, and their continuance in blessedness."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §49
+>
+> 中譯：因為諸能者與神的親近，他們不會變壞，他們持續在蒙福之中，都是從聖靈而來的。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論啟 1:4 的『七靈』：

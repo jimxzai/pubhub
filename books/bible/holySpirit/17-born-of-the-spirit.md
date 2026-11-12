@@ -128,6 +128,38 @@ publisher: 三書精讀出版系統
 
 加爾文也列了金口約翰（Chrysostom）的讀法，把水解作洗禮，並說：即使基督在這裏說的是洗禮，也不要把救恩限定在外面的記號。他自己傾向「水」是靈的比喻。這是加爾文的讀法；本書把兩者並陳。
 
+加爾文把「聖靈與火的洗」讀成基督使人有分於救恩的方法：
+
+> "so, in order to make us partakers of it, he baptizes us "with the Holy Spirit and with fire," (Luke 3:16), enlightening us into the faith of his Gospel, and so regenerating us to be new creatures."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 1, §4
+>
+> 中譯：同樣，為要使我們有分於這救恩，祂用「聖靈與火」給我們施洗（路 3:16），使我們明白福音的信，這樣就重生我們，成為新造的人。
+
+### 巴西流 (Basil of Caesarea)
+
+巴西流論「從水和聖靈生」，把水與靈分開說：死是在水裏成就的，生命是藉著聖靈作成的：
+
+> "This then is what it is to be born again of water and of the Spirit, the being made dead being effected in the water, while our life is wrought in us through the Spirit."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §35
+>
+> 中譯：這就是「從水和聖靈重生」的意思：死是在水裏完成的，我們的生命卻是藉著聖靈作成的。
+
+他在同一節的後面又說，水裏若有恩典，那是聖靈的同在，不是水的本性（兩句之間還有他論三次浸入的話，這裏沒有引）：
+
+> "It follows that if there is any grace in the water, it is not of the nature of the water, but of the presence of the Spirit."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §35
+>
+> 中譯：由此可知，水裏若有甚麼恩典，那不是水的本性，而是聖靈的同在。
+
+### 歐文 (John Owen)
+
+歐文論重生的動力（他論的是新生的成因，不是新生的時刻）：
+
+> "The new birth is the effect of an act of his power and grace; or, no man is born again but it is by the inward efficiency of the Spirit."
+> — John Owen, *Pneumatologia*, in *Works*, ed. W. H. Goold, vol. 3 (Edinburgh: Johnstone and Hunter, 1850–53), Book III
+>
+> 中譯：新生是祂的能力與恩典所做之事的果效；或者說，沒有一個人重生，不是藉著聖靈裏面的運行。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約 3 章的重生：

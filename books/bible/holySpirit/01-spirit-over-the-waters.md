@@ -147,6 +147,15 @@ publisher: 三書精讀出版系統
 >
 > 中譯：藉著聖靈在混沌之上的孵育，光出現了。這就是神在創造中運作的不變次序。
 
+### 歐文 (John Owen)
+
+創造中的歐文：沒有聖靈，被造的世界只是一片死水。
+
+> "Without him all was a dead sea, a confused deep, with darkness upon it, able to bring forth nothing, nor more prepared to bring forth any one thing than another; but by the moving of the Spirit of God upon it, the principles of all those kinds, sorts, and forms of things, which, in an inconceivable variety, make up its host and ornament, were communicated unto it."
+> — John Owen, *Pneumatologia*, in *Works*, ed. W. H. Goold, vol. 3 (Edinburgh: Johnstone and Hunter, 1850–53), Book I
+>
+> 中譯：沒有祂，一切都是一片死水，是混亂的深淵，黑暗在上面，不能生出甚麼，也不比生出別的更有預備；但因神的靈運行在其上，那萬類萬形萬種事物的根源——它們以不可思議的繁多，構成它的萬象與妝飾——就賜給了它。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論創 1:2 的「運行」：

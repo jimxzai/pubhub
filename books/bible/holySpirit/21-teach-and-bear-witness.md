@@ -160,6 +160,15 @@ publisher: 三書精讀出版系統
 
 他緊接著說：聖靈為自己沒有話要說；許多人在等候聖靈本身的彰顯，必定失望，因為祂完全得著一個人的時候，顯明的不是祂自己，而是耶穌；他稱聖靈是啟示者的啟示者。這是他對約 15:26 與 16:13-14 的綜述，與本書的主線同一個方向。
 
+### 巴西流 (Basil of Caesarea)
+
+巴西流論聖靈與父、子不可分，他針對的是把聖靈從父與子之間拆開的主張（與約 15:26 的「真理的聖靈」同一個方向）：
+
+> "Let us then revert to the point raised from the outset, that in all things the Holy Spirit is inseparable and wholly incapable of being parted from the Father and the Son."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §37
+>
+> 中譯：讓我們回到一開始提出的那一點：在一切事上，聖靈與父、子是不可分的，也絕不能被分開。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論約 15:26：

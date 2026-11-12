@@ -126,6 +126,33 @@ publisher: 三書精讀出版系統
 >
 > 中譯：那位創造、保存、賜力、運行於一切自然之中的聖靈，在自然界作為一股代求的力量，以那超乎分析的方式，施行基督自己的大工；這項職事最後要使咒詛從自然中除去，使自然得到榮耀而完全的更新。
 
+### 加爾文 (John Calvin)
+
+加爾文講祈禱時引羅 8:26：
+
+> "the Spirit of adoption, which seals the testimony of the Gospel on our hearts, gives us courage to make our requests known unto God, calls forth groanings which cannot be uttered, and enables us to cry, Abba, Father (Rom. 8:26)."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 20, §1
+>
+> 中譯：那兒子名分的靈，把福音的見證印在我們心上，給我們勇氣把所求的告訴神，發出說不出來的歎息，又使我們能呼叫：阿爸，父（羅 8:26）。
+
+### 巴西流 (Basil of Caesarea)
+
+巴西流論聖靈與人的靈魂的關係，先排除一種想像（他這句沒有直接解釋羅 8:26，編者放在這裏，是因為羅 8 章的「幫助」也是裏面的、不靠位置接近的）：
+
+> "Now the Spirit is not brought into intimate association with the soul by local approximation."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §23
+>
+> 中譯：聖靈與靈魂的親密連合，不是藉著位置上的接近而成的。
+
+### 歐文 (John Owen)
+
+歐文論聖靈是祈禱的靈：
+
+> "it is the Spirit of God, as a Spirit of grace, that enables believers to pray and make intercession according to the mind of God; and herein, as he is the Spirit of supplications, he copieth out and expresseth what he worketh in them as the Spirit of sanctification."
+> — John Owen, *Pneumatologia*, in *Works*, ed. W. H. Goold, vol. 3 (Edinburgh: Johnstone and Hunter, 1850–53), Book IV
+>
+> 中譯：是神的靈，作為施恩的靈，使信徒能按神的心意禱告、代求；在這件事上，祂作為懇求的靈，把祂在他們裏面作為成聖之靈所做的，抄寫出來、表達出來。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論羅 8:26：

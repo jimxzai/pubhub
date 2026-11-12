@@ -163,6 +163,15 @@ publisher: 三書精讀出版系統
 
 節本接著引林後 1:22 與弗 1:14：憑據是聖靈本身。
 
+### 加爾文 (John Calvin)
+
+加爾文論聖靈作印記與憑據（弗 1:13-14）：
+
+> "Hence the Spirit performs the part of a seal, sealing upon our hearts the very promises, the certainty of which was previously impressed upon our minds. It also serves as an earnest in establishing and confirming these promises."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 2, §36
+>
+> 中譯：所以聖靈盡的是印記的職分，把那些應許印在我們心上，這些應許的確實，原先已印在我們的心思裏。祂也作憑據，來堅立、確認這些應許。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論弗 5:18：

@@ -14,7 +14,9 @@ publisher: 三書精讀出版系統
 - **注疏引文**（加英文引號者）：逐字對本地公有領域語料，用 `scripts/verify-citations.py`；OCR 先經 `normalize-ocr-source.py` 與只修非字詞錯誤的 `fix-ocr-common.py`。因 OCR 頁碼、註腳穿插句中而逐條接受的 4 處，記在 `books/bible/holySpirit/.citation-accept`。
 - **麥克阿瑟**：講章逐字稿取自 gty.org（伺服器端渲染頁面的 `div.expand--content`，存檔後以字串複製取句，不經改寫），`scripts/verify-sermon-quotes.py` 逐條對其所屬講章核對。逐字稿的標點（直引號與彎引號混用、句間雙空格）照原樣保留。每章至多引一至兩句；第 2、7、8、9、10、12 章的引句出自論別段經文的講章（約 20 章、路 4 章、啟 1:4），第 6、29 章出自論相關經文的講章（弗 4:30；徒 13 與 16 章），第 14 章出自論路 4 章試探的講章但描述的是約旦河上的降臨，第 16 章出自論可 3:20-35（太 12 的平行段）的講章；都只取他直接論及該節經文的句子，並在各章引言裏寫明。第 27 章那句（「不要從使徒行傳建立聖靈的教義」）是他本人的立場，本書並陳，不作本書結論。
 - **沃菲爾德**：*Counterfeit Miracles*（1918，公有領域）取自 archive.org 的 OCR 全文，只引第一講兩句，講次已標明，頁碼未對掃描本確認。
-- **歐文**：本書使用的歐文文本是 G. Burder 的節本（*Pneumatologia*, abridged, Philadelphia: Towar & Hogan），不是歐文原稿；凡引歐文處均已註明。
+- **歐文**：有兩個來源。（一）較早的 17 條取自 G. Burder 的節本（*Pneumatologia*, abridged, Philadelphia: Towar & Hogan），那是節本的措辭，不是歐文本人的文字；後來逐條對歐文原書（Goold 版《歐文全集》第 3 冊）比對，只有第 2 章那一條在原書中找得到，其餘 16 條只見於節本。（二）後來新增 6 條取自原書（*Works*, ed. W. H. Goold, vol. 3，archive.org 掃描 OCR）。節本與原書的引文，引用格式裏各自註明；原書引文的出處只標到卷（Book），沒有標到卷內的章，因為 OCR 的章標題不可靠。
+- **加爾文《基督教要義》**（Beveridge 譯，CCEL 電子書文本）：12 條取自此書（第三卷第 1、2、20 章，第一卷第 7、9 章），節號由編者從文本讀出；在引文總數裏併入「加爾文」，與《約翰福音注釋》《使徒行傳注釋》的引文合計。
+- **巴西流**：改用 NPNF 二輯第 8 冊《論聖靈》全文，但語料的 OCR 損壞很重（1128 個句子中只有約 91 句通過字典過濾），所以只用了沒有錯字的句子，共 10 條，不是每章都有。
 - **聖詩**：全取《軍旅聖詩集》（*The Army and Navy Hymnal*, 1920）的 Wikisource 校對頁，`scripts/verify-holyspirit-hymns.py` 逐行對校。兩處（第 22、25 章）對校不符，原因是該校對頁本身的 OCR 錯字（「lead use」「guity」），本書印的是正確的字。
 - **原文計數**：OSHB、MorphGNT（SBLGNT），`scripts/count-holyspirit-words.py`。
 - **老弟兄的話**：只用有出處者——倉庫書卷已引用的六條，以及從倉庫之外的週四查經筆記原檔（`Logos_meditation/church/Thursday.md`，按日期分段的速記筆記）直接取的八條，皆列於〈全書領受總綱〉；表外沒有任何話歸給他。
@@ -27,8 +29,10 @@ publisher: 三書精讀出版系統
 | 加爾文《約翰福音注釋》第 1-2 冊 | `calvin-john-vol1/2.txt` | Pringle 譯，Calvin Translation Society, 1847 |
 | 加爾文《使徒行傳注釋》第 1-2 冊 | `calvin-acts-vol1/2.txt` | Fetherstone 譯、Beveridge 編，1844 |
 | 區利羅、貴格利 | `npnf2-07-cyril-gregory.txt` | NPNF 二輯第 7 冊，1894 |
-| 巴西流 | `npnf2-08-basil.txt` | NPNF 二輯第 8 冊，1895 |
+| 巴西流《論聖靈》 | `npnf2-08-basil.txt` | NPNF 二輯第 8 冊，1895；OCR 損壞重 |
+| 加爾文《基督教要義》 | `calvin-institutes.txt` | Beveridge 譯，CCEL 電子書文本 |
 | 歐文《Pneumatologia》（節本） | `owen-pneumatologia.txt` | Burder 節本 |
+| 歐文《Pneumatologia》（原書） | `owen-pneumatologia-original.txt` | Goold 版《歐文全集》第 3 冊，archive.org 掃描 OCR |
 | 麥克阿瑟講章 | gty.org 各講章（編號見各章引文） | 逐字稿，非書面著作 |
 | 沃菲爾德《Counterfeit Miracles》 | `warfield-counterfeit-miracles-1918.txt` | 1918，Scribner；archive.org 掃描 OCR（頁碼未對掃描本確認） |
 | 聖詩 | `army-navy-hymnal-wikisource-pages.json`、`hymns-an1920.json` | 1920 |
@@ -37,12 +41,12 @@ publisher: 三書精讀出版系統
 
 | 章 | 引文 |
 |:--:|------|
-| 1 | Basil 1、Gregory 1、Morgan 2、MacArthur 1 |
+| 1 | Basil 1、Gregory 1、Morgan 2、Owen (Goold original) 1、MacArthur 1 |
 | 2 | Morgan 2、Owen (Burder) 1、MacArthur 1 |
 | 3 | Gregory 1、Morgan 3 |
 | 4 | Morgan 2 |
 | 5 | Morgan 2、MacArthur 1 |
-| 6 | Morgan 1、Owen (Burder) 1、MacArthur 1 |
+| 6 | Morgan 1、Owen (Burder) 1、Owen (Goold original) 1、MacArthur 1 |
 | 7 | Cyril 1、Gregory 1、Morgan 1、MacArthur 1 |
 | 8 | Calvin 1、Morgan 1、MacArthur 1 |
 | 9 | Morgan 1、Owen (Burder) 1、MacArthur 1 |
@@ -51,38 +55,38 @@ publisher: 三書精讀出版系統
 | 12 | Morgan 1、Owen (Burder) 1、MacArthur 1 |
 | 13 | Cyril 2、Morgan 1、MacArthur 1 |
 | 14 | Calvin 2、Morgan 2、MacArthur 1 |
-| 15 | Morgan 2、MacArthur 1 |
+| 15 | Morgan 2、Owen (Goold original) 1、MacArthur 1 |
 | 16 | Morgan 1、Owen (Burder) 2、MacArthur 1 |
-| 17 | Morgan 1、Calvin 2、MacArthur 1 |
+| 17 | Morgan 1、Calvin 3、Basil 2、Owen (Goold original) 1、MacArthur 1 |
 | 18 | Morgan 1、Calvin 2、MacArthur 1 |
-| 19 | Morgan 1、Calvin 2、MacArthur 1 |
-| 20 | Morgan 1、Calvin 2、Owen (Burder) 1、MacArthur 1 |
-| 21 | Calvin 2、Morgan 3、MacArthur 1 |
-| 22 | Morgan 1、Calvin 2、Owen (Burder) 1、MacArthur 1 |
+| 19 | Morgan 1、Calvin 3、MacArthur 1 |
+| 20 | Morgan 1、Calvin 2、Owen (Burder) 1、Basil 1、MacArthur 1 |
+| 21 | Calvin 2、Morgan 3、Basil 1、MacArthur 1 |
+| 22 | Morgan 1、Calvin 2、Owen (Burder) 1、Basil 1、MacArthur 1 |
 | 23 | Morgan 1、Calvin 2、MacArthur 1 |
 | 24 | Calvin 2、Morgan 2、MacArthur 1 |
 | 25 | Morgan 3、MacArthur 1 |
-| 26 | Morgan 1、Calvin 2、MacArthur 1 |
+| 26 | Morgan 1、Calvin 3、MacArthur 1 |
 | 27 | Morgan 1、Calvin 2、MacArthur 1 |
-| 28 | Morgan 2、Calvin 2、MacArthur 1 |
+| 28 | Morgan 2、Calvin 2、Basil 1、MacArthur 1 |
 | 29 | Morgan 1、Calvin 3、MacArthur 2 |
 | 30 | Morgan 1、Calvin 1、MacArthur 1 |
-| 31 | Morgan 2、Owen (Burder) 1、MacArthur 1 |
-| 32 | Morgan 3、MacArthur 1 |
-| 33 | Basil 1、Morgan 2、Owen (Burder) 1、MacArthur 1 |
-| 34 | Morgan 4、MacArthur 1 |
+| 31 | Morgan 2、Owen (Burder) 1、Calvin 1、Basil 1、MacArthur 1 |
+| 32 | Morgan 3、Calvin 1、Basil 1、Owen (Goold original) 1、MacArthur 1 |
+| 33 | Basil 1、Morgan 2、Owen (Burder) 1、Calvin 1、MacArthur 1 |
+| 34 | Morgan 4、Calvin 1、Basil 1、MacArthur 1 |
 | 35 | Calvin 2、Warfield 1、Morgan 2、MacArthur 1 |
-| 36 | Morgan 1、Calvin 1、MacArthur 1 |
-| 37 | Owen (Burder) 1、Morgan 2、MacArthur 1 |
-| 38 | Morgan 3、Owen (Burder) 1、MacArthur 2 |
-| 39 | Morgan 1、Owen (Burder) 2、MacArthur 1 |
+| 36 | Morgan 1、Calvin 2、MacArthur 1 |
+| 37 | Owen (Burder) 1、Owen (Goold original) 1、Morgan 2、Calvin 1、MacArthur 1 |
+| 38 | Morgan 3、Owen (Burder) 1、Calvin 1、MacArthur 2 |
+| 39 | Morgan 1、Owen (Burder) 2、Calvin 1、MacArthur 1 |
 | 40 | Morgan 1、Owen (Burder) 1、MacArthur 1 |
-| 41 | Morgan 1、Owen (Burder) 2、MacArthur 1 |
-| 42 | Morgan 1、MacArthur 1 |
+| 41 | Morgan 1、Owen (Burder) 2、Calvin 1、MacArthur 1 |
+| 42 | Morgan 1、Basil 1、MacArthur 1 |
 | 43 | Morgan 1、MacArthur 1 |
 | 44 | Morgan 1、MacArthur 1 |
 
-合計：Basil 2；Calvin 32；Cyril 3；Gregory 4；MacArthur 44；Morgan 72；Owen (Burder) 17；Warfield 1；共 175 條。
+合計：Basil 12；Calvin 44；Cyril 3；Gregory 4；MacArthur 44；Morgan 72；Owen (Burder) 17；Owen (Goold original) 6；Warfield 1；共 203 條。
 
 ## 四、仍未完成（誠實清單）
 
@@ -93,4 +97,7 @@ publisher: 三書精讀出版系統
 5. **七十士譯本**：第 2、19、23、25 章的說法已依 Rahlfs 1935 校勘本（github.com/eliranwong/LXX-Rahlfs-1935）核對：創 2:7 與約 20:22 用同一動詞 ἐμφυσάω；徒 2:2 的 πνοή 與創 2:7 的名詞同；結 37:9 七十士譯本是 πνεῦμα，不是 πνοή。這是單一校勘本，不是異文比對。
 6. **約 7:38 的「取水禮」背景**（第 19 章）：已依《米示拿》〈住棚節〉4:1、4:9、5:1（Sefaria，Koren Noé 英譯，CC BY-NC）核對儀式本身；《米示拿》沒有提到聖靈或約 7 章，約 7:37「最大之日」是第七日還是第八日，仍然是開放問題。
 7. **已做一輪、尚未再做**：已有一輪獨立校對（四位分段讀者，約 130 項已修）；修正後沒有第二輪獨立複審；精簡輪未做；評分表尚未外部覆核。
-8. **聖詩**的中譯是編者所譯，未經獨立校對。
+8. **聖詩**的中譯是編者所譯，已有一位獨立讀者校過；新增的加爾文《要義》、巴西流、歐文原書引文的中譯，沒有第二位讀者逐句比對。
+9. **亞他那修《致塞拉皮翁書信》**：找不到公有領域的英譯本（New Advent、CCEL 的 NPNF 二輯第 4 冊都沒有收；可得的是 1951 年 Shapland 譯本與 2011 年新譯本，版權仍在），所以本書沒有引用他，不拿無法核對的英文充數。
+10. **巴西流只有 10 條引文**：原因是掃描語料 OCR 損壞重，通過核對的句子少，不是他的論述不重要。
+11. **歐文原書的引文只標到卷（Book）**，沒有標卷內的章。

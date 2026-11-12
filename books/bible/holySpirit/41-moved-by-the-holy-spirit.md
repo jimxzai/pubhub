@@ -136,6 +136,15 @@ publisher: 三書精讀出版系統
 
 這兩句是節本對「默示」的說明：聖靈引導，使所寫的字詞，確實是從祂來的。這是歐文（節本）的立場；本書同意「被感動」的方向，但不在這裏處理默示的方式。
 
+### 加爾文 (John Calvin)
+
+加爾文論聖經的權威與聖靈的內證（彼後 1:21）：
+
+> "The same Spirit, therefore, who spoke by the mouth of the prophets, must penetrate our hearts, in order to convince us that they faithfully delivered the message with which they were divinely entrusted."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book I, ch. 7, §4
+>
+> 中譯：所以，那藉著先知的口說話的同一位聖靈，必須進入我們的心，好叫我們確信他們忠實地傳達了神所託付的信息。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論彼後 1:21：

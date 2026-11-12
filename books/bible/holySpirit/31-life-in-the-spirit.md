@@ -128,6 +128,24 @@ publisher: 三書精讀出版系統
 >
 > 中譯：聖靈也使人對神有兒女般的、聖潔的喜樂，神是祈禱的對象；這包含在使徒對祈禱的描述裏，就是「呼叫：阿爸，父」。
 
+### 加爾文 (John Calvin)
+
+加爾文解釋聖靈為甚麼有時稱為父的靈，有時稱為子的靈（羅 8:9）：
+
+> "Moreover, as it is for the sake of his Son that God bestows the Holy Spirit upon us, and yet has deposited him in all his fulness with the Son, to be the minister and dispenser of his liberality, he is called at one time the Spirit of the Father, at another the Spirit of the Son"
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 1, §2
+>
+> 中譯：再者，神是為了祂兒子的緣故，把聖靈賜給我們，又把聖靈完完全全存放在子那裏，作祂慷慨賜予的僕役與分賜者，所以祂有時稱為父的靈，有時稱為子的靈
+
+### 巴西流 (Basil of Caesarea)
+
+巴西流論救恩的整體安排，說神為人所作的，是一個「召回」：
+
+> "The dispensation of our God and Saviour concerning man is a recall from the fall, and a return from the alienation caused by disobedience to close communion with God."
+> — Basil of Caesarea, *On the Holy Spirit*, in *Nicene and Post-Nicene Fathers*, Series 2, vol. 8 (New York: Christian Literature Co., 1895), §35
+>
+> 中譯：我們的神與救主為人所作的安排，是從墮落中被召回，從因悖逆而來的疏遠中，回到與神親密的交通。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論羅 8:9：

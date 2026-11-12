@@ -125,6 +125,15 @@ publisher: 三書精讀出版系統
 
 第二句是摩根的神學區分：在三位一體之內，子被父差，從來不被靈差；在曠野，祂是以人的身分被聖靈引導。這是摩根的立場，本書列為一種讀法。
 
+### 歐文 (John Owen)
+
+歐文論耶穌被聖靈引到曠野（他讀路 4:1 的「被聖靈引導」，指的就是祂所充滿的那位靈）：
+
+> "namely, by that Spirit which he was full of."
+> — John Owen, *Pneumatologia*, in *Works*, ed. W. H. Goold, vol. 3 (Edinburgh: Johnstone and Hunter, 1850–53), Book II
+>
+> 中譯：就是被祂所充滿的那位靈。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論路 4:18：

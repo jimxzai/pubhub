@@ -114,6 +114,13 @@ publisher: 三書精讀出版系統
 
 節本接著說：不但是這些品性的習慣，連每一次的運行，也都是從祂來的。這是節本的立場。
 
+歐文論聖靈的果子：
+
+> "As we are said to be led and acted by him, so he is declared to be the author of all gracious actings in us"
+> — John Owen, *Pneumatologia*, in *Works*, ed. W. H. Goold, vol. 3 (Edinburgh: Johnstone and Hunter, 1850–53), Book IV
+>
+> 中譯：正如我們被說成是被祂引導、被祂推動，祂也被宣告為我們裏面一切蒙恩之行動的作者
+
 ### 摩根 (G. Campbell Morgan)
 
 摩根看果子，是屬基督的記號：
@@ -131,6 +138,15 @@ publisher: 三書精讀出版系統
 > — G. Campbell Morgan, *The Spirit of God* (New York: Fleming H. Revell, 1900), ch. 17 "The Power of the Spirit"
 >
 > 中譯：永遠的愛與長久的喜樂，只有在神的靈住在生命的中心的地方，才有可能。
+
+### 加爾文 (John Calvin)
+
+加爾文論聖靈為甚麼被稱為火（加 5 章肉體與聖靈的對立）：
+
+> "he is constantly employed in subduing and destroying the vices of our concupiscence, and inflaming our hearts with the love of God and piety, he hence receives the name of Fire."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 1, §3
+>
+> 中譯：因為祂不斷制伏、除滅我們情慾的惡習，並點燃我們心中對神的愛與虔誠，所以祂得到「火」這個名。
 
 ### 麥克阿瑟 (John MacArthur)
 

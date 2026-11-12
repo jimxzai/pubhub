@@ -126,6 +126,13 @@ publisher: 三書精讀出版系統
 
 加爾文把彼得的話拆成：悔改、赦罪、基督的名、洗禮——洗禮是「印」，不是條件。這是他的讀法；與徒 8、10、19 章不同順序，並陳。
 
+加爾文論信心是聖靈的恩賜，並且不只是起頭，也是漸漸加增：
+
+> "Faith is the special gift of God in both ways,--in purifying the mind so as to give it a relish for divine truth, and afterwards in establishing it therein. For the Spirit does not merely originate faith, but gradually increases it, until by its means he conducts us into the heavenly kingdom."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 2, §33
+>
+> 中譯：信心是神特別的恩賜，在兩方面都是：潔淨人的心思，使它對神的真理有滋味，然後在其中堅固它。因為聖靈不只是使信心發生，也使它漸漸加增，直到藉著信心把我們領進天國。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論徒 2:39：

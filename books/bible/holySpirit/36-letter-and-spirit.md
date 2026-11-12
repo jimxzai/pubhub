@@ -123,6 +123,13 @@ publisher: 三書精讀出版系統
 
 加爾文說的「那美麗的一段」，就是林後 3:6：外面的話若沒有聖靈使它活，就是死的聲音。
 
+加爾文論聖靈的職事（林後 3:6）：
+
+> "since teachers would cry aloud to no purpose, did not Christ, the internal teacher, by means of his Spirit, draw to himself those who are given him of the Father."
+> — John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, Book III, ch. 1, §4
+>
+> 中譯：因為若不是基督這位內在的教師，藉著祂的靈，把父所賜給祂的人吸引到祂自己那裏，教師們就是徒然呼喊。
+
 ### 麥克阿瑟 (John MacArthur)
 
 論林後 3:6-8：

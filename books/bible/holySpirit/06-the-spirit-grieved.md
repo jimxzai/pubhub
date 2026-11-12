@@ -125,6 +125,13 @@ publisher: 三書精讀出版系統
 
 這是節本的字句。擔憂與離開不同；歐文把「憂傷」放在仍然有回頭路的那一側，與賽 63:11 百姓的回頭相合。
 
+歐文列舉聖靈在教會中的作為，其中有祂被罪人擔憂這一項：
+
+> "The Scripture informs us that the Holy Ghost rules in and over the church of God, appointing overseers of it under him; that he discerns and judgeth all things; that he comforteth them that are faint, strengthens them that are weak, is grieved with them and provoked by them who sin"
+> — John Owen, *Pneumatologia*, in *Works*, ed. W. H. Goold, vol. 3 (Edinburgh: Johnstone and Hunter, 1850–53), Book I
+>
+> 中譯：經上告訴我們，聖靈在神的教會中、並在教會之上掌權，在祂之下設立監督；祂鑒察、判斷萬事；祂安慰灰心的人，堅固軟弱的人，被犯罪的人擔憂，被他們惹動
+
 ### 麥克阿瑟 (John MacArthur)
 
 論弗 4:30（這篇講道講的是以弗所書 4 章，那裏的「擔憂」與本章賽 63:10 是同一個詞）：
