@@ -3,8 +3,8 @@
 # Canon (信仰基石十三課) PDF Builder — two editions from ONE manuscript.
 #   build-canon-consolidated.sh            → student edition  → output/canon-consolidated.pdf
 #   build-canon-consolidated.sh teacher    → teacher edition  → output/canon-teacher-consolidated.pdf
-# The teacher edition keeps every ::: {.teacher} ... ::: block (leader's notes) in a framed box;
-# the student edition strips them. Spec: books/bible/canon/BOOK-SPEC.md. Modeled on
+# The teacher edition keeps the full lessons plus every ::: {.teacher} ... ::: block (the leader's guide) in a
+# framed box. The student edition prints a converted lesson as an outline (its ::: {.student} block) only. Spec: books/bible/canon/BOOK-SPEC.md. Modeled on
 # scripts/build-holyspirit-consolidated.sh. Template: templates/pdf/canon.latex.
 #
 # CANON_PARTIAL=1 (default while the book is being written): missing chapter files are skipped
@@ -41,16 +41,31 @@ missing() {
 # Strip the 5-line YAML front matter (title, subtitle, date; the build header supplies author "CCIC Sunnyvale"; the publisher is never shown); convert ^n^ verse markers; handle teacher blocks.
 # student: delete ::: {.teacher} ... ::: blocks.  teacher: turn them into a framed environment.
 emit() {
+    # A lesson with a ::: {.student} block is printed in the student edition as its heading area
+    # (title, reference, one-line summary) plus that block only: an outline, not the full lesson.
+    # A file without one is printed in full, so lessons can be converted one at a time.
+    local outline=0
+    if [ "$EDITION_ARG" = "student" ] && grep -q '^::: {\.student}' "$1"; then outline=1; fi
     tail -n +6 "$1" \
       | sed 's/\^\([0-9][0-9:-]*\)\^/\\textsuperscript{\1}{}/g' \
-      | awk -v ed="$EDITION_ARG" '
+      | awk -v ed="$EDITION_ARG" -v outline="$outline" '
+          BEGIN { head=1 }
+          head && /^## / { head=0 }
           /^::: \{\.teacher\}[[:space:]]*$/ { inT=1
-              if (ed=="teacher") { print "```{=latex}"; print "\\markright{帶領者備忘 (Leader Notes)}\\begin{teachernote}\\raggedright"; print "```" }
+              if (ed=="teacher") { print "```{=latex}"; print "\\markright{帶領者指南 (Leader Guide)}\\begin{teachernote}\\raggedright"; print "```" }
               next }
           inT && /^:::[[:space:]]*$/ { inT=0
               if (ed=="teacher") { print "```{=latex}"; print "\\end{teachernote}"; print "```" }
               next }
           inT && ed!="teacher" { next }
+          /^::: \{\.student\}[[:space:]]*$/ { inS=1
+              if (ed=="student") { print "```{=latex}"; print "\\begingroup\\small"; print "```" }
+              next }
+          inS && /^:::[[:space:]]*$/ { inS=0
+              if (ed=="student") { print "```{=latex}"; print "\\endgroup"; print "```" }
+              next }
+          inS && ed!="student" { next }
+          outline==1 && head==0 && !inS { next }
           { print }'
 }
 
