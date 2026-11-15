@@ -144,12 +144,20 @@ add_volume "第四步 · 往父那裡去 (And Go to the Father) · 第 10-13 課
     "啟示的次序·第 4 步：往父那裡去——祂在父那裏，我們在世上怎樣長大、禱告、同行、等候。"
 add_chapters 10 11 12 13
 
-add_volume "附錄 (Appendices)" \
-    "經文索引、詞彙表、進階閱讀與引用出處總表——供查閱，並如實交代每一處引句的查證方式。"
-add_front "$INPUT_DIR/98-appendix-indices.md"
-add_front "$INPUT_DIR/97-appendix-glossary.md"
-add_front "$INPUT_DIR/96-appendix-further-reading.md"
-add_front "$INPUT_DIR/99-appendix-references.md"
+# The student edition is an outline, so it keeps only the scripture index; the glossary, further reading and
+# the references ledger (which accounts for quotations that appear in the full lessons) are teacher-edition appendices.
+if [ "$EDITION_ARG" = "teacher" ]; then
+    add_volume "附錄 (Appendices)" \
+        "經文索引、詞彙表、進階閱讀與引用出處總表——供查閱，並如實交代每一處引句的查證方式。"
+    add_front "$INPUT_DIR/98-appendix-indices.md"
+    add_front "$INPUT_DIR/97-appendix-glossary.md"
+    add_front "$INPUT_DIR/96-appendix-further-reading.md"
+    add_front "$INPUT_DIR/99-appendix-references.md"
+else
+    add_volume "附錄 (Appendix)" \
+        "各課經文總表——每課讀哪些經文，一頁查完。"
+    add_front "$INPUT_DIR/98-appendix-indices.md"
+fi
 add_front "$INPUT_DIR/999-afterword.md"
 
 echo ""
