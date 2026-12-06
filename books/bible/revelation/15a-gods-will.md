@@ -143,6 +143,18 @@ publisher: 三書精讀出版系統
 
 這是他的讀法，也是歷代對書卷的幾種理解之一；本章只取一說，不把它當成經文的宣告。它對本章的用處是：**若書卷是產業的憑據，那麼約翰為甚麼大哭（5:4），就不難懂了——沒有人配，產業就無法收回。** 麥克阿瑟自己對這一眼淚的評語是另一回事：天上本不該有眼淚，約翰只是個訪客，情緒毫無保留（同一篇講道）。
 
+
+### 摩根 (G. Campbell Morgan)
+
+摩根把這份書卷讀為「天上為地上行政所作的安排」，並且點明它此刻在誰手中：
+
+> "The program lies in the hand of the One who sits on the throne. It is written, but sealed, and none can know it."
+>
+> 中譯：這份計劃在坐寶座者的手中。它已經寫好，卻被封住，沒有人能知道。
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄5章, https://www.studylight.org/commentaries/eng/gcm/revelation-5.html
+
+這與麥克阿瑟的地契讀法不同，卻指向同一件事：**書卷是神對歷史的安排，現在在寶座上，不在人手裏。**
+
 ---
 
 ## 讓話語住在裏面

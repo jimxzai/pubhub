@@ -30,7 +30,7 @@ publisher: 三書精讀出版系統
 | 12 | 12a-millennium, 12b-great-white-throne | 20章 |
 | 13 | 13a-new-heaven-new-earth, 13b-new-jerusalem | 21:1-22:5 |
 | 14 | 14-epilogue | 22:6-21 |
-| 15 | 15a-gods-will, 15b-christ-returns, 15c-final-judgment | 卷末專題三章（不佔經文範圍；僅載麥克阿瑟講道引句，不載摩根） |
+| 15 | 15a-gods-will, 15b-christ-returns, 15c-final-judgment | 卷末專題三章（不佔經文範圍；每章載摩根一句、麥克阿瑟講道一至二句） |
 
 ## 一、G. Campbell Morgan, *Morgan's Exposition on the Whole Bible* (1959)
 
@@ -60,7 +60,7 @@ publisher: 三書精讀出版系統
 
 ## 摩根 (G. Campbell Morgan)
 
-**逐字引用（每章至少一句加引號、可逐字核對）**：第1章、第2章、第3章、第4章、第5章、第6章、第7章、第8章、第9章、第10章、第11章、第12章、第13章、第14章（全書14個書內章號皆載有逐字引句）。
+**逐字引用（每章至少一句加引號、可逐字核對）**：第1章、第2章、第3章、第4章、第5章、第6章、第7章、第8章、第9章、第10章、第11章、第12章、第13章、第14章、第15章（全書14個書內章號與卷末專題章皆載有逐字引句）。
 
 **要旨綜述的章**：（無——全書皆載有逐字引句）。
 

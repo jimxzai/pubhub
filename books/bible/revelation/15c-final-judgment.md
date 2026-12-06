@@ -179,6 +179,20 @@ publisher: 三書精讀出版系統
 
 無千禧年派不會這樣排次序（他們把這些讀為同一個末日審判），見本章第三節；但雙方都守住同一件事：**信的人「不至於定罪」（約 5:24），審判臺前站的是基督。**
 
+
+## 摩根的克制：火湖之後不再推測
+
+### 摩根 (G. Campbell Morgan)
+
+論到 20 章末了的火湖，摩根用兩句話為推測劃了界線：
+
+> "Beyond these words it is impossible to go in speculation, of hope or despair. Whatever that final sentence may mean, it is the sentence of Him who occupies the Great White Throne."
+>
+> 中譯：越過這些話，無論是懷著盼望或絕望的推測，都無法再往前一步。無論那最後的判決是甚麼意思，它都是坐在白色大寶座上的那一位所下的判決。
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄20章, https://www.studylight.org/commentaries/eng/gcm/revelation-20.html
+
+這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
+
 ---
 
 ## 讓話語住在裏面

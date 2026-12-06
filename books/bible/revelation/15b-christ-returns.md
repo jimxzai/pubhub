@@ -155,6 +155,20 @@ publisher: 三書精讀出版系統
 
 兩個數字都對，數的東西不同：和合本 2:5 沒有「快」字，2:16 作「快臨到」，所以逐字數「我必快來」是四次；麥克阿瑟把 2:5、2:16 也算進去，是六次。**共同的重點是：先有對教會的警告，後有給等候者的應許——與本章第三節的分法大致相近，只是切法不同。**
 
+
+## 摩根：「快」也可以譯作「忽然」
+
+### 摩根 (G. Campbell Morgan)
+
+對 22:7 的「我必快來」，摩根提出另一個角度：
+
+> "The word 'quickly' might with accuracy be rendered 'suddenly.'"
+>
+> 中譯：「快」這個字，可以準確地譯作「忽然」。
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄22章, https://www.studylight.org/commentaries/eng/gcm/revelation-22.html
+
+這是他對該字的譯法，本書不替希臘文定案。它與本章第二節「像賊一樣」說的「不知道時間」相合：**「快」未必是時間表上的近，也可以是來得沒有預兆。**
+
 ---
 
 ## 讓話語住在裏面

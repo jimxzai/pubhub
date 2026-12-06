@@ -2,7 +2,7 @@
 title: 啟示錄研讀 · 終末論充實輪（神的旨意、主的再來、最後的審判）
 date: 2026-12-06
 scope: books/bible/revelation
-build: output/revelation-consolidated.pdf（471 頁，前一基線 451 頁；0 缺字、0 溢出、字型全嵌入）
+build: output/revelation-consolidated.pdf（473 頁，前一基線 451 頁；0 缺字、0 溢出、字型全嵌入）
 ---
 
 # 啟示錄 · 終末論充實輪
@@ -39,7 +39,7 @@ build: output/revelation-consolidated.pdf（471 頁，前一基線 451 頁；0 �
 ## 仍未完成（逐項列出）
 
 1. 已做三輪校對（作者重讀＋兩位獨立唯讀校對者）。第一位獨立者抓出 13 項（含作者輪漏掉的「不存在的章名」）；第二位（針對新增注疏與回灌段落）再抓出 6 項，見下節。仍不能保證沒有殘餘，第四輪未做。
-2. **新三章已各補麥克阿瑟講道逐字引句**（66-20、66-85、66-77 共 4 句，`verify-sermon-quotes.py` 39/39 OK，`check-citation-ledger.py` 相符；附錄 99 已登錄第15章）。**仍無摩根、教父、改教家引句**——刻意如此（不憑記憶引注疏）；需先取得可查證原文再織入。
+2. **新三章已各補麥克阿瑟講道逐字引句**（66-20、66-85、66-77 共 4 句，`verify-sermon-quotes.py` 39/39 OK，`check-citation-ledger.py` 相符；附錄 99 已登錄第15章）。**另已各補摩根一句**（論 5、22、20 章；`verify-citations.py` 摩根 38/38 verbatim OK，0 DRIFT／MISS）。**仍無教父、改教家引句**——刻意如此（不憑記憶引注疏）；需先取得可查證原文再織入。
 3. **需作者決定的立場表述：** 15c 對三個審判的次序（歷史前千禧年）、永刑的讀法（採歷代主流，註明條件永生論存在）。措辭已保持克制，但最終立場請作者確認。
 4. **老弟兄的話：** 新章未使用帶引號的老弟兄語錄（無第一手出處可指）；「老弟兄精義一句話」均標「（編者撮述）」。若有他對再來／審判的筆記或錄音，應補入。
 5. 既有章節已回灌：11b 全經連線補帖後 2:8、太 26:64、徒 1:9-11 與 19:11 並讀；12b 補「審判線」（創 18:25 → 詩 96:13 → 徒 10:42 → 白色大寶座）。12a 未動。11b／12b 既有的「老弟兄特別提醒」段落沒有第一手出處，屬編者稿，本輪未改，宜在下一輪核對或改標。
@@ -86,3 +86,10 @@ build: output/revelation-consolidated.pdf（471 頁，前一基線 451 頁；0 �
 - **翻譯與措辭**：「整個地」原文無 whole（改「這地」）；「形像」易聯想偶像（改「樣式」）；12b「詩篇回答說」把編者串連放進詩人口中（改「詩篇也唱」）、「最後的回答」改「完整的回答」。
 - **附錄計數**：99 附錄兩處仍寫「35 章」，補「另加卷末專題三章」。
 - **未採納**：建議補「2:5 的 tachu 屬傳統抄本讀法」——審稿者自承憑記憶、無校勘資料可核，依本庫「不憑記憶」原則不加。
+
+## 摩根補強（同日）
+
+- 15a：摩根「The program lies in the hand of the One who sits on the throne. It is written, but sealed」（論 5 章，書卷＝天上為地上行政的安排）。
+- 15b：摩根「The word 'quickly' might with accuracy be rendered 'suddenly.'」（論 22 章）；標明是他的譯法，本書不替希臘文定案，只指出與「像賊一樣」的不知時間相合。
+- 15c：摩根「Beyond these words it is impossible to go in speculation, of hope or despair. Whatever that final sentence may mean, it is the sentence of Him who occupies the Great White Throne.」（論 20 章，與本章第六節對火湖的克制相合）。
+- ledger 與附錄 99 已登錄；渲染 15b 頁面確認巢狀單引號與引號收尾正常。

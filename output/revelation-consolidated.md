@@ -12078,6 +12078,18 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 這是他的讀法，也是歷代對書卷的幾種理解之一；本章只取一說，不把它當成經文的宣告。它對本章的用處是：**若書卷是產業的憑據，那麼約翰為甚麼大哭（5:4），就不難懂了——沒有人配，產業就無法收回。** 麥克阿瑟自己對這一眼淚的評語是另一回事：天上本不該有眼淚，約翰只是個訪客，情緒毫無保留（同一篇講道）。
 
+
+### 摩根 (G. Campbell Morgan)
+
+摩根把這份書卷讀為「天上為地上行政所作的安排」，並且點明它此刻在誰手中：
+
+> "The program lies in the hand of the One who sits on the throne. It is written, but sealed, and none can know it."
+>
+> 中譯：這份計劃在坐寶座者的手中。它已經寫好，卻被封住，沒有人能知道。
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄5章, https://www.studylight.org/commentaries/eng/gcm/revelation-5.html
+
+這與麥克阿瑟的地契讀法不同，卻指向同一件事：**書卷是神對歷史的安排，現在在寶座上，不在人手裏。**
+
 ---
 
 ## 讓話語住在裏面
@@ -12250,6 +12262,20 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > — John MacArthur, "The Believer's Immediate Response to Christ's Imminent Return" (gty.org, sermon 66-85), https://www.gty.org/sermons/66-85/the-believers-immediate-response-to-christs-imminent-return
 
 兩個數字都對，數的東西不同：和合本 2:5 沒有「快」字，2:16 作「快臨到」，所以逐字數「我必快來」是四次；麥克阿瑟把 2:5、2:16 也算進去，是六次。**共同的重點是：先有對教會的警告，後有給等候者的應許——與本章第三節的分法大致相近，只是切法不同。**
+
+
+## 摩根：「快」也可以譯作「忽然」
+
+### 摩根 (G. Campbell Morgan)
+
+對 22:7 的「我必快來」，摩根提出另一個角度：
+
+> "The word 'quickly' might with accuracy be rendered 'suddenly.'"
+>
+> 中譯：「快」這個字，可以準確地譯作「忽然」。
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄22章, https://www.studylight.org/commentaries/eng/gcm/revelation-22.html
+
+這是他對該字的譯法，本書不替希臘文定案。它與本章第二節「像賊一樣」說的「不知道時間」相合：**「快」未必是時間表上的近，也可以是來得沒有預兆。**
 
 ---
 
@@ -12447,6 +12473,20 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
 
 無千禧年派不會這樣排次序（他們把這些讀為同一個末日審判），見本章第三節；但雙方都守住同一件事：**信的人「不至於定罪」（約 5:24），審判臺前站的是基督。**
+
+
+## 摩根的克制：火湖之後不再推測
+
+### 摩根 (G. Campbell Morgan)
+
+論到 20 章末了的火湖，摩根用兩句話為推測劃了界線：
+
+> "Beyond these words it is impossible to go in speculation, of hope or despair. Whatever that final sentence may mean, it is the sentence of Him who occupies the Great White Throne."
+>
+> 中譯：越過這些話，無論是懷著盼望或絕望的推測，都無法再往前一步。無論那最後的判決是甚麼意思，它都是坐在白色大寶座上的那一位所下的判決。
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄20章, https://www.studylight.org/commentaries/eng/gcm/revelation-20.html
+
+這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
 
 ---
 
