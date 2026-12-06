@@ -159,7 +159,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 誰坐在寶座上——一位注疏家的明文
+## 誰坐在寶座上——一位注疏家的讀法
 
 ### 麥克阿瑟 (John MacArthur)
 
@@ -167,10 +167,10 @@ publisher: 三書精讀出版系統
 
 > "We see God, absolutely, but we see God in the form of Jesus Christ."
 >
-> 中譯：我們看見的確實是神，但是我們看見的是以耶穌基督的形像顯明的神。（66-77）
+> 中譯：我們看見的確實是神，但是我們看見的是以耶穌基督的樣式顯明的神。（66-77）
 > — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
 
-這與本章依約 5:22 的讀法一致；仍是讀法，不是 20:11 自己的宣告。同一篇講道裏，他把信徒與白色大寶座分開，這是前千禧年派的排法：
+這與本章依約 5:22 的讀法一致；仍是讀法，不是 20:11 自己的宣告。要注意，他先說坐在寶座上的確實是神，再說這位神是在基督裏顯明的，並沒有否認父神坐在寶座上。同一篇講道裏，他把信徒與白色大寶座分開，這是他所屬的時代論前千禧年傳統的排法（他的排法含教會已被提；歷史前千禧年派在被提的時間上另有讀法，本書立場見〈得勝之冠的位置〉）：
 
 > "We're not going to stand before the great white throne judgment. We've already been to the bema seat, received our rewards, gone into our glorified form."
 >
