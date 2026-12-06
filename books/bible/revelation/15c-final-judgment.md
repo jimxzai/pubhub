@@ -159,6 +159,28 @@ publisher: 三書精讀出版系統
 
 ---
 
+## 誰坐在寶座上——一位注疏家的明文
+
+### 麥克阿瑟 (John MacArthur)
+
+20:11 只說「坐在上面的」，沒有點名。麥克阿瑟的讀法是：
+
+> "We see God, absolutely, but we see God in the form of Jesus Christ."
+>
+> 中譯：我們看見的確實是神，但是我們看見的是以耶穌基督的形像顯明的神。（66-77）
+> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
+
+這與本章依約 5:22 的讀法一致；仍是讀法，不是 20:11 自己的宣告。同一篇講道裏，他把信徒與白色大寶座分開，這是前千禧年派的排法：
+
+> "We're not going to stand before the great white throne judgment. We've already been to the bema seat, received our rewards, gone into our glorified form."
+>
+> 中譯：我們不會站在白色大寶座的審判前。我們已經到過基督臺前，領了賞賜，進入了榮耀的形體。（66-77）
+> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
+
+無千禧年派不會這樣排次序（他們把這些讀為同一個末日審判），見本章第三節；但雙方都守住同一件事：**信的人「不至於定罪」（約 5:24），審判臺前站的是基督。**
+
+---
+
 ## 讓話語住在裏面
 
 **默想一整天的問題：**

@@ -12065,6 +12065,21 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 ---
 
+## 一位注疏家怎樣讀這份書卷
+
+### 麥克阿瑟 (John MacArthur)
+
+書卷的內容，經文沒有明說。麥克阿瑟把它放在古代地契的背景裏來讀，並且把「地」放進去：
+
+> "Similarly, here is a title deed. It is a title deed to the earth."
+>
+> 中譯：同樣地，這裏有一份地契。它是整個地的地契。（66-20）
+> — John MacArthur, "A Vision of the Lamb, Part 1" (gty.org, sermon 66-20), https://www.gty.org/sermons/66-20/a-vision-of-the-lamb-part-1
+
+這是他的讀法，也是歷代對書卷的幾種理解之一；本章只取一說，不把它當成經文的宣告。它對本章的用處是：**若書卷是產業的憑據，那麼約翰為甚麼大哭（5:4），就不難懂了——沒有人配，產業就無法收回。**
+
+---
+
 ## 讓話語住在裏面
 
 **默想一整天的問題：**
@@ -12220,6 +12235,21 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 | **邀請** | 22:17 | 「聖靈和新婦都說：來！聽見的人也該說：來！」——這個「來」既是呼求主，也是邀請口渴的人（解經家對第一個「來」的對象有不同讀法）；等候的教會，不是只等 |
 
 最後一個動詞容易被漏掉：**教會等主來的時候，不是在屋頂上望天，是在街上喊「來」（這是應用，不是經文的直述）。** 徒 1:11 那兩個白衣人問門徒：「你們為甚麼站著望天呢？」——主再來的應許，沒有叫人站著不動，是叫人上路。
+
+---
+
+## 麥克阿瑟的算法——「快」說了幾次
+
+### 麥克阿瑟 (John MacArthur)
+
+本章前面說，和合本「我必快來」這四個字只有四次。麥克阿瑟用希臘文 *tachu*（快）來數，結果不同：
+
+> "Six times in the book of Revelation that is stated. Six times. Twice it is a warning. In chapter 2, verses 5 and 16, He is coming quickly with judgment on His mind. Four times it is a promise."
+>
+> 中譯：這話在啟示錄裏說了六次。六次。有兩次是警告：第二章五節和十六節，祂帶著審判的心思快快地來。有四次是應許。（66-85）
+> — John MacArthur, "The Believer's Immediate Response to Christ's Imminent Return" (gty.org, sermon 66-85), https://www.gty.org/sermons/66-85/the-believers-immediate-response-to-christs-imminent-return
+
+兩個數字都對，數的東西不同：和合本 2:5 沒有「快」字，2:16 作「快臨到」，所以逐字數「我必快來」是四次；麥克阿瑟把 2:5、2:16 也算進去，是六次。**共同的重點是：先有對教會的警告，後有給等候者的應許——與本章第三節的分法大致相近，只是切法不同。**
 
 ---
 
@@ -12395,6 +12425,28 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 2. **不要論斷弟兄。** 保羅說：「你這個人，為甚麼論斷弟兄呢？……因我們都要站在神的臺前。」（羅 14:10）**如果大家都站在同一個臺前，那臺前的位置就不屬於我們任何人。**
 
 **對正在受苦的人：** 6:10 的呼求是被允許的。**審判的日子，是神替你說完你說不完的那句話。**
+
+---
+
+## 誰坐在寶座上——一位注疏家的明文
+
+### 麥克阿瑟 (John MacArthur)
+
+20:11 只說「坐在上面的」，沒有點名。麥克阿瑟的讀法是：
+
+> "We see God, absolutely, but we see God in the form of Jesus Christ."
+>
+> 中譯：我們看見的確實是神，但是我們看見的是以耶穌基督的形像顯明的神。（66-77）
+> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
+
+這與本章依約 5:22 的讀法一致；仍是讀法，不是 20:11 自己的宣告。同一篇講道裏，他把信徒與白色大寶座分開，這是前千禧年派的排法：
+
+> "We're not going to stand before the great white throne judgment. We've already been to the bema seat, received our rewards, gone into our glorified form."
+>
+> 中譯：我們不會站在白色大寶座的審判前。我們已經到過基督臺前，領了賞賜，進入了榮耀的形體。（66-77）
+> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
+
+無千禧年派不會這樣排次序（他們把這些讀為同一個末日審判），見本章第三節；但雙方都守住同一件事：**信的人「不至於定罪」（約 5:24），審判臺前站的是基督。**
 
 ---
 

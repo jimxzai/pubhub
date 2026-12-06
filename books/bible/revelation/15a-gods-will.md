@@ -130,6 +130,21 @@ publisher: 三書精讀出版系統
 
 ---
 
+## 一位注疏家怎樣讀這份書卷
+
+### 麥克阿瑟 (John MacArthur)
+
+書卷的內容，經文沒有明說。麥克阿瑟把它放在古代地契的背景裏來讀，並且把「地」放進去：
+
+> "Similarly, here is a title deed. It is a title deed to the earth."
+>
+> 中譯：同樣地，這裏有一份地契。它是整個地的地契。（66-20）
+> — John MacArthur, "A Vision of the Lamb, Part 1" (gty.org, sermon 66-20), https://www.gty.org/sermons/66-20/a-vision-of-the-lamb-part-1
+
+這是他的讀法，也是歷代對書卷的幾種理解之一；本章只取一說，不把它當成經文的宣告。它對本章的用處是：**若書卷是產業的憑據，那麼約翰為甚麼大哭（5:4），就不難懂了——沒有人配，產業就無法收回。**
+
+---
+
 ## 讓話語住在裏面
 
 **默想一整天的問題：**

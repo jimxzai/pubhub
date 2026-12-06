@@ -142,6 +142,21 @@ publisher: 三書精讀出版系統
 
 ---
 
+## 麥克阿瑟的算法——「快」說了幾次
+
+### 麥克阿瑟 (John MacArthur)
+
+本章前面說，和合本「我必快來」這四個字只有四次。麥克阿瑟用希臘文 *tachu*（快）來數，結果不同：
+
+> "Six times in the book of Revelation that is stated. Six times. Twice it is a warning. In chapter 2, verses 5 and 16, He is coming quickly with judgment on His mind. Four times it is a promise."
+>
+> 中譯：這話在啟示錄裏說了六次。六次。有兩次是警告：第二章五節和十六節，祂帶著審判的心思快快地來。有四次是應許。（66-85）
+> — John MacArthur, "The Believer's Immediate Response to Christ's Imminent Return" (gty.org, sermon 66-85), https://www.gty.org/sermons/66-85/the-believers-immediate-response-to-christs-imminent-return
+
+兩個數字都對，數的東西不同：和合本 2:5 沒有「快」字，2:16 作「快臨到」，所以逐字數「我必快來」是四次；麥克阿瑟把 2:5、2:16 也算進去，是六次。**共同的重點是：先有對教會的警告，後有給等候者的應許——與本章第三節的分法大致相近，只是切法不同。**
+
+---
+
 ## 讓話語住在裏面
 
 **默想一整天的問題：**
