@@ -160,14 +160,14 @@ publisher: 三書精讀出版系統
 
 ### 摩根 (G. Campbell Morgan)
 
-對 22:7 的「我必快來」，摩根提出另一個角度：
+摩根在論啟示錄 22 章的段落中提到「我必快來」（他未標節數，次序上接近 22:7），並對「快」字提出另一個角度：
 
 > "The word 'quickly' might with accuracy be rendered 'suddenly.'"
 >
-> 中譯：「快」這個字，可以準確地譯作「忽然」。
+> 中譯：「快」這個字，不妨準確地譯作「忽然」。
 > — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄22章, https://www.studylight.org/commentaries/eng/gcm/revelation-22.html
 
-這是他對該字的譯法，本書不替希臘文定案。它與本章第二節「像賊一樣」說的「不知道時間」相合：**「快」未必是時間表上的近，也可以是來得沒有預兆。**
+這是他對該字的譯法，本書不替希臘文定案。他自己把這句宣告連到讓領受這啟示的人時刻警醒。它與本章第二節「像賊一樣」的「不知道時間」、第四節對「快」的討論相合；這些連結是本書的，不是摩根的。**「快」未必是時間表上的近，也可以是忽然。**
 
 ---
 

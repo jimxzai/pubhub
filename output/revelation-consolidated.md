@@ -12081,14 +12081,14 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 ### 摩根 (G. Campbell Morgan)
 
-摩根把這份書卷讀為「天上為地上行政所作的安排」，並且點明它此刻在誰手中：
+摩根把這一章的異象說成「天上為地上行政所作的安排」，稱書卷為「那份天上的計劃」（the heavenly program），並點明它此刻在誰手中：
 
 > "The program lies in the hand of the One who sits on the throne. It is written, but sealed, and none can know it."
 >
 > 中譯：這份計劃在坐寶座者的手中。它已經寫好，卻被封住，沒有人能知道。
 > — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄5章, https://www.studylight.org/commentaries/eng/gcm/revelation-5.html
 
-這與麥克阿瑟的地契讀法不同，卻指向同一件事：**書卷是神對歷史的安排，現在在寶座上，不在人手裏。**
+兩種讀法的內容不同（一個是行政安排，一個是產權與贖回），但有一個共同點：**書卷此刻握在坐寶座者手中，等候那位配得的。**
 
 ---
 
@@ -12268,14 +12268,14 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 ### 摩根 (G. Campbell Morgan)
 
-對 22:7 的「我必快來」，摩根提出另一個角度：
+摩根在論啟示錄 22 章的段落中提到「我必快來」（他未標節數，次序上接近 22:7），並對「快」字提出另一個角度：
 
 > "The word 'quickly' might with accuracy be rendered 'suddenly.'"
 >
-> 中譯：「快」這個字，可以準確地譯作「忽然」。
+> 中譯：「快」這個字，不妨準確地譯作「忽然」。
 > — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄22章, https://www.studylight.org/commentaries/eng/gcm/revelation-22.html
 
-這是他對該字的譯法，本書不替希臘文定案。它與本章第二節「像賊一樣」說的「不知道時間」相合：**「快」未必是時間表上的近，也可以是來得沒有預兆。**
+這是他對該字的譯法，本書不替希臘文定案。他自己把這句宣告連到讓領受這啟示的人時刻警醒。它與本章第二節「像賊一樣」的「不知道時間」、第四節對「快」的討論相合；這些連結是本書的，不是摩根的。**「快」未必是時間表上的近，也可以是忽然。**
 
 ---
 
@@ -12381,7 +12381,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 「行善的，復活得生；作惡的，復活定罪。」（約 5:29）
 
-兩節都在聖經裏。**本書的讀法是：行為是記錄，是信或不信的顯明，不是救恩的價錢；救恩的根據，是名字在羔羊手上的那一卷。**（這是編者的讀法，與傳統改革宗、福音派的主流相合，但不是每一個傳統都用同樣的話說它。）
+兩節都在聖經裏。**本書的讀法是：行為是記錄，是信或不信的顯明，不是救恩的價錢；救恩的根據，是名字在羔羊手上的那一卷。**（這是編者的讀法；各傳統的說法不一，本書不替它們定案。）
 
 ---
 
@@ -12475,25 +12475,25 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 無千禧年派不會這樣排次序（他們把這些讀為同一個末日審判），見本章第三節；但雙方都守住同一件事：**信的人「不至於定罪」（約 5:24），審判臺前站的是基督。**
 
 
-## 摩根的克制：火湖之後不再推測
+## 摩根的克制：對火湖不作更多推測
 
 ### 摩根 (G. Campbell Morgan)
 
-論到 20 章末了的火湖，摩根用兩句話為推測劃了界線：
+論到 20 章末了的火湖，摩根先說死亡與陰間被扔入火湖，並說最深的死似乎就在於連死的可能都被毀滅；然後用兩句話為推測劃了界線：
 
 > "Beyond these words it is impossible to go in speculation, of hope or despair. Whatever that final sentence may mean, it is the sentence of Him who occupies the Great White Throne."
 >
-> 中譯：越過這些話，無論是懷著盼望或絕望的推測，都無法再往前一步。無論那最後的判決是甚麼意思，它都是坐在白色大寶座上的那一位所下的判決。
+> 中譯：這些話之外，不論以盼望或絕望的心去推測，都無從再往前。無論那最後的判決是甚麼意思，它都是坐在白色大寶座上的那一位所下的判決。
 > — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄20章, https://www.studylight.org/commentaries/eng/gcm/revelation-20.html
 
-這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
+這裏的「這些話」，指的是經文所說的死亡與陰間被扔入火湖，以及他自己剛下的那一句詮釋。這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
 
 
 ## 奧古斯丁：三樣東西，不是兩樣
 
 ### 奧古斯丁 (Augustine of Hippo)
 
-本章第四節把案卷讀為行為、生命冊讀為名字。奧古斯丁在《上帝之城》第二十卷的讀法細一層：他區分了三樣東西。第一樣是那些展開的案卷：
+本章第四節把案卷讀為行為、生命冊讀為名字。奧古斯丁在《上帝之城》第二十卷的讀法細一層：他區分了三樣東西。第一樣是那些展開的案卷；下面這一段同時說了第一樣與第二樣（「另一卷」＝各人的生命記錄）：
 
 > "By those books, then, which he first mentioned, we are to understand the sacred books old and new, that out of them it might be shown what commandments God had enjoined; and that book of the life of each man is to show what commandments each man has done or omitted to do."
 >
@@ -12507,7 +12507,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：這冊子不是為了提醒神，彷彿事情會因遺忘而從祂手中溜走；它所象徵的，是祂對那些要得永生之人的預定。
 > — Augustine, *City of God*, Book XX, Ch. 15 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
 
-這是奧古斯丁的讀法，不是經文的直述；改革宗傳統多承接他把生命冊與神的預知連在一起，但不是每個傳統都同意。對本章的用處是：**他守住了同一個要點——最後分開人的，不是案卷的清單，而是那一卷屬於神的冊子。**
+這是奧古斯丁的讀法，不是經文的直述。他在同一章的下一句接著說，那不會出錯的預知，就是生命冊，名字寫在其中，就是被預先知道的。其他傳統對生命冊的理解並不一致，本書不替它們定案。對本章的用處是（這是編者的讀法，不是奧古斯丁所言）：**若照他的解釋，20:15 的冊子是神自己的預知，那麼最後的根據在神，不在人的記錄。**
 
 ---
 

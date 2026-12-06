@@ -146,14 +146,14 @@ publisher: 三書精讀出版系統
 
 ### 摩根 (G. Campbell Morgan)
 
-摩根把這份書卷讀為「天上為地上行政所作的安排」，並且點明它此刻在誰手中：
+摩根把這一章的異象說成「天上為地上行政所作的安排」，稱書卷為「那份天上的計劃」（the heavenly program），並點明它此刻在誰手中：
 
 > "The program lies in the hand of the One who sits on the throne. It is written, but sealed, and none can know it."
 >
 > 中譯：這份計劃在坐寶座者的手中。它已經寫好，卻被封住，沒有人能知道。
 > — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄5章, https://www.studylight.org/commentaries/eng/gcm/revelation-5.html
 
-這與麥克阿瑟的地契讀法不同，卻指向同一件事：**書卷是神對歷史的安排，現在在寶座上，不在人手裏。**
+兩種讀法的內容不同（一個是行政安排，一個是產權與贖回），但有一個共同點：**書卷此刻握在坐寶座者手中，等候那位配得的。**
 
 ---
 

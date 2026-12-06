@@ -86,7 +86,7 @@ publisher: 三書精讀出版系統
 
 > 「行善的，復活得生；作惡的，復活定罪。」（約 5:29）
 
-兩節都在聖經裏。**本書的讀法是：行為是記錄，是信或不信的顯明，不是救恩的價錢；救恩的根據，是名字在羔羊手上的那一卷。**（這是編者的讀法，與傳統改革宗、福音派的主流相合，但不是每一個傳統都用同樣的話說它。）
+兩節都在聖經裏。**本書的讀法是：行為是記錄，是信或不信的顯明，不是救恩的價錢；救恩的根據，是名字在羔羊手上的那一卷。**（這是編者的讀法；各傳統的說法不一，本書不替它們定案。）
 
 ---
 
@@ -180,25 +180,25 @@ publisher: 三書精讀出版系統
 無千禧年派不會這樣排次序（他們把這些讀為同一個末日審判），見本章第三節；但雙方都守住同一件事：**信的人「不至於定罪」（約 5:24），審判臺前站的是基督。**
 
 
-## 摩根的克制：火湖之後不再推測
+## 摩根的克制：對火湖不作更多推測
 
 ### 摩根 (G. Campbell Morgan)
 
-論到 20 章末了的火湖，摩根用兩句話為推測劃了界線：
+論到 20 章末了的火湖，摩根先說死亡與陰間被扔入火湖，並說最深的死似乎就在於連死的可能都被毀滅；然後用兩句話為推測劃了界線：
 
 > "Beyond these words it is impossible to go in speculation, of hope or despair. Whatever that final sentence may mean, it is the sentence of Him who occupies the Great White Throne."
 >
-> 中譯：越過這些話，無論是懷著盼望或絕望的推測，都無法再往前一步。無論那最後的判決是甚麼意思，它都是坐在白色大寶座上的那一位所下的判決。
+> 中譯：這些話之外，不論以盼望或絕望的心去推測，都無從再往前。無論那最後的判決是甚麼意思，它都是坐在白色大寶座上的那一位所下的判決。
 > — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄20章, https://www.studylight.org/commentaries/eng/gcm/revelation-20.html
 
-這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
+這裏的「這些話」，指的是經文所說的死亡與陰間被扔入火湖，以及他自己剛下的那一句詮釋。這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
 
 
 ## 奧古斯丁：三樣東西，不是兩樣
 
 ### 奧古斯丁 (Augustine of Hippo)
 
-本章第四節把案卷讀為行為、生命冊讀為名字。奧古斯丁在《上帝之城》第二十卷的讀法細一層：他區分了三樣東西。第一樣是那些展開的案卷：
+本章第四節把案卷讀為行為、生命冊讀為名字。奧古斯丁在《上帝之城》第二十卷的讀法細一層：他區分了三樣東西。第一樣是那些展開的案卷；下面這一段同時說了第一樣與第二樣（「另一卷」＝各人的生命記錄）：
 
 > "By those books, then, which he first mentioned, we are to understand the sacred books old and new, that out of them it might be shown what commandments God had enjoined; and that book of the life of each man is to show what commandments each man has done or omitted to do."
 >
@@ -212,7 +212,7 @@ publisher: 三書精讀出版系統
 > 中譯：這冊子不是為了提醒神，彷彿事情會因遺忘而從祂手中溜走；它所象徵的，是祂對那些要得永生之人的預定。
 > — Augustine, *City of God*, Book XX, Ch. 15 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
 
-這是奧古斯丁的讀法，不是經文的直述；改革宗傳統多承接他把生命冊與神的預知連在一起，但不是每個傳統都同意。對本章的用處是：**他守住了同一個要點——最後分開人的，不是案卷的清單，而是那一卷屬於神的冊子。**
+這是奧古斯丁的讀法，不是經文的直述。他在同一章的下一句接著說，那不會出錯的預知，就是生命冊，名字寫在其中，就是被預先知道的。其他傳統對生命冊的理解並不一致，本書不替它們定案。對本章的用處是（這是編者的讀法，不是奧古斯丁所言）：**若照他的解釋，20:15 的冊子是神自己的預知，那麼最後的根據在神，不在人的記錄。**
 
 ---
 
