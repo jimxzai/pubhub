@@ -181,6 +181,14 @@ add_volume "卷七 · 羔羊得勝——再來、國度、新創造 (The Lamb's 
 add_chapters 11 12 13 14
 
 # ============================================================
+# 卷末專題 · 終末三問 — three whole-Bible syntheses on what the book is about:
+# God's will, Christ's return, the last judgment (15a/15b/15c)
+# ============================================================
+add_volume "卷末專題 · 終末三問 (Three Questions About the End)" \
+    "讀完二十二章，回頭問三個問題：神要甚麼？祂怎樣再來？最後怎樣審判？三個答案都要放進全本聖經裏讀。啟示的次序·回看：把成全這一步的三條線——旨意、再來、審判——各自收攏。"
+add_chapters 15
+
+# ============================================================
 # 卷末 · 回到起初 — the arc back to Genesis, and the last prayer
 # ============================================================
 add_volume "卷末 · 回到起初 (Back to the Beginning)" \
