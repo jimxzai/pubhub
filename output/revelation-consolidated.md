@@ -12488,6 +12488,27 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
 
+
+## 奧古斯丁：三樣東西，不是兩樣
+
+### 奧古斯丁 (Augustine of Hippo)
+
+本章第四節把案卷讀為行為、生命冊讀為名字。奧古斯丁在《上帝之城》第二十卷的讀法細一層：他區分了三樣東西。第一樣是那些展開的案卷：
+
+> "By those books, then, which he first mentioned, we are to understand the sacred books old and new, that out of them it might be shown what commandments God had enjoined; and that book of the life of each man is to show what commandments each man has done or omitted to do."
+>
+> 中譯：他最先提到的那些案卷，我們要理解為新舊約聖經，好從其中顯明神吩咐了甚麼誡命；而那「各人生命的冊」，是要顯明各人行了或沒有行甚麼誡命。
+> — Augustine, *City of God*, Book XX, Ch. 14 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
+
+第三樣，也就是 20:15 的生命冊，他在下一章另作解釋：
+
+> "This book is not for reminding God, as if things might escape Him by forgetfulness, but it symbolizes His predestination of those to whom eternal life shall be given."
+>
+> 中譯：這冊子不是為了提醒神，彷彿事情會因遺忘而從祂手中溜走；它所象徵的，是祂對那些要得永生之人的預定。
+> — Augustine, *City of God*, Book XX, Ch. 15 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
+
+這是奧古斯丁的讀法，不是經文的直述；改革宗傳統多承接他把生命冊與神的預知連在一起，但不是每個傳統都同意。對本章的用處是：**他守住了同一個要點——最後分開人的，不是案卷的清單，而是那一卷屬於神的冊子。**
+
 ---
 
 ## 讓話語住在裏面

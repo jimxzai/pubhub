@@ -54,6 +54,8 @@ publisher: 三書精讀出版系統
 
 本書帶引號的每一句摩根與麥克阿瑟引句，均以上列來源的下載全文為據，經 `scripts/verify-citations.py`（摩根）與 `scripts/verify-sermon-quotes.py`（麥克阿瑟）逐句機器核對，2026年9月核對結果為全數 35 章、共 35 條摩根引句、35 條以上麥克阿瑟講道引句，逐字相符（verbatim OK / OK），零 DRIFT、零 MISS。教父期與改革宗時期（愛任紐、奧古斯丁、布靈格等）之段落，除另有註明出處查證者外，屬編者依其著作要旨所作之中文撮述，非逐字翻譯，已於各章「歷代注疏」節首以體例說明標示。
 
+卷末專題〈最後的審判〉（15c）另載奧古斯丁《上帝之城》第二十卷十四章、十五章的兩條逐字引文（英譯 Marcus Dods，公有領域，`newadvent.org/fathers/120120.htm`）；這兩條已核對為逐字相符（其餘各章的教父段落未經此核對，仍依上文所述為要旨撮述）；原文存為 `.sources/augustine-city-of-god-xx.txt`，以 `scripts/verify-citations.py --heading 奧古斯丁` 核對為逐字相符。第十二章（12b）所述奧古斯丁一節仍為要旨撮述，非逐字。
+
 ## 逐章引句一覽 (Citations by Chapter)
 
 本節記錄編者以 `scripts/verify-citations.py` 與 `scripts/verify-sermon-quotes.py` 逐章核對後的結果：哪幾章載有各家的**逐字引句**（加引號並附英文原文者）。

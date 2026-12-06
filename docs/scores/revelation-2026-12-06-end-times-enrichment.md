@@ -39,7 +39,7 @@ build: output/revelation-consolidated.pdf（473 頁，前一基線 451 頁；0 �
 ## 仍未完成（逐項列出）
 
 1. 已做三輪校對（作者重讀＋兩位獨立唯讀校對者）。第一位獨立者抓出 13 項（含作者輪漏掉的「不存在的章名」）；第二位（針對新增注疏與回灌段落）再抓出 6 項，見下節。仍不能保證沒有殘餘，第四輪未做。
-2. **新三章已各補麥克阿瑟講道逐字引句**（66-20、66-85、66-77 共 4 句，`verify-sermon-quotes.py` 39/39 OK，`check-citation-ledger.py` 相符；附錄 99 已登錄第15章）。**另已各補摩根一句**（論 5、22、20 章；`verify-citations.py` 摩根 38/38 verbatim OK，0 DRIFT／MISS）。**仍無教父、改教家引句**——刻意如此（不憑記憶引注疏）；需先取得可查證原文再織入。
+2. **新三章已各補麥克阿瑟講道逐字引句**（66-20、66-85、66-77 共 4 句，`verify-sermon-quotes.py` 39/39 OK，`check-citation-ledger.py` 相符；附錄 99 已登錄第15章）。**另已各補摩根一句**（論 5、22、20 章；`verify-citations.py` 摩根 38/38 verbatim OK，0 DRIFT／MISS）。**15c 另補奧古斯丁《上帝之城》XX.14／XX.15 兩條逐字引文**（Marcus Dods 英譯，newadvent 取得並存為 `.sources/augustine-city-of-god-xx.txt`，`verify-citations.py --heading 奧古斯丁` 2/2 verbatim OK）。**15a、15b 仍無教父、改教家引句**，且其他章節的教父段落未經逐字核對；需先取得可查證原文再織入。
 3. **需作者決定的立場表述：** 15c 對三個審判的次序（歷史前千禧年）、永刑的讀法（採歷代主流，註明條件永生論存在）。措辭已保持克制，但最終立場請作者確認。
 4. **老弟兄的話：** 新章未使用帶引號的老弟兄語錄（無第一手出處可指）；「老弟兄精義一句話」均標「（編者撮述）」。若有他對再來／審判的筆記或錄音，應補入。
 5. 既有章節已回灌：11b 全經連線補帖後 2:8、太 26:64、徒 1:9-11 與 19:11 並讀；12b 補「審判線」（創 18:25 → 詩 96:13 → 徒 10:42 → 白色大寶座）。12a 未動。11b／12b 既有的「老弟兄特別提醒」段落沒有第一手出處，屬編者稿，本輪未改，宜在下一輪核對或改標。
@@ -93,3 +93,9 @@ build: output/revelation-consolidated.pdf（473 頁，前一基線 451 頁；0 �
 - 15b：摩根「The word 'quickly' might with accuracy be rendered 'suddenly.'」（論 22 章）；標明是他的譯法，本書不替希臘文定案，只指出與「像賊一樣」的不知時間相合。
 - 15c：摩根「Beyond these words it is impossible to go in speculation, of hope or despair. Whatever that final sentence may mean, it is the sentence of Him who occupies the Great White Throne.」（論 20 章，與本章第六節對火湖的克制相合）。
 - ledger 與附錄 99 已登錄；渲染 15b 頁面確認巢狀單引號與引號收尾正常。
+
+## 教父補強（同日）
+
+- 15c 新增「奧古斯丁：三樣東西，不是兩樣」：他把展開的案卷讀為聖經（神所吩咐的）、「另一卷」讀為各人生平的記錄、20:15 的生命冊讀為神的預知（XX.14, XX.15）。這比本章第四節的「案卷＝行為、生命冊＝名字」多分一層，兩者在「生命冊屬神」上一致；標明是他的讀法。
+- 12b 既有的奧古斯丁一段（XX.14，記憶的能力）以中文「」呈現但體例說明稱不作逐字引用，屬既有的體例不一致，本輪未動。
+- 初稿曾寫「全書唯一兩條經此核對的教父逐字引句」——未查其他章節即下絕對語，已改為只陳述本輪核對過的範圍。
