@@ -1,0 +1,921 @@
+% PubHub Paul Template (保羅的啟示——神的計劃與屬靈爭戰 / Paul's Revelation: God's Plan and the Spiritual Battle)
+% Derived from church.latex; cover, frontispiece, title page, volume diagram, copyright default and back cover rewritten.
+% Derived from gospel-harmony.latex (same Royal/Shepherd/Glory palette, red-letter words of Jesus).
+% Bilingual Chinese/English study book, Greek word studies, red-letter words of Jesus.
+% Requires XeLaTeX for CJK support.
+% Series identity: Royal/Shepherd/Glory palette -- the King (Matthew), the
+% Shepherd (John 10), the glory seen at the Word made flesh (John 1:14).
+% Jesus' words are set red-letter with \jesus{...}, upright (same convention as
+% templates/pdf/acts.latex and gospel-of-john.latex; no italic, since Kaiti SC has
+% upright Latin and the red alone carries the distinction).
+%
+% Base: templates/pdf/job.latex (2026-08/09 house fixes: secnumdepth/tocdepth,
+% chaptermark without an English "Chapter N.", the \@schapter running-head patch,
+% hyperxmp PDF metadata from the title variable, \setTransitionTo ucharclasses block, real
+% Latin italic). Job-specific text, Hebrew-first emphasis and palette removed;
+% replaces an older unused template of the same name (referenced by no script).
+%
+% NOTE on font bug fix (see .claude/skills/eat-bible/references/gotchas.md):
+% BoldFont=<Family> Bold silently flattens \textbf{} for CJK text containing
+% full-width punctuation. Every font declaration below uses
+% BoldFont=<same family>, BoldFeatures={FakeBold=N} instead of a real bold face.
+
+% openright: every chapter opens on a recto, the printed-book convention.
+\documentclass[11pt,openright]{book}
+
+%% ============================================
+%% FONT SETUP WITH CJK LINE BREAKING
+%% ============================================
+\usepackage{fontspec}
+\TeXXeTstate=1   % enables \beginR..\endR: puts the WORDS of a Hebrew phrase in right-to-left order (as biblehebrew.latex)
+
+\setmainfont{Songti SC}[
+  BoldFont=Songti SC,
+  BoldFeatures={FakeBold=2.2},
+  ItalicFont=Kaiti SC
+]
+\setsansfont{PingFang SC}[
+  BoldFont=PingFang SC,
+  BoldFeatures={FakeBold=2.0}
+]
+% CJK-safe monospace — never Menlo (zero CJK glyphs, silently renders blank boxes)
+\setmonofont{PingFang SC}[
+  BoldFont=PingFang SC,
+  BoldFeatures={FakeBold=2.0}
+]
+
+%% Greek (the Word Study sections of the Gospels) and Hebrew (Old Testament
+%% roots in the 背景 sections) font support — auto-switch for Unicode blocks.
+\usepackage{ucharclasses}
+\newfontfamily\greekfont{Times New Roman}[
+  Script=Greek,
+  BoldFont=Times New Roman,
+  BoldFeatures={FakeBold=2.0}
+]
+% Scale=1.35: Times New Roman's Hebrew glyphs are drawn much smaller than its
+% Latin ones and far smaller than Songti SC's CJK, so pointed Hebrew set at the
+% nominal size renders with the nikkud crushed into an unreadable smudge — a
+% pure legibility defect that produces zero warnings and a clean driver.sh run.
+% Same fix, same reasoning, as templates/pdf/job.latex.
+\newfontfamily\hebrewfont{Times New Roman}[
+  Script=Hebrew,
+  Scale=1.35,
+  BoldFont=Times New Roman,
+  BoldFeatures={FakeBold=2.0}
+]
+% Latin runs keep Songti SC's own Latin glyphs — no visible change to upright
+% text — but gain a REAL italic. \setmainfont cannot supply one: its
+% ItalicFont is Kaiti SC, a Chinese brush face whose Latin glyphs are UPRIGHT,
+% so every italicised commentary title in this book would otherwise render
+% as roman with zero warnings.
+\newfontfamily\latinrun{Songti SC}[
+  ItalicFont={Times New Roman Italic},
+  BoldFont=Songti SC,
+  BoldFeatures={FakeBold=2.2},
+  BoldItalicFont={Times New Roman Bold Italic}
+]
+\newfontfamily\cjkrun{Songti SC}[
+  BoldFont=Songti SC,
+  BoldFeatures={FakeBold=2.2},
+  ItalicFont=Kaiti SC
+]
+
+%% ucharclasses: two independent traps, both silent.
+%%
+%% TRAP 1 — two APIs that look alike:
+%%   \setTransitionsFor{<Block>}{in}{out}   3 args, a real Unicode BLOCK
+%%   \setTransitionsFor<Group>{in}{out}     2 args, a class GROUP
+%% "Greek" is a class GROUP, not a block — the block is GreekAndCoptic. Feeding
+%% a group name (or a name that doesn't exist) to the 3-arg form compiles fine
+%% and does nothing, so basic Greek/Hebrew would silently fall back to
+%% Songti SC's own glyphs.
+%%
+%% TRAP 2 — \setTransitionsFor sets BOTH directions for every pair, so a later
+%% declaration's out-code silently overwrites an earlier one's in-code:
+%%     \setTransitionsFor{X}{in}{out}  ⇒  for every other class n
+%%         \XeTeXinterchartoks n X = {in}      (entering X)
+%%         \XeTeXinterchartoks X n = {out}     (leaving X)
+%% Symptom: a Greek or Hebrew run whose PRECEDING character is CJK or
+%% full-width punctuation (：、。） silently does not switch font.
+%%
+%% FIX: \setTransitionTo sets the entering direction ONLY, so nothing can
+%% clobber anything and declaration order stops mattering.
+%%
+%% \uckeep carries the ambient series/shape across the boundary: a bare
+%% \newfontfamily switch resets both to the family default, which drops
+%% \emph and \textbf on a Latin run inside CJK prose.
+\makeatletter
+\newcommand{\uckeep}[1]{%
+  \edef\uc@sh{\f@shape}\edef\uc@se{\f@series}%
+  #1\fontshape{\uc@sh}\fontseries{\uc@se}\selectfont}
+\makeatother
+\newcommand{\ucLatinRun}{\uckeep{\latinrun}}
+\newcommand{\ucCJKRun}{\uckeep{\cjkrun}}
+\newcommand{\ucGreekRun}{\uckeep{\greekfont}}
+\newcommand{\ucHebrewRun}{\uckeep{\hebrewfont}}
+%% Every Unicode block this book actually contains (Greek Word Study boxes,
+%% occasional Hebrew roots, CJK body text, full-width punctuation).
+%% Anything not listed keeps the main font.
+\setTransitionTo{BasicLatin}{\ucLatinRun}
+\setTransitionTo{LatinSupplement}{\ucLatinRun}
+\setTransitionTo{LatinExtendedA}{\ucLatinRun}
+% LatinExtendedAdditional -> \ucTranslitRun is set further below, near the
+% other transliteration-diacritic fixes; \ucLatinRun (Songti SC) lacks these
+% glyphs entirely, see that comment for why.
+\setTransitionTo{GreekAndCoptic}{\ucGreekRun}
+\setTransitionTo{GreekExtended}{\ucGreekRun}
+\setTransitionTo{Hebrew}{\ucHebrewRun}
+\setTransitionTo{CJKUnifiedIdeographs}{\ucCJKRun}
+\setTransitionTo{CJKUnifiedIdeographsExtensionA}{\ucCJKRun}
+\setTransitionTo{CJKSymbolsAndPunctuation}{\ucCJKRun}
+\setTransitionTo{HalfwidthAndFullwidthForms}{\ucCJKRun}
+\setTransitionTo{GeneralPunctuation}{\ucCJKRun}
+\setTransitionTo{BoxDrawing}{\ucCJKRun}
+\setTransitionTo{Arrows}{\ucCJKRun}
+\setTransitionTo{MathematicalOperators}{\ucCJKRun}
+\setTransitionTo{GeometricShapes}{\ucCJKRun}
+\setTransitionTo{MiscellaneousSymbols}{\ucCJKRun}
+\setTransitionTo{SuperscriptsAndSubscripts}{\ucCJKRun}
+\setTransitionTo{Dingbats}{\ucCJKRun}
+\setTransitionTo{MiscellaneousSymbolsAndArrows}{\ucCJKRun}
+\setTransitionTo{LetterlikeSymbols}{\ucCJKRun}
+\setTransitionTo{EnclosedAlphanumerics}{\ucCJKRun}
+\setTransitionTo{BlockElements}{\ucCJKRun}
+\setTransitionTo{MiscellaneousTechnical}{\ucCJKRun}
+\setTransitionTo{Hiragana}{\ucCJKRun}
+\setTransitionTo{Katakana}{\ucCJKRun}
+\setTransitionTo{CJKCompatibilityForms}{\ucCJKRun}
+\setTransitionTo{SmallFormVariants}{\ucCJKRun}
+\setTransitionTo{VerticalForms}{\ucCJKRun}
+\setTransitionTo{MiscellaneousSymbolsAndPictographs}{\ucCJKRun}
+\setTransitionTo{Emoticons}{\ucCJKRun}
+\setTransitionTo{CombiningDiacriticalMarks}{\ucCJKRun}
+\setTransitionTo{NumberForms}{\ucCJKRun}
+\setTransitionTo{CurrencySymbols}{\ucCJKRun}
+
+%% Semitic-transliteration diacritics (ḥesed U+1E25 "LatinExtendedAdditional",
+%% tsade ṣ U+1E63 "LatinExtendedAdditional", ʿayin's modifier letter U+02BF
+%% "SpacingModifierLetters") used throughout the Word Study sections.
+%%
+%% THE REAL BUG (found the hard way): ucharclasses' \XeTeXinterchartoks fires
+%% on a character's Unicode class as XeTeX's own primitive lexer processes it,
+%% which is NOT the same thing as, and fires AFTER, ordinary TeX font
+%% selection — so it overrides ANY manual font switch for a block that has a
+%% registered transition, including one from inside an explicit
+%% `{\somefont ...}` group, and even for a character produced indirectly via
+%% \symbol{<codepoint>} rather than typed literally. A \newunicodechar
+%% attempt and a manual `{\translitfont ...}`-wrapping attempt both failed
+%% against this for exactly that reason — there is no overriding
+%% ucharclasses per-character from inside its own mapped blocks. The only
+%% real fix is to make the BLOCK'S OWN mapping point at a font that has the
+%% glyphs. IPAExtensions (used elsewhere in this book's Hebrew vowel-pointing
+%% discussion) already worked fine going to \ucCJKRun and is left alone.
+\newfontfamily\translitfont{Times New Roman}
+\newcommand{\ucTranslitRun}{\uckeep{\translitfont}}
+\setTransitionTo{SpacingModifierLetters}{\ucTranslitRun}
+\setTransitionTo{LatinExtendedAdditional}{\ucTranslitRun}
+\setTransitionTo{IPAExtensions}{\ucCJKRun}
+
+%% Calligraphy brush font for cover/frontispiece accents
+\newfontfamily\kaiti{Kaiti SC}[
+  BoldFont=Kaiti SC,
+  BoldFeatures={FakeBold=1.8}
+]
+
+%% Enable CJK line breaking - critical for Chinese text
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
+
+%% ============================================
+%% PAGE GEOMETRY - Fixed margins (more conservative)
+%% ============================================
+\usepackage{geometry}
+\geometry{
+  paperwidth=7in,
+  paperheight=10in,
+  top=0.75in,
+  bottom=0.75in,
+  inner=0.8in,
+  outer=0.65in,
+  marginparwidth=0in,
+  marginparsep=0in
+}
+
+%% ============================================
+%% LINE AND PARAGRAPH SPACING
+%% ============================================
+\linespread{1.1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.3em}
+
+%% ============================================
+%% COLOR SCHEME - Gospel identity: royal blue, shepherd green, glory gold
+%% ============================================
+\usepackage{xcolor}
+
+\definecolor{ChapterRoyal}{RGB}{38,52,104}      % structural: chapter titles, rules
+\definecolor{ScriptureGold}{RGB}{165,125,55}    % Gold for scripture refs (series-shared)
+\definecolor{CommentaryBrown}{RGB}{85,60,45}    % Warm brown for commentary (series-shared)
+\definecolor{ShepherdGreen}{RGB}{45,98,78}      % cool accent: the Good Shepherd (John 10)
+\definecolor{GloryGold}{RGB}{215,155,60}        % warm accent: "we saw His glory" (John 1:14)
+\definecolor{JesusRed}{RGB}{178,24,24}          % red letter: the words of Jesus
+
+\definecolor{ScriptureBg}{RGB}{252,250,245}     % Cream for scripture boxes
+\definecolor{HebrewBg}{RGB}{253,247,240}        % Warm cream for word-study boxes
+\definecolor{ApplicationBg}{RGB}{248,252,248}   % Light green for application
+
+\definecolor{TextGray}{RGB}{50,50,50}
+\definecolor{LightGray}{RGB}{120,120,120}
+
+% Red letter. Upright, so it can carry \textbf{\color{JesusRed}...} emphasis and
+% survives ucharclasses font switches. Never put ** (markdown bold) inside the
+% argument; use \textbf{}.
+\newcommand{\jesus}[1]{\textcolor{JesusRed}{#1}}
+
+%% ============================================
+%% MATH AND SYMBOLS
+%% ============================================
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+%% ============================================
+%% GRAPHICS AND TIKZ FOR DIAGRAMS
+%% ============================================
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows,arrows.meta,positioning,fit,backgrounds,calc,decorations.pathmorphing}
+\usepackage{pgfornament}
+\usepackage{eso-pic}
+\usepackage{lettrine}
+
+%% FULL-BLEED COVER MACHINERY (front/back cover only) -- same construction as
+%% templates/pdf/revelation.latex: navy gradient painted in the shipout
+%% background hook so it bleeds to the physical page edge without touching
+%% the \geometry text block; gold book-plate border in the foreground hook.
+\newfontfamily\basklatin{Baskerville}[
+  ItalicFont={Baskerville Italic},
+  BoldFont={Baskerville SemiBold},
+  BoldItalicFont={Baskerville SemiBold Italic}
+]
+\newfontfamily\didotfont{Didot}
+\newcommand{\baskervillefont}{\basklatin}
+\definecolor{NavyDark}{RGB}{10,16,42}
+\definecolor{NavyLight}{RGB}{32,52,108}
+\definecolor{CoverCream}{RGB}{242,236,222}
+\definecolor{CoverGoldBright}{RGB}{212,178,90}
+\definecolor{CoverMuted}{RGB}{188,183,166}
+\newcommand{\CoverBackground}{%
+  \AddToShipoutPictureBG*{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \shade[top color=NavyDark,bottom color=NavyLight]
+        ($$(current page.south west)$$) rectangle ($$(current page.north east)$$);
+    \end{tikzpicture}%
+  }%
+}
+\newcommand{\CoverBorder}{%
+  \AddToShipoutPictureFG*{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \draw[color=ScriptureGold,line width=0.5pt]
+        ($$(current page.south west)+(0.45in,0.45in)$$) rectangle ($$(current page.north east)-(0.45in,0.45in)$$);
+      \draw[color=ScriptureGold,line width=0.4pt]
+        ($$(current page.south west)+(0.52in,0.52in)$$) rectangle ($$(current page.north east)-(0.52in,0.52in)$$);
+      \node[color=ScriptureGold] at ($$(current page.south west)+(0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=90] at ($$(current page.north west)+(0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=-90] at ($$(current page.south east)+(-0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=180] at ($$(current page.north east)+(-0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand{\fleuron}[1][ScriptureGold]{\pgfornament[width=0.55cm,color=#1]{88}}
+\newcommand{\publishersmark}[1][ScriptureGold]{\pgfornament[width=0.4cm,color=#1]{38}}
+
+%% ============================================
+%% TIKZ COMMANDS FOR DECORATIONS
+%% ============================================
+
+% Vine decoration command
+\newcommand{\vinedecor}[1]{%
+\begin{tikzpicture}[scale=0.6]
+  \draw[color=ScriptureGold,line width=0.8pt,decorate,decoration={snake,amplitude=1pt,segment length=8pt}]
+    (0,0) -- (#1,0);
+  \foreach \x in {0.3,0.8,1.3,1.8,2.3} {
+    \draw[color=ScriptureGold,line width=0.5pt] (\x,0) .. controls (\x+0.1,0.15) and (\x+0.2,0.15) .. (\x+0.25,0.05);
+  }
+\end{tikzpicture}%
+}
+
+% Cross decoration
+\newcommand{\crosssymbol}{%
+\begin{tikzpicture}[scale=0.15]
+  \draw[color=ScriptureGold,line width=1.5pt] (0,-1) -- (0,1);
+  \draw[color=ScriptureGold,line width=1.5pt] (-0.6,0.4) -- (0.6,0.4);
+\end{tikzpicture}%
+}
+
+%% ============================================
+%% HYPERLINKS
+%% ============================================
+% Micro-typography for the Latin/English runs: character protrusion pulls
+% punctuation and light letterforms slightly into the margin so the right edge
+% reads optically straight. expansion=false deliberately — font expansion
+% re-renders glyphs at scaled widths, which xdvipdfmx applies unevenly to the
+% CJK TrueType faces; protrusion alone is the safe half and is where most of
+% the visible gain is. Same setting as templates/pdf/isaiah.latex, verified
+% against this exact font stack (Songti SC + FakeBold + Times New Roman Hebrew).
+\usepackage[protrusion=true,expansion=false]{microtype}
+
+\usepackage{hyperref}
+% hyperxmp turns the hypersetup keys below into a real XMP packet. Without it
+% `pdfinfo` reports "Metadata Stream: no": the document properties exist only
+% in the legacy /Info dictionary, which modern cataloguing, DAM and preflight
+% tools increasingly ignore. Must load after hyperref.
+% hyperxmp deliberately NOT loaded (2026-11-10): with it, pdfinfo shows an EMPTY Author and
+% dc:creator, even for an ASCII author (tested in isolation; same in gospel-harmony/job).
+% Without it the Info-dictionary Author is correct; the cost is no XMP packet.
+\hypersetup{
+  colorlinks=true,
+  linkcolor=ChapterRoyal,
+  urlcolor=ScriptureGold,
+  bookmarks=true,
+  bookmarksnumbered=true,
+  % Document properties. Without these `pdfinfo` reports no Title/Author/
+  % Subject at all: the file shows as its filename in a reader's title bar,
+  % in a library catalogue, and in any DMS that indexes PDF metadata.
+  % pdflang additionally tells a screen reader and the hyphenation engine
+  % that the primary language is Traditional Chinese.
+  pdftitle={$title$$if(subtitle)$ — $subtitle$$endif$},
+  pdfauthor={PubHub 三書精讀系統},
+  pdfsubject={保羅十三書信依神的計劃重編：福音、教會、原則與屬靈爭戰，對照四福音書與全本聖經},
+  pdfkeywords={保羅書信, 福音, 教會, 屬靈爭戰, 神的計劃, μυστήριον, Paul, Pauline Epistles, Spiritual Warfare, 和合本, NASB, 查經},
+  pdfcreator={XeLaTeX + pandoc (PubHub 三書精讀出版系統)},
+  pdflang={zh-TW}
+}
+
+%% ============================================
+%% TABLES - with proper width control
+%% ============================================
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{calc}
+
+% Set table width to text width - constrain tables
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Pandoc 3.x table support
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\@ifundefined{c@none}{\newcounter{none}}{}
+\makeatother
+% Word-study / cross-reference tables carry dense CJK + Hebrew; \small keeps
+% long 註解 cells from wrapping to a few characters per line (same fix as
+% templates/pdf/isaiah.latex and templates/pdf/gospel-of-luke.latex).
+\AtBeginEnvironment{longtable}{\small}
+
+% Style table rules
+\renewcommand{\toprule}{\hline\hline}
+\renewcommand{\midrule}{\hline}
+\renewcommand{\bottomrule}{\hline\hline}
+
+%% ============================================
+%% HEADERS AND FOOTERS
+%% ============================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[LO]{\small\itshape\color{LightGray}\nouppercase{\rightmark}}
+\fancyhead[RE]{\small\itshape\color{LightGray}\nouppercase{\leftmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ScriptureGold}\leaders\hrule height \headrulewidth\hfill}}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+% \cleardoublepage's inserted blank verso must be truly blank. fancyhdr's
+% \pagestyle{fancy} otherwise prints the folio on it, so an openright blank
+% came out bearing a lone page number — the one thing a blank leaf must not
+% carry. Same patch as templates/pdf/isaiah.latex.
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside
+  \ifodd\c@page\else\hbox{}\thispagestyle{empty}\newpage\fi\fi}
+\makeatother
+
+%% ============================================
+%% SECTION STYLING (manual, without titlesec)
+%% ============================================
+% Clean running heads: raw chapter/section title only, no "Chapter N." auto-label.
+% secnumdepth is set here; tocdepth is set later, immediately before
+% \tableofcontents.
+\renewcommand{\chaptermark}[1]{\markboth{#1}{#1}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\setcounter{secnumdepth}{-1}
+
+% \chapter* never calls \chaptermark, so every unnumbered heading inherits the
+% running head of whatever set the mark last. Here that is the orientation
+% chapters, the nine volume dividers, the afterword and the appendices: without
+% this patch they run under the previous chapter's title (or 「Contents」, left
+% behind by \tableofcontents). Silent: the pages compose perfectly, they are
+% just labelled with the wrong chapter.
+\makeatletter
+\let\pubhub@orig@schapter\@schapter
+\def\@schapter#1{\pubhub@orig@schapter{#1}\markboth{#1}{#1}}
+\makeatother
+
+\makeatletter
+% Chapter styling
+\def\@makechapterhead#1{%
+  \vspace*{15pt}%
+  {\parindent \z@ \raggedright \normalfont
+    \ifnum \c@secnumdepth >\m@ne
+      \large\bfseries\color{ChapterRoyal} \@chapapp\space \thechapter
+      \par\nobreak
+      \vskip 8pt
+    \fi
+    \interlinepenalty\@M
+    \LARGE \bfseries\color{ChapterRoyal} #1\par\nobreak
+    \vskip 12pt
+    {\color{ScriptureGold}\hrule height 1.5pt}
+    \vskip 15pt
+  }}
+\def\@makeschapterhead#1{%
+  \vspace*{15pt}%
+  {\parindent \z@ \raggedright
+    \normalfont
+    \interlinepenalty\@M
+    \LARGE \bfseries\color{ChapterRoyal} #1\par\nobreak
+    \vskip 8pt
+    {\color{ScriptureGold}\hrule height 1.5pt}
+    \vskip 15pt
+  }}
+
+% Section styling
+\renewcommand\section{\@startsection {section}{1}{\z@}%
+  {-2.5ex \@plus -0.5ex \@minus -.2ex}%
+  {1.5ex \@plus.2ex}%
+  {\normalfont\large\bfseries\color{ChapterRoyal}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-2ex\@plus -0.5ex \@minus -.2ex}%
+  {1ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries\color{CommentaryBrown}}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {-1.5ex\@plus -0.5ex \@minus -.2ex}%
+  {0.8ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries\color{TextGray}}}
+\makeatother
+
+%% ============================================
+%% BLOCKQUOTE STYLING - extra room for CJK text
+%% ============================================
+\renewenvironment{quote}{%
+  \par\vspace{0.3\baselineskip}%
+  \list{}{%
+    \leftmargin=0.5em
+    \rightmargin=0.2em
+    \parsep=0pt
+    \itemsep=0pt
+  }%
+  \item\relax
+  \small\color{TextGray}%
+}{%
+  \endlist
+  \par\vspace{0.3\baselineskip}%
+}
+
+%% ============================================
+%% WIDOW/ORPHAN AND LINE BREAKING - aggressive for CJK
+%% ============================================
+\widowpenalty=10000
+\clubpenalty=10000
+\tolerance=9999
+\emergencystretch=6em
+\hyphenpenalty=50
+\exhyphenpenalty=50
+\sloppy
+\hbadness=10000
+\hfuzz=2pt
+
+%% ============================================
+%% METADATA
+%% ============================================
+$if(title)$
+\title{$title$}
+$endif$
+$if(author)$
+\author{$author$}
+$endif$
+$if(date)$
+\date{$date$}
+$else$
+\date{\today}
+$endif$
+
+%% ============================================
+%% PANDOC COMPATIBILITY
+%% ============================================
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+%% ============================================
+%% DOCUMENT
+%% ============================================
+\begin{document}
+
+%% --------------------------------------------
+%% FRONT MATTER
+%% --------------------------------------------
+\frontmatter
+\pagestyle{empty}
+
+%% ============================================
+%% FRONT COVER -- full-bleed, light-on-dark, the true first page (same style
+%% as templates/pdf/revelation.latex).
+%% ============================================
+\CoverBackground
+\CoverBorder
+\begin{titlepage}
+\thispagestyle{empty}
+\color{CoverCream}
+\begin{center}
+\vspace*{1.1cm}
+
+\publishersmark[CoverGoldBright]
+
+\vspace{0.5cm}
+
+\fleuron[CoverGoldBright]\hspace{0.35cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.35cm}\fleuron[CoverGoldBright]
+
+\vspace{0.5cm}
+
+{\fontsize{34}{40}\selectfont\bfseries\color{CoverCream} 保羅的啟示}\\[0.25cm]
+{\didotfont\large\itshape\color{CoverGoldBright} Paul's Revelation --- Galatians 1:12}
+
+\vspace{0.7cm}
+
+{\fontsize{22}{28}\selectfont\bfseries\color{CoverCream} 神的計劃與屬靈爭戰}\\[0.2cm]
+{\baskervillefont\itshape\normalsize\color{CoverGoldBright} God's Plan and the Spiritual Battle \textperiodcentered\ one Christ, one plan, one war}
+
+\vspace{0.8cm}
+
+\begin{minipage}{4.3in}
+\centering
+{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
+\vspace{0.35cm}
+\small\itshape\color{CoverCream}
+要照所安排的，在日期滿足的時候，\\
+使天上、地上、一切所有的都在基督裏面同歸於一。\\
+{\baskervillefont\footnotesize\color{CoverCream} "...the summing up of all things in Christ,\\ things in the heavens and things on the earth."\\
+--- Ephesians 1:10, NASB}
+\vspace{0.35cm}
+{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
+\end{minipage}
+
+\vspace{0.75cm}
+
+{\normalsize\color{CoverGoldBright}\bfseries 既將一切執政的、掌權的擄來，明顯給眾人看，就仗著十字架誇勝}\\[0.12cm]
+{\baskervillefont\itshape\footnotesize\color{CoverCream} "When He had disarmed the rulers and authorities, He made a public display of them, having triumphed over them through Him." (Col 2:15, NASB)}
+
+\vfill
+
+$if(author)$
+{\normalsize\color{CoverCream} $author$}\\[0.3cm]
+$endif$
+
+$if(publisher)$
+{\small\color{CoverCream} $publisher$}\\[0.15cm]
+$endif$
+
+$if(date)$
+{\small\color{CoverCream} $date$}
+$else$
+{\small\color{CoverCream} \today}
+$endif$
+
+\vspace{0.4cm}
+\fleuron[CoverGoldBright]\hspace{0.35cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.35cm}\fleuron[CoverGoldBright]
+
+\end{center}
+\end{titlepage}
+\cleardoublepage
+
+%% ============================================
+%% FRONTISPIECE -- the seven steps of God's plan and where the Gospels stand
+%% (BOOK-SPEC step numbering; 00a-gods-plan.md is the authoritative chapter).
+%% ============================================
+\thispagestyle{empty}
+\begin{center}
+\vspace*{0.3in}
+
+\begin{tikzpicture}
+  \draw[ScriptureGold, line width=0.8pt] (-2.8,0) -- (-0.55,0);
+  \fill[ScriptureGold] (0,0) circle (0.055);
+  \draw[ScriptureGold, line width=0.8pt] (0.55,0) -- (2.8,0);
+\end{tikzpicture}
+
+\vspace{0.22cm}
+{\Large\bfseries\color{ChapterRoyal} 神的計劃七步 \textperiodcentered\ The Seven Steps of God's Plan}
+
+\vspace{0.30cm}
+\fcolorbox{ScriptureGold}{ScriptureBg}{%
+\begin{minipage}{4.6in}
+\centering\vspace{0.2cm}
+\normalsize\color{CommentaryBrown}
+整本聖經只有一條線：\textbf{\color{GloryGold!80!black}神要與人同住}。\\[0.5em]
+\footnotesize\itshape
+The whole Bible runs on one line:\\
+God means to \textbf{dwell} with man.\\[0.4em]
+\small\upshape\color{ChapterRoyal} 編者對全經的概括 \textperiodcentered\ the editor's summary of the whole canon
+\vspace{0.2cm}
+\end{minipage}}
+
+\vspace{0.35cm}
+{\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{0.9cm}p{3.6cm}p{7.6cm}@{}}
+\toprule
+\textbf{步} & \textbf{名稱} & \textbf{範圍} \\
+\midrule
+一 & 創造與墮落 & 創世記 1–11 \\
+二 & 應許與揀選 & 創世記 12–50 \\
+三 & 救贖、立約與同住 & 出埃及記–申命記 \\
+四 & 進入、王與殿 & 約書亞記–列王紀、歷代志、詩篇、箴言、傳道書、雅歌 \\
+五 & 先知、被擄與歸回 & 以賽亞書–瑪拉基書 \\
+\textbf{\color{JesusRed}六} & \textbf{\color{JesusRed}基督來臨} & \textbf{\color{JesusRed}四福音（本書卷四至卷五：祂來了，祂死了，祂復活升天）} \\
+\textbf{\color{GloryGold!80!black}七} & \textbf{\color{GloryGold!80!black}教會與再來} & \textbf{\color{GloryGold!80!black}使徒行傳至啟示錄（本書卷六至卷九：聖靈與教會、新人的生活、爭戰、完成）} \\
+\bottomrule
+\end{tabular}
+}
+
+\vspace{0.4cm}
+\textcolor{ScriptureGold}{\rule{2.5in}{0.7pt}}
+\vspace{0.3cm}
+
+{\bfseries\color{ChapterRoyal} 讀經之鑰 \textperiodcentered\ How to Read This Book}
+
+\vspace{0.18cm}
+\begin{minipage}{4.6in}
+\small\color{TextGray}
+每一章先問三件事：這是神的計劃「第幾步」？對應四福音書哪一站？在戰線上是「起、敗、戰、終」的哪一段？\\
+然後帶著一個問題讀完：在這一章裏，我看見耶穌是誰？\\[0.5em]
+\textit{\footnotesize
+Each chapter asks three things first: which step of God's plan is this, which Gospel scene does it stand beside,
+and where is it on the battle line (origin, defeat, war, end)? Then read with one question: in this chapter, whom do I see in Jesus?}
+\end{minipage}
+
+\vfill
+{\scriptsize\color{LightGray} PubHub 三書精讀系統 \textperiodcentered\ Soli Deo Gloria}
+
+\vspace{0.3in}
+\end{center}
+\cleardoublepage
+
+% Title page
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{0.5cm}
+
+% Decorative cross and line
+\crosssymbol\hspace{0.3cm}{\color{ScriptureGold}\rule{2.5in}{1pt}}\hspace{0.3cm}\crosssymbol
+
+\vspace{0.4cm}
+
+% Main title
+{\fontsize{34}{40}\selectfont\bfseries\color{ChapterRoyal} 保羅的啟示}\\[0.2cm]
+{\large\itshape\color{LightGray} Paul's Revelation}
+
+\vspace{0.6cm}
+
+% Book title
+{\fontsize{22}{28}\selectfont\bfseries\color{ChapterRoyal} 神的計劃與屬靈爭戰}\\[0.15cm]
+{\normalsize God's Plan and the Spiritual Battle \textperiodcentered\ The Thirteen Letters Read as One}
+
+\vspace{0.5cm}
+
+% Key verse in box
+\fcolorbox{ScriptureGold}{ScriptureBg}{%
+\begin{minipage}{3.8in}
+\centering
+\vspace{0.3cm}
+\small\itshape\color{CommentaryBrown}
+在日期滿足的時候，使天上、地上、一切所有的都在基督裏面同歸於一。\\[0.15em]
+\footnotesize ...the summing up of all things in Christ, things in the heavens and things on the earth. \mbox{--- Ephesians 1:10}
+\vspace{0.3cm}
+\end{minipage}
+}
+
+\vspace{0.4cm}
+
+% Nine-volume structure diagram (TikZ). Plain centimetre coordinates, no
+% picture-level `scale` (node sizes ignore `scale` without `transform shape`).
+% Keep in step with BOOK-SPEC.md (章 ranges are DRAFT until the table is frozen).
+\begin{tikzpicture}[every node/.style={align=center}]
+  \node[font=\footnotesize\bfseries,color=ChapterRoyal] at (0,3.9) {全書九卷 \;Nine Volumes};
+
+  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v1) at (-4.4,2.7) {卷一 \textperiodcentered\ 計劃在萬世以前\\[-0.1em]{\tiny\color{LightGray}章 1–5}};
+  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v2) at (0,2.7) {卷二 \textperiodcentered\ 應許、律法與殿\\[-0.1em]{\tiny\color{LightGray}章 6–9}};
+  \node[draw=ChapterRoyal,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v3) at (4.4,2.7) {卷三 \textperiodcentered\ 以色列與列國\\[-0.1em]{\tiny\color{LightGray}章 10–12}};
+
+  \node[draw=JesusRed,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v4) at (-4.4,1.1) {卷四 \textperiodcentered\ 道成肉身\\[-0.1em]{\tiny\color{LightGray}章 13–16}};
+  \node[draw=JesusRed,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v5) at (0,1.1) {卷五 \textperiodcentered\ 十字架、復活、升天\\[-0.1em]{\tiny\color{LightGray}章 17–23}};
+  \node[draw=GloryGold!70!black,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v6) at (4.4,1.1) {卷六 \textperiodcentered\ 聖靈與教會\\[-0.1em]{\tiny\color{LightGray}章 24–29}};
+
+  \node[draw=GloryGold!70!black,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v7) at (-4.4,-0.5) {卷七 \textperiodcentered\ 新人的生活\\[-0.1em]{\tiny\color{LightGray}章 30–34}};
+  \node[draw=GloryGold!70!black,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v8) at (0,-0.5) {卷八 \textperiodcentered\ 教會時期的爭戰\\[-0.1em]{\tiny\color{LightGray}章 35–39}};
+  \node[draw=GloryGold!70!black,fill=ScriptureBg,rounded corners,minimum width=3.9cm,minimum height=0.95cm,font=\scriptsize] (v9) at (4.4,-0.5) {卷九 \textperiodcentered\ 完成\\[-0.1em]{\tiny\color{LightGray}章 40–44}};
+
+  \draw[->,color=ScriptureGold,thick] (v1.east) -- (v2.west);
+  \draw[->,color=ScriptureGold,thick] (v2.east) -- (v3.west);
+  \draw[->,color=ScriptureGold,thick] (v3.south) -- ++(0,-0.4) -| (v4.north);
+  \draw[->,color=ScriptureGold,thick] (v4.east) -- (v5.west);
+  \draw[->,color=ScriptureGold,thick] (v5.east) -- (v6.west);
+  \draw[->,color=ScriptureGold,thick] (v6.south) -- ++(0,-0.4) -| (v7.north);
+  \draw[->,color=ScriptureGold,thick] (v7.east) -- (v8.west);
+  \draw[->,color=ScriptureGold,thick] (v8.east) -- (v9.west);
+\end{tikzpicture}
+
+\vspace{0.2cm}
+
+{\footnotesize\color{TextGray} 保羅十三封信不依書卷順序，而依神的計劃重編；中心是十字架（卷五），貫穿全書的是一場已經定了結局的爭戰}
+
+\vfill
+
+{\normalsize\color{ScriptureGold}\bfseries 計劃在萬世以前，勝利在十字架上，完成在祂再來的時候}\\[0.1cm]
+{\footnotesize\color{LightGray} Planned before the ages, won at the cross, completed when He comes}
+
+\vspace{0.5cm}
+
+$if(author)$
+{\normalsize $author$}\\[0.3cm]
+$endif$
+
+$if(publisher)$
+{\small $publisher$}\\[0.15cm]
+$endif$
+
+$if(date)$
+{\small $date$}
+$else$
+{\small \today}
+$endif$
+
+\vspace{0.3cm}
+\crosssymbol\hspace{0.3cm}{\color{ScriptureGold}\rule{2.5in}{1pt}}\hspace{0.3cm}\crosssymbol
+
+\end{center}
+\end{titlepage}
+
+% Copyright page
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{flushleft}
+\small\color{TextGray}
+
+$if(copyright)$
+$copyright$
+$else$
+\textbf{保羅的啟示：神的計劃與屬靈爭戰 / Paul's Revelation: God's Plan and the Spiritual Battle}\\[0.8em]
+
+Copyright \copyright\ \the\year\ $if(author)$$author$$endif$\\
+All rights reserved.\\[0.8em]
+
+\textbf{聖經版本 / Bible Versions}\\
+中文：和合本 (CUV，1919，公有領域)\\
+English: New American Standard Bible 1995 (NASB)\\[0.8em]
+
+本書為七年三書精讀項目成果之一。\\
+Part of the 7-Year Three Books Deep Reading Project.
+$endif$
+
+\end{flushleft}
+\cleardoublepage
+
+% Table of contents
+\pagestyle{fancy}
+\setcounter{tocdepth}{0}
+{\color{ChapterRoyal}\tableofcontents}
+\cleardoublepage
+
+%% --------------------------------------------
+%% MAIN MATTER
+%% --------------------------------------------
+\mainmatter
+
+$body$
+
+%% ============================================
+%% BACK MATTER
+%% ============================================
+\backmatter
+\cleardoublepage
+
+%% ============================================
+%% CLOSING COLOPHON -- short, before the back cover so the back cover is the
+%% true final page. The afterword and appendices are ordinary markdown
+%% chapters supplied through the body variable above.
+%% ============================================
+\thispagestyle{empty}
+\pagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+\fleuron
+
+\vspace{1cm}
+
+{\itshape\normalsize\color{CommentaryBrown} 你看見耶穌了嗎？}\\[0.3em]
+{\baskervillefont\itshape\small\color{LightGray} Do you see Jesus?}
+
+\vspace{1.4cm}
+
+{\footnotesize\color{LightGray} Three Books Deep Reading \& Publishing}\\
+{\footnotesize\color{LightGray} 三書精讀出版系統}
+
+\vspace{0.3cm}
+
+{\footnotesize\color{LightGray} Soli Deo Gloria --- 唯獨榮耀神}
+\end{center}
+\vspace*{\fill}
+\clearpage
+
+%% ============================================
+%% BACK COVER -- full-bleed, light-on-dark, mirrors the front cover; the true
+%% final page of the book.
+%% ============================================
+\CoverBackground
+\CoverBorder
+\thispagestyle{empty}
+\pagestyle{empty}
+\color{CoverCream}
+\vspace*{0.4cm}
+\begin{center}
+{\Large\itshape\color{CoverGoldBright} ἀνακεφαλαιώσασθαι τὰ πάντα ἐν τῷ Χριστῷ}\\[0.1cm]
+{\itshape\small\color{CoverMuted} {\baskervillefont "to sum up all things in Christ"} · 在基督裏面同歸於一——全書貫穿的線（弗 1:10）}
+
+\vspace{0.4cm}
+
+\fleuron[CoverGoldBright]\hspace{0.25cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.25cm}\fleuron[CoverGoldBright]
+
+\vspace{0.4cm}
+
+{\large\bfseries\color{CoverCream} 關於本書}\qquad{\baskervillefont\itshape\large\color{CoverGoldBright} About This Book}
+
+\vspace{0.4cm}
+
+\begin{minipage}{5in}
+\small\color{CoverCream}
+$if(backcover)$
+$backcover$
+$else$
+本書把保羅十三封信當作同一位使徒對同一位基督、同一個計劃、同一場爭戰的詳細說明：計劃在萬世以前隱藏，在日期滿足的時候顯明；十字架是中心，仇敵在那裏被解除武裝；教會時期仍有爭戰，但結局已定。全書分九卷，逐章對照和合本與 NASB、四福音書與全本聖經，最後回到同一個問題：你看見耶穌了嗎？
+
+{\baskervillefont\color{CoverCream}\lettrine[lines=3,findent=2pt,nindent=2pt]{\color{CoverGoldBright}P}{}\ aul's thirteen letters read as one: the explanation, by one apostle, of one Christ, one plan and one war. The plan is hidden before the ages and made known in the fullness of time; the cross is the center, where the rulers and authorities are disarmed; the church age still has its battle, but its end is settled. Nine volumes set the letters beside the four Gospels and the whole Bible --- and return to one question: do you see Jesus?}
+$endif$
+\end{minipage}
+
+\vspace{0.4cm}
+
+{\small\bfseries\color{CoverCream} 全書九卷}\qquad{\baskervillefont\itshape\small\color{CoverGoldBright} Nine Volumes}
+
+\vspace{0.3cm}
+
+\begin{minipage}{4.7in}
+\small\color{CoverCream}
+\begin{tabular}{@{}lp{3.0in}r@{}}
+卷一 & 計劃在萬世以前 \textit{\baskervillefont\color{CoverCream} Planned before the ages} & {\tiny\color{CoverMuted} 章 1–5}\\[0.2em]
+卷二 & 應許、律法與殿 \textit{\baskervillefont\color{CoverCream} Promise, law and temple} & {\tiny\color{CoverMuted} 章 6–9}\\[0.2em]
+卷三 & 以色列與列國 \textit{\baskervillefont\color{CoverCream} Israel and the nations} & {\tiny\color{CoverMuted} 章 10–12}\\[0.2em]
+卷四 & 道成肉身 \textit{\baskervillefont\color{CoverCream} The incarnation} & {\tiny\color{CoverMuted} 章 13–16}\\[0.2em]
+卷五 & 十字架、復活、升天 \textit{\baskervillefont\color{CoverCream} Cross, resurrection, ascension} & {\tiny\color{CoverMuted} 章 17–23}\\[0.2em]
+卷六 & 聖靈與教會 \textit{\baskervillefont\color{CoverCream} The Spirit and the church} & {\tiny\color{CoverMuted} 章 24–29}\\[0.2em]
+卷七 & 新人的生活 \textit{\baskervillefont\color{CoverCream} The new life} & {\tiny\color{CoverMuted} 章 30–34}\\[0.2em]
+卷八 & 教會時期的爭戰 \textit{\baskervillefont\color{CoverCream} The battle of the church age} & {\tiny\color{CoverMuted} 章 35–39}\\[0.2em]
+卷九 & 完成 \textit{\baskervillefont\color{CoverCream} Completion} & {\tiny\color{CoverMuted} 章 40–44}\\
+\end{tabular}
+\end{minipage}
+
+\vspace{0.4cm}
+
+{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
+
+\vspace{0.25cm}
+
+{\normalsize\itshape\color{CoverCream} 感謝神，使我們藉著我們的主耶穌基督得勝。}\\
+{\baskervillefont\footnotesize\itshape\color{CoverMuted} "...thanks be to God, who gives us the victory through our Lord Jesus Christ." --- 1 Corinthians 15:57, NASB}
+
+\vspace{0.25cm}
+
+{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
+
+\vspace{0.35cm}
+
+{\footnotesize\color{CoverMuted} \S\ Pauline Edition \S\ 2026 \S}
+\end{center}
+
+\end{document}
