@@ -277,7 +277,7 @@
 URL 格式：`/bible/{book}/{chapter}?t=CUV,ESV&cols=2`
 
 **3. 主要參考資料**：
-- 黃長老讀經分享（Elder Wong's Bible Class）
+- 老弟兄讀經分享（the Elder Brother's Bible Class）
 - John MacArthur — Grace To You (gty.org) 與 *MacArthur New Testament Commentary*
 - G. Campbell Morgan — *The Gospel According to John* 等
 - A. T. Robertson — *A Harmony of the Gospels*

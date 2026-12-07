@@ -201,7 +201,7 @@ publisher: 三書精讀出版系統
 
 麥克阿瑟也在《MacArthur Study Bible》中特別提醒，歷代志上17章的措辭刻意突出「我的家、我的國」（17:14）而非撒母耳記下的「你的家、你的國」，正是要向被擄歸回的百姓宣告：他們的未來不是繫於一個人類政治王朝的存續，而是繫於神自己的信實應許。
 
-### 帳幕與寶座：從卑微到永恆的軌跡 (Elder Brother on the Trajectory of Grace)
+### 帳幕與寶座：從卑微到永恆的軌跡 (the Elder Brother on the Trajectory of Grace)
 
 **精義一句話**：這一章，是大衛一生「先蒙恩、後獻上」這條軌跡最清楚的說明——神先把大衛從羊圈裡召出來，最後才輪到大衛想要為神造一座殿；而神的回答告訴他：連你想獻上的這份心意，我都要親自成就得比你所求所想的更多。
 
@@ -242,7 +242,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 老弟兄查經．深讀 (Going Deeper with Elder Brother)
+## 老弟兄查經．深讀 (Going Deeper with the Elder Brother)
 
 ### 全經連線 (Tracing It Through Scripture)
 

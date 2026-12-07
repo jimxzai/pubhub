@@ -3,7 +3,7 @@
 set -Eeuo pipefail
 
 # Gospel of John PDF Builder - CONSOLIDATED 2026 EDITION
-# = 21 chapters + Elder Wong systematic reception (structure-based deep study)
+# = 21 chapters + the Elder Brother systematic reception (structure-based deep study)
 # Uses the system default template: templates/pdf/gospel-of-john.latex
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -149,7 +149,7 @@ add_file "$INPUT_DIR/00-overview.md"
 add_file "$ORDER_FILE"
 add_file "$KEY_FILE"
 
-# Elder Wong systematic reception — demote headings one level so the whole
+# the Elder Brother systematic reception — demote headings one level so the whole
 # study reads as a single top-level chapter.
 if [ -f "$STUDY_FILE" ]; then
     echo "  Adding: elder-wong-systematic-study.md (as 全書領受總綱)"

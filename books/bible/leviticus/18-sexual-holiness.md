@@ -139,7 +139,7 @@ publisher: 三書精讀出版系統
 
 論18:6-18所建立的家庭關係網絡，波納寫道：
 
-> "It appears that God is anxious to draw as many men as possible into close relationships... in all, we see the traces of the same Father and Elder Brother who binds together His new family so thoroughly into one wide yet firmly knit and compact community."
+> "It appears that God is anxious to draw as many men as possible into close relationships... in all, we see the traces of the same Father and the Elder Brother who binds together His new family so thoroughly into one wide yet firmly knit and compact community."
 >
 > 「看來神極其看重要把盡可能多的人帶進親密的關係網絡之中……在這一切之中，我們看見同一位天父、同一位長兄的痕跡，祂如此徹底地把祂的新家庭聯結成一個既寬廣又緊密結合的群體。」
 >

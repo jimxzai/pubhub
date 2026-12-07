@@ -564,7 +564,7 @@ copyright: |
 
 # 卷一 · 真知識的根基 (The Foundation of True Knowledge) · 1:1-21 {.unnumbered}
 
-> 美德的階梯、登山變像的見證、先知預言的確據——認識，是一切的起點。
+> 美德的階梯、登山變像的見證、先知預言的確據——認識，是一切的起點。 **啟示的次序·第一步**：神先使人認識祂——恩惠平安是「因認識」而加給的（1:2-3）；沒有這個根基，後面的分辨都無處立足。
 
 \newpage
 
@@ -576,6 +576,8 @@ copyright: |
 ---
 
 ## 基督焦點 (Christ at the Center)
+
+> **全書座標**：本章是卷一「真知識的根基」，全書骨幹「知識」的第一步——知道你所信的是誰：恩惠平安「因你們認識神和我們主耶穌」多多加給（1:2），一切關乎生命和虔敬的事「皆因我們認識那用自己榮耀和美德召我們的主」（1:3）。這認識有親眼見過的威榮（1:16）與「先知更確的預言」（1:19）作根基；第二章的分辨、第三章的長進，都立在這裏。
 
 這一章從第一節就把焦點釘死在基督身上。彼得稱自己是「耶穌基督僕人和使徒的西門彼得」，卻稱耶穌是「我們的神和救主耶穌基督」（1:1）——原文一個定冠詞同時管轄「神」與「救主」兩個名詞（*tou theou hēmōn kai sōtēros Iēsou Christou*），文法上把「神」與「救主」焊接成同一位格，這是新約中最直接宣告基督是神的經文之一。整章接下來的每一件事——神能、應許、美德、呼召、登山變像的榮耀、先知的預言——全都繫在這一位「我們的神和救主」身上。1:16-18彼得不是憑空講理論，而是回憶一件他親眼看見、親耳聽見的事：在聖山上，父神的聲音從極大榮光中說：「這是我的愛子，我所喜悅的」（1:17）。彼得寫這封將近生命盡頭的信，不是要留下自己的智慧，而是要把讀者的眼目重新釘回那位在山上向他啟示自己的基督身上——因為所有的美德、所有的知識、所有的確據，若不是紮根在祂裏面，終究只是「乖巧捏造的虛言」（1:16）。
 
@@ -717,7 +719,7 @@ copyright: |
 
 ### 4. 使徒見證 vs 編造的神話 (1:16-18)
 
-彼得把整個基督教信仰的根基，釘在一件可被歷史檢驗的事件上——登山變像有三位見證人（彼得、雅各、約翰），有具體的地點、聲音、話語。這與當時（以及今日）許多宗教訴諸私人異象、神祕直覺或代代口傳的傳說截然不同。彼得的邏輯很直接：我們傳的不是神話（*mythos*），因為神話沒有具體可查證的見證人，而我們有；「並不是隨從乖巧捏造的虛言，乃是親眼見過」，這是使徒權柄最根本的憑據——不是他們的口才或地位，而是他們在場。
+彼得把整個基督信仰信仰的根基，釘在一件可被歷史檢驗的事件上——登山變像有三位見證人（彼得、雅各、約翰），有具體的地點、聲音、話語。這與當時（以及今日）許多宗教訴諸私人異象、神祕直覺或代代口傳的傳說截然不同。彼得的邏輯很直接：我們傳的不是神話（*mythos*），因為神話沒有具體可查證的見證人，而我們有；「並不是隨從乖巧捏造的虛言，乃是親眼見過」，這是使徒權柄最根本的憑據——不是他們的口才或地位，而是他們在場。
 
 ### 5. 聖經默示的本質 (1:20-21)
 
@@ -750,7 +752,10 @@ copyright: |
 
 **約翰·麥克阿瑟 (John MacArthur)**：
 
-在講道〈Is Experience a Valid Test of Truth〉(gty.org) 中，麥克阿瑟指出彼得在1:16-19的論證順序值得留意：彼得先訴諸登山變像那極不平凡的親身經歷（1:16-18），卻在下一節（1:19）立刻說「我們並有先知更確的預言」——原文比較級"more sure"，意即比那次驚人的經歷「更確」。麥克阿瑟解釋，彼得這樣安排的用意，是要指出即使是使徒本人所經歷過最壯麗的異象，也不是信仰最終極的憑據；已然完成、可反覆查驗的成文聖經，才是比任何個人經歷都更穩妥的根基："Peter was saying, in effect, that although the Transfiguration was an astonishing experience, Scripture is a far more trustworthy verification of truth."（彼得實際上是說，儘管登山變像是一次驚人的經歷，聖經才是更值得信賴的真理憑據。）
+在講道〈Is Experience a Valid Test of Truth〉(gty.org) 中，麥克阿瑟指出彼得在1:16-19的論證順序值得留意：彼得先訴諸登山變像那極不平凡的親身經歷（1:16-18），卻在下一節（1:19）立刻說「我們並有先知更確的預言」——原文比較級"more sure"，意即比那次驚人的經歷「更確」。麥克阿瑟解釋，彼得這樣安排的用意，是要指出即使是使徒本人所經歷過最壯麗的異象，也不是信仰最終極的憑據；已然完成、可反覆查驗的成文聖經，才是比任何個人經歷都更穩妥的根基：
+
+> "Peter was saying, in effect, that although the Transfiguration was an astonishing experience, Scripture is a far more trustworthy verification of truth."（彼得實際上是說，儘管登山變像是一次驚人的經歷，聖經才是更值得信賴的真理憑據。）
+> — John MacArthur, "Is Experience a Valid Test of Truth?" (gty.org, sermon 90-461，2 Peter 1:16-19，2013年8月4日), https://www.gty.org/sermons/90-461/is-experience-a-valid-test-of-truth
 
 ---
 
@@ -915,6 +920,8 @@ copyright: |
 
 4. **根基的問題**：1:16「並不是隨從乖巧捏造的虛言」——如果有人質疑我所信的是否真實，我能提出甚麼樣的根據？
 
+本章的根基不是一套理論，而是一位被親眼見過的主：彼得稱祂是「我們的神和救主耶穌基督」（1:1），並回憶在聖山上，父神從極大榮光中說：「這是我的愛子，我所喜悅的」（1:17）。恩召、美德、確據、先知的預言，全都繫在這一位身上，離開祂便只是「乖巧捏造的虛言」（1:16）。你看見耶穌了嗎？
+
 ### 禱告回應
 
 > 天父，感謝祢的神能已將一切關乎生命和虔敬的事賜給我，
@@ -953,7 +960,7 @@ copyright: |
 
 # 卷二 · 假教師的警告 (The Warning Against False Teachers) · 2:1-22 {.unnumbered}
 
-> 審判是確定的，但神知道怎樣搭救敬虔的人。
+> 審判是確定的，但神知道怎樣搭救敬虔的人。 **啟示的次序·第二步**：真知識一出現，冒牌貨就跟著出現——假教師用的也是「認識」這個字（2:20）。
 
 \newpage
 
@@ -965,6 +972,8 @@ copyright: |
 ---
 
 ## 基督焦點 (Christ at the Center)
+
+> **全書座標**：本章是卷二「假教師的警告」，全書骨幹「知識」的第二步——認出冒牌的知識：假師傅「連買他們的主他們也不承認」（2:1），而他們曾經用過的，正是第一章那個「認識」——「倘若他們因認識主救主耶穌基督，得以脫離世上的污穢，後來又在其中被纏住、制伏」（2:20）。全章的鉸鏈是2:9：「主知道搭救敬虔的人脫離試探」。
 
 這一整章讀起來像是彼得書信中最不「講基督」的一章——沒有一句直接稱頌恩典，通篇都是審判的歷史、假教師的醜態、狗與豬的比喻。但正因如此，基督在這裏出現的方式格外重要：祂不是被歌頌的對象，而是被否認的對象。2:1說假教師「連買他們的主（*despotēn*，主宰、擁有者）他們也不承認」——這句話本身就是一句基督論的宣告：他們之所以能被稱為「祂所買的」，是因為祂已經用重價買了他們（參林前6:20「你們是重價買來的」）。否認祂，不是否認一個抽象教義，而是否認一個已經發生、已經付上代價的救贖事實。
 
@@ -1126,23 +1135,33 @@ copyright: |
 
 麥克阿瑟在1990年11月至1991年1月一系列以彼得後書2章為題的講道中（gty.org，「1 & 2 Peter」系列），依序處理了本章的四個段落：
 
-> 「他們從不直截了當，從不誠實，他們詭詐、鬼祟、暗中行事。」（論2:1假教師「私自引進」的手法；原文："They're never straightforward, they're never honest, they're deceptive, sneaky, under-cover."）
-> —— *A Portrait of False Teachers, Part 1*（2 Peter 2:1-3，1990年11月11日），gty.org
+論2:1假教師「私自引進」的手法：
 
-> 「主知道怎樣搭救敬虔的人脫離試探，把不義的人留在刑罰之下，等候審判的日子。」（論2:9的原則；原文："The Lord knows how to rescue the godly from temptation and to keep the unrighteous under punishment for the Day of Judgment."）
-> —— *Divine Judgment on False Teachers, Part 2*（2 Peter 2:5-10a，1990年12月16日），gty.org
+> "They're never straightforward, they're never honest, they're deceptive, sneaky, under-cover."（「他們從不直截了當，從不誠實，他們詭詐、鬼祟、暗中行事。」）
+> — John MacArthur, "A Portrait of False Teachers, Part 1" (gty.org, sermon 61-16，2 Peter 2:1-3，1990年11月11日), https://www.gty.org/sermons/61-16/a-portrait-of-false-teachers-part-1
 
-> 「他們是沒有理性的動物，生來就是憑本能、注定被捉拿宰殺的受造物。」（論2:12「沒有靈性，生來就是畜類」；原文："unreasoning animals, born as creatures of instinct to be captured and killed."）
-> —— *Creatures Born to Be Killed, Part 1*（2 Peter 2:10b-14，1991年1月6日），gty.org
+論2:9的原則：
 
-> 「巴蘭，比珥的兒子，貪愛不義的工價」……「他是一個為利可以出賣先知職分的先知。」（論2:15-16巴蘭；原文："Balaam, the son of Beor, loved the wages of unrighteousness"……"he was a prophet for profit. He was in it for the money."）
-> —— *Creatures Born to Be Killed, Part 2*（2 Peter 2:15-18a，1991年1月13日），gty.org
+> "The Lord knows how to rescue the godly from temptation and to keep the unrighteous under punishment for the Day of Judgment."（「主知道怎樣搭救敬虔的人脫離試探，把不義的人留在刑罰之下，等候審判的日子。」）
+> — John MacArthur, "Divine Judgment on False Teachers, Part 2" (gty.org, sermon 61-19，2 Peter 2:5-10a，1990年12月16日), https://www.gty.org/sermons/61-19/divine-judgment-on-false-teachers-part-2
 
-> 「他們應許自由，應許解放……自己卻是敗壞的奴僕。」（論2:19；原文："They promise freedom, they promise deliverance, they promise liberation...but they don't have it because they themselves are slaves of corruption."）
-> 「他們不曾認識義路，反倒比認識了以後又轉離聖命的人更好。」（論2:21；原文："It would be better for them not to have known the way of righteousness than having known it to turn away from the holy commandment delivered to them."）
-> —— *Creatures Born to Be Killed, Part 3*（2 Peter 2:18b-22，1991年1月20日），gty.org
+論2:12「沒有靈性，生來就是畜類」：
 
-以上五處引句已逐一核對gty.org所刊出之講道逐字稿內容（含日期、經文範圍、原文英語措辭），確認與現行gty.org文字稿完全相符，屬已核實之逐字引句，非頁面摘要。
+> "unreasoning animals, born as creatures of instinct to be captured and killed."（「他們是沒有理性的動物，生來就是憑本能、注定被捉拿宰殺的受造物。」）
+> — John MacArthur, "Creatures Born to Be Killed, Part 1" (gty.org, sermon 61-20，2 Peter 2:10b-14，1991年1月6日), https://www.gty.org/sermons/61-20/creatures-born-to-be-killed-part-1
+
+論2:15-16巴蘭：
+
+> "Balaam, the son of Beor, loved the wages of unrighteousness... he was a prophet for profit. He was in it for the money."（「巴蘭，比珥的兒子，貪愛不義的工價」……「他是一個為利可以出賣先知職分的先知。」）
+> — John MacArthur, "Creatures Born to Be Killed, Part 2" (gty.org, sermon 61-21，2 Peter 2:15-18a，1991年1月13日), https://www.gty.org/sermons/61-21/creatures-born-to-be-killed-part-2
+
+論2:19與2:21：
+
+> "They promise freedom, they promise deliverance, they promise liberation... They don't have it because they themselves are slaves of corruption."（「他們應許自由，應許解放，應許釋放……他們沒有，因為他們自己就是敗壞的奴僕。」）
+> "It would be better for them not to have known the way of righteousness than having known it to turn away from the holy commandment delivered to them."（「他們不曾認識義路，反倒比認識了以後又轉離聖命的人更好。」）
+> — John MacArthur, "Creatures Born to Be Killed, Part 3" (gty.org, sermon 61-22，2 Peter 2:18b-22，1991年1月20日), https://www.gty.org/sermons/61-22/creatures-born-to-be-killed-part-3
+
+以上各處引句均附講道編號，並已用程式逐句回查 gty.org 逐字稿，英文原文與逐字稿相符（2026-11-01 重新核對；2:19 一句原先把兩個句子併在一起，已改回講道原文）。
 
 ---
 
@@ -1268,6 +1287,8 @@ copyright: |
 
 4. **狗與豬的比喻**：2:22這個比喻讓我不舒服的地方是甚麼？我會怎樣誠實地把這個問題帶到神面前，而不是急著替自己找到安全的解讀？
 
+本章最不像講基督，基督卻從未離場：假師傅所否認的，是那位買了他們的主（2:1）；他們所背棄的，是「認識主救主耶穌基督」（2:20）。全章的審判與搭救都繫在祂身上——主知道搭救敬虔的人（2:9）；分野從來不在聽過多少真理，而在與這位買贖者的關係。你看見耶穌了嗎？
+
 ### 禱告回應
 
 > 主啊，這一章的話語很不容易聽，
@@ -1301,7 +1322,7 @@ copyright: |
 
 # 卷三 · 主的日子 (The Day of the Lord) · 3:1-18 {.unnumbered}
 
-> 一日千年，主必再來——在恩典和知識上有長進，直到永恆的日子。
+> 一日千年，主必再來——在恩典和知識上有長進，直到永恆的日子。 **啟示的次序·第三步（終步）**：認識不是一次領受完的財產，是終身的長進（3:18）——一直走到主的日子。
 
 \newpage
 
@@ -1313,6 +1334,8 @@ copyright: |
 ---
 
 ## 基督焦點 (Christ at the Center)
+
+> **全書座標**：本章是卷三「主的日子」，全書骨幹「知識」的終步——在知識上長進，直到那日。譏誚者問「主要降臨的應許在哪裏呢」（3:4），彼得要讀者知道主「不是耽延，乃是寬容」（3:9），並用全書最後一句收住開卷的「認識」：「你們卻要在我們主──救主耶穌基督的恩典和知識上有長進」（3:18）。
 
 彼得後書開卷稱耶穌為「我們的神和救主耶穌基督」（1:1），隨即以「認識神和我們主耶穌」（1:2）、「認識那……召我們的主」（1:3）展開全書第一個呼籲；到了全書末了，彼得用同一個稱謂收筆：「你們卻要在我們主──救主耶穌基督的恩典和知識上有長進」（3:18）——這不是巧合的重複，而是刻意的「首尾呼應」(inclusio)。整卷書從第一句到最後一句，都被同一個詞牢牢框住：知識 (*epignōsis*, *gnōsis*)。譏誚者嘲笑「主要降臨的應許在哪裏」（3:4），彼得的回答不是辯論宇宙物理，而是把讀者的眼目重新帶回基督：祂是那位「憑神的命」造天地的主（3:5，呼應約1:3「萬物是藉著他造的」），也是那位「看一日如千年」、以恆久忍耐等候人悔改的主（3:9，呼應羅2:4「他的恩慈是領你悔改」）。
 
@@ -1468,7 +1491,9 @@ copyright: |
 
 ## 歷代注疏 (Historical Commentary)
 
-> **體例說明**：本節是歷代解經者立場的綜述，非逐字引文。除另註明版本與頁碼者外，文字為編者按其著作要旨的中文撮述，不應作為原文引用轉引。
+> **體例說明**：凡加引號並附英文原文者，均為**逐字引文**，已與原著或逐字講道稿核校，
+> 中譯附於原文之後；不加引號的，是編者對解經者立場的**綜述**。
+> 各條出處與核校方式，見卷末《附錄：參考資料》。
 
 ### 教父時期：奧古斯丁 (Augustine, 354-430)
 
@@ -1496,13 +1521,17 @@ copyright: |
 
 ### 當代釋經：約翰·麥克阿瑟 (John MacArthur)
 
-麥克阿瑟在gty.org講道系列《The Certainty of the Second Coming》(2 Peter 3) 中指出，譏誚者的論證核心是：「神從來沒有在審判中介入過，所以我們憑甚麼相信祂將來會介入」——這正是3:5-7要駁斥的錯誤前提。他強調3:7所說「現在的天地……直留到……用火焚燒」，是神用水審判挪亞世代之後，向世人預告的下一場審判方式的轉換：「神從前用水審判，將來要用火審判」(*water then, fire now/then*，撮述其講道立場)。
+麥克阿瑟在gty.org講道系列《The Certainty of the Second Coming》(2 Peter 3) 中指出，譏誚者的論證核心是：神從來沒有在審判中介入過，所以我們憑甚麼相信祂將來會介入——這正是3:5-7要駁斥的錯誤前提。他強調3:7所說「現在的天地……直留到……用火焚燒」，是神用水審判挪亞世代之後，向世人預告的下一場審判方式的轉換：神從前用水審判，將來要用火審判（以上為撮述其講道立場，非逐字引句）。
 
 論3:8-9，麥克阿瑟講到：「一日如千年，千年如一日……在主的心意裏」，神有祂自己看待時間的方式；祂「並不遲延所應許的，好像有人以為他是耽延……乃是寬容……」，正說明神的等候本身就是恩慈與憐憫的展現。
 
-論3:10，麥克阿瑟形容主的日子來到「突然、出人意料，對毫無預備的人而言是災難性的」——這正是「像賊來到」這個比喻的重點：不是隨機無跡可尋，而是對不儆醒的人而言毫無預警。
+論3:10，麥克阿瑟形容主的日子來到是突然、出人意料的，對毫無預備的人而言是災難性的（撮述）——這正是「像賊來到」這個比喻的重點：不是隨機無跡可尋，而是對不儆醒的人而言毫無預警。
 
-論3:15-16，在講道系列《Living in Anticipation of Christ's Return》中，麥克阿瑟明確肯定：「保羅的著作是經書」("The writings of Paul are Scripture")，並指出「保羅所講論這些事，有些的確難以理解，難以解釋」("hard to understand, literally difficult to interpret")，但這是「困難」，不是「不可能」——彼得對保羅書信正典地位的承認，是新約中最清楚的例證之一。
+論3:15-16，在講道系列《Living in Anticipation of Christ's Return》中，麥克阿瑟明確肯定保羅的書信是經書，並指出保羅所講論的這些事有些的確難以理解；但這是「困難」，不是「不可能」——彼得對保羅書信正典地位的承認，是新約中最清楚的例證之一：
+
+> "The writings of Paul are Scripture"（保羅的著作是經書）
+> "hard to understand, literally difficult to interpret"（難以理解，字面上就是難以解釋）
+> — John MacArthur, "Living in Anticipation of Christ's Return, Part 2" (gty.org, sermon 61-27，2 Peter 3:14-18，1991年5月5日), https://www.gty.org/sermons/61-27/living-in-anticipation-of-christs-return-part-2
 
 > 出處：John MacArthur, "The Certainty of the Second Coming, Part 3" 與 "Living in Anticipation of Christ's Return, Part 2"，Grace to You (gty.org)，經該講道逐字稿內容核實後撮述、部分直引。
 
@@ -1649,6 +1678,8 @@ copyright: |
 3. **我如何對待難解的經文？**：3:16提醒我們，聖經中確實有難明白之處，錯解的根源常常是「無學問、不堅固」的心，而非經文本身的缺陷。我遇到難解的經文時，是謙卑受教，還是急著強解？
 
 4. **在恩典和知識上，我今年有長進嗎？**：3:18是彼得後書全書最後的呼召，也是最簡單的檢驗標準——不是問我知道多少道理，而是問我與基督的關係、我對祂恩典的經歷，是否比一年前更深。
+
+本章的等候不是等一個時間表，是等一位主：譏誚者嘲笑的是祂降臨的應許（3:4），彼得的回答是主看一日如千年、寬容人悔改（3:8-9），而主的日子要像賊來到一樣（3:10），正是耶穌自己教訓的迴聲。全書最後一口氣，把榮耀歸給祂：「願榮耀歸給他，從今直到永遠！阿們」（3:18）。你看見耶穌了嗎？
 
 ### 禱告回應
 
@@ -2299,7 +2330,7 @@ copyright: |
 
 **2026-08-30 出版標準覆核（第二輪）**：全書依專業出版標準重新審閱，逐項處理如下——
 （一）**引文誠信**：八篇 MacArthur 講道、加爾文三處、俄利根／優西比烏三處、Morgan 一章，全部重新開啟原始來源逐字核對，結果相符；唯司布真一處查出為編者擴寫誤標為直引，已更正並於本附錄第五節如實記錄。
-（二）**出處誤植**：刪去〈使徒的遺言〉一章對老弟兄「在羅馬教過牧養課程」之無據描述；`01`章一處具名「黃長老」與卷首「不寫姓名」之聲明相違，已改回「老弟兄」。
+（二）**出處誤植**：刪去〈使徒的遺言〉一章對老弟兄「在羅馬教過牧養課程」之無據描述；`01`章一處具名「老弟兄」與卷首「不寫姓名」之聲明相違，已改回「老弟兄」。
 （三）**交叉引註**：修正`02`章「3:6」失效引註（實指約6:70-71）、本書索引誤列詩119:1-8。
 （四）**體例統一**：Morgan 書名中譯三種並存，統一為《聖經各卷的生命信息》；各章重複之「配詩」小節、`00`與`00b`重複之表格，均已整併。
 
@@ -2313,7 +2344,7 @@ copyright: |
 
 這本小冊子背後，是一個安靜了許多年的事工。
 
-帶領我們的老弟兄，從中國大陸走到香港，再到美國灣區，六十多年沒有換過那本書，也沒有換過那個中心：**以整本聖經領受真理，以認識耶穌基督為一切查考的終點。** 他帶查經從不急著給答案——他用提問把人帶到答案面前，然後退到一邊，讓話語自己作工。
+帶領我們的老弟兄，看重一個中心：**以整本聖經領受真理，以認識耶穌基督為一切查考的終點。** 他帶查經從不急著給答案——他用提問把人帶到答案面前，然後退到一邊，讓話語自己作工。
 
 在他與同工們的帶領下，週四查經班一卷一卷地走：約翰福音、羅馬書、希伯來書、提摩太前後書、提多書……每一卷讀完，桌上就多一疊筆記。這些筆記本來只是為了下一次查經；後來我們才看明白，**神給的糧，從來不是只夠一張桌子吃的。**
 

@@ -175,7 +175,7 @@ Both PDFs include proper attribution to the three core resources:
 版權所有 © 2026 Jim Xiao
 
 本書基於三大核心資源整合：
-  • 黃長老週四查經班 — 第一手屬靈教導
+  • 老弟兄週四查經班 — 第一手屬靈教導
   • John MacArthur — 逐節解經 (gty.org)
   • G. Campbell Morgan — 解經王子 (1909)
 
@@ -188,7 +188,7 @@ All rights reserved.
 
 ### Resource Locations
 
-1. **黃長老 (Elder Wong)**:
+1. **老弟兄 (the Elder Brother)**:
    - Location: `daily-notes/drafts/thursday-wong/Gospel of John.md`
    - Framework: 榮耀 = 恩典 + 真理
 

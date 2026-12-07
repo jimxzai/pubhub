@@ -1,5 +1,5 @@
 # 耶穌的比喻 — 老弟兄查經
-# The Parables of Jesus — Bible Study in the Voice of Elder Huang
+# The Parables of Jesus — Bible Study in the Voice of the Elder Brother
 
 > 以「整本聖經」為根基，以「認識耶穌基督」為中心，以「聽見就去行」為目標。
 > 每一個比喻，最後都回到同一個問題：**這讓我更深地認識耶穌嗎？**

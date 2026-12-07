@@ -213,7 +213,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 老弟兄查經．深讀 (Going Deeper with Elder Brother)
+## 老弟兄查經．深讀 (Going Deeper with the Elder Brother)
 
 ### 全經連線 (Tracing It Through Scripture)
 

@@ -9,7 +9,7 @@
 ## 📖 Overview
 
 Complete Gospel of John study integrating three core resources:
-- **黃長老週四查經班** - Elder Wong's Thursday Bible study (first-hand teaching)
+- **老弟兄週四查經班** - the Elder Brother's Thursday Bible study (first-hand teaching)
 - **John MacArthur** - Verse-by-verse exposition (gty.org)
 - **G. Campbell Morgan** - The Gospel According to John (1909)
 
@@ -186,8 +186,8 @@ publisher: 三書精讀出版系統
 
 ## 三方整合 (Three Resources Integration)
 
-### 黃長老教導
-[Elder Wong's teaching]
+### 老弟兄教導
+[the Elder Brother's teaching]
 
 ### MacArthur 解經
 [MacArthur's exposition]
@@ -207,7 +207,7 @@ publisher: 三書精讀出版系統
 
 ## 🔍 Three Core Resources
 
-### 1. Elder Wong's Materials
+### 1. The Elder Brother's Materials
 
 **Location**: `daily-notes/drafts/thursday-wong/`
 

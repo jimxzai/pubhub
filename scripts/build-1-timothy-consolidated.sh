@@ -40,7 +40,7 @@ copyright: |
 
   **三大核心資源整合：**
 
-  • **黃長老 Thursday 查經班筆記** — 2024-2025 原始查經筆記
+  • **老弟兄 Thursday 查經班筆記** — 2024-2025 原始查經筆記
 
   • **John MacArthur** — 逐節解經傳統
 
@@ -58,11 +58,11 @@ if [ -f "$INPUT_DIR/00-overview.md" ]; then
     printf '\n\n\\newpage\n\n' >> "$COMBINED_MD"
 fi
 
-# 2. Elder Wong systematic reception (structure-based deep study)
+# 2. The Elder Brother systematic reception (structure-based deep study)
 #    Demote headings one level so the whole study is a single top-level chapter
 if [ -f "$STUDY_FILE" ]; then
     echo "  Adding: elder-wong-systematic-study.md (as 全書領受總綱)"
-    printf '# 全書領受總綱——黃長老查經法 (Systematic Reception)\n\n' >> "$COMBINED_MD"
+    printf '# 全書領受總綱——老弟兄查經法 (Systematic Reception)\n\n' >> "$COMBINED_MD"
     tail -n +2 "$STUDY_FILE" | sed 's/^#/##/' >> "$COMBINED_MD"
     printf '\n\n\\newpage\n\n' >> "$COMBINED_MD"
 fi

@@ -45,7 +45,7 @@
 | **七段標準格式** | 每章：經文／背景／原文研讀／解經洞見／神學要點／個人反思／配詩 |
 | **中英對照** | **RCUV**（和合本修訂版）+ **NKJV**（新欽定本，已校驗保留）|
 | **紅字版** | 耶穌的話 — macOS 用**楷體 Kaiti SC**，Linux 用 TeX Gyre Pagella 紅字 |
-| **解經來源** | **John MacArthur** (Grace To You) + **G. Campbell Morgan** + 黃長老查經 |
+| **解經來源** | **John MacArthur** (Grace To You) + **G. Campbell Morgan** + 老弟兄查經 |
 | **配詩** | 每章配一首聖詩 + 詩篇 |
 | **重要事件深度啟示** | 第 4 章（三重試探）、第 10 章（七記號）、第 19 章（天國比喻）、**第 30 章（架上七言完整解讀）** |
 | **優雅字體** | macOS：宋體+楷體+行楷+仿宋；Linux：TeX Gyre Pagella + DejaVu + Droid Sans Fallback |
@@ -212,7 +212,7 @@
 
 ## 主要參考資料
 
-- 黃長老讀經分享（Elder Wong's Bible Class）
+- 老弟兄讀經分享（the Elder Brother's Bible Class）
 - John MacArthur — Grace To You (gty.org)
 - John MacArthur — *MacArthur New Testament Commentary* 系列
 - G. Campbell Morgan — *The Gospel According to John, Matthew, Mark, Luke, Acts, Revelation*

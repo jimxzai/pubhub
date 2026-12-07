@@ -143,7 +143,7 @@ complete-book.md                 # Full manuscript
 
 ---
 
-## Elder Wong's Materials (Zoom Study)
+## the Elder Brother's Materials (Zoom Study)
 
 **Location**: `daily-notes/drafts/thursday-wong/`
 
@@ -195,17 +195,17 @@ complete-book.md                 # Full manuscript
 
 **Recommendation**:
 
-1. **Review Elder Wong's chapter studies** to ensure alignment with his teaching
+1. **Review the Elder Brother's chapter studies** to ensure alignment with his teaching
 2. **Compare with existing chapters** (01-21) to identify gaps or inconsistencies
 3. **Update chapters** based on Zoom study notes
 4. **Cross-reference** the three core resources:
-   - Elder Wong's materials (local files)
+   - the Elder Brother's materials (local files)
    - John MacArthur's sermons (gty.org)
    - G. Campbell Morgan's commentary (1909)
 
 ### Files to Review for Updates
 
-| Current Chapter | Elder Wong Study | Action Needed |
+| Current Chapter | the Elder Brother Study | Action Needed |
 |-----------------|------------------|---------------|
 | 01-prologue.md | Gospel of John.md | Verify "道成肉身" teaching |
 | 02-cana-wedding.md | John-2-3-Study.md | Check against Zoom notes |
@@ -245,10 +245,10 @@ Now that chapters 01-04 are restored, rebuild the original PDF:
 
 ### 2. Proofread Against Zoom Materials
 
-Review each chapter against Elder Wong's study notes in `thursday-wong/` directory.
+Review each chapter against the Elder Brother's study notes in `thursday-wong/` directory.
 
 **Process**:
-1. Read Elder Wong's framework for the chapter
+1. Read the Elder Brother's framework for the chapter
 2. Compare with current chapter markdown
 3. Update/enhance chapter if needed
 4. Verify Greek word studies
@@ -257,7 +257,7 @@ Review each chapter against Elder Wong's study notes in `thursday-wong/` directo
 ### 3. Cross-Reference Three Core Resources
 
 For each chapter, ensure integration of:
-- **黃長老** (Elder Wong) - Local Zoom study notes
+- **老弟兄** (the Elder Brother) - Local Zoom study notes
 - **John MacArthur** - https://www.gty.org/library/resources/sermon-series/324
 - **G. Campbell Morgan** - https://archive.org/details/gospelaccordingto00morg
 
@@ -319,7 +319,7 @@ pubhub/
 │   └── build-gospel-pdf-working.sh
 │
 ├── daily-notes/drafts/thursday-wong/
-│   ├── Gospel of John.md                   ← Elder Wong's framework
+│   ├── Gospel of John.md                   ← the Elder Brother's framework
 │   ├── John-2-3-Study.md
 │   ├── John-4-5-Study.md
 │   ├── ...
@@ -344,7 +344,7 @@ pubhub/
 
 **Recommended PDF**: `gospel-of-john-original.pdf` - Uses the premium template with advanced features.
 
-**Next action**: Review against Elder Wong's Zoom study notes for revision and proofreading.
+**Next action**: Review against the Elder Brother's Zoom study notes for revision and proofreading.
 
 ---
 

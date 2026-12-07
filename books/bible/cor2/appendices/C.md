@@ -10,7 +10,7 @@
 
 ## 解經資源 Commentary Resources
 
-• **老弟兄查經法** — Elder Wong’s Bible Study Method\
+• **老弟兄查經法** — the Elder Brother's Bible Study Method\
 • **John MacArthur** — *2 Corinthians: MacArthur New Testament Commentary*, gty.org 講道系列\
 • **G. Campbell Morgan** — *The Corinthian Letters of Paul* (1946)\
 • **John Chrysostom** — *Homilies on Second Corinthians* (NPNF1-12)\

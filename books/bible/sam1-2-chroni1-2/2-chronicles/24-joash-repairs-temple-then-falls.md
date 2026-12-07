@@ -218,7 +218,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 黃長老查經．深讀 (Going Deeper with Elder Wong)
+## 老弟兄查經．深讀 (Going Deeper with the Elder Brother)
 
 ### 全經連線 (Tracing It Through Scripture)
 
@@ -238,7 +238,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 黃長老精義 (The Distilled Key)
+## 老弟兄精義 (The Distilled Key)
 
 約阿施的一生，可以濃縮成一句話：他一直活在別人的信心裡，卻從未讓那信心成為自己的。耶何耶大在世，他行正；耶何耶大一死，他立刻露出了自己從未真正尋求過神的底色。歷代志把這一切，最後收束在一個字上——「不記念」（זָכַר）。忘記一份恩情，看似只是人性的軟弱，實則是敬虔已經先行崩塌後，必然結出的果子。而那位真正配得被記念、卻被人反覆遺忘、拒絕、殺害的一位，就是耶穌基督——祂的血，不像撒迦利亞的血那樣呼求追討，而是說出比亞伯的血更美的話：赦免。
 
@@ -286,4 +286,4 @@ publisher: 三書精讀出版系統
 
 ---
 
-*本章研讀整合三方資源：黃長老查經教導、John MacArthur (gty.org)、G. Campbell Morgan*
+*本章研讀整合三方資源：老弟兄查經教導、John MacArthur (gty.org)、G. Campbell Morgan*

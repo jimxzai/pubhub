@@ -3,7 +3,7 @@
 
 Rules live in RULES below. A rule that is not a script is a request; this makes it a check.
 
-  基督教  ->  基督信仰   Elder Wong (老弟兄) does not use 基督教; the books say 基督信仰. Decided 2026-11-12 (canon).
+  基督教  ->  基督信仰   老弟兄 (the Elder Brother) does not use 基督教; the books say 基督信仰. Decided 2026-11-12 (canon).
                          A genuine HISTORICAL use (e.g. 「中國基督教」 as the 1950s institutional name, or a
                          quoted source) may stay: put the sentence in .term-accept next to the chapters
                          (one line: filename<TAB>exact substring) and it is not reported.

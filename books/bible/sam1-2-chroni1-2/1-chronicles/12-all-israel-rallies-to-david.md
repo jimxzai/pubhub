@@ -249,7 +249,7 @@ MacArthur並未針對歷代志上12章留下可查證的逐節講章或註釋文
 
 ---
 
-## 老弟兄查經．深讀 (Going Deeper with Elder Brother)
+## 老弟兄查經．深讀 (Going Deeper with the Elder Brother)
 
 ### 全經連線 (Tracing It Through Scripture)
 
