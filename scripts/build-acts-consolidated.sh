@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Acts of the Apostles PDF Builder - CONSOLIDATED 2026 EDITION
-# = Preface + 卷首定位(overview/position/spine) + 全書領受總綱 + 五卷 28 章 + 卷末 + 跋
+# = Preface + 卷首定位(overview/position/spine) + 全書領受總綱 + 五卷 28 章 + 專題 4 章 + 卷末 + 跋
 # Uses templates/pdf/acts.latex (Flame/Ember theme, matching the Gospel of John /
 # Gospel Harmony Liturgical series standard: cover art, frontispiece, map, appendices)
 
@@ -33,7 +33,7 @@ copyright: |
 
   **三大核心資源整合：**
 
-  • **週四查經班** — 第一手屬靈教導
+  • **老弟兄查經法** — 編者按其方法撮述（非逐字語錄）
 
   • **John MacArthur** — 逐節解經 (gty.org)
 
@@ -149,7 +149,7 @@ done
 
 add_volume "卷四 · 直到地極·進入歐洲 (To the Ends of the Earth: Into Europe) · 16-20章" \
     "馬其頓的呼聲，把福音第一次帶過了海——從此走向整個地中海世界。\n>\n> **啟示的次序·第四步**：聖靈先攔阻、再引路（16:6-10）——關上的門和開啟的異象是同一位聖靈的動作，福音第一次跨海進入歐洲。" \
-    "馬其頓·亞該亞·亞細亞" "禁止與呼召（16:6-10）" "19:20 主的道大大興旺"
+    "馬其頓·亞該亞·亞西亞" "禁止與呼召（16:6-10）" "19:20 主的道大大興旺"
 for f in 16-macedonian-call.md 17-unknown-god.md 18-corinth.md 19-ephesus.md 20-miletus-farewell.md; do
     add_chapter "$f"
 done
@@ -160,6 +160,15 @@ add_volume "卷五 · 捆鎖中的見證·直到羅馬 (Bound Witness: To Rome) 
 for f in 21-bound-for-jerusalem.md 22-stairs-testimony.md 23-lord-stood-by.md \
          24-before-felix.md 25-appeal-to-caesar.md 26-heavenly-vision.md \
          27-storm-witness.md 28-unhindered.md; do
+    add_chapter "$f"
+done
+
+# ============================================================
+# 專題 · 四條貫穿全書的線（29-32章）
+# ============================================================
+add_volume "專題 · 四條貫穿全書的線 (Four Threads Through Acts) · 29-32章" \
+    "讀完二十八章，回頭把貫穿全書的四條線各抽出來看一遍：聖靈的作為、禱告、越過的界線、差遣與帶領。\n>\n> **啟示的次序·回看**：每一條線的起點都在 1:8——聖靈降臨、同心禱告、三環的地圖、被差遣的見證人。"
+for f in 29-spirit-at-work.md 30-praying-church.md 31-crossing-lines.md 32-sent-and-governed.md; do
     add_chapter "$f"
 done
 

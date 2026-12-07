@@ -603,96 +603,21 @@ even to the remotest part of the earth. — Acts 1:8
 
 \vspace{0.4cm}
 
-% Mediterranean World Map (TikZ drawn) — Paul's Three Journeys
-\begin{tikzpicture}[scale=0.50]
-  % Title
-  \node[font=\footnotesize\bfseries,color=ChapterFlame] at (5,8.7) {地中海世界 The Mediterranean World};
-
-  % Sea (background)
-  \fill[WaterBlue] (-1,-0.5) rectangle (11,9);
-
-  % Land masses (schematic, not to scale)
-  \fill[LandBeige] (7.5,5.5) rectangle (10.5,8.5); % Asia Minor
-  \fill[LandBeige] (8.5,0) rectangle (10.5,5.2);   % Judea/Syria coast
-  \fill[LandBeige] (2,6.5) rectangle (5.5,8.5);    % Macedonia/Greece
-  \fill[LandBeige] (-0.5,1.5) rectangle (2.2,7.5); % Italy
-  \fill[LandBeige] (6.5,7) ellipse (0.9 and 0.6);  % Cyprus
-
-  \node[font=\tiny,color=ChapterFlame] at (6.5,7) {Cyprus};
-  \node[font=\tiny,color=TextGray] at (9,7.7) {Asia Minor 小亞細亞};
-  \node[font=\tiny,color=TextGray] at (3.7,7.8) {Macedonia／Greece};
-  \node[font=\tiny,color=TextGray] at (0.8,5) {Italy};
-
-  % Key cities
-  \fill[red!70!black] (9.6,1.2) circle (0.10);
-  \node[font=\tiny\bfseries,left,color=red!70!black] at (9.4,1.2) {Jerusalem};
-
-  \fill[ScriptureGold] (9.3,3.4) circle (0.08);
-  \node[font=\tiny,right,color=TextGray] at (9.4,3.4) {Antioch 安提阿};
-
-  \fill[ScriptureGold] (8.0,6.2) circle (0.08);
-  \node[font=\tiny,right,color=TextGray] at (8.1,6.2) {Pisidian Antioch};
-
-  \fill[ScriptureGold] (8.6,5.6) circle (0.07);
-  \node[font=\tiny,right,color=TextGray] at (8.7,5.55) {Iconium／Lystra};
-
-  \fill[ScriptureGold] (7.6,7.6) circle (0.07);
-  \node[font=\tiny,left,color=TextGray] at (7.5,7.6) {Troas};
-
-  \fill[ScriptureGold] (7.9,6.7) circle (0.07);
-  \node[font=\tiny,right,color=TextGray] at (8.0,6.65) {Ephesus 以弗所};
-
-  \fill[ScriptureGold] (4.5,7.9) circle (0.08);
-  \node[font=\tiny,above,color=TextGray] at (4.5,8.0) {Philippi 腓立比};
-
-  \fill[ScriptureGold] (3.6,7.3) circle (0.07);
-  \node[font=\tiny,below,color=TextGray] at (3.6,7.15) {Thessalonica};
-
-  \fill[ScriptureGold] (3.0,6.9) circle (0.06);
-  \node[font=\tiny,left,color=TextGray] at (2.9,6.9) {Berea};
-
-  \fill[ScriptureGold] (3.3,6.2) circle (0.08);
-  \node[font=\tiny,below,color=TextGray] at (3.3,6.05) {Athens 雅典};
-
-  \fill[ScriptureGold] (2.9,5.7) circle (0.08);
-  \node[font=\tiny,left,color=TextGray] at (2.8,5.7) {Corinth 哥林多};
-
-  \fill[red!50!black] (0.9,3.0) circle (0.10);
-  \node[font=\tiny\bfseries,right,color=red!50!black] at (1.1,3.0) {ROME};
-
-  \fill[ScriptureGold] (0.6,1.9) circle (0.06);
-  \node[font=\tiny,below,color=TextGray] at (0.6,1.75) {Malta 馬耳他};
-
-  % Journey lines (schematic)
-  \draw[ChapterFlame,line width=1pt,-{Stealth[length=2mm]}]
-    (9.6,1.2) -- (9.3,3.4) -- (6.5,7) -- (8.0,6.2) -- (8.6,5.6);
-  \draw[SpiritFlame,line width=1pt,densely dashed,-{Stealth[length=2mm]}]
-    (9.3,3.4) -- (7.6,7.6) -- (4.5,7.9) -- (3.6,7.3) -- (3.0,6.9) -- (3.3,6.2) -- (2.9,5.7) -- (7.9,6.7);
-  \draw[CommentaryBrown,line width=1pt,dotted,-{Stealth[length=2mm]}]
-    (9.6,1.2) -- (0.6,1.9) -- (1.1,3.0);
-
-  % Compass
-  \draw[->,thick,color=ChapterFlame] (10.2,8.0) -- (10.2,8.5);
-  \node[font=\tiny,color=ChapterFlame] at (10.2,8.7) {N};
-\end{tikzpicture}
-
-\vspace{0.3cm}
-
 % Structure diagram (smaller)
 \begin{tikzpicture}[scale=0.6]
   \node[font=\footnotesize\bfseries,color=ChapterFlame] at (0,2.5) {Book Structure 全書結構};
 
-  \node[draw=ChapterFlame,fill=ScriptureBg,rounded corners,minimum width=2.0cm,minimum height=0.5cm,font=\tiny] at (-2.6,1.5) {Jerusalem};
-  \node[font=\tiny,color=LightGray] at (-2.6,1.1) {1-7};
+  \node[draw=ChapterFlame,fill=ScriptureBg,rounded corners,minimum width=2.0cm,minimum height=0.5cm,font=\tiny] at (-4.4,1.5) {Jerusalem};
+  \node[font=\tiny,color=LightGray] at (-4.4,0.7) {1-7};
 
   \node[draw=ChapterFlame,fill=ScriptureBg,rounded corners,minimum width=2.2cm,minimum height=0.5cm,font=\tiny] at (0,1.5) {Judea／Samaria};
-  \node[font=\tiny,color=LightGray] at (0,1.1) {8-12};
+  \node[font=\tiny,color=LightGray] at (0,0.7) {8-12};
 
-  \node[draw=ScriptureGold,fill=ScriptureBg,rounded corners,minimum width=2.4cm,minimum height=0.5cm,font=\tiny] at (2.7,1.5) {Ends of the Earth};
-  \node[font=\tiny,color=LightGray] at (2.7,1.1) {13-28};
+  \node[draw=ScriptureGold,fill=ScriptureBg,rounded corners,minimum width=2.4cm,minimum height=0.5cm,font=\tiny] at (4.6,1.5) {Ends of the Earth};
+  \node[font=\tiny,color=LightGray] at (4.6,0.7) {13-28};
 
-  \draw[->,color=ScriptureGold,thick] (-1.4,1.5) -- (-1.0,1.5);
-  \draw[->,color=ScriptureGold,thick] (1.1,1.5) -- (1.5,1.5);
+  \draw[->,color=ScriptureGold,thick] (-2.6,1.5) -- (-1.95,1.5);
+  \draw[->,color=ScriptureGold,thick] (1.95,1.5) -- (2.5,1.5);
 \end{tikzpicture}
 
 \vfill
@@ -732,135 +657,18 @@ $endif$
 
 \vspace{0.4cm}
 
-% Larger detailed map
-\begin{tikzpicture}[scale=0.85]
-  % Background
-  \fill[LandBeige] (0,0) rectangle (10,12);
-
-  % Sea (Mediterranean, schematic basin cutting across)
-  \fill[WaterBlue] (0,3.6) .. controls (2,4.6) and (4,2.6) .. (6,4.0)
-    .. controls (7.5,5.0) and (9,3.6) .. (10,4.4)
-    -- (10,7.6) .. controls (8.5,6.8) and (7,8.2) .. (5.5,7.2)
-    .. controls (4,6.4) and (2,7.6) .. (0,6.6) -- cycle;
-  \node[font=\small,color=ChapterFlame,rotate=8] at (5,5.6) {Mediterranean Sea 地中海};
-
-  % Coastal shading
-  \fill[MountainBrown!25] (1,9.5) ellipse (1.3 and 1.2);
-  \fill[MountainBrown!25] (8,10) ellipse (1.4 and 1.1);
-
-  %% KEY CITIES with verse references (schematic layout, roughly W→E, S→N)
-
-  % Rome
-  \fill[red!70!black] (1.0,9.4) circle (0.16);
-  \draw[red!70!black,line width=1pt] (1.0,9.4) circle (0.24);
-  \node[font=\normalsize\bfseries,right,color=red!70!black] at (1.25,9.4) {ROME 羅馬};
-  \node[font=\tiny,right,color=TextGray] at (1.25,9.0) {二年傳道，暢通無阻 (28:30-31)};
-
-  % Puteoli / Malta (shipwreck route)
-  \fill[ScriptureGold] (2.2,7.6) circle (0.10);
-  \node[font=\tiny,right,color=TextGray] at (2.35,7.6) {Puteoli 部丟利};
-
-  \fill[ScriptureGold] (3.1,6.0) circle (0.10);
-  \node[font=\tiny,right,color=TextGray] at (3.25,6.0) {Malta 馬耳他 (27:39-28:10)};
-
-  % Athens / Corinth / Berea / Thessalonica / Philippi (2nd journey, Macedonia/Greece)
-  \fill[ScriptureGold] (5.2,9.6) circle (0.11);
-  \node[font=\small\bfseries,above,color=ChapterFlame] at (5.2,9.85) {Philippi 腓立比};
-  \node[font=\tiny,above,color=TextGray] at (5.2,9.35) {呂底亞、禁卒信主 (16:11-40)};
-
-  \fill[ScriptureGold] (4.6,8.9) circle (0.09);
-  \node[font=\tiny,left,color=TextGray] at (4.45,8.9) {Thessalonica};
-
-  \fill[ScriptureGold] (4.1,8.3) circle (0.08);
-  \node[font=\tiny,left,color=TextGray] at (3.95,8.3) {Berea 庇哩亞};
-
-  \fill[ScriptureGold] (4.6,7.2) circle (0.11);
-  \node[font=\small\bfseries,left,color=ChapterFlame] at (4.4,7.2) {Athens 雅典};
-  \node[font=\tiny,left,color=TextGray] at (4.4,6.8) {亞略巴古講道 (17:22-31)};
-
-  \fill[ScriptureGold] (4.9,6.5) circle (0.11);
-  \node[font=\small\bfseries,right,color=ChapterFlame] at (5.05,6.5) {Corinth 哥林多};
-  \node[font=\tiny,right,color=TextGray] at (5.05,6.1) {一年六個月 (18:1-11)};
-
-  % Ephesus
-  \fill[ScriptureGold] (6.7,7.7) circle (0.12);
-  \node[font=\small\bfseries,right,color=ChapterFlame] at (6.85,7.7) {Ephesus 以弗所};
-  \node[font=\tiny,right,color=TextGray] at (6.85,7.3) {三年事工 (19:1-41)};
-
-  % Miletus
-  \fill[ScriptureGold] (6.9,6.9) circle (0.08);
-  \node[font=\tiny,right,color=TextGray] at (7.05,6.9) {Miletus 米利都 (20:17-38)};
-
-  % Troas
-  \fill[ScriptureGold] (6.0,8.6) circle (0.09);
-  \node[font=\tiny,right,color=TextGray] at (6.15,8.6) {Troas 特羅亞——馬其頓異象 (16:9)};
-
-  % Asia Minor interior — Pisidian Antioch, Iconium, Lystra, Derbe (1st journey)
-  \fill[ScriptureGold] (7.2,9.3) circle (0.10);
-  \node[font=\tiny,above,color=TextGray] at (7.2,9.5) {Pisidian Antioch (13:14-52)};
-
-  \fill[ScriptureGold] (7.7,8.7) circle (0.08);
-  \node[font=\tiny,right,color=TextGray] at (7.85,8.7) {Iconium 以哥念};
-
-  \fill[ScriptureGold] (8.0,8.1) circle (0.08);
-  \node[font=\tiny,right,color=TextGray] at (8.15,8.1) {Lystra 路司得 (14:8-20)};
-
-  \fill[ScriptureGold] (8.3,7.6) circle (0.07);
-  \node[font=\tiny,right,color=TextGray] at (8.45,7.6) {Derbe 特庇};
-
-  % Antioch (Syria) — the sending church
-  \fill[red!60!black] (8.6,6.0) circle (0.13);
-  \node[font=\small\bfseries,right,color=red!60!black] at (8.75,6.0) {Antioch 安提阿};
-  \node[font=\tiny,right,color=TextGray] at (8.75,5.6) {差遣的教會 (13:1-3)};
-
-  % Cyprus
-  \fill[LandBeige] (7.1,7.2) ellipse (0.55 and 0.35);
-  \node[font=\tiny,color=ChapterFlame] at (7.1,7.2) {Cyprus 居比路};
-
-  % Caesarea / Jerusalem
-  \fill[ScriptureGold] (8.9,5.0) circle (0.09);
-  \node[font=\tiny,right,color=TextGray] at (9.05,5.0) {Caesarea 凱撒利亞};
-
-  \fill[red!70!black] (8.6,4.1) circle (0.15);
-  \draw[red!70!black,line width=1pt] (8.6,4.1) circle (0.23);
-  \node[font=\normalsize\bfseries,right,color=red!70!black] at (8.8,4.1) {JERUSALEM 耶路撒冷};
-  \node[font=\tiny,right,color=TextGray] at (8.8,3.7) {五旬節、被捕受審 (2, 21-23章)};
-
-  %% JOURNEY LINES
-  % First journey (13-14) — solid flame
-  \draw[ChapterFlame,line width=1.3pt,-{Stealth[length=2.2mm]}]
-    (8.6,6.0) -- (7.1,7.2) -- (7.2,9.3) -- (7.7,8.7) -- (8.0,8.1) -- (8.3,7.6) -- (8.6,6.0);
-  \node[font=\tiny,color=ChapterFlame] at (7.5,5.7) {第一次 First Journey};
-
-  % Second journey (15:36-18:22) — dashed gold
-  \draw[ScriptureGold,line width=1.3pt,densely dashed,-{Stealth[length=2.2mm]}]
-    (8.6,6.0) -- (6.0,8.6) -- (5.2,9.6) -- (4.6,8.9) -- (4.1,8.3) -- (4.6,7.2) -- (4.9,6.5) -- (6.7,7.7);
-  \node[font=\tiny,color=ScriptureGold] at (5.6,5.9) {第二次 Second Journey};
-
-  % Third journey (18:23-21:16) — dotted brown
-  \draw[CommentaryBrown,line width=1.3pt,dash dot,-{Stealth[length=2.2mm]}]
-    (6.7,7.7) -- (6.9,6.9) -- (8.9,5.0) -- (8.6,4.1);
-  \node[font=\tiny,color=CommentaryBrown] at (7.6,4.7) {第三次 Third Journey};
-
-  % Voyage to Rome (27-28) — dotted red/gold
-  \draw[SpiritFlame,line width=1.3pt,loosely dotted,-{Stealth[length=2.2mm]}]
-    (8.6,4.1) -- (8.9,5.0) -- (3.1,6.0) -- (2.2,7.6) -- (1.0,9.4);
-  \node[font=\tiny,color=SpiritFlame] at (2.5,5.3) {航向羅馬 Voyage to Rome};
-
-  % Compass Rose
-  \draw[->,very thick,color=ChapterFlame] (9.2,10.6) -- (9.2,11.3);
-  \draw[->,thick,color=ChapterFlame] (8.8,10.6) -- (9.6,10.6);
-  \node[font=\small\bfseries,color=ChapterFlame] at (9.2,11.5) {N};
-
-  % Legend
-  \node[font=\footnotesize\bfseries,color=ChapterFlame] at (2,11.5) {Legend 圖例};
-  \fill[red!70!black] (1.4,11.0) circle (0.10);
-  \node[font=\tiny,right,color=TextGray] at (1.6,11.0) {Sending church／Jerusalem／Rome};
-  \fill[ScriptureGold] (1.4,10.6) circle (0.08);
-  \node[font=\tiny,right,color=TextGray] at (1.6,10.6) {Key city};
-  \draw[WaterBlue,line width=2pt] (1.2,10.2) -- (1.6,10.2);
-  \node[font=\tiny,right,color=TextGray] at (1.6,10.2) {Sea};
-\end{tikzpicture}
+% Itinerary table (replaces the schematic map, whose labels overprinted)
+{\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}p{3.0cm}p{9.4cm}@{}}
+\toprule
+\textbf{行程} & \textbf{主要地點} \\
+\midrule
+第一次 (13:1-14:28) & 安提阿、西流基、居比路、別加、彼西底的安提阿、以哥念、路司得、特庇，原路折回，經亞大利返安提阿 \\
+第二次 (15:36-18:22) & 安提阿、敘利亞、基利家、特庇、路司得、弗呂家、加拉太、特羅亞、腓立比、帖撒羅尼迦、庇哩亞、雅典、哥林多、以弗所、該撒利亞、耶路撒冷、安提阿 \\
+第三次 (18:23-21:17) & 安提阿、加拉太、弗呂家、以弗所、馬其頓、希臘、腓立比、特羅亞、米利都、推羅、多利買、該撒利亞、耶路撒冷 \\
+往羅馬 (27:1-28:16) & 該撒利亞、西頓、每拉、佳澳、米利大、敘拉古、利基翁、部丟利、羅馬 \\
+\bottomrule
+\end{tabular}}
 
 \vspace{0.3cm}
 {\footnotesize\color{LightGray} 「你們就必得著能力……直到地極，作我的見證。」— 使徒行傳 1:8}
@@ -886,7 +694,7 @@ All rights reserved.\\[0.8em]
 English: New American Standard Bible 1995 (NASB)\\[0.8em]
 
 \textbf{主要參考資料 / Primary Sources}\\
-\textbullet\ 老弟兄查經法 (Elder Wong's Bible Study Method)\\
+\textbullet\ 老弟兄查經法 (The Elder Brother's Bible Study Method)\\
 \textbullet\ John MacArthur - Grace To You (gty.org)\\
 \textbullet\ G. Campbell Morgan - The Acts of the Apostles (1924)\\[0.8em]
 
@@ -933,16 +741,23 @@ $body$
 \textbf{使徒行傳} & \textbf{內容} & \textbf{舊約出處} & \textbf{應驗方式} \\
 \midrule
 \endhead
+1:20 & 彼得論猶大的缺 & 詩篇 69:25；109:8 & 「願他的住處變為荒場……願別人得他的職分」——彼得引詩篇說明須另立一人 \\
 2:17-21 & 彼得五旬節講道，解釋方言與聖靈降臨的現象 & 約珥書 2:28-32 & 「神說：在末後的日子，我要將我的靈澆灌凡有血氣的」——明文引用，宣告約珥所預言的「以後」已經開始 \\
 2:25-28 & 彼得論證基督的復活 & 詩篇 16:8-11 & 「你必不將我的靈魂撇在陰間，也不叫你的聖者見朽壞」——彼得指出大衛所說的不是自己，是預言基督的復活 \\
 2:34-35 & 彼得論證基督被高舉在神右邊 & 詩篇 110:1 & 「主對我主說：你坐在我的右邊」——大衛沒有升天，這節是論到那位大衛稱為「主」的基督 \\
-3:22-23 & 彼得在聖殿前對以色列人講道 & 申命記 18:15, 19 & 「主－神要從你們弟兄中間給你們興起一位先知像我」——彼得宣告耶穌就是那位「像摩西的先知」的成就 \\
+3:22-23 & 彼得在聖殿前對以色列人講道 & 申命記 18:15, 19；參利未記 23:29 & 「主－神要從你們弟兄中間給你們興起一位先知像我」——彼得宣告耶穌就是那位「像摩西的先知」的成就 \\
+3:25 & 彼得在所羅門廊論亞伯拉罕之約 & 創世記 22:18（參 12:3） & 「地上萬族都要因你的後裔得福」 \\
 4:11 & 彼得在公會前見證耶穌的身分 & 詩篇 118:22 & 「他是你們匠人所棄的石頭，已成了房角的頭塊石頭」——被棄絕者成為根基的預言，直接應驗在耶穌身上 \\
+4:25-26 & 教會被恐嚇後的禱告 & 詩篇 2:1-2 & 「外邦為甚麼爭鬧？萬民為甚麼謀算虛妄的事？」 \\
+7:3, 6-7 & 司提反論亞伯拉罕 & 創世記 12:1；15:13-14；參出埃及記 3:12 & 神的呼召與寄居外邦的預告 \\
+7:27-28, 32-35, 37, 40 & 司提反論摩西與曠野 & 出埃及記 2:14；3:5-10；32:1；申命記 18:15 & 百姓棄絕摩西，神仍差他作首領、作救贖的 \\
 7:42-43 & 司提反講道，指控以色列在曠野的偶像敬拜 & 阿摩司書 5:25-27 & 「你們抬著摩洛的帳幕……因此我要把你們遷到巴比倫外去」——引用先知書控訴曠野世代的悖逆，預告被擄的審判 \\
+7:49-50 & 司提反論聖殿 & 以賽亞書 66:1-2 & 「天是我的座位，地是我的腳凳」 \\
+8:32-33 & 腓利向太監傳講耶穌 & 以賽亞書 53:7-8 & 「他像羊被牽到宰殺之地，又像羊羔在剪毛的人手下無聲」 \\
 13:22 & 保羅在彼西底安提阿論大衛 & 撒母耳記上 13:14；詩篇 89:20 & 「我尋得耶西的兒子大衛，他是合我心意的人」——路加將兩處經文合併，見證神揀選大衛的心意 \\
 13:33 & 保羅論證基督的復活印證神的應許 & 詩篇 2:7 & 「你是我的兒子，我今日生你」——保羅宣告這節在耶穌復活這件事上得著應驗 \\
 13:34 & 保羅論證基督復活的不朽壞 & 以賽亞書 55:3 & 「我必將所應許大衛那聖潔、可靠的恩典賜給你們」——與復活的應許相連 \\
-13:35 & 保羅再次引用，補充論證 & 詩篇 16:10 & 「你必不叫你的聖者見朽壞」——與彼得在2:27的引用相同，保羅獨立地將其用在同一個復活論證上 \\
+13:35 & 保羅再次引用，補充論證 & 詩篇 16:10 & 「你必不叫你的聖者見朽壞」——與彼得在2:27的引用相同，保羅將其用在同一個復活論證上 \\
 13:41 & 保羅警告聽眾不可輕忽福音 & 哈巴谷書 1:5 & 「你們這輕慢的人要觀看，要驚奇，要滅亡」——引用先知的警告，套用在拒絕福音的後果上 \\
 13:47 & 保羅、巴拿巴轉向外邦人宣教 & 以賽亞書 49:6 & 「我已經立你作外邦人的光，叫你施行救恩，直到地極」——保羅將論彌賽亞的使命宣告用在教會的宣教使命上 \\
 15:16-17 & 雅各在耶路撒冷大會的結論 & 阿摩司書 9:11-12 & 「重新修造大衛倒塌的帳幕……凡稱為我名下的外邦人都尋求主」——證明外邦人蒙恩早已記在先知書上 \\
@@ -960,15 +775,15 @@ $body$
 \textbf{經文} & \textbf{與使徒行傳的連結} \\
 \midrule
 \endhead
-路加福音 24:44-49 & 大使命與「等候從上頭來的能力」——與徒1:4-8 首尾相扣，路加文集的鉸鏈 \\
-路加福音 24:50-53 & 耶穌在伯大尼舉手祝福、升天——與徒1:9-11 是同一事件的兩次記載 \\
+路加福音 24:44-49 & 大使命與「直到你們領受從上頭來的能力」——與徒1:4-8 首尾相扣，路加文集的鉸鏈 \\
+路加福音 24:50-53 & 耶穌在伯大尼的對面舉手祝福、升天——與徒1:9-11 是同一事件的兩次記載 \\
 羅馬書 1:16 & 「這福音本是神的大能，要救一切相信的」——呼應徒1:8「聖靈降臨在你們身上，你們就必得著能力」 \\
 羅馬書 10:12-13 & 「凡求告主名的，就必得救」——徒2:21 彼得引用同一句（源自珥2:32） \\
-加拉太書 1:15-24；2:1-10 & 保羅自述蒙召與耶路撒冷會面——對照徒9章掃羅歸主、徒15章耶路撒冷大會 \\
-哥林多前書 15:3-8 & 保羅列舉復活顯現的見證人名單——與徒1:3「用許多確據」彼此印證 \\
-加拉太書 2:11-14 & 安提阿事件，彼得與外邦人同桌又退縮——緊接徒10-11章哥尼流事件之後的張力 \\
+加拉太書 1:15-24；2:1-10 & 保羅自述蒙召與耶路撒冷會面——對照徒9章掃羅歸主、徒15章耶路撒冷大會（加2章所指是否即15章大會，學者看法不一） \\
+哥林多前書 15:3-8 & 保羅列舉復活顯現的見證人名單——與徒1:3「用許多的憑據」彼此印證 \\
+加拉太書 2:11-14 & 安提阿事件，彼得與外邦人同桌又退縮——與徒10-11章哥尼流事件、15章大會所處理的是同一類張力（發生的先後，學者看法不一） \\
 帖撒羅尼迦前書 1-3章 & 保羅回顧在帖撒羅尼迦的事工與逼迫——對照徒17:1-9 \\
-哥林多後書 11:23-27 & 保羅自述所受的患難清單——與徒13-28章的宣教旅程逐一對應 \\
+哥林多後書 11:23-27 & 保羅自述所受的患難——行傳只記下其中一部分（如14:19被石頭打、16:22-23受棍打下監），可見實際所受的比路加所記的更多 \\
 提摩太後書 3:11 & 保羅提及「在安提阿、以哥念、路司得所遭遇的逼迫」——直接回顧徒13-14章 \\
 雅各書 1:1；彼得前書 1:1 & 「分散」在各處的信徒——呼應徒8:1, 4；11:19 逼迫帶來的擴散 \\
 啟示錄 2-3章 & 給七教會的信，以弗所教會在列——與徒19-20章保羅在以弗所的事工、對長老的告別遙相呼應 \\
@@ -997,6 +812,7 @@ $body$
 聖靈的引導：有時是「不許」 Guidance Through Closed Doors & 16:6-7 \\
 「聖靈和我們」一同決定 The Spirit and Us Together & 15:28 \\
 滿有聖靈與智慧的服事 Service Full of the Spirit & 6:3 \\
+專題：聖靈的作為 The Spirit at Work & 第29章 \\
 \bottomrule
 \end{tabular}
 }
@@ -1013,6 +829,7 @@ $body$
 教會是神用自己血買來的 Bought With His Own Blood & 20:28 \\
 神的道日見興旺 The Word of God Increased & 12:24 \\
 「不受阻礙」的結尾 Ending “Unhindered” & 28:31 \\
+專題：差遣與治理 Sent and Governed & 第32章 \\
 \bottomrule
 \end{tabular}
 }
@@ -1027,7 +844,7 @@ $body$
 司提反效法所見證的那一位 Stephen's Dying Prayers & 7:59-60 \\
 生命故事就是見證 Personal Testimony as Witness & 22:1-21 \\
 復活的盼望：無法退讓的核心 The Hope of the Resurrection & 23:6；24:13-15；26:22-23 \\
-眼淚牧養 Shepherding With Tears & 20:31, 33-34 \\
+眼淚牧養 Shepherding With Tears & 20:19, 31, 37 \\
 \bottomrule
 \end{tabular}
 }
@@ -1041,8 +858,9 @@ $body$
 三面牆被拆毀：撒瑪利亞人、太監、掃羅 Three Walls Broken & 8章；9章 \\
 神同時預備兩顆心 God Prepares Both Hearts & 10章 \\
 大布降下三次 The Sheet Let Down Three Times & 10:16 \\
-神所潔淨的，你不可當作污俗的 What God Has Cleansed & 10:15；11:9 \\
+神所潔淨的，你不可當作俗物 What God Has Cleansed & 10:15；11:9 \\
 恩典的次序不能顛倒 The Order of Grace & 15:11 \\
+專題：越過界線 Crossing the Lines & 第31章 \\
 \bottomrule
 \end{tabular}
 }
@@ -1054,7 +872,7 @@ $body$
 \begin{tabular}{@{}p{4.3cm}p{7.7cm}@{}}
 \toprule
 從扎心到悔改 From Cut to the Heart to Repentance & 2:37-38 \\
-因信稱義首次公開宣告 Justification by Faith Proclaimed & 13:38-39 \\
+稱義的宣告 Justification by Faith Proclaimed & 13:38-39 \\
 焚燒邪術書 Burning the Books of Magic & 19:19 \\
 風暴中的信心 Faith in the Storm & 27:25 \\
 \bottomrule
@@ -1070,7 +888,8 @@ $body$
 同心合意恆切禱告 With One Accord in Prayer & 1:14；4:24 \\
 求放膽而非求脫離 Praying for Boldness, Not Escape & 4:29 \\
 切切的禱告——教會的武器 Earnest Prayer as the Church's Weapon & 12:5 \\
-禱告蒙應允時心裡的驚訝 Astonishment at Answered Prayer & 12:15 \\
+禱告蒙應允時心裡的驚訝 Astonishment at Answered Prayer & 12:15-16 \\
+專題：禱告的教會 The Praying Church & 1:14；4:23-31；12:5；第30章 \\
 \bottomrule
 \end{tabular}
 }
@@ -1100,7 +919,7 @@ $body$
 拒絕被當作神 Refusing to Be Worshiped & 14:14-15 \\
 經歷許多艱難，進入神的國 Through Many Tribulations & 14:22 \\
 走完路程，比保全性命更重要 Finishing the Race & 20:24 \\
-大馬士革路上的異象 The Heavenly Vision & 26:19 \\
+大馬色路上的異象 The Heavenly Vision & 26:19 \\
 \bottomrule
 \end{tabular}
 }
@@ -1122,7 +941,7 @@ $body$
 \item Chrysostom, John (c.\,347–407). \textit{Homilies on the Acts of the Apostles}. In \textit{Nicene and Post-Nicene Fathers}, Series 1, Vol.\ 11 (NPNF1-11). Ed.\ Philip Schaff. Buffalo: Christian Literature Company, 1889. 本書引用之講道編號見各章註明。
 \end{itemize}
 
-\section*{改革宗時期 Reformation}
+\section*{改革宗與清教徒時期 Reformation \& Puritan}
 
 \begin{itemize}
 \item Calvin, John (1509–1564). \textit{Commentary upon the Acts of the Apostles}, Vols.\ 1–2. Trans.\ Christopher Fetherstone. Edinburgh: Calvin Translation Society. 電子版見 Christian Classics Ethereal Library (CCEL)。
@@ -1133,7 +952,7 @@ $body$
 
 \begin{itemize}
 \item Morgan, G. Campbell (1863–1945). \textit{The Acts of the Apostles}. New York: Fleming H. Revell, 1924. 另引 \textit{Searchlights from the Word} 及 \textit{Exposition on the Whole Bible}。
-\item MacArthur, John (b. 1939). \textit{The MacArthur New Testament Commentary: Acts 1–12, 13–28}. Chicago: Moody Publishers. \\ 講道系列 "Acts" (44V1 起)，錄音與講章見 gty.org；本書所引各篇之講道編號見各章註明。
+\item MacArthur, John (1939–2025). \textit{The MacArthur New Testament Commentary: Acts 1–12, 13–28}. Chicago: Moody Publishers. \\ 講道系列 "Acts"，錄音與講章見 gty.org；本書所引各篇之講道編號見各章註明。
 \item Stott, John (1921–2011). \textit{The Message of Acts}. BST. Downers Grove: IVP, 1990.
 \end{itemize}
 
@@ -1147,7 +966,7 @@ $body$
 \section*{中文查經資源 Chinese-Language Bible Study Resources}
 
 \begin{itemize}
-\item 老弟兄（Elder Wong）查經法。\textbf{本書各章「老弟兄查經」並非逐字語錄}：現存資料中沒有老弟兄講解使徒行傳的第一手筆記，各節係編者按其一貫查經方法與語氣撮述而成，讀者不應視為其本人的原話。其查經方法之依據，見《約翰福音研讀》全書領受總綱。
+\item 老弟兄查經法。\textbf{本書各章「老弟兄查經」並非逐字語錄}：現存資料中沒有老弟兄講解使徒行傳的第一手筆記，各節係編者按其一貫查經方法與語氣撮述而成，讀者不應視為其本人的原話。其查經方法之依據，見《約翰福音研讀》全書領受總綱。
 \end{itemize}
 
 \section*{聖經版本 Bible Versions Used}
@@ -1168,7 +987,7 @@ $body$
 \addcontentsline{toc}{chapter}{附錄四：升天以後，主仍親自說話 (Appendix D: The Ascended Christ Still Speaks)}
 \markboth{}{}
 
-\noindent 使徒行傳不是「紅字聖經」——它記載的是教會的作為，不是耶穌在地上的言行。但正因如此，書中僅有的幾處主親自開口說話，格外值得留意：升天的主，並沒有停止對祂的教會說話。
+\noindent 使徒行傳不是「紅字聖經」——它記載的是教會的作為，不是耶穌在地上的言行。但正因如此，書中幾處主親自開口說話，格外值得留意（下表第一項在升天之前，作為對照）：升天的主，並沒有停止對祂的教會說話。
 
 {\small
 \begin{longtable}{@{}p{2.2cm}p{4.0cm}p{6.6cm}@{}}
@@ -1177,9 +996,11 @@ $body$
 \midrule
 \endhead
 1:7-8 & 升天之前，對使徒最後的吩咐 & 「你們就必得著能力……作我的見證」——全書的引擎，升天前留下的最後命令 \\
-9:4-6 & 大馬士革路上，向掃羅顯現 & 「掃羅，掃羅，你為甚麼逼迫我？」——逼迫教會就是逼迫祂自己；同一事件在22:7-10、26:14-18 由保羅親自複述兩次 \\
+9:4-6 & 大馬色路上，向掃羅顯現 & 「掃羅，掃羅，你為甚麼逼迫我？」——逼迫教會就是逼迫祂自己；同一事件在22:7-10、26:14-18 由保羅親自複述兩次 \\
+9:10-16 & 大馬色，在異象中對亞拿尼亞說話 & 「你只管去！他是我所揀選的器皿」——主親自差人接納掃羅 \\
 18:9-10 & 夜間異象，向在哥林多的保羅顯現 & 「不要怕，只管講，不要閉口……有我與你同在」——鼓勵懼怕退縮的僕人 \\
-23:11 & 夜間，向被囚在耶路撒冷的保羅顯現 & 「放心吧！你怎樣在耶路撒冷為我作見證，也必怎樣在羅馬為我作見證」——在最黑暗的時刻，重申異象仍要成就 \\
+22:17-21 & 耶路撒冷聖殿裏，保羅魂遊象外 & 「你去罷！我要差你遠遠的往外邦人那裡去」——差遣保羅往外邦人去 \\
+23:11 & 夜間，向被囚在耶路撒冷的保羅顯現 & 「放心罷！你怎樣在耶路撒冷為我作見證，也必怎樣在羅馬為我作見證」——在最黑暗的時刻，重申異象仍要成就 \\
 \bottomrule
 \end{longtable}
 }
@@ -1219,8 +1040,8 @@ $body$
 聖靈的位置 & 降在耶穌身上（路3:22；4:1, 14, 18） & 降在教會身上（徒2章起） \\
 地理方向 & 從加利利到耶路撒冷 & 從耶路撒冷到地極 \\
 場景收束 & 以升天畫下句點（路24:50-51） & 以升天重新起頭（徒1:9-11） \\
-篇幅 & 新約最長的福音書 & 新約最長的歷史敘事書 \\
-合計 & \multicolumn{2}{l}{兩卷合起來佔新約篇幅近四分之一} \\
+篇幅 & 新約最長的福音書 & 篇幅僅次於路加福音的新約書卷 \\
+合計 & \multicolumn{2}{l}{兩卷合起來超過新約篇幅的四分之一} \\
 \bottomrule
 \end{tabular}
 }
@@ -1229,8 +1050,8 @@ $body$
 \section*{路加福音記載、使徒行傳延續的線索}
 
 \begin{itemize}
-\item 大使命（路24:47-49 → 徒1:8）：「奉他的名傳悔改、赦罪的道，從耶路撒冷起首，直傳到萬邦」
-\item 聖靈的應許（路24:49 → 徒1:5, 2:1-4）：「等候從上頭來的能力」到「都被聖靈充滿」
+\item 大使命（路24:47-49 → 徒1:8）：「人要奉他的名傳悔改、赦罪的道，從耶路撒冷起直傳到萬邦」
+\item 聖靈的應許（路24:49 → 徒1:5, 2:1-4）：「直到你們領受從上頭來的能力」到「都被聖靈充滿」
 \item 耶路撒冷的中心性（路貫穿全書指向耶路撒冷 → 徒1-7章從耶路撒冷開始擴散）
 \item 受苦的先知傳統（路13:33-34 先知必須死在耶路撒冷 → 徒7章司提反、徒12章雅各殉道）
 \end{itemize}
@@ -1260,13 +1081,13 @@ $body$
 \vspace{0.3cm}
 
 \section*{1. 彼得：五旬節講道 (2:14-40)}
-\noindent\textbf{場合：}聖靈降臨後，回應「他們是灌滿了新酒」的譏誚\\
+\noindent\textbf{場合：}聖靈降臨後，回應「他們無非是新酒灌滿了」的譏誚\\
 \noindent\textbf{核心：}引用約珥書2:28-32與詩篇16、110篇，論證「你們釘在十字架上的這位耶穌，神已經立他為主，為基督了」(2:36)
 
 \vspace{0.2cm}
 \section*{2. 彼得：所羅門廊講道 (3:12-26)}
 \noindent\textbf{場合：}醫治瘸腿的人之後，回應群眾的驚訝\\
-\noindent\textbf{核心：}「你們卻把那聖潔公義者棄絕了」——呼籲以色列人悔改歸向那位「復興萬有」的彌賽亞
+\noindent\textbf{核心：}「你們棄絕了那聖潔公義者」——呼籲以色列人悔改，歸向那位「天必留他，等到萬物復興的時候」的彌賽亞
 
 \vspace{0.2cm}
 \section*{3. 彼得：公會前的答辯 (4:8-12)}
@@ -1276,12 +1097,12 @@ $body$
 \vspace{0.2cm}
 \section*{4. 司提反：公會前的歷史回顧 (7:2-53)}
 \noindent\textbf{場合：}被誣告褻瀆聖殿與律法，在公會前受審\\
-\noindent\textbf{核心：}縱覽亞伯拉罕、約瑟、摩西、聖殿的歷史，指出以色列人一貫「抗拒聖靈」，並反問：神豈住在人手所造的殿宇裏？
+\noindent\textbf{核心：}縱覽亞伯拉罕、約瑟、摩西、聖殿的歷史，指出以色列人一貫「抗拒聖靈」，並宣告「至高者並不住人手所造的」(7:48)
 
 \vspace{0.2cm}
 \section*{5. 保羅：彼西底安提阿會堂講道 (13:16-41)}
 \noindent\textbf{場合：}第一次宣教旅程，安息日在猶太會堂\\
-\noindent\textbf{核心：}從出埃及、士師、大衛，講到耶穌的死而復活，引用詩篇2、16篇與以賽亞書55章，宣告「因信這位耶穌得稱義」(13:39)
+\noindent\textbf{核心：}從出埃及、士師、大衛，講到耶穌的死而復活，引用詩篇2、16篇與以賽亞書55章，宣告「信靠這人，就都得稱義了」(13:39)
 
 \vspace{0.2cm}
 \section*{6. 保羅：雅典亞略巴古講道 (17:22-31)}
@@ -1290,8 +1111,8 @@ $body$
 
 \vspace{0.2cm}
 \section*{7. 保羅：向亞基帕王作見證 (26:2-29)}
-\noindent\textbf{場合：}在羅馬巡撫與猶太王面前受審，上告凱撒之前\\
-\noindent\textbf{核心：}親述大馬士革路上的異象與蒙召，見證「先知和摩西所說將來必成的事」，並反問亞基帕：「王信先知嗎？我知道你是信的」
+\noindent\textbf{場合：}上告於該撒之後、啟程往羅馬之前，在巡撫非斯都與亞基帕王面前分訴\\
+\noindent\textbf{核心：}親述大馬色路上的異象與蒙召，見證「先知和摩西所說將來必成的事」，並反問亞基帕：「你信先知麼？我知道你是信的」
 
 \vspace{0.3cm}
 \noindent\fcolorbox{ScriptureGold}{ScriptureBg}{%
@@ -1313,7 +1134,7 @@ $body$
 \addcontentsline{toc}{chapter}{附錄七：希臘文原文詞彙表 (Appendix G: Greek Word Glossary)}
 \markboth{}{}
 
-\noindent 本表彙整全書二十八章「原文研讀」小節出現的全部 156 個希臘文詞彙，依希臘字母順序排列，供查閱參考。
+\noindent 本表選錄全書二十八章「原文研讀」小節中的 156 個希臘文詞條，依希臘字母順序排列，供查閱參考；各章另有未收入本表的詞彙。
 
 {\small
 \begin{longtable}{@{}p{3.05cm}p{3.35cm}p{2.55cm}p{3.85cm}@{}}
@@ -1325,25 +1146,24 @@ $body$
 ἁγνίζω & hagnizō & 潔淨、行潔淨禮 & 21:24, 26 \\
 ἄγνωστος θεός & agnōstos theos & 未識之神（雅典人為避免得罪未被祭拜的神明所立的壇） & 17:23 \\
 ἀγράμματος καὶ ἰδιώτης & agrammatos kai idiōtēs & 沒有學問的、平民 & 4:13——公會對彼得、約翰的評價，和合本譯「沒有學問的小民」 \\
-αἵρεσις & hairesis & 教派、宗派（英譯 sect） & 24:5, 14——帖土羅用以貶低保羅；24:14原文清楚區分ὁδός與αἵρεσις兩詞，「這道」不等於「異端」，二者不可混為一詞 \\
+αἵρεσις & hairesis & 教派、宗派（英譯 sect） & 24:5, 14——帖士羅用以貶低保羅；24:14原文清楚區分ὁδός與αἵρεσις兩詞，「這道」不等於「異端」，二者不可混為一詞 \\
 ἀκριβέστερον & akribesteron & 更加詳細／更準確地 & 18:26 \\
-ἀκρογωνιαῖος & akrogōniaios & 房角石、基石 & 4:11，引自詩篇118:22——建築工人丟棄的石頭，成了整座建築承重的關鍵 \\
 ἀκωλύτως & akōlytōs & 不受阻礙地 & 28:31——全書最後一個字，此副詞形式在新約僅此一見 \\
 ἅλυσις & halysis & 鎖鏈 & 12:6-7——彼得「被兩條鐵鍊鎖著」，鐵鏈「就從他手上脫落下來」 \\
-ἀμάρτυρος & amartyros & 未留下見證的（形容詞） & 14:17——「未嘗不為自己留下證據」，原文是一個形容詞（α-privative + μάρτυς），非動詞，意即神從未讓自己「無見證」 \\
+ἀμάρτυρος & amartyros & 未留下見證的（形容詞） & 14:17——「為自己未嘗不顯出證據來」，原文是一個形容詞（α-privative + μάρτυς），非動詞，意即神從未讓自己「無見證」 \\
 ἀναθεματίζω & anathematizō & 起誓自咒、發重誓 & 23:12, 14——原文直譯「用咒詛咒詛自己」，比中文「起誓」更重，意指以自身性命作抵押 \\
 ἀνακρίνω & anakrinō & 仔細查考、審察（法庭用語，鑑定核實） & 17:11 \\
 ἀνάστασις & anastasis & 復活 & 17:18, 32 \\
 ἀνελήμφθη & anelēmphthē & 被接上升 & 1:2, 11——被動語態，強調耶穌是「被接」升天，不是自己飄走 \\
 ἀνθύπατος & anthypatos & 方伯（羅馬元老院省份的總督） & 18:12 \\
-ἀνίστημι & anistēmi & 起來 & 9:6, 8, 11, 34, 40 \\
+ἀνίστημι & anistēmi & 起來 & 9:6, 11, 34, 40 \\
 ἀπειθής & apeithēs & 不順從、悖逆 & 26:19「沒有違背」（οὐκ ἐγενόμην ἀπειθής）——直譯「我沒有變成不順從的人」 \\
 ἀπερίτμητος & aperitmētos & 未受割禮的（心與耳） & 7:51 \\
 ἀποκατάστασις & apokatastasis & 復興、恢復原狀 & 3:21——「萬物復興」，指萬物恢復到神原初創造的完整狀態 \\
 ἀπολογέομαι & apologeomai & 申辯、分訴 & 25:8——保羅的申辯，不是自保的技巧，而是澄清事實 \\
 ἀπολογία & apologia & 申辯、辯詞 & 22:1——保羅稱自己接下來要說的話為「申辯」，此字後來成為「護教學」(apologetics) 的字源 \\
 ἀπρόσκοπος & aproskopos & 無虧、不使人絆跌 & 24:16——CUV譯作「無虧」，兼有「不絆跌自己」與「不絆跌他人」雙重含意 \\
-Ἄρειος Πάγος & Areios Pagos & 亞略巴古，字面「戰神（Ares）之山」，… & 17:19, 22 \\
+Ἄρειος Πάγος & Areios Pagos & 亞略巴古，字面「戰神（Ares）之山」，即羅馬人所稱 Mars Hill & 17:19, 22 \\
 ἁρπάζω & harpazō & 奪去、提去 & 8:39 \\
 ἀρχηγός & archēgos & 開路先鋒、創始者、源頭 & 3:15——CUV譯作「主」；同一個字在5:31 CUV譯作「君王」，來2:10譯作「元帥」，來12:2譯作「創始成終」 \\
 ἀσκέω & askeō & 操練、鍛鍊自己 & 24:16——英文 "ascetic"（禁欲主義者）的字源；保羅描述持守良心是一種主動、持續的操練，不是被動的心境 \\
@@ -1351,11 +1171,11 @@ $body$
 αὐξάνω / πληθύνω & auxanō / plēthynō & 興旺、增多 & 12:24——同一組動詞在1:8的應許之後反覆出現，標記福音擴展的階段性總結 \\
 αὐτομάτη & automatē & 自動地 & 12:10——鐵門「自己」開了，衍生英文 automatic，強調這不是人力所能，是超自然的介入 \\
 ἀφορίζω & aphorizō & 分派、劃分出來 & 13:2 \\
-γλῶσσα & glōssa & 舌頭、語言 & 2:3-4, 11——路加所指的是真實可辨識的人類語言（各人「本地的鄉談」），不是無可辨識的音節 \\
+γλῶσσα & glōssa & 舌頭、語言 & 2:3-4, 11——路加所指的是真實可辨識的人類語言（各人「生來所用的鄉談」），不是無可辨識的音節 \\
 δεισιδαιμονέστερος & deisidaimonesteros & 敬畏鬼神／宗教心很重（字義中性，可褒可貶） & 17:22 \\
 δεισιδαιμονία & deisidaimonia & 宗教、敬鬼神的事 & 25:19——非斯都用來形容猶太教與基督信仰爭議的中性字，暴露他對「耶穌復活」這件事的無知與冷漠 \\
 δεκτός & dektos & 蒙悅納、可接受的 & 10:35 \\
-δέω / δεσμά & deō / desma & 捆綁；捆鎖 & 21:11, 13, 33 \\
+δέω & deō & 捆綁 & 21:11, 13, 33 \\
 διαβαίνω & diabas (diabainō) & 越過、渡過 & 16:9 \\
 διακονία / διακονέω & diakonia / diakoneō & 服事、供給 & 6:1-4——「天天的供給」（διακονία）與使徒「傳道」的「事」（διακονία τοῦ λόγου）原文同一字根，服事餐桌與服事話語，在原文沒有高低之分 \\
 διακρίνω & diakrinō & 疑惑、區別 & 10:20 \\
@@ -1364,44 +1184,45 @@ $body$
 διασῴζω & diasōzō & 帶領安全渡過、全然得救 & 27:44 \\
 δικαιόω & dikaioō & 稱義、宣告為義 & 13:39 \\
 διώκω & diōkō & 逼迫 & 9:4, 5 \\
-δυνάμεις τε οὐ τὰς τυχούσας & dynameis te ou tas tychousas & 非比尋常的異能 & 19:11——直譯「不是普通的神蹟」，路加刻意用雙重否定強調這些神蹟超乎尋常 \\
-δύναμις & dynamis & 能力、大能 & 1:8——衍生英文 dynamite，指足以炸開局面的能力，不是道德勇氣 \\
+δυνάμεις τε οὐ τὰς τυχούσας & dynameis te ou tas tychousas & 非比尋常的異能 & 19:11——直譯「不是普通的異能」，路加用否定的說法（曲言法）強調這些異能超乎尋常 \\
+δύναμις & dynamis & 能力、大能 & 1:8——不只是道德勇氣，是聖靈所賜作見證的能力 \\
 δωρεά & dōrea & 白白的恩賜 & 8:20 \\
-Ἑβραΐς / Ἑβραϊστί & Hebrais / Hebraisti & 希伯來話 & 22:2——很可能指當時猶太人日常使用的亞蘭語 \\
+Ἑβραΐς & Hebrais & 希伯來話 & 22:2——很可能指當時猶太人日常使用的亞蘭語 \\
 εἰδωλόθυτος & eidōlothytos & 祭過偶像的食物 & 15:29——四項禁戒之一，保羅在哥林多前書8-10章有更詳細的牧養處理 \\
-ἐκκλησία & ekklēsia & 聚集的群眾／蒙召出來的群體 & 19:32, 39, 41——本章三次用來指劇場裏那群「亂哄哄的聚集」，與新約書信裏「教會」的用法同一個字，形成尖銳的反諷 \\
+ἐκκλησία & ekklēsia & 聚集的群眾／蒙召出來的群體 & 19:32, 39, 41——本章三次用來指劇場裏那群「紛紛亂亂」的人，與新約書信裏「教會」的用法同一個字，形成尖銳的反諷 \\
 ἐκπέμπω & ekpempō & 差遣、打發出去 & 13:4 \\
 ἔκστασις & ekstasis & 魂遊象外、出神狀態 & 10:10 \\
 ἐκτενῶς & ektenōs & 切切地、迫切地 & 12:5——原意「伸展、拉緊」，形容禱告如繃緊的弓弦，不是例行公事的祈求 \\
 ἐκχέω & ekcheō & 澆灌、傾倒 & 2:17-18, 33——約珥書「澆灌」的動詞，強調聖靈的臨到是慷慨、滿溢的傾倒，不是節制的滴落 \\
-Ἕλλην & Hellēn & 希臘人（此處指外邦人） & 11:20 \\
-ἔμφοβος γενόμενος & emphobos genomenos & 甚覺恐懼 & 24:25——腓力斯聽見公義、節制、將來的審判，這是他在全書中唯一一次流露出的真實反應 \\
+Ἕλλην & Hellēn & 希利尼人（此處指外邦人） & 11:20——此處有異文：SBLGNT 作 Ἑλληνιστάς，另有抄本作 Ἕλληνας（和合本「希利尼人」） \\
+ἔμφοβος γενόμενος & emphobos genomenos & 甚覺恐懼 & 24:25——腓力斯聽見公義、節制、將來的審判，經文記他「甚覺恐懼」 \\
 ἐπικαλέομαι Καίσαρα & epikaleomai Kaisara & 上告於該撒 & 25:11-12, 21, 25——羅馬公民的法定用語，一經說出，案件管轄權即刻轉移到皇帝手中 \\
 ἐπίσκοπος & episkopos & 監督、督導者 & 20:28 \\
 ἐπιστηρίζω & epistērizō & 堅固、扶持 & 14:22——複合詞，字面有「從旁撐住」之意，用於軟弱、初信的人 \\
-ἕτοιμος & hetoimos & 預備好、甘心 & 21:13 \\
+ἑτοίμως & hetoimōs & 預備好、甘心 & 21:13 \\
 εὐαγγελίζω & euangelizō & 傳講好消息 & 8:4, 12, 25, 35, 40 \\
-εὐθυμέω & euthymeō & 放心、心裏歡喜、鼓起勇氣 & 27:22, 25, 36 \\
+εὐθυμέω & euthymeō & 放心、心裏歡喜、鼓起勇氣 & 27:22, 25, 36（36節為形容詞 εὔθυμος） \\
 εὐνοῦχος & eunouchos & 太監 & 8:27 \\
 Εὐρακύλων & Eurakylōn & 友拉革羅（東北暴風） & 27:14 \\
 Εὔτυχος & Eutychos & 猶推古（人名，意為「幸運的」） & 20:9 \\
 ἔχιδνα & echidna & 毒蛇 & 28:3——同一個字，施洗約翰曾用來斥法利賽人「毒蛇的種類」（太3:7），此處卻是一條真實的蛇 \\
 ἕως ἐσχάτου τῆς γῆς & heōs eschatou tēs gēs & 直到地極 & 1:8——呼應以賽亞書49:6「我還要使你作外邦人的光，叫你施行我的救恩，直到地極」 \\
-ζηλωτής & zēlōtēs & 熱心的人 & 22:3——保羅自稱「熱心事奉神」，與昔日逼迫教會的熱心（加1:14）是同一個字 \\
+ζηλωτής & zēlōtēs & 熱心的人 & 22:3——保羅自稱「熱心事奉神」；加1:14 他回顧自己「為我祖宗的遺傳更加熱心」，參腓3:6 \\
 ζυγός & zygos & 軛 & 15:10——彼得稱律法為「我們祖宗和我們所不能負的軛」 \\
 ηὔξανεν καὶ ἴσχυεν & ēuxanen kai ischuen & 大大興旺，而且得勝 & 19:20——兩個未完成式動詞並列，描述「道」像活物一樣持續生長、持續得勝，是全書第五句「道的增長」總結 \\
-θαρσέω & tharseō & 放心、壯膽 & 23:11——主對保羅說的第一個字，命令式 \\
-θάρσος & tharsos & 壯膽、勇氣（動詞λαμβάνω θάρσος「拿起勇… & 28:15——保羅見了迎接的弟兄，就「放心壯膽」 \\
+θαρσέω & tharseō & 放心、壯膽 & 23:11——主在這次顯現中所說的第一個字，命令式 \\
+θάρσος & tharsos & 壯膽、勇氣（動詞λαμβάνω θάρσος「拿起勇氣」） & 28:15——保羅見了迎接的弟兄，就「放心壯膽」 \\
 θλῖψις & thlipsis & 艱難、患難、壓迫 & 14:22——本章鑰詞。原文複數「θλίψεων」，強調不止一種苦難 \\
 θύρα & thyra & 門 & 14:27——「神怎樣為外邦人開了信道的門」 \\
-ἴασις & iasis & 醫治（名詞） & 4:30——與動詞 ἰάομαι 同字根，這裏是名詞形式，指神藉聖僕耶穌的名「伸出手來」所行的醫治 \\
-ἵστημι & hestōta & 站立（現在式分詞） & 7:55-56 \\
+ἴασις & iasis & 醫治（名詞） & 4:30——與動詞 ἰάομαι 同字根，這裏是名詞形式；教會求神「伸出你的手來醫治疾病」 \\
+ἵστημι & hestōta & 站立（完成式分詞，表持續的狀態） & 7:55-56 \\
 καθαρίζω & katharizō & 潔淨 & 10:15 \\
 καιροὶ ἀναψύξεως & kairoi anapsyxeōs & 舒爽、更新的時候 & 3:19-20——「安舒的日子」，字面指「喘息、復甦的時候」 \\
 κατανύσσομαι & katanyssomai & 扎心、刺透 & 2:37——全新約僅此一次，字面意思是「被刺穿」，形容話語如利刃刺入良心 \\
-κατηγορέω & katēgoreō & 控告 & 25:5, 7, 11, 16, 18——全章的控訴始終「不能證實」（25:7） \\
+κατηγορέω & katēgoreō & 控告 & 25:5, 11, 16——猶太人的控告始終「不能證實」（25:7） \\
+κεφαλὴ γωνίας & kephalē gōnias & 房角的頭塊石頭 & 4:11，引自詩篇118:22——匠人所棄的石頭，成了房角的頭塊石頭 \\
 κλῆρος & klēros & 籤、份 & 1:17, 26——同一個字根既指「職份」也指「抽籤」，後來衍生英文 clergy（聖職人員） \\
-κοινός & koinos & 俗、污俗、共同的 & 10:14-15, 28 \\
+κοινός & koinos & 俗、污俗、共同的 & 10:14, 28；11:8 \\
 κυβερνήτης & kybernētēs & 掌船的、船長 & 27:11 \\
 κωλυθέντες / οὐκ εἴασεν & kōlythentes / ouk eiasen & 禁止 / 不許 & 16:6-7 \\
 λαός & laos & 百姓／子民 & 18:10 \\
@@ -1413,7 +1234,7 @@ $body$
 μαίνομαι & mainomai & 瘋狂、失去理智 & 26:24-25——非斯都的指控用詞 \\
 μακάριον & makarion & 有福的 & 20:35 \\
 μάρτυς & martys & 見證人 & 1:8——此字後來衍生英文 martyr（殉道者），見證與殉道自古一體兩面 \\
-μάταιος & mataios & 虛妄、虛空 & 14:15——保羅稱異教偶像為「虛妄的事」 \\
+μάταιος & mataios & 虛妄、虛空 & 14:15——保羅勸人離棄偶像敬拜這些「虛妄」 \\
 μετανοέω & metanoeō & 悔改，心思的轉向 & 17:30 \\
 μετάνοια & metanoia & 悔改 & 11:18 \\
 Ναζωραῖος & Nazōraios & 拿撒勒人 & 22:8——復活的主向保羅自我介紹的稱號 \\
@@ -1428,22 +1249,22 @@ $body$
 παροξυσμός & paroxysmos & 激烈的爭執 & 15:39——直譯「尖銳的摩擦」，衍生英文 paroxysm（突發、劇烈發作） \\
 παρρησία & parrēsia & 放膽、坦然無懼的言論 & 4:13, 29, 31——本章鑰詞；原意指公民在公共場合暢所欲言的權利 \\
 παρρησιάζομαι & parrēsiazomai & 放膽傳講 & 9:27, 29 \\
-πείθω & peithō & 說服、勸服 & 26:28——亞基帕的回應，見下節討論 \\
+πείθω & peithō & 說服、勸服 & 26:28——亞基帕的回應「你想少微一勸」 \\
 πειράζω & peirazō & 試探 & 5:9 \\
 περιεποιήσατο & periepoiēsato & 買來、贏得為己有 & 20:28 \\
 περιτέμνω & peritemnō & 行割禮 & 15:1, 5——整章爭議的起點，是否需要這個亞伯拉罕之約的記號 \\
 πίστις & pistis & 信心 & 6:5——司提反「大有信心、聖靈充滿」，信心先於下文所記的能力（6:8） \\
 πλήρης πνεύματος ἁγίου & plērēs pneumatos hagiou & 滿有聖靈 & 7:55 \\
-πλήρης πνεύματος [ἁγίου] καὶ σοφίας & plērēs pneumatos (hagiou) kai sophias & 被聖靈充滿、智慧充足 & 6:3, 5——揀選七人的資格；聖靈的充滿與屬靈的智慧並列，缺一不可 \\
+πλήρης πνεύματος [ἁγίου] καὶ σοφίας & plērēs pneumatos (hagiou) kai sophias & 被聖靈充滿、智慧充足 & 6:3（參6:5）——揀選七人的資格；聖靈的充滿與屬靈的智慧並列，缺一不可 \\
 πνεῦμα & pneuma & 靈；聖靈 & 21:4 \\
 πνεῦμα πύθωνα & pneuma pythōna & 占卜的靈（畢冬靈） & 16:16 \\
-πνοή / πνεῦμα & pnoē / pneuma & 氣息、風、靈 & 2:2——同一字根既指自然界的風，也指神的靈，呼應創世記2:7神吹氣、以西結書37章枯骨復活的異象 \\
+πνοή / πνεῦμα & pnoē / pneuma & 氣息、風、靈 & 2:2, 4——同一字根既指自然界的風，也指神的靈，呼應創世記2:7神吹氣、以西結書37章枯骨復活的異象 \\
 πρεσβύτεροι & presbyteroi & 長老 & 20:17 \\
 πρὸς κέντρα λακτίζειν & pros kentra laktizein & 用腳踢刺棒 & 26:14——希臘世界慣用的成語（喻徒勞抗拒），路加保留了這句希臘化的俗語，未見於舊約 \\
-προσκαρτερέω & proskartereō & 專心、持續不放鬆地委身於一件事 & 6:4——本章鑰詞「專心」的原文；同一詞也用於早期教會「恆心遵守使徒的教訓」（2:42）、「同心合意地恆切禱告」（1:14, 2:46） \\
+προσκαρτερέω & proskartereō & 專心、持續不放鬆地委身於一件事 & 6:4——本章鑰詞「專心」的原文；同一詞也用於早期教會「恆心遵守使徒的教訓」（2:42）、「同心合意的恆切禱告」（1:14；2:46 也用同一個詞） \\
 προσωπολήμπτης & prosōpolēmptēs & 偏待人、看外貌待人的人 & 10:34 \\
-πρόσωπον ἀγγέλου & prosōpon angelou & 天使的面貌 & 6:15——不是司提反容貌真的改變，是聖靈的同在使公會的人無法直視他的平靜 \\
-προφητεύω & prophēteuō & 說預言 & 21:9, 10-11 \\
+πρόσωπον ἀγγέλου & prosōpon angelou & 天使的面貌 & 6:15——公會的人定睛看他，見他的面貌好像天使的面貌；經文沒有進一步解釋 \\
+προφητεύω & prophēteuō & 說預言 & 21:9（10節另有名詞 προφήτης） \\
 προφήτης & prophētēs & 先知 & 3:22-23——引自申18:15-19，彼得宣告耶穌就是那位先知的應驗 \\
 Ῥωμαῖος & Rhōmaios & 羅馬公民 & 22:25-29——保羅表明身份的關鍵詞，決定他能否免受鞭刑 \\
 σεισμὸς μέγας & seismos megas & 大地震 & 16:26 \\
@@ -1455,18 +1276,18 @@ $body$
 σκωληκόβρωτος & skōlēkobrōtos & 被蟲咬蝕 & 12:23——全新約僅此一次，複合字由「蟲」與「咬蝕」組成，描述希律死狀的具體與難堪 \\
 σουδάρια ἢ σιμικίνθια & soudaria ē simikinthia & 手巾或圍裙 & 19:12——保羅工作時所用的汗巾、圍裙，神藉此行醫治，並非物件本身有魔力 \\
 σοφία & sophia & 智慧 & 6:3, 10——與聖靈同列的資格，也是司提反辯論時「眾人敵擋不住」的原因 \\
-σπερμολόγος & spermologos & 字面指啄食穀粒殘屑的雀鳥，引申為拾人牙慧、… & 17:18 \\
+σπερμολόγος & spermologos & 字面指啄食穀粒殘屑的雀鳥，引申為拾人牙慧、東拼西湊講閒話的人——「胡言亂語的」 & 17:18 \\
 συνείδησις & syneidēsis & 良心 & 24:16——本章鑰詞，字面意為「與……同知」，指人內裏那能同時知曉自己行為與神旨意的官能 \\
 συνείχετο τῷ λόγῳ & syneicheto tō logō & 為道迫切／被道約束 & 18:5 \\
 συνωμοσία & synōmosia & 同謀、密謀 & 23:13——字根含「一同起誓」之意，呼應23:12的咒誓動作 \\
 σωθῶ / σωθήσῃ（σῴζω） & sōthō / sōthēsē (sōzō) & 得救 & 16:30-31 \\
 σωτηρία & sōtēria & 拯救、救恩 & 4:12——「除他以外，別無拯救」，全篇答辯收束在這一個名詞上 \\
-σωφροσύνη & sōphrosynē & 清醒、明白、節制 & 26:25——保羅回應非斯都「你瘋了」的指控，針鋒相對地用「真實明白話」（ἀλήθεια καὶ σωφροσύνη）自辯 \\
+σωφροσύνη & sōphrosynē & 清醒、明白、節制 & 26:25——保羅回應非斯都「你癲狂了罷」的指控，針鋒相對地用「真實明白話」（ἀλήθεια καὶ σωφροσύνη）自辯 \\
 τὰ περίεργα & ta perierga & 邪術書、繁瑣詭祕之術 & 19:19「行邪術的」——字面意思是「多此一舉、故弄玄虛之事」，指涉聲稱能操控超自然力量的行業 \\
 τάσσω & tassō（完成被動分詞） & 指定、預定 & 13:48 \\
 τοῖχε κεκονιαμένε & toiche kekoniamene & 粉飾的牆 & 23:3——κονιάω意為「塗白灰」，保羅用來揭穿亞拿尼亞外表守法、內裏違法的假面 \\
 τρίστεγον & tristegon & 三層樓 & 20:9 \\
-ὑπηρέτης & hypēretēs & 執事、僕役 & 26:16「派你作執事」——原指划槳的下層船員，喻順服差遣、不問去向 \\
+ὑπηρέτης & hypēretēs & 執事、僕役 & 26:16「派你作執事」——指聽命於上級、供差遣的僕役 \\
 φαντασία & phantasia & 排場、威勢 & 25:23——「大張威勢」原文本義即「表演、外觀」，與保羅樸素的鎖鏈形成強烈對比 \\
 φόβος μέγας & phobos megas & 大大懼怕 & 5:5, 11 \\
 φῶς & phōs & 光 & 13:47 \\
@@ -1474,7 +1295,7 @@ $body$
 χάρις καὶ δύναμις & charis kai dynamis & 恩惠與能力 & 6:8——司提反事奉的兩極：得人喜悅的恩惠、行神蹟奇事的能力，兩者同出一位聖靈 \\
 χειροποίητος & cheiropoiētos & 人手所造的 & 7:48 \\
 χειροτονέω & cheirotoneō & 選立、按立 & 14:23——原意與「舉手」有關（cheir手＋teinō伸出），此處指使徒鄭重選立長老 \\
-χιλίαρχος & chiliarchos & 千夫長 & 23:10, 15, 17-19, 22-24——羅馬千人隊指揮官，本章的關鍵保護者 \\
+χιλίαρχος & chiliarchos & 千夫長 & 23:10, 15, 17-19, 22——羅馬千人隊指揮官，本章的關鍵保護者 \\
 Χριστιανός & Christianos & 基督徒 & 11:26（新約首次出現，另見26:28、彼前4:16） \\
 ψεύδομαι & pseudomai & 說謊、欺騙 & 5:3-4 \\
 \bottomrule
@@ -1501,7 +1322,7 @@ $body$
 \end{minipage}}
 
 \vspace{0.3cm}
-\noindent 本計劃依全書三大部分（1:8的地理結構）分為四週。
+\noindent 本計劃依全書三大部分（1:8的地理結構）分為四週，最後再回頭讀專題四章（29-32章）。
 
 \section*{第一週：耶路撒冷教會 (1-7章)}
 
@@ -1549,7 +1370,7 @@ $body$
 13-14 & 第一次宣教旅程 & 面對拒絕與逼迫，我還願意「轉向外邦人」嗎？ \\
 15 & 耶路撒冷大會 & 我有沒有給恩典加上自己的條件？ \\
 16-18 & 第二次宣教旅程 & 監獄中還能唱詩讚美——我的患難裡有沒有讚美？ \\
-19-20 & 第三次宣教旅程 & 「無論做甚麼」都當作是給主做的——我今天的工作是嗎？ \\
+19-20 & 第三次宣教旅程 & 「施比受更為有福」(20:35)——我今天的工作與服事，是先給，還是先算計？ \\
 \bottomrule
 \end{longtable}
 }
@@ -1565,7 +1386,24 @@ $body$
 \endhead
 21-23 & 被捕與審判 & 明知前路有捆鎖患難，我還願意「往耶路撒冷去」嗎？ \\
 24-26 & 為道申辯 & 面對質疑，我能像保羅一樣，把話題帶回耶穌的死而復活嗎？ \\
-27-28 & 航向羅馬 & 全書「暢通無阻」地結束——我今天的見證，有沒有被什麼攔阻？ \\
+27-28 & 航向羅馬 & 全書以「並沒有人禁止」結束——我今天的見證，有沒有被什麼攔阻？ \\
+\bottomrule
+\end{longtable}
+}
+
+\section*{回頭看：四條線 (29-32章)}
+
+{\small
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}p{1.55cm}p{4.36cm}p{7.27cm}@{}}
+\toprule
+\textbf{章} & \textbf{標題} & \textbf{帶入的問題} \\
+\midrule
+\endhead
+29 & 聖靈的作為 & 我讀行傳時，是在找一個公式，還是在看那位聖靈怎樣親自帶領？ \\
+30 & 禱告的教會 & 我生活裏的重要開端之前，有沒有禱告的位置？ \\
+31 & 越過界線 & 我的圍牆在哪裏？誰是我還沒有走近的人？ \\
+32 & 差遣與治理 & 我在教會裏被託付的是甚麼？我怎樣回應被差遣的呼召？ \\
 \bottomrule
 \end{longtable}
 }
@@ -1617,7 +1455,7 @@ John MacArthur 逐節解經、G. Campbell Morgan 屬靈組織分析，
 直到地極，作我的見證。」\\[0.4em]
 {\itshape
 A chapter-by-chapter study of all 28 chapters of Acts,
-integrating Elder Wong's teaching, John MacArthur's verse-by-verse
+integrating the Elder Brother's way of studying Scripture, John MacArthur's verse-by-verse
 exposition, and G. Campbell Morgan's spiritual analysis —
 framed by Acts 1:8's outline: Jerusalem, Judea and Samaria,
 and the remotest part of the earth.}
