@@ -151,6 +151,7 @@ add_volume "卷首 · 定位 (Orientation)" \
 add_front "$INPUT_DIR/00-overview.md"
 add_front "$INPUT_DIR/00a-hebrews-position.md"
 add_front "$INPUT_DIR/00b-better-spine.md"
+add_front "$INPUT_DIR/00c-old-testament-foundation.md"
 
 # 全書領受總綱
 if [ -f "$STUDY_FILE" ]; then

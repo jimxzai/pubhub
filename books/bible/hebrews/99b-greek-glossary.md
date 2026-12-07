@@ -37,6 +37,7 @@ publisher: 三書精讀出版系統
 | *ἀρχηγὸς καὶ τελειωτής* | archēgos kai teleiōtēs | 創始者和成終者 | 12 |
 | *ἀφιλάργυρος* | aphilargyros | 不貪愛錢財 | 13 |
 | *ἀφορῶντες* | aphorōntes | 仰望 | 12\textsuperscript{鑰} |
+| *βοηθέω* | boētheō | 搭救、幫助 | 2 |
 | *γάλα* | gala | 奶 | 5 |
 | *γεγυμνασμένα (γυμνάζω)* | gegymnasmena | 操練 | 5 |
 | *γεύομαι* | geuomai | 嘗過 | 6 |
@@ -51,6 +52,7 @@ publisher: 三書精讀出版系統
 | *ἔξω τῆς παρεμβολῆς* | exō tēs parembolēs | 營外 | 13\textsuperscript{鑰} |
 | *εὐλάβεια* | eulabeia | 虔誠、敬畏 | 5 |
 | *ἐφάπαξ* | ephapax | 一次（並永遠） | 9\textsuperscript{鑰}、10 |
+| *ἐχθὲς καὶ σήμερον* | echthes kai sēmeron | 昨日與今日 | 13 |
 | *θεράπων* | therapōn | 僕人 | 3 |
 | *ἱλάσκομαι* | hilaskomai | 挽回、贖罪 | 2 |
 | *ἱλαστήριον* | hilastērion | 施恩座 | 9 |
@@ -62,7 +64,7 @@ publisher: 三書精讀出版系統
 | *κεφάλαιον* | kephalaion | 要點、總結 | 8 |
 | *κληρονόμος* | klēronomos | 承受者、繼承人 | 1 |
 | *κρείττων* | kreittōn | 更美 | 1\textsuperscript{鑰} |
-| *λειτουργία* | leitourgia | 服役、事奉 | 1 |
+| *λειτουργικός* | leitourgikos | 服役的 | 1 |
 | *λειτουργός* | leitourgos | 執事、服事者 | 8 |
 | *λόγος* | logos | 道、話語 | 4 |
 | *λύτρωσις* | lytrōsis | 救贖 | 9 |
@@ -92,7 +94,7 @@ publisher: 三書精讀出版系統
 | *σκληρύνω* | sklērunō | 硬著、剛硬 | 3 |
 | *σπουδάζω* | spoudazō | 竭力、殷勤 | 4 |
 | *στερεὰ τροφή* | sterea trophē | 乾糧、堅固的食物 | 5 |
-| *συμπαθέω* | sympatheō | 同情、體恤 | 2、4 |
+| *συμπαθέω* | sympatheō | 體恤、同情 | 4 |
 | *συνείδησις* | syneidēsis | 良心 | 9 |
 | *τάξις* | taxis | 等次、班次 | 7 |
 | *τελειόω* | teleioō | 完全、成全 | 2、10 |
@@ -104,6 +106,5 @@ publisher: 三書精讀出版系統
 | *φιλοξενία* | philoxenia | 接待客旅 | 13 |
 | *φωτίζω* | phōtizō | 蒙光照 | 6 |
 | *χαρακτήρ* | charaktēr | 印記、真像 | 1 |
-| *χθὲς καὶ σήμερον* | chthes kai sēmeron | 昨日與今日 | 13 |
 
-共 89 條詞目。
+共 90 條詞目。

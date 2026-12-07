@@ -48,12 +48,12 @@ names = sorted(ALIAS, key=len, reverse=True)
 REF = re.compile(r'(?<![一-鿿])(' + '|'.join(map(re.escape, names)) + r')\s?(\d{1,3}):(\d{1,3}(?:-\d{1,3})?)')
 
 def where(f):
-    for pre, lab in (('000-','前言'),('00a','卷首·定位'),('00b','卷首·骨幹'),('00-','概覽'),
+    for pre, lab in (('000-','前言'),('00a','卷首·定位'),('00b','卷首·骨幹'),('00c','卷首·舊約'),('00-','概覽'),
                      ('99-app','附錄'),('99-out','卷末'),('999','跋'),('elder','總綱')):
         if f.startswith(pre): return lab
     return '第%d章' % int(f[:2]) if f[:2].isdigit() else f
 
-SORTKEY = {'前言':-6,'概覽':-5,'卷首·定位':-4,'卷首·骨幹':-3,'總綱':-2}
+SORTKEY = {'前言':-6,'概覽':-5,'卷首·定位':-4,'卷首·骨幹':-3,'卷首·舊約':-2.5,'總綱':-2}
 def loc_sort(l):
     if l in SORTKEY: return SORTKEY[l]
     if l.startswith('第'): return int(re.search(r'\d+', l).group())
@@ -208,7 +208,7 @@ HIST = [
 ]
 
 def _where(fn):
-    for pre, lab in (('000-', '前言'), ('00a', '卷首·定位'), ('00b', '卷首·骨幹'),
+    for pre, lab in (('000-', '前言'), ('00a', '卷首·定位'), ('00b', '卷首·骨幹'), ('00c', '卷首·舊約'),
                      ('00-', '概覽'), ('99-app', '附錄一'), ('99a', '附錄二'),
                      ('99b', '附錄三'), ('99c', '附錄四'), ('99-out', '卷末'),
                      ('999', '跋'), ('elder', '總綱')):
@@ -216,7 +216,7 @@ def _where(fn):
             return lab
     return '第%d章' % int(fn[:2]) if fn[:2].isdigit() else fn
 
-_ORD = {'前言': -6, '概覽': -5, '卷首·定位': -4, '卷首·骨幹': -3, '總綱': -2}
+_ORD = {'前言': -6, '概覽': -5, '卷首·定位': -4, '卷首·骨幹': -3, '卷首·舊約': -2.5, '總綱': -2}
 def _lsort(l):
     if l in _ORD: return _ORD[l]
     if l.startswith('第'): return int(re.search(r'\d+', l).group())
