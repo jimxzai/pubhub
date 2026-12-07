@@ -30,7 +30,7 @@ publisher: 三書精讀出版系統
 | 12 | 12a-millennium, 12b-great-white-throne | 20章 |
 | 13 | 13a-new-heaven-new-earth, 13b-new-jerusalem | 21:1-22:5 |
 | 14 | 14-epilogue | 22:6-21 |
-| 15 | 15a-gods-will, 15b-christ-returns, 15c-final-judgment | 卷末專題三章（不佔經文範圍；每章載摩根一句、麥克阿瑟講道一至二句；15b 另有奧古斯丁一條、15c 另有兩條） |
+| 15 | 15a-gods-will, 15b-christ-returns, 15c-final-judgment | 卷末專題三章（不佔經文範圍；每章載摩根一句、麥克阿瑟講道一至二句；15a 另有奧古斯丁《信望愛手冊》一條、15b 另有《上帝之城》一條、15c 另有兩條） |
 
 ## 一、G. Campbell Morgan, *Morgan's Exposition on the Whole Bible* (1959)
 
@@ -54,7 +54,7 @@ publisher: 三書精讀出版系統
 
 本書帶引號的每一句摩根與麥克阿瑟引句，均以上列來源的下載全文為據，經 `scripts/verify-citations.py`（摩根）與 `scripts/verify-sermon-quotes.py`（麥克阿瑟）逐句機器核對，2026年9月核對結果為全數 35 章、共 35 條摩根引句、35 條以上麥克阿瑟講道引句，逐字相符（verbatim OK / OK），零 DRIFT、零 MISS（卷末專題三章另計，見下文）。教父期與改革宗時期（愛任紐、奧古斯丁、布靈格等）之段落，除另有註明出處查證者外，屬編者依其著作要旨所作之中文撮述，非逐字翻譯，已於各章「歷代注疏」節首以體例說明標示。
 
-卷末專題〈主必再來〉（15b）載奧古斯丁《上帝之城》第二十卷一章的一條、〈最後的審判〉（15c）載十四章、十五章的兩條，共三條逐字引文（英譯 Marcus Dods，公有領域，`newadvent.org/fathers/120120.htm`）；這三條已核對為逐字相符（其餘各章的教父段落未經此核對，仍依上文所述為要旨撮述）；原文存為 `.sources/augustine-city-of-god-xx.txt`，以 `scripts/verify-citations.py books/bible/revelation --heading 奧古斯丁 --source books/bible/revelation/.sources/augustine-city-of-god-xx.txt` 核對為逐字相符。第十二章（12b）所述奧古斯丁一節仍為要旨撮述，非逐字。
+卷末專題〈主必再來〉（15b）載奧古斯丁《上帝之城》第二十卷一章的一條、〈最後的審判〉（15c）載十四章、十五章的兩條，共三條逐字引文（英譯 Marcus Dods，公有領域，`newadvent.org/fathers/120120.htm`）；這三條已核對為逐字相符（其餘各章的教父段落未經此核對，仍依上文所述為要旨撮述）；原文存為 `.sources/augustine-city-of-god-xx.txt`，以 `scripts/verify-citations.py books/bible/revelation --heading 奧古斯丁 --source books/bible/revelation/.sources/augustine-city-of-god-xx.txt` 核對為逐字相符。第十二章（12b）所述奧古斯丁一節仍為要旨撮述，非逐字。卷末專題〈神的旨意〉（15a）另載奧古斯丁《信望愛手冊》（Enchiridion）102 章一條逐字引文（英譯 J. F. Shaw，公有領域，`newadvent.org/fathers/1302.htm`；原文存為 `.sources/augustine-enchiridion.txt`），以 `scripts/verify-citations.py books/bible/revelation --heading 奧古斯丁 --source books/bible/revelation/.sources/augustine-enchiridion.txt` 核對為逐字相符。
 
 ## 逐章引句一覽 (Citations by Chapter)
 
