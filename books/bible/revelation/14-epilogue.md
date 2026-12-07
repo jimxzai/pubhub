@@ -229,7 +229,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：晨星與呼求 (Ask Elder Wong)
+### 老弟兄查經：晨星與呼求 (Ask the Elder Brother)
 
 **精義一句話**：全卷啟示錄以基督的應許「我必快來」開始收尾的樂章，也以教會的回應「主耶穌阿，我願你來」畫下句點——這一應一答，是每個世代信徒都當說出的禱告。
 

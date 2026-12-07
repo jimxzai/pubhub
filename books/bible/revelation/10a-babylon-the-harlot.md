@@ -210,7 +210,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：大淫婦巴比倫 (Ask Elder Wong)
+### 老弟兄查經：大淫婦巴比倫 (Ask the Elder Brother)
 
 **精義一句話**：無論邪惡的聯盟看起來多麼龐大複雜，14節這句宣告始終是全章的定音錘——「羔羊必勝過他們，因為羔羊是萬主之主、萬王之王」。
 

@@ -202,7 +202,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：撒但被捆綁與第一次復活 (Ask Elder Wong)
+### 老弟兄查經：撒但被捆綁與第一次復活 (Ask the Elder Brother)
 
 **精義一句話**：無論你對千禧年的具體細節持何種立場，這段經文最核心、最不容爭議的信息是：忠心至死的見證，絕不會被神遺忘，而必得著復活與一同掌權的尊榮。
 

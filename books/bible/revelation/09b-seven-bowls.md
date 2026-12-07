@@ -221,7 +221,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：七碗與「並不悔改」的心 (Ask Elder Wong)
+### 老弟兄查經：七碗與「並不悔改」的心 (Ask the Elder Brother)
 
 **精義一句話**：審判能使人痛苦，卻不能使人悔改——唯有恩典能軟化一顆頑梗的心，這正是十字架比審判更偉大的地方。
 

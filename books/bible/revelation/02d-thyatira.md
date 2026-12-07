@@ -205,7 +205,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：推雅推喇教會 (Ask Elder Wong)
+### 老弟兄查經：推雅推喇教會 (Ask the Elder Brother)
 
 **精義一句話**：推雅推喇教會的問題不是缺少美德，而是把美德用錯了地方——真正的愛心，不能沒有分辨與拒絕邪惡的勇氣。
 

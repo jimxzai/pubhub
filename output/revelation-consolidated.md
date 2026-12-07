@@ -1,6 +1,6 @@
 ---
-title: "得勝之冠"
-subtitle: "啟示錄研讀 Revelation Deep Study — 2026 整編版"
+title: "我必快來"
+subtitle: "持守你的冠冕 · 啟示錄研讀 Revelation Deep Study — 2026 整編版"
 author: "PubHub 三書精讀系統"
 date: "2026年8月"
 publisher: "三書精讀出版系統"
@@ -46,6 +46,8 @@ copyright: |
 教會的異象始終簡單：**以整本聖經為根基，以認識耶穌基督為中心，以生命的領受為目標**——\textcolor{ScriptureGold}{\textbf{在每一卷書、每一章、每一節裡，看見耶穌。}}「你研讀聖經，卻沒有看見耶穌——那本書等於白讀了。」
 
 這一冊查考的是**聖經的最後一卷書**。許多人打開啟示錄，是想看清獸、數字與時間表；這卷書自己卻在第一句話裡說明了它是甚麼：**「耶穌基督的啟示」**（啟 1:1）。它是六十六卷書中唯一應許讀的人有福的一卷（啟 1:3），因為幔子在這裡揭開，叫受患難的教會看見天上的實況——\textcolor{ScriptureGold}{\textbf{寶座立定，羔羊得勝，末後一頁早已寫好。}}讀啟示錄不是為滿足好奇心，是為堅固信心。
+
+本書取名《我必快來》。這話在啟示錄末章說了三次（22:7、12、20）；在給非拉鐵非教會的信裏，主也說了，並且緊接著吩咐：「你要持守你所有的，免得人奪去你的冠冕」（3:11）。**主的話在前，人的回應在後：祂要來，你當持守。** 「快」不是叫人推算日期——那日子沒有人知道（太 24:36）；它叫人天天預備。
 
 本書各章的領受只署「老弟兄」與「週四查經班」，不寫姓名——這是帶領者自己的心願。他的理由，施洗約翰早已替他說了：\textcolor{ScriptureGold}{\textbf{「他必興旺，我必衰微。」}}（約 3:30）這本書若叫人記住了某個名字，它就失敗了；若叫人看見了那位「曾死過，現在又活了」的，名字有沒有印在紙上，就一點也不要緊。
 
@@ -303,7 +305,7 @@ copyright: |
 \newpage
 
 
-# 得勝之冠的位置 (Where Revelation Stands)
+# 啟示錄的位置 (Where Revelation Stands)
 
 > 讀啟示錄之前，先站遠一點，看它在整本聖經裡的位置。位置看對了，一半的難處就沒有了。
 
@@ -312,6 +314,10 @@ copyright: |
 ## 老弟兄精義一句話
 
 **聖經以一個園子開卷，以一座城收卷——創世記失去的，啟示錄一樣一樣找了回來，而且找回來的比失去的更多。**
+
+---
+
+本書取名《我必快來》。這話在啟示錄末章說了三次（22:7、12、20）；在給非拉鐵非教會的信裏，主也說了，並且緊接著吩咐：「你要持守你所有的，免得人奪去你的冠冕」（3:11）。**主的話在前，人的回應在後：祂要來，你當持守。** 「快」不是叫人推算日期——那日子沒有人知道（太 24:36）；它叫人天天預備。
 
 ---
 
@@ -995,7 +1001,7 @@ copyright: |
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：啟示的序言與問安 (Ask Elder Wong)
+### 老弟兄查經：啟示的序言與問安 (Ask the Elder Brother)
 
 **精義一句話**：啟示錄還沒有展開任何異象之前，先用七節經文把讀者的目光釘在耶穌基督身上——這卷書從頭到尾都是「祂」的啟示，不是「事件」的清單。
 
@@ -1312,7 +1318,7 @@ copyright: |
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：榮耀基督的異象 (Ask Elder Wong)
+### 老弟兄查經：榮耀基督的異象 (Ask the Elder Brother)
 
 **精義一句話**：約翰見過在十架下、在馬可樓、在加利利海邊行走的耶穌，如今在拔摩海島上，他要重新認識同一位主——祂遠比我們習慣想像的更榮耀，也遠比我們害怕想像的更靠近。
 
@@ -1640,7 +1646,7 @@ copyright: |
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：以弗所教會 (Ask Elder Wong)
+### 老弟兄查經：以弗所教會 (Ask the Elder Brother)
 
 **精義一句話**：以弗所教會甚麼都做對了，卻把「為誰而做」搞丟了——主要的不是更多的勞碌，而是回到起初的愛。
 
@@ -1950,7 +1956,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：士每拿教會 (Ask Elder Wong)
+### 老弟兄查經：士每拿教會 (Ask the Elder Brother)
 
 **精義一句話**：士每拿教會一無所有，主卻稱她富足——因為她所擁有的，是這世界奪不走的那一位。
 
@@ -2259,7 +2265,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：別迦摩教會 (Ask Elder Wong)
+### 老弟兄查經：別迦摩教會 (Ask the Elder Brother)
 
 **精義一句話**：別迦摩教會能在獅子口中站立，卻在狐狸的引誘前鬆懈——外面的逼迫殺不死教會，裡面的容讓才會。
 
@@ -2573,7 +2579,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：推雅推喇教會 (Ask Elder Wong)
+### 老弟兄查經：推雅推喇教會 (Ask the Elder Brother)
 
 **精義一句話**：推雅推喇教會的問題不是缺少美德，而是把美德用錯了地方——真正的愛心，不能沒有分辨與拒絕邪惡的勇氣。
 
@@ -2885,7 +2891,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：這教會擁有「活著」的名聲，但事實上它是死的。天文學家告訴我們，北極星的光要三十三年才能到達地球。這意味著，那顆星可能三十年前就已經熄滅陷入黑暗，它的光卻仍持續照射到地球。今夜它仍會在天空中發亮，彷彿甚麼事都沒發生過。它可能是一顆死星，但長達三十多年，我們卻無從知道它已經死了。（66-11）
 > — John MacArthur, "Sardis: The Dead Church" (gty.org, sermon 66-11), https://www.gty.org/sermons/66-11/sardis-the-dead-church
 
-### 老弟兄查經：撒狄教會 (Ask Elder Wong)
+### 老弟兄查經：撒狄教會 (Ask the Elder Brother)
 
 **精義一句話**：「按名是活的，其實是死的」——這句話不是說給兩千年前的撒狄聽的，是說給每一個以為自己「還好」的人聽的。
 
@@ -3193,7 +3199,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：主親自察看，看不到任何缺欠。這鑰匙開了救恩之門，開了福分之門，也開了極大的傳福音機會之門。主找不到任何要責備的地方。（66-13）
 > — John MacArthur, "Philadelphia: The Faithful Church, Part 2" (gty.org, sermon 66-13), https://www.gty.org/sermons/66-13/philadelphia-the-faithful-church-part-2
 
-### 老弟兄查經：非拉鐵非教會 (Ask Elder Wong)
+### 老弟兄查經：非拉鐵非教會 (Ask the Elder Brother)
 
 **精義一句話**：「你略有一點力量」不是責備，而是基督眼中足以承接「敞開的門」的全部條件——祂要的不是你的強大，而是你的忠心。
 
@@ -3504,7 +3510,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：老底嘉在七封信中獨佔一項悲慘的殊榮——是唯一一封基督沒有一句好話可說的信。這是毫無緩和、毫不留情的責備。這間教會裡，顯然完全沒有一絲可取之處。（66-14）
 > — John MacArthur, "Laodicea: The Lukewarm Church, Part 1" (gty.org, sermon 66-14), https://www.gty.org/sermons/66-14/laodicea-the-lukewarm-church-part-1
 
-### 老弟兄查經：老底嘉教會 (Ask Elder Wong)
+### 老弟兄查經：老底嘉教會 (Ask the Elder Brother)
 
 **精義一句話**：老底嘉教會不缺物質，只缺對基督的渴慕——而基督寧可他們貧窮卻火熱，也不要他們富足卻冷淡。
 
@@ -3827,7 +3833,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：但還有另一位曾被帶到天上的人，就是約翰，我們在啟示錄第4章的經文中看見這一幕。約翰不僅被提到天上，他更被命令要把它寫下來。（66-16）
 > — John MacArthur, "A Trip to Heaven, Part 1" (gty.org, sermon 66-16), https://www.gty.org/sermons/66-16/a-trip-to-heaven-part-1
 
-### 老弟兄查經：天上的寶座 (Ask Elder Wong)
+### 老弟兄查經：天上的寶座 (Ask the Elder Brother)
 
 **精義一句話**：在看見任何審判之前，先看見寶座——這是啟示錄教我們認識末世最重要的一課：一切從敬拜開始，不是從恐懼開始。
 
@@ -4139,7 +4145,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：在神那攤開向上的手掌中，我們看見這卷小書卷。這是全宇宙的地契。神擁有它。它理所當然屬於祂。（66-21）
 > — John MacArthur, "A Vision of the Lamb, Part 2" (gty.org, sermon 66-21), https://www.gty.org/sermons/66-21/a-vision-of-the-lamb-part-2
 
-### 老弟兄查經：配得展開書卷的羔羊 (Ask Elder Wong)
+### 老弟兄查經：配得展開書卷的羔羊 (Ask the Elder Brother)
 
 **精義一句話**：你聽見的是得勝的獅子，你看見的卻是被殺的羔羊——真正的得勝，從來不是繞過十字架，而是穿過十字架而來的。
 
@@ -4476,7 +4482,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：它必須從篡奪者撒但和牠的黨羽手中奪回。羔羊，那猶大支派的獅子，前來取了書卷。祂是配得的，祂也是能夠的。祂有權柄承受這宇宙；祂也有能力取回它。（66-23）
 > — John MacArthur, "The Coming of World Peace" (gty.org, sermon 66-23), https://www.gty.org/sermons/66-23/the-coming-of-world-peace
 
-### 老弟兄查經：六印的災禍 (Ask Elder Wong)
+### 老弟兄查經：六印的災禍 (Ask the Elder Brother)
 
 **精義一句話**：六印告訴我們，歷史的每一步都在羔羊手中——連苦難本身，都不是脫離祂掌權的例外。
 
@@ -4796,7 +4802,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：十四萬四千人受印與大群人 (Ask Elder Wong)
+### 老弟兄查經：十四萬四千人受印與大群人 (Ask the Elder Brother)
 
 **精義一句話**：無論是精確的數字還是無法計數的群眾，經文最終要你看見的都不是數目本身，而是他們共同俯伏敬拜的那一位。
 
@@ -5105,7 +5111,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：第七印天上寂靜二刻 (Ask Elder Wong)
+### 老弟兄查經：第七印天上寂靜二刻 (Ask the Elder Brother)
 
 **精義一句話**：天上的寂靜不是神的沉默，而是祂即將垂聽並回應百姓禱告的莊嚴預備。
 
@@ -5425,7 +5431,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：前四位天使吹號 (Ask Elder Wong)
+### 老弟兄查經：前四位天使吹號 (Ask the Elder Brother)
 
 **精義一句話**：前四號的審判帶著出埃及的印記，提醒我們神施行審判的心意，從來都指向拯救，而不是單純的毀滅。
 
@@ -5743,7 +5749,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：第五、六號蝗蟲與馬軍 (Ask Elder Wong)
+### 老弟兄查經：第五、六號蝗蟲與馬軍 (Ask the Elder Brother)
 
 **精義一句話**：這一章最沉重的真理不是蝗蟲或馬軍的恐怖，而是9:20-21揭示的：連地獄般的痛苦，都無法憑自身力量使一顆堅硬的心悔改——唯有恩典才能。
 
@@ -6056,7 +6062,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：天使與小書卷 (Ask Elder Wong)
+### 老弟兄查經：天使與小書卷 (Ask the Elder Brother)
 
 **精義一句話**：領受神話語的甘甜，必然伴隨傳講神話語的艱難——兩者是同一個呼召的一體兩面。
 
@@ -6369,7 +6375,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：兩個見證人 (Ask Elder Wong)
+### 老弟兄查經：兩個見證人 (Ask the Elder Brother)
 
 **精義一句話**：見證人的道路，是效法主耶穌自己走過的道路——傳道、受苦、看似失敗、然後復活得勝；這是每一個世代教會見證的縮影。
 
@@ -6676,7 +6682,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：第七號的宣告 (Ask Elder Wong)
+### 老弟兄查經：第七號的宣告 (Ask the Elder Brother)
 
 **精義一句話**：基督作王從來不是「將要」發生的事，而是「已經」確立、只等末世公開彰顯的事實——今天的紛亂，不能改變這個既存的主權。
 
@@ -7002,7 +7008,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：婦人與龍 (Ask Elder Wong)
+### 老弟兄查經：婦人與龍 (Ask the Elder Brother)
 
 **精義一句話**：撒但在十字架上早已被擊敗，牠今天在地上的逼迫，不是牠得勝的證明，而是牠垂死掙扎的表現。
 
@@ -7316,7 +7322,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：從海中上來的獸 (Ask Elder Wong)
+### 老弟兄查經：從海中上來的獸 (Ask the Elder Brother)
 
 **精義一句話**：這獸所有的能力都是「被給予」、「被允許」的，牠看似強大，卻始終在神的主權界限之內運作——真正的分野，不在於你能否抵抗牠，而在於你的名字是否記在羔羊的生命冊上。
 
@@ -7624,7 +7630,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：從地中上來的獸 (Ask Elder Wong)
+### 老弟兄查經：從地中上來的獸 (Ask the Elder Brother)
 
 **精義一句話**：地中的獸不求自己被拜，只求你的目光離開真羔羊——分辨仿冒者最快的方法，不是看牠的外表，而是看牠最終把你的敬拜引向誰。
 
@@ -7946,7 +7952,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：羔羊與十四萬四千人 (Ask Elder Wong)
+### 老弟兄查經：羔羊與十四萬四千人 (Ask the Elder Brother)
 
 **精義一句話**：十三章的獸還在地上張狂，十四章的羔羊已經站在山上得勝——屬神百姓的安全感，從來不是建立在環境的平靜上，而是建立在羔羊已經站穩這件事上。
 
@@ -8260,7 +8266,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：收割與酒醡 (Ask Elder Wong)
+### 老弟兄查經：收割與酒醡 (Ask the Elder Brother)
 
 **精義一句話**：鐮刀揮下之前，莊稼還在生長；鐮刀揮下之後，一切塵埃落定——今天，仍是莊稼生長的日子。
 
@@ -8587,7 +8593,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：站在玻璃海上的敬拜 (Ask Elder Wong)
+### 老弟兄查經：站在玻璃海上的敬拜 (Ask the Elder Brother)
 
 **精義一句話**：得勝者的敬拜不是在審判結束之後才響起，而是在審判尚未展開之前就已經高唱——因為他們的得勝，早已確立在羔羊裡面。
 
@@ -8919,7 +8925,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：七碗與「並不悔改」的心 (Ask Elder Wong)
+### 老弟兄查經：七碗與「並不悔改」的心 (Ask the Elder Brother)
 
 **精義一句話**：審判能使人痛苦，卻不能使人悔改——唯有恩典能軟化一顆頑梗的心，這正是十字架比審判更偉大的地方。
 
@@ -9239,7 +9245,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：大淫婦巴比倫 (Ask Elder Wong)
+### 老弟兄查經：大淫婦巴比倫 (Ask the Elder Brother)
 
 **精義一句話**：無論邪惡的聯盟看起來多麼龐大複雜，14節這句宣告始終是全章的定音錘——「羔羊必勝過他們，因為羔羊是萬主之主、萬王之王」。
 
@@ -9566,7 +9572,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：巴比倫傾倒了 (Ask Elder Wong)
+### 老弟兄查經：巴比倫傾倒了 (Ask the Elder Brother)
 
 **精義一句話**：地上因失去財富而哭泣，天上卻因公義得申而歡呼——這一章邀請我們檢視，自己的心到底更貼近哪一種價值體系。
 
@@ -9898,7 +9904,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：羔羊的婚筵 (Ask Elder Wong)
+### 老弟兄查經：羔羊的婚筵 (Ask the Elder Brother)
 
 **精義一句話**：新婦的預備，是恩典的白白賞賜與忠心行義的果子的合一——「蒙恩得穿」與「自己預備好了」，兩者缺一不可。
 
@@ -10213,7 +10219,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：白馬騎士 (Ask Elder Wong)
+### 老弟兄查經：白馬騎士 (Ask the Elder Brother)
 
 **精義一句話**：基督最終的得勝，不是靠武力的較量，而是靠祂話語本身無可抵擋的權柄——祂說話，一切悖逆就終結了。
 
@@ -10521,7 +10527,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：撒但被捆綁與第一次復活 (Ask Elder Wong)
+### 老弟兄查經：撒但被捆綁與第一次復活 (Ask the Elder Brother)
 
 **精義一句話**：無論你對千禧年的具體細節持何種立場，這段經文最核心、最不容爭議的信息是：忠心至死的見證，絕不會被神遺忘，而必得著復活與一同掌權的尊榮。
 
@@ -10840,7 +10846,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：白色大寶座前的名字 (Ask Elder Wong)
+### 老弟兄查經：白色大寶座前的名字 (Ask the Elder Brother)
 
 **精義一句話**：案卷記錄了你一生的行為，但真正決定你永恆去向的，不是案卷，而是生命冊上有沒有你的名字。
 
@@ -11154,7 +11160,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：帳幕與眼淚 (Ask Elder Wong)
+### 老弟兄查經：帳幕與眼淚 (Ask the Elder Brother)
 
 **精義一句話**：新天新地最美的，不是沒有了海、沒有了死亡，而是神親自「與人同住」——同在本身，就是萬有更新的核心。
 
@@ -11482,7 +11488,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：沒有殿的城 (Ask Elder Wong)
+### 老弟兄查經：沒有殿的城 (Ask the Elder Brother)
 
 **精義一句話**：新耶路撒冷最深的榮美，不在牆有多高、寶石有多貴，而在於「我未見城內有殿，因主神─全能者和羔羊為城的殿」——神自己就是這城終極的中心與滿足。
 
@@ -11820,7 +11826,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：晨星與呼求 (Ask Elder Wong)
+### 老弟兄查經：晨星與呼求 (Ask the Elder Brother)
 
 **精義一句話**：全卷啟示錄以基督的應許「我必快來」開始收尾的樂章，也以教會的回應「主耶穌阿，我願你來」畫下句點——這一應一答，是每個世代信徒都當說出的禱告。
 
@@ -12232,7 +12238,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 ## 六、各家傳統同意的，與不同意的
 
-主再來的細節，歷代教會有不同的讀法：被提與大患難的先後、千年國度是字面還是象徵，都有認真的解經家站在不同的位置。本書採「歷史前千禧年」的立場（見〈得勝之冠的位置〉與第二十章〈撒但被捆綁與第一次復活〉），同時尊重其他正統傳統。
+主再來的細節，歷代教會有不同的讀法：被提與大患難的先後、千年國度是字面還是象徵，都有認真的解經家站在不同的位置。本書採「歷史前千禧年」的立場（見〈啟示錄的位置〉與第二十章〈撒但被捆綁與第一次復活〉），同時尊重其他正統傳統。
 
 但有一組是**各主要正統傳統共同承認的核心**（其中第 1、4、5 條也見於使徒信經與尼西亞信經），不論你站哪一邊，這幾條都不能少：
 
@@ -12381,7 +12387,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 
 幾個要誠實說的地方：
 
-- **這三組經文是「同一個審判」還是「前後不同的審判」，歷代解經者看法不同。** 無千禧年派與後千禧年派多讀為同一個末日的總審判；時代論與歷史前千禧年派多主張有先後之分（信徒受賞與萬民審判在祂再來之時，白色大寶座在千年之後，參 20:5「其餘的死人還沒有復活，直等那一千年完了」；時代論者在細節上另有更細的分法）。**本書採歷史前千禧年立場（見〈得勝之冠的位置〉），但不把這個次序當成得救的條件。**
+- **這三組經文是「同一個審判」還是「前後不同的審判」，歷代解經者看法不同。** 無千禧年派與後千禧年派多讀為同一個末日的總審判；時代論與歷史前千禧年派多主張有先後之分（信徒受賞與萬民審判在祂再來之時，白色大寶座在千年之後，參 20:5「其餘的死人還沒有復活，直等那一千年完了」；時代論者在細節上另有更細的分法）。**本書採歷史前千禧年立場（見〈啟示錄的位置〉），但不把這個次序當成得救的條件。**
 - **三組經文共同的，比分別的多：** 審判是子；審判憑據有案可查；審判之後是永遠的分別。
 
 ---
@@ -12491,7 +12497,7 @@ AI可以幫我們寫出無懈可擊的禱告詞、整理出完美的查經大綱
 > 中譯：我們看見的確實是神，但是我們看見的是以耶穌基督的樣式顯明的神。（66-77）
 > — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
 
-這與本章依約 5:22 的讀法一致；仍是讀法，不是 20:11 自己的宣告。要注意，他先說坐在寶座上的確實是神，再說這位神是在基督裏顯明的，並沒有否認父神坐在寶座上。同一篇講道裏，他把信徒與白色大寶座分開，這是他所屬的時代論前千禧年傳統的排法（他的排法含教會已被提；歷史前千禧年派在被提的時間上另有讀法，本書立場見〈得勝之冠的位置〉）：
+這與本章依約 5:22 的讀法一致；仍是讀法，不是 20:11 自己的宣告。要注意，他先說坐在寶座上的確實是神，再說這位神是在基督裏顯明的，並沒有否認父神坐在寶座上。同一篇講道裏，他把信徒與白色大寶座分開，這是他所屬的時代論前千禧年傳統的排法（他的排法含教會已被提；歷史前千禧年派在被提的時間上另有讀法，本書立場見〈啟示錄的位置〉）：
 
 > "We're not going to stand before the great white throne judgment. We've already been to the bema seat, received our rewards, gone into our glorified form."
 >

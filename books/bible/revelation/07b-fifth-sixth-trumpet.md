@@ -211,7 +211,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：第五、六號蝗蟲與馬軍 (Ask Elder Wong)
+### 老弟兄查經：第五、六號蝗蟲與馬軍 (Ask the Elder Brother)
 
 **精義一句話**：這一章最沉重的真理不是蝗蟲或馬軍的恐怖，而是9:20-21揭示的：連地獄般的痛苦，都無法憑自身力量使一顆堅硬的心悔改——唯有恩典才能。
 

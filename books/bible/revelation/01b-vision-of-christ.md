@@ -208,7 +208,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：榮耀基督的異象 (Ask Elder Wong)
+### 老弟兄查經：榮耀基督的異象 (Ask the Elder Brother)
 
 **精義一句話**：約翰見過在十架下、在馬可樓、在加利利海邊行走的耶穌，如今在拔摩海島上，他要重新認識同一位主——祂遠比我們習慣想像的更榮耀，也遠比我們害怕想像的更靠近。
 

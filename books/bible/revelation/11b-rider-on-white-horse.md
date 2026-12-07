@@ -211,7 +211,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：白馬騎士 (Ask Elder Wong)
+### 老弟兄查經：白馬騎士 (Ask the Elder Brother)
 
 **精義一句話**：基督最終的得勝，不是靠武力的較量，而是靠祂話語本身無可抵擋的權柄——祂說話，一切悖逆就終結了。
 

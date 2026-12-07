@@ -217,7 +217,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：啟示的序言與問安 (Ask Elder Wong)
+### 老弟兄查經：啟示的序言與問安 (Ask the Elder Brother)
 
 **精義一句話**：啟示錄還沒有展開任何異象之前，先用七節經文把讀者的目光釘在耶穌基督身上——這卷書從頭到尾都是「祂」的啟示，不是「事件」的清單。
 

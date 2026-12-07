@@ -219,7 +219,7 @@ publisher: 三書精讀出版系統
 > 中譯：它必須從篡奪者撒但和牠的黨羽手中奪回。羔羊，那猶大支派的獅子，前來取了書卷。祂是配得的，祂也是能夠的。祂有權柄承受這宇宙；祂也有能力取回它。（66-23）
 > — John MacArthur, "The Coming of World Peace" (gty.org, sermon 66-23), https://www.gty.org/sermons/66-23/the-coming-of-world-peace
 
-### 老弟兄查經：六印的災禍 (Ask Elder Wong)
+### 老弟兄查經：六印的災禍 (Ask the Elder Brother)
 
 **精義一句話**：六印告訴我們，歷史的每一步都在羔羊手中——連苦難本身，都不是脫離祂掌權的例外。
 

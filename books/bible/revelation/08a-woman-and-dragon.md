@@ -210,7 +210,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：婦人與龍 (Ask Elder Wong)
+### 老弟兄查經：婦人與龍 (Ask the Elder Brother)
 
 **精義一句話**：撒但在十字架上早已被擊敗，牠今天在地上的逼迫，不是牠得勝的證明，而是牠垂死掙扎的表現。
 

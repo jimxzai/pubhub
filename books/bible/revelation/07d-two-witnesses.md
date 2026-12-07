@@ -209,7 +209,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：兩個見證人 (Ask Elder Wong)
+### 老弟兄查經：兩個見證人 (Ask the Elder Brother)
 
 **精義一句話**：見證人的道路，是效法主耶穌自己走過的道路——傳道、受苦、看似失敗、然後復活得勝；這是每一個世代教會見證的縮影。
 

@@ -210,7 +210,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：從海中上來的獸 (Ask Elder Wong)
+### 老弟兄查經：從海中上來的獸 (Ask the Elder Brother)
 
 **精義一句話**：這獸所有的能力都是「被給予」、「被允許」的，牠看似強大，卻始終在神的主權界限之內運作——真正的分野，不在於你能否抵抗牠，而在於你的名字是否記在羔羊的生命冊上。
 

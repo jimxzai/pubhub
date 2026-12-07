@@ -215,7 +215,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：白色大寶座前的名字 (Ask Elder Wong)
+### 老弟兄查經：白色大寶座前的名字 (Ask the Elder Brother)
 
 **精義一句話**：案卷記錄了你一生的行為，但真正決定你永恆去向的，不是案卷，而是生命冊上有沒有你的名字。
 

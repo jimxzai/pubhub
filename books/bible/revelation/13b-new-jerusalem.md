@@ -222,7 +222,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：沒有殿的城 (Ask Elder Wong)
+### 老弟兄查經：沒有殿的城 (Ask the Elder Brother)
 
 **精義一句話**：新耶路撒冷最深的榮美，不在牆有多高、寶石有多貴，而在於「我未見城內有殿，因主神─全能者和羔羊為城的殿」——神自己就是這城終極的中心與滿足。
 

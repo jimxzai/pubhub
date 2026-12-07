@@ -205,7 +205,7 @@ publisher: 三書精讀出版系統
 > 中譯：但還有另一位曾被帶到天上的人，就是約翰，我們在啟示錄第4章的經文中看見這一幕。約翰不僅被提到天上，他更被命令要把它寫下來。（66-16）
 > — John MacArthur, "A Trip to Heaven, Part 1" (gty.org, sermon 66-16), https://www.gty.org/sermons/66-16/a-trip-to-heaven-part-1
 
-### 老弟兄查經：天上的寶座 (Ask Elder Wong)
+### 老弟兄查經：天上的寶座 (Ask the Elder Brother)
 
 **精義一句話**：在看見任何審判之前，先看見寶座——這是啟示錄教我們認識末世最重要的一課：一切從敬拜開始，不是從恐懼開始。
 

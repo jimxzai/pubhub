@@ -204,7 +204,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：收割與酒醡 (Ask Elder Wong)
+### 老弟兄查經：收割與酒醡 (Ask the Elder Brother)
 
 **精義一句話**：鐮刀揮下之前，莊稼還在生長；鐮刀揮下之後，一切塵埃落定——今天，仍是莊稼生長的日子。
 

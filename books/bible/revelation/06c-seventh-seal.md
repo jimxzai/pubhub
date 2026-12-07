@@ -200,7 +200,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：第七印天上寂靜二刻 (Ask Elder Wong)
+### 老弟兄查經：第七印天上寂靜二刻 (Ask the Elder Brother)
 
 **精義一句話**：天上的寂靜不是神的沉默，而是祂即將垂聽並回應百姓禱告的莊嚴預備。
 

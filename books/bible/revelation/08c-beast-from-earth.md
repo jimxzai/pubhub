@@ -204,7 +204,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：從地中上來的獸 (Ask Elder Wong)
+### 老弟兄查經：從地中上來的獸 (Ask the Elder Brother)
 
 **精義一句話**：地中的獸不求自己被拜，只求你的目光離開真羔羊——分辨仿冒者最快的方法，不是看牠的外表，而是看牠最終把你的敬拜引向誰。
 

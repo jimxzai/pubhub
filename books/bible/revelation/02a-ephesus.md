@@ -205,7 +205,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：以弗所教會 (Ask Elder Wong)
+### 老弟兄查經：以弗所教會 (Ask the Elder Brother)
 
 **精義一句話**：以弗所教會甚麼都做對了，卻把「為誰而做」搞丟了——主要的不是更多的勞碌，而是回到起初的愛。
 

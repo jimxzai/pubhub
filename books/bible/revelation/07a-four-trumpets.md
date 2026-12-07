@@ -214,7 +214,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：前四位天使吹號 (Ask Elder Wong)
+### 老弟兄查經：前四位天使吹號 (Ask the Elder Brother)
 
 **精義一句話**：前四號的審判帶著出埃及的印記，提醒我們神施行審判的心意，從來都指向拯救，而不是單純的毀滅。
 

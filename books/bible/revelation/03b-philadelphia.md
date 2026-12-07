@@ -202,7 +202,7 @@ publisher: 三書精讀出版系統
 > 中譯：主親自察看，看不到任何缺欠。這鑰匙開了救恩之門，開了福分之門，也開了極大的傳福音機會之門。主找不到任何要責備的地方。（66-13）
 > — John MacArthur, "Philadelphia: The Faithful Church, Part 2" (gty.org, sermon 66-13), https://www.gty.org/sermons/66-13/philadelphia-the-faithful-church-part-2
 
-### 老弟兄查經：非拉鐵非教會 (Ask Elder Wong)
+### 老弟兄查經：非拉鐵非教會 (Ask the Elder Brother)
 
 **精義一句話**：「你略有一點力量」不是責備，而是基督眼中足以承接「敞開的門」的全部條件——祂要的不是你的強大，而是你的忠心。
 

@@ -203,7 +203,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：士每拿教會 (Ask Elder Wong)
+### 老弟兄查經：士每拿教會 (Ask the Elder Brother)
 
 **精義一句話**：士每拿教會一無所有，主卻稱她富足——因為她所擁有的，是這世界奪不走的那一位。
 

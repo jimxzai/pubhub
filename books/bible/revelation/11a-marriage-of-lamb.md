@@ -216,7 +216,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：羔羊的婚筵 (Ask Elder Wong)
+### 老弟兄查經：羔羊的婚筵 (Ask the Elder Brother)
 
 **精義一句話**：新婦的預備，是恩典的白白賞賜與忠心行義的果子的合一——「蒙恩得穿」與「自己預備好了」，兩者缺一不可。
 

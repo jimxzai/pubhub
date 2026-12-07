@@ -211,7 +211,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：羔羊與十四萬四千人 (Ask Elder Wong)
+### 老弟兄查經：羔羊與十四萬四千人 (Ask the Elder Brother)
 
 **精義一句話**：十三章的獸還在地上張狂，十四章的羔羊已經站在山上得勝——屬神百姓的安全感，從來不是建立在環境的平靜上，而是建立在羔羊已經站穩這件事上。
 

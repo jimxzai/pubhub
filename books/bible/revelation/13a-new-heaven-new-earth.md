@@ -204,7 +204,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：帳幕與眼淚 (Ask Elder Wong)
+### 老弟兄查經：帳幕與眼淚 (Ask the Elder Brother)
 
 **精義一句話**：新天新地最美的，不是沒有了海、沒有了死亡，而是神親自「與人同住」——同在本身，就是萬有更新的核心。
 

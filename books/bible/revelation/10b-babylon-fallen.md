@@ -223,7 +223,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：巴比倫傾倒了 (Ask Elder Wong)
+### 老弟兄查經：巴比倫傾倒了 (Ask the Elder Brother)
 
 **精義一句話**：地上因失去財富而哭泣，天上卻因公義得申而歡呼——這一章邀請我們檢視，自己的心到底更貼近哪一種價值體系。
 

@@ -1,5 +1,5 @@
 % PubHub Revelation Template
-% Professional Bible Study Book Layout — "得勝之冠" Crown of Victory theme
+% Professional Bible Study Book Layout — "我必快來" theme
 % Bilingual Chinese/English with Greek word studies
 % Requires XeLaTeX for CJK support
 
@@ -297,10 +297,10 @@
   % in a library catalogue, and in any DMS that indexes PDF metadata.
   % pdflang additionally tells a screen reader and the hyphenation engine
   % that the primary language is Traditional Chinese.
-  pdftitle={啟示錄研讀 — 得勝之冠},
+  pdftitle={我必快來 — 啟示錄研讀},
   pdfauthor={PubHub 三書精讀系統},
   pdfsubject={啟示錄逐段研讀：被殺的羔羊如何成為得勝的君王},
-  pdfkeywords={啟示錄, Revelation, 聖經研讀, Bible study, 和合本, NASB, 羔羊, 七教會, 新耶路撒冷, 得勝之冠, 查經},
+  pdfkeywords={啟示錄, Revelation, 聖經研讀, Bible study, 和合本, NASB, 羔羊, 七教會, 新耶路撒冷, 我必快來, 得勝之冠, 查經},
   pdfcreator={XeLaTeX + pandoc (PubHub 三書精讀出版系統)},
   pdflang={zh-Hant}
 }
@@ -477,13 +477,13 @@ $endif$
 \vspace{0.5cm}
 
 % Main title
-{\fontsize{34}{40}\selectfont\bfseries\color{CoverCream} 得勝之冠}\\[0.25cm]
-{\didotfont\large\itshape\color{CoverGoldBright} Crown of Victory --- The Revelation of Jesus Christ}
+{\fontsize{34}{40}\selectfont\bfseries\color{CoverCream} 我必快來}\\[0.25cm]
+{\didotfont\large\itshape\color{CoverGoldBright} I Am Coming Quickly — The Revelation of Jesus Christ}
 
 \vspace{0.7cm}
 
 % Book title
-{\fontsize{22}{28}\selectfont\bfseries\color{CoverCream} 啟示錄研讀}\\[0.2cm]
+{\fontsize{22}{28}\selectfont\bfseries\color{CoverCream} 持守你的冠冕 · 啟示錄研讀}\\[0.2cm]
 {\baskervillefont\itshape\normalsize\color{CoverGoldBright} A Study of the Book of Revelation}
 
 \vspace{0.8cm}
@@ -498,7 +498,7 @@ $endif$
 「是昔在、今在、以後永在的全能者。」\\[0.2em]
 {\baskervillefont\footnotesize\color{CoverCream} "I am the Alpha and the Omega," says the Lord God,\\
 "who is and who was and who is to come, the Almighty."\\
---- Revelation 1:8}
+— Revelation 1:8}
 \vspace{0.35cm}
 {\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
 \end{minipage}
@@ -506,8 +506,8 @@ $endif$
 \vspace{0.75cm}
 
 % Core theme
-{\normalsize\color{CoverGoldBright}\bfseries 得勝的，我要賜他在我寶座上與我同坐}\\[0.12cm]
-{\baskervillefont\itshape\footnotesize\color{CoverCream} "He who overcomes, I will grant to him to sit down with Me on My throne" (Rev 3:21, NASB)}
+{\normalsize\color{CoverGoldBright}\bfseries 我必快來，你要持守你所有的，免得人奪去你的冠冕}\\[0.12cm]
+{\baskervillefont\itshape\footnotesize\color{CoverCream} "I am coming quickly; hold fast what you have, so that no one will take your crown" (Rev 3:11, NASB)}
 
 \vfill
 
@@ -540,8 +540,8 @@ $endif$
 
 \vspace{0.5cm}
 
-{\fontsize{18}{22}\selectfont\color{ChapterBlue} 得勝之冠}\\[0.1cm]
-{\baskervillefont\itshape\small\color{LightGray} Crown of Victory}
+{\fontsize{18}{22}\selectfont\color{ChapterBlue} 我必快來}\\[0.1cm]
+{\baskervillefont\itshape\small\color{LightGray} I Am Coming Quickly}
 \end{center}
 \vspace*{\fill}
 \cleardoublepage
@@ -798,7 +798,7 @@ $backcover$
 $else$
 本書逐段研讀啟示錄全書二十二章，以漸進啟示的終點為視角，整合老弟兄查經教導法、John MacArthur 逐節解經講道（gty.org）、以及 G.K. Beale、Robert Mounce、Grant Osborne 等當代學者的解經洞見。全書貫穿透視人性、出路何在、神的計劃、宇宙爭戰四大主題，從榮耀基督的異象、七教會的呼召，經過印、號、碗的審判，直到巴比倫傾覆、基督再來、千年國度，終於新天新地與新耶路撒冷。
 
-{\baskervillefont\color{CoverCream}\lettrine[lines=3,findent=2pt,nindent=2pt]{\color{CoverGoldBright}A}{}\ chapter-by-chapter study of all twenty-two chapters of Revelation, read as the culmination of progressive revelation, integrating Elder Wong's Bible teaching, John MacArthur's verse-by-verse exposition (gty.org), and the exegetical insight of G.K. Beale, Robert Mounce, and Grant Osborne --- witnessing the completion of God's eternal plan and the final consummation of faith, hope, and love at the marriage supper of the Lamb.}
+{\baskervillefont\color{CoverCream}\lettrine[lines=3,findent=2pt,nindent=2pt]{\color{CoverGoldBright}A}{}\ chapter-by-chapter study of all twenty-two chapters of Revelation, read as the culmination of progressive revelation, integrating the Elder Brother's Bible teaching, John MacArthur's verse-by-verse exposition (gty.org), and the exegetical insight of G.K. Beale, Robert Mounce, and Grant Osborne --- witnessing the completion of God's eternal plan and the final consummation of faith, hope, and love at the marriage supper of the Lamb.}
 $endif$
 \end{minipage}
 
@@ -828,7 +828,7 @@ $endif$
 \vspace{0.25cm}
 
 {\normalsize\itshape\color{CoverCream} 證明這事的說：是了，我必快來！}\\
-{\baskervillefont\footnotesize\itshape\color{CoverMuted} "Surely I am coming soon." --- Revelation 22:20}
+{\baskervillefont\footnotesize\itshape\color{CoverMuted} "Yes, I am coming quickly." --- Revelation 22:20}
 
 \vspace{0.25cm}
 

@@ -205,7 +205,7 @@ publisher: 三書精讀出版系統
 > 中譯：老底嘉在七封信中獨佔一項悲慘的殊榮——是唯一一封基督沒有一句好話可說的信。這是毫無緩和、毫不留情的責備。這間教會裡，顯然完全沒有一絲可取之處。（66-14）
 > — John MacArthur, "Laodicea: The Lukewarm Church, Part 1" (gty.org, sermon 66-14), https://www.gty.org/sermons/66-14/laodicea-the-lukewarm-church-part-1
 
-### 老弟兄查經：老底嘉教會 (Ask Elder Wong)
+### 老弟兄查經：老底嘉教會 (Ask the Elder Brother)
 
 **精義一句話**：老底嘉教會不缺物質，只缺對基督的渴慕——而基督寧可他們貧窮卻火熱，也不要他們富足卻冷淡。
 

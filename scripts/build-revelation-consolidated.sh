@@ -4,7 +4,7 @@
 #   + 35 pericope files in seven volumes + bridge + afterword
 # Follows the Gospel of John consolidated assembly (build-gospel-consolidated.sh).
 # Sources from books/bible/revelation/
-# Uses templates/pdf/revelation.latex (Crown of Victory / 得勝之冠 theme)
+# Uses templates/pdf/revelation.latex (我必快來 / I Am Coming Quickly)
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="$(dirname "$SCRIPT_DIR")"
@@ -29,8 +29,8 @@ mkdir -p "$OUTPUT_DIR"
 
 cat > "$COMBINED_MD" << 'HEADER'
 ---
-title: "得勝之冠"
-subtitle: "啟示錄研讀 Revelation Deep Study — 2026 整編版"
+title: "我必快來"
+subtitle: "持守你的冠冕 · 啟示錄研讀 Revelation Deep Study — 2026 整編版"
 author: "PubHub 三書精讀系統"
 date: "2026年8月"
 publisher: "三書精讀出版系統"

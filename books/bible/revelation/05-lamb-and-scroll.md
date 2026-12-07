@@ -206,7 +206,7 @@ publisher: 三書精讀出版系統
 > 中譯：在神那攤開向上的手掌中，我們看見這卷小書卷。這是全宇宙的地契。神擁有它。它理所當然屬於祂。（66-21）
 > — John MacArthur, "A Vision of the Lamb, Part 2" (gty.org, sermon 66-21), https://www.gty.org/sermons/66-21/a-vision-of-the-lamb-part-2
 
-### 老弟兄查經：配得展開書卷的羔羊 (Ask Elder Wong)
+### 老弟兄查經：配得展開書卷的羔羊 (Ask the Elder Brother)
 
 **精義一句話**：你聽見的是得勝的獅子，你看見的卻是被殺的羔羊——真正的得勝，從來不是繞過十字架，而是穿過十字架而來的。
 

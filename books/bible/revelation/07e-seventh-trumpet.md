@@ -203,7 +203,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：第七號的宣告 (Ask Elder Wong)
+### 老弟兄查經：第七號的宣告 (Ask the Elder Brother)
 
 **精義一句話**：基督作王從來不是「將要」發生的事，而是「已經」確立、只等末世公開彰顯的事實——今天的紛亂，不能改變這個既存的主權。
 

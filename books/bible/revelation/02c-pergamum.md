@@ -201,7 +201,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：別迦摩教會 (Ask Elder Wong)
+### 老弟兄查經：別迦摩教會 (Ask the Elder Brother)
 
 **精義一句話**：別迦摩教會能在獅子口中站立，卻在狐狸的引誘前鬆懈——外面的逼迫殺不死教會，裡面的容讓才會。
 

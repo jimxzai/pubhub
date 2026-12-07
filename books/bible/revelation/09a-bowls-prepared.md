@@ -204,7 +204,7 @@ publisher: 三書精讀出版系統
 
 > 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 12-22*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
 
-### 老弟兄查經：站在玻璃海上的敬拜 (Ask Elder Wong)
+### 老弟兄查經：站在玻璃海上的敬拜 (Ask the Elder Brother)
 
 **精義一句話**：得勝者的敬拜不是在審判結束之後才響起，而是在審判尚未展開之前就已經高唱——因為他們的得勝，早已確立在羔羊裡面。
 
