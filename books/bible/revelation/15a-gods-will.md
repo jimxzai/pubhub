@@ -165,10 +165,10 @@ publisher: 三書精讀出版系統
 
 > "But however strong may be the purposes either of angels or of men, whether of good or bad, whether these purposes fall in with the will of God or run counter to it, the will of the Omnipotent is never defeated; and His will never can be evil; because even when it inflicts evil it is just, and what is just is certainly not evil."
 >
-> 中譯：但是無論天使或人的意圖多麼強烈，不論是善是惡，不論這些意圖與神的旨意相合或相違，全能者的旨意從不被擊敗；祂的旨意也絕不會是惡；因為即使祂施行懲罰，那也是公義的，而公義的就絕不是惡。
+> 中譯：但是無論天使或人的意圖多麼強烈，不論是善是惡，不論這些意圖與神的旨意相合或相違，全能者的旨意從不被擊敗；祂的旨意也絕不會是惡；因為即使它降下禍患，它仍是公義的，而公義的就絕不是惡。
 > — Augustine, *Handbook on Faith, Hope and Love (Enchiridion)*, Ch. 102 (trans. J. F. Shaw), https://www.newadvent.org/fathers/1302.htm
 
-這是奧古斯丁的立場，帶著他對預定的整套理解；本書不替所有傳統採用它，第五節的張力也沒有因此消失。它對本章的用處只有一點（編者的讀法）：**啟示錄 17:17 說神的旨意在人手中成就，奧古斯丁把這個方向推到最遠——人的意圖再強，也沒有把旨意擊敗。**
+這是奧古斯丁的立場，帶著他對預定的整套理解；各傳統並不都這樣說，第五節的張力也沒有因此消失。它對本章的用處只有一點（編者的讀法）：**啟示錄 17:17 說神使諸王「遵行他的旨意」，奧古斯丁把這個方向推到最遠——人的意圖再強，也沒有把旨意擊敗。**
 
 ## 讓話語住在裏面
 

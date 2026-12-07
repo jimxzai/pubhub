@@ -146,7 +146,7 @@ publisher: 三書精讀出版系統
 
 ### 奧古斯丁 (Augustine of Hippo)
 
-上面第六條共同核心裏，「祂要親自來、帶著審判」，奧古斯丁在《上帝之城》第二十卷開頭就把它說成教會的信條：
+本章第六節列出的共同核心裏，有「祂要親自來」與「祂來帶著審判」兩條。奧古斯丁在《上帝之城》第二十卷開頭，把基督降臨審判說成教會的信條：
 
 > "That, therefore, which the whole Church of the true God holds and professes as its creed, that Christ shall come from heaven to judge quick and dead, this we call the last day, or last time, of the divine judgment."
 >
