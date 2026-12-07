@@ -166,15 +166,19 @@ sed -i '' \
 
 echo "Running pandoc with XeLaTeX..."
 
-# Build PDF with pandoc
+source "$SCRIPT_DIR/lib/latex-check.sh"
+LATEX_LOG="${OUTPUT_FILE%.pdf}-build.log"
+PANDOC_EXIT=0
 pandoc "$COMBINED_FILE" \
+    --verbose \
     --pdf-engine=xelatex \
     --template="$TEMPLATE" \
     --from=markdown-superscript-subscript \
     --toc \
     --toc-depth=2 \
     --top-level-division=chapter \
-    -o "$OUTPUT_FILE"
+    -o "$OUTPUT_FILE" > "$LATEX_LOG" 2>&1 || PANDOC_EXIT=$?
+latex_build_report "$PANDOC_EXIT" "$LATEX_LOG" "$OUTPUT_FILE" || exit 1
 
 # Check result
 if [ -f "$OUTPUT_FILE" ]; then

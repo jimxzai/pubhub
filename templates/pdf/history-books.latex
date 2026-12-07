@@ -15,9 +15,21 @@
   ItalicFont=Kaiti SC
 ]
 \setsansfont{PingFang SC}
-% CJK-capable monospace so map/diagram labels (e.g. 撒瑪利亞, 耶路撒冷) render.
-% PingFang SC covers both Latin and CJK; box-drawing alignment is approximate.
-\setmonofont{PingFang SC}
+% Menlo's box-drawing is halfwidth, so a diagram fits the 4.5in measure
+% at \diagramsize. PingFang SC draws those same characters fullwidth and
+% the lines ran hundreds of points past the text block. CJK, Hebrew and
+% Greek inside a fence are wrapped by the build script; fancyvrb
+% commandchars makes those font groups real. ucharclasses stays unloaded.
+\setmonofont{Menlo}
+\newfontfamily\diacjk{PingFang SC}
+\newfontfamily\hebrewfont{Arial Hebrew}[Script=Hebrew, Scale=1.2]
+\newfontfamily\greekfont{Times New Roman}[Script=Greek]
+\usepackage{fancyvrb}
+\newcommand{\diagramsize}{\fontsize{6.2}{7.4}\selectfont}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{%
+  commandchars=\\\{\},
+  fontsize=\diagramsize
+}
 
 % Enable CJK line breaking
 \XeTeXlinebreaklocale "zh"
@@ -39,6 +51,57 @@
 
 % Colors
 \usepackage{xcolor}
+\definecolor{ChapterBlue}{RGB}{30,58,95}
+\definecolor{LandBeige}{RGB}{245,236,214}
+\usepackage{tikz}
+
+% Station diagrams called from the overview chapters. Each list is the
+% route that chapter already names in the prose under the macro.
+\newcommand{\histroute}[1]{%
+  \begin{center}
+  \begin{tikzpicture}[
+    station/.style={draw=ChapterBlue, fill=LandBeige, rounded corners=1.5pt,
+      minimum width=9.2cm, minimum height=0.58cm, font=\small,
+      align=left, inner xsep=8pt, inner ysep=2pt},
+    arr/.style={->, ChapterBlue, line width=0.7pt}
+  ]
+  #1
+  \end{tikzpicture}
+  \end{center}}
+\newcommand{\samuelonemap}{\histroute{%
+  \node[station] (a) at (0,0) {1\quad 基比亞（宮廷）};
+  \node[station] (b) at (0,-0.85) {2\quad 挪伯（祭司城）};
+  \node[station] (c) at (0,-1.70) {3\quad 迦特（非利士）};
+  \node[station] (d) at (0,-2.55) {4\quad 亞杜蘭（洞穴）};
+  \node[station] (e) at (0,-3.40) {5\quad 隱基底（曠野）};
+  \node[station] (f) at (0,-4.25) {6\quad 洗革拉（異鄉）};
+  \draw[arr] (a) -- (b); \draw[arr] (b) -- (c); \draw[arr] (c) -- (d);
+  \draw[arr] (d) -- (e); \draw[arr] (e) -- (f);
+}}
+\newcommand{\samueltwomap}{\histroute{%
+  \node[station] (a) at (0,0) {1\quad 洗革拉 — 哀悼掃羅（撒下 1）};
+  \node[station] (b) at (0,-0.85) {2\quad 希伯崙 — 作猶大王七年半（撒下 2-4）};
+  \node[station] (c) at (0,-1.70) {3\quad 耶路撒冷 — 定都、約櫃、大衛之約（撒下 5-7）};
+  \node[station] (d) at (0,-2.55) {4\quad 橄欖山 — 赤足離開（撒下 15）};
+  \node[station] (e) at (0,-3.40) {5\quad 瑪哈念 — 押沙龍之亂（撒下 17）};
+  \node[station] (f) at (0,-4.25) {6\quad 耶路撒冷 — 回來（撒下 19）};
+  \draw[arr] (a) -- (b); \draw[arr] (b) -- (c); \draw[arr] (c) -- (d);
+  \draw[arr] (d) -- (e); \draw[arr] (e) -- (f);
+}}
+\newcommand{\chroniclesonemap}{\histroute{%
+  \node[station] (a) at (0,0) {1\quad 基利波山 — 掃羅之死（代上 10）};
+  \node[station] (b) at (0,-0.85) {2\quad 耶路撒冷 — 建都（代上 11）};
+  \node[station] (c) at (0,-1.70) {3\quad 帳幕 — 約櫃入城（代上 13-16）};
+  \node[station] (d) at (0,-2.55) {4\quad 亞勞拿禾場 — 聖殿的地（代上 21-22）};
+  \draw[arr] (a) -- (b); \draw[arr] (b) -- (c); \draw[arr] (c) -- (d);
+}}
+\newcommand{\chroniclestwomap}{\histroute{%
+  \node[station] (a) at (0,0) {1\quad 摩利亞山 — 榮光充滿聖殿（代下 5）};
+  \node[station] (b) at (0,-0.85) {2\quad 耶路撒冷 — 聖殿被毀（代下 36）};
+  \node[station] (c) at (0,-1.70) {3\quad 巴比倫 — 被擄};
+  \node[station] (d) at (0,-2.55) {4\quad 波斯 — 古列詔令「可以上去」（代下 36:22-23）};
+  \draw[arr] (a) -- (b); \draw[arr] (b) -- (c); \draw[arr] (c) -- (d);
+}}
 
 % Hyperlinks
 \usepackage{hyperref}
@@ -82,6 +145,32 @@
 % Widow and orphan control
 \widowpenalty=10000
 \clubpenalty=10000
+
+% Running heads. The bilingual chapter titles (Chinese plus a parenthetical
+% English) are wider than the 4.5in measure; keep the part before "(".
+\usepackage{fancyhdr}
+\usepackage{xstring}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[LO,RE]{\small\nouppercase{\leftmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+\makeatletter
+\newcommand{\histmarktitle}[1]{%
+  \IfSubStr{#1}{(}{\StrBefore{#1}{(}[\histmark]}{\def\histmark{#1}}%
+}
+\renewcommand{\chaptermark}[1]{%
+  \histmarktitle{#1}%
+  \markboth{\thechapter.\ \histmark}{}}
+\renewcommand{\sectionmark}[1]{%
+  \histmarktitle{#1}%
+  \markright{\histmark}}
+\makeatother
 
 % Metadata
 $if(title)$

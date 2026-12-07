@@ -44,7 +44,7 @@ copyright: |
 
   **三大核心資源整合：**
 
-  • **黃長老週四查經班** — 第一手屬靈教導
+  • **老弟兄週四查經班** — 第一手屬靈教導
 
   • **John MacArthur** — 逐節解經 (gty.org)
 
@@ -97,8 +97,11 @@ echo ""
 echo "🔨 Generating PDF with Professional 2026 template..."
 echo ""
 
+source "$SCRIPT_DIR/lib/latex-check.sh"
+LATEX_LOG="${OUTPUT_PDF%.pdf}-build.log"
 pandoc "$COMBINED_MD" \
   -o "$OUTPUT_PDF" \
+  --verbose \
   --pdf-engine=xelatex \
   --template="$TEMPLATE" \
   --from=markdown-superscript-subscript \
@@ -106,9 +109,12 @@ pandoc "$COMBINED_MD" \
   --toc-depth=1 \
   --top-level-division=chapter \
   -V tocdepth=0 \
-  2>&1 | grep -v "^$" | head -30
+  > "$LATEX_LOG" 2>&1
+PANDOC_EXIT=$?
 
-if [ ${PIPESTATUS[0]} -eq 0 ]; then
+latex_build_report "$PANDOC_EXIT" "$LATEX_LOG" "$OUTPUT_PDF" || exit 1
+
+if [ "$PANDOC_EXIT" -eq 0 ]; then
     echo ""
     echo "=========================================="
     echo "✅ Professional PDF Generated Successfully!"

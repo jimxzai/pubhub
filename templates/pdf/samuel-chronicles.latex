@@ -63,10 +63,15 @@
 \newcommand{\ucCJKRun}{\uckeep{\cjkrun}}
 \newcommand{\ucGreekRun}{\uckeep{\greekfont}}
 \newcommand{\ucHebrewRun}{\uckeep{\hebrewfont}}
+%% ḥ ṣ (LatinExtendedAdditional) and ʿ U+02BF (SpacingModifierLetters).
+%% ucharclasses overrides a manual font group; the block mapping itself
+%% must name a font that has the glyphs. Same fix as kings.latex.
+\newfontfamily\translitfont{Times New Roman}
+\newcommand{\ucTranslitRun}{\uckeep{\translitfont}}
 \setTransitionTo{BasicLatin}{\ucLatinRun}
 \setTransitionTo{LatinSupplement}{\ucLatinRun}
 \setTransitionTo{LatinExtendedA}{\ucLatinRun}
-\setTransitionTo{LatinExtendedAdditional}{\ucLatinRun}
+\setTransitionTo{LatinExtendedAdditional}{\ucTranslitRun}
 \setTransitionTo{GreekAndCoptic}{\ucGreekRun}
 \setTransitionTo{GreekExtended}{\ucGreekRun}
 \setTransitionTo{Hebrew}{\ucHebrewRun}
@@ -95,7 +100,7 @@
 \setTransitionTo{MiscellaneousSymbolsAndPictographs}{\ucCJKRun}
 \setTransitionTo{Emoticons}{\ucCJKRun}
 \setTransitionTo{CombiningDiacriticalMarks}{\ucCJKRun}
-\setTransitionTo{SpacingModifierLetters}{\ucCJKRun}
+\setTransitionTo{SpacingModifierLetters}{\ucTranslitRun}
 \setTransitionTo{IPAExtensions}{\ucCJKRun}
 \setTransitionTo{NumberForms}{\ucCJKRun}
 \setTransitionTo{CurrencySymbols}{\ucCJKRun}
@@ -256,6 +261,8 @@
 %% ============================================
 %% SECTION STYLING (manual, without titlesec)
 %% ============================================
+% Number chapters only: no 68.5.4-style section numbers in body or TOC
+\setcounter{secnumdepth}{0}
 \makeatletter
 % Chapter styling
 \def\@makechapterhead#1{%
@@ -911,7 +918,7 @@ All rights reserved.\\[0.8em]
 English: English Standard Version (ESV)\\[0.8em]
 
 \textbf{主要參考資料 / Primary Sources}\\
-\textbullet\ 黃長老讀經分享 (Elder Wong's Bible Class)\\
+\textbullet\ 老弟兄讀經分享 (the Elder Brother's Bible Class)\\
 \textbullet\ John MacArthur - Grace To You (gty.org)\\
 \textbullet\ Dale Ralph Davis - Samuel Commentary\\[0.8em]
 
@@ -922,8 +929,14 @@ $endif$
 \end{flushleft}
 \cleardoublepage
 
-% Table of contents
+% Table of contents — chapters only. Subsection entries ran this TOC
+% past 80 pages, and 4-digit page numbers overflowed \@pnumwidth.
 \pagestyle{fancy}
+\setcounter{tocdepth}{0}
+\makeatletter
+\renewcommand{\@pnumwidth}{2.6em}
+\renewcommand{\@tocrmarg}{3.2em}
+\makeatother
 {\color{ChapterBlue}\tableofcontents}
 \cleardoublepage
 
@@ -989,7 +1002,7 @@ $body$
 \section*{三大核心資源 Three Core Resources}
 
 \begin{itemize}
-\item \textbf{黃長老式查經 (Elder Wong's Bible-Teaching Method)} — 以整本聖經為根基、以認識耶穌基督為中心的查經帶領法；週四查經班教導的整理與應用。
+\item \textbf{老弟兄式查經 (the Elder Brother's Bible-Teaching Method)} — 以整本聖經為根基、以認識耶穌基督為中心的查經帶領法；週四查經班教導的整理與應用。
 \item \textbf{John MacArthur} — Grace to You (gty.org)：逐節解經講道與部落格文章。書中引用之講道均標明講題／編號，並經核對確為真實出處；無法核實逐字引句處，均已改寫為概述其一貫立場，不作逐字引用。
 \item \textbf{G. Campbell Morgan} — \textit{Living Messages of the Books of the Bible} (1912)；\textit{The Analyzed Bible}：解經王子對撒母耳記結構與屬靈組織的分析。
 \end{itemize}
@@ -1049,13 +1062,13 @@ $body$
 \vspace{0.2cm}
 \noindent\begin{minipage}{4.7in}
 \footnotesize\color{TextGray}
-本書逐章研讀撒母耳記上下，整合黃長老查經教導、
+本書逐章研讀撒母耳記上下，整合老弟兄查經教導、
 John MacArthur 逐節解經、G. Campbell Morgan 屬靈組織分析，
 並貫通摩西五經、詩篇與四福音書。
 全書以撒母耳記上 16:7 為總綱：
 「耶和華不像人看人，人是看外貌，耶和華是看內心。」\\[0.4em]
 {\itshape
-A chapter-by-chapter study of 1-2 Samuel, integrating Elder Wong's
+A chapter-by-chapter study of 1-2 Samuel, integrating the Elder Brother's
 teaching, John MacArthur's verse-by-verse exposition, and
 G. Campbell Morgan's spiritual analysis — framed by 1 Samuel 16:7:
 man looks on the outward appearance, but the LORD looks on the heart.}

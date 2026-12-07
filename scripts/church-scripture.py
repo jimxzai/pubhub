@@ -146,6 +146,9 @@ def nasb_chapter(book, ch):
     out = {}
     for i in range(1, len(parts) - 1, 2):
         n, chunk = int(parts[i]), parts[i + 1]
+        # biblehub sets OT-quotation small caps as <font size="1">…</font>; keep the
+        # text (it was being cut off at the first <font> tag, truncating the verse).
+        chunk = re.sub(r'<font size="1">(.*?)</font>', r"\1", chunk, flags=re.S)
         chunk = re.split(r"<font|<br\s*/?>\s*<br|<div|<p[ >]|<table", chunk)[0]
         chunk = re.sub(r"<br\s*/?>", " ", chunk)
         chunk = re.sub(r"<i>(.*?)</i>", lambda m: "\x01" + m.group(1) + "\x02", chunk, flags=re.S)

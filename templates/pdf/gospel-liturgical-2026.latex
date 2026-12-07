@@ -135,6 +135,7 @@
 % Primary liturgical colors
 \definecolor{LiturgicalRed}{RGB}{165,30,30}       % Deep ceremonial red
 \definecolor{LiturgicalGold}{RGB}{184,134,11}     % Gold for ornaments
+\colorlet{ScriptureGold}{LiturgicalGold}          % preface/afterword use this name
 \definecolor{LiturgicalBlue}{RGB}{40,60,100}      % Deep blue for headings
 \definecolor{RubricRed}{RGB}{180,40,40}           % Instructions in red
 
@@ -364,7 +365,9 @@
 \newcommand{\colorschart}{%
 \begin{tikzpicture}[scale=0.85, transform shape]
   % Color swatches with labels
-  \foreach \y/\color/\name/\namezh/\usage in {
+  % \swatch, not \color: a loop variable named \color clobbers the LaTeX
+  % command and the swatch specs are typeset in nullfont.
+  \foreach \y/\swatch/\name/\namezh/\usage in {
     6/AdventBlue!80/Violet (Purple)/紫色/{Advent, Lent 將臨期、大齋期},
     5/ChristmasWhite/White (Gold)/白色金色/{Christmas, Easter 聖誕、復活節},
     4/OrdinaryGreen!80/Green/綠色/{Ordinary Time 常年期},
@@ -372,7 +375,7 @@
     2/black!80/Black/黑色/{Good Friday 受難日},
     1/pink!60/Rose/玫瑰色/{Gaudete, Laetare 喜樂主日}
   } {
-    \fill[\color] (0,\y) rectangle (1.4,\y+0.65);
+    \fill[\swatch] (0,\y) rectangle (1.4,\y+0.65);
     \draw[black!50] (0,\y) rectangle (1.4,\y+0.65);
     \node[font=\small\bfseries, right] at (1.6,\y+0.35) {\name};
     \node[font=\small, right] at (4.2,\y+0.35) {\namezh};
@@ -1085,7 +1088,7 @@ All rights reserved.\\[0.8em]
 English: English Standard Version (ESV)\\[0.8em]
 
 \textbf{主要參考資料 / Primary Sources}\\
-\textbullet\ 黃長老讀經分享 (Elder Wong's Bible Class)\\
+\textbullet\ 老弟兄讀經分享 (the Elder Brother's Bible Class)\\
 \textbullet\ John MacArthur — Grace To You (gty.org)\\
 \textbullet\ G. Campbell Morgan — \textit{The Gospel According to John}\\[0.8em]
 

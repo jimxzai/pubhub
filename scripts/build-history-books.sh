@@ -53,7 +53,7 @@ subtitle: "The Old Testament History Books — Israel's Story (Christ-Centered S
 author: "PubHub 三書精讀系統"
 date: "2026年6月"
 publisher: "三書精讀出版系統"
-copyright: "Copyright © 2026 PubHub 三書精讀系統\nAll rights reserved.\n\n本書以黃長老查經風格為藍本，整合 John MacArthur 及 G. Campbell Morgan 解經洞見，以基督為中心研讀以色列歷史書。"
+copyright: "Copyright © 2026 PubHub 三書精讀系統\nAll rights reserved.\n\n本書以老弟兄查經風格為藍本，整合 John MacArthur 及 G. Campbell Morgan 解經洞見，以基督為中心研讀以色列歷史書。"
 ---
 
 HEADER
@@ -129,6 +129,83 @@ sed -i '' \
     "$COMBINED_MD"
 
 # ── Generate PDF ─────────────────────────────────────────────
+# Hebrew and Greek have no glyphs in Songti SC. Wrap each run in a raw
+# LaTeX font group. Skip fenced diagrams: those must stay in the
+# PingFang monospace, and a raw span inside a fence would print literally.
+python3 - "$COMBINED_MD" << 'PY'
+import re
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+lines = path.read_text().splitlines(keepends=True)
+hebrew = re.compile(r"[\u0590-\u05FF]+")
+greek = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+")
+
+def wrap(line):
+    line = hebrew.sub(lambda m: "`{\\hebrewfont " + m.group(0) + "}`{=latex}", line)
+    line = greek.sub(lambda m: "`{\\greekfont " + m.group(0) + "}`{=latex}", line)
+    return line
+
+def klass(ch):
+    o = ord(ch)
+    if 0x0590 <= o <= 0x05FF:
+        return "h"
+    if 0x0370 <= o <= 0x03FF or 0x1F00 <= o <= 0x1FFF:
+        return "g"
+    if ch == "\n" or 32 <= o <= 126 or 0x2500 <= o <= 0x259F or 0x2190 <= o <= 0x21FF or ch in "—·★":
+        return "s"
+    return "c"
+
+def fence_wrap(line):
+    # Menlo has the box drawing. Everything else becomes a font group,
+    # which fancyvrb commandchars will execute inside verbatim.
+    out = []
+    buf = []
+    kind = None
+    def flush():
+        if not buf:
+            return
+        text = "".join(buf)
+        if kind == "h":
+            out.append("{\\hebrewfont " + text + "}")
+        elif kind == "g":
+            out.append("{\\greekfont " + text + "}")
+        elif kind == "c":
+            out.append("{\\diacjk " + text + "}")
+        else:
+            out.append(text)
+        buf.clear()
+    for ch in line:
+        k = klass(ch)
+        if k != kind:
+            flush()
+            kind = k
+        buf.append(ch)
+    flush()
+    return "".join(out)
+
+out = []
+mode = None  # None, "raw" (```{=latex}), "code"
+for line in lines:
+    if line.startswith("```"):
+        if mode:
+            mode = None
+        elif "{=latex}" in line or "{=tex}" in line:
+            mode = "raw"
+        else:
+            mode = "code"
+        out.append(line)
+        continue
+    if mode == "code":
+        out.append(fence_wrap(line))
+    elif mode == "raw":
+        out.append(line)
+    else:
+        out.append(wrap(line))
+path.write_text("".join(out))
+PY
+
 echo "Generating PDF (XeLaTeX)..."
 echo ""
 
@@ -182,7 +259,7 @@ except:
     echo "   - Kings meta-narrative (Eden → Saul → David → Jesus)"
     echo "   - Hebrew word studies with auto-rendered characters"
     echo "   - Psalms on the same map (Ps 51, 89, 132, 137, 126...)"
-    echo "   - Elder Wong teaching points with probing questions"
+    echo "   - the Elder Brother teaching points with probing questions"
     echo "   - MacArthur + G. Campbell Morgan commentary"
     echo "   - Prophets on the same map (Isaiah, Jeremiah, Ezekiel)"
     echo "============================================"

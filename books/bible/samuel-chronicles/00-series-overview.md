@@ -235,14 +235,20 @@ publisher: 三書精讀出版系統
 每卷已個別編為獨立出版物，亦有四卷合一的總覽版：
 
 | 卷冊 | PDF | 頁數 |
-|------|-----|------|
+| ------------------------------ | ------------------------------------------ | ------------ |
 | 撒母耳記上：王國之歌 | `output/1-samuel.pdf` | 541 |
 | 撒母耳記下：大衛之約 | `output/2-samuel.pdf` | 417 |
 | 歷代志上：殿的異象 | `output/1-chronicles.pdf` | 461 |
 | 歷代志下：尋求神的王 | `output/2-chronicles.pdf` | 573 |
 | 四卷合一（總覽／查證用） | `output/samuel-chronicles.pdf` | 1951 |
 
-重新編譯：對應的 `scripts/build-{1-samuel,2-samuel,1-chronicles,2-chronicles,samuel-chronicles}.sh`。
+重新編譯時使用這五支腳本：
+
+- `scripts/build-1-samuel.sh`
+- `scripts/build-2-samuel.sh`
+- `scripts/build-1-chronicles.sh`
+- `scripts/build-2-chronicles.sh`
+- `scripts/build-samuel-chronicles.sh`
 
 ### 靈修導引：舊約歷史書全套（老弟兄查經風格，較簡版）
 
