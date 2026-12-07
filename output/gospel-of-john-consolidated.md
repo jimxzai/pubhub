@@ -1708,7 +1708,7 @@ copyright: |
 
 ### 4. 道成肉身的奧秘 (Mystery of Incarnation)
 
-「道成了肉身」(*ho logos sarx egeneto*) ——永恆者進入時間，無限者取了有限，這是基督教信仰的核心奧秘。「肉身」(*sarx*) 強調真實的人性，反駁諾斯底主義的幻影說。
+「道成了肉身」(*ho logos sarx egeneto*) ——永恆者進入時間，無限者取了有限，這是基督信仰信仰的核心奧秘。「肉身」(*sarx*) 強調真實的人性，反駁諾斯底主義的幻影說。
 
 ### 5. 恩典與真理 (Grace and Truth)
 
@@ -2475,11 +2475,11 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{1}有一個法利賽人，名叫尼哥底母，是猶太人的官。\textsuperscript{2}這人夜裏來見耶穌，說：「拉比，我們知道你是由神那裏來作師傅的；因為你所行的神蹟，若沒有神同在，無人能行。」
 
-> \textsuperscript{3}耶穌回答說：\jesus{「我實實在在地告訴你，人若不重生，就不能見神的國。」}\textsuperscript{4}尼哥底母說：「人已經老了，如何能重生呢？豈能再進母腹生出來嗎？」\textsuperscript{5}耶穌說：\jesus{「我實實在在的告訴你，人若不是從水和聖靈生的，就不能進神的國。\textsuperscript{6}從肉身生的就是肉身；從靈生的就是靈。\textsuperscript{7}我說：『你們必須重生』，你不要以為希奇。\textsuperscript{8}風隨著意思吹，你聽見風的響聲，卻不曉得從那裏來，往那裏去；凡從聖靈生的，也是如此。」}
+> \textsuperscript{3}耶穌回答說：\jesus{「我實實在在地告訴你，人若不重生，就不能見神的國。」}\textsuperscript{4}尼哥底母說：「人已經老了，如何能重生呢？豈能再進母腹生出來嗎？」\textsuperscript{5}耶穌說：\jesus{「我實實在在的告訴你，人若不是從水和聖靈生的，就不能進神的國。} \textsuperscript{6} \jesus{從肉身生的就是肉身；從靈生的就是靈。} \textsuperscript{7} \jesus{我說：『你們必須重生』，你不要以為希奇。} \textsuperscript{8} \jesus{風隨著意思吹，你聽見風的響聲，卻不曉得從那裏來，往那裏去；凡從聖靈生的，也是如此。」}
 
-> \textsuperscript{9}尼哥底母問他說：「怎能有這事呢？」\textsuperscript{10}耶穌回答說：\jesus{「你是以色列人的先生，還不明白這事嗎？\textsuperscript{11}我實實在在的告訴你，我們所說的是我們知道的；我們所見證的是我們見過的；你們卻不領受我們的見證。\textsuperscript{12}我對你們說地上的事，你們尚且不信，若說天上的事，如何能信呢？\textsuperscript{13}除了從天降下、仍舊在天的人子，沒有人升過天。\textsuperscript{14}摩西在曠野怎樣舉蛇，人子也必照樣被舉起來，\textsuperscript{15}叫一切信他的都得永生。」}
+> \textsuperscript{9}尼哥底母問他說：「怎能有這事呢？」\textsuperscript{10}耶穌回答說：\jesus{「你是以色列人的先生，還不明白這事嗎？} \textsuperscript{11} \jesus{我實實在在的告訴你，我們所說的是我們知道的；我們所見證的是我們見過的；你們卻不領受我們的見證。} \textsuperscript{12} \jesus{我對你們說地上的事，你們尚且不信，若說天上的事，如何能信呢？} \textsuperscript{13} \jesus{除了從天降下、仍舊在天的人子，沒有人升過天。} \textsuperscript{14} \jesus{摩西在曠野怎樣舉蛇，人子也必照樣被舉起來，} \textsuperscript{15} \jesus{叫一切信他的都得永生。」}
 
-> \jesus{\textsuperscript{16}\textbf{「神愛世人，甚至將他的獨生子賜給他們，叫一切信他的，不至滅亡，反得永生。}\textsuperscript{17}因為神差他的兒子降世，不是要定世人的罪，乃是要叫世人因他得救。\textsuperscript{18}信他的人，不被定罪；不信的人，罪已經定了，因為他不信神獨生子的名。\textsuperscript{19}光來到世間，世人因自己的行為是惡的，不愛光，倒愛黑暗，定他們的罪就是在此。\textsuperscript{20}凡作惡的便恨光，並不來就光，恐怕他的行為受責備。\textsuperscript{21}但行真理的必來就光，要顯明他所行的是靠神而行。」}
+> \textsuperscript{16} \jesus{\textbf{「神愛世人，甚至將他的獨生子賜給他們，叫一切信他的，不至滅亡，反得永生。}} \textsuperscript{17} \jesus{因為神差他的兒子降世，不是要定世人的罪，乃是要叫世人因他得救。} \textsuperscript{18} \jesus{信他的人，不被定罪；不信的人，罪已經定了，因為他不信神獨生子的名。} \textsuperscript{19} \jesus{光來到世間，世人因自己的行為是惡的，不愛光，倒愛黑暗，定他們的罪就是在此。} \textsuperscript{20} \jesus{凡作惡的便恨光，並不來就光，恐怕他的行為受責備。} \textsuperscript{21} \jesus{但行真理的必來就光，要顯明他所行的是靠神而行。」}
 
 > \textsuperscript{27}約翰說：「若不是從天上賜的，人就不能得甚麼。\textsuperscript{28}我曾說我不是基督，是奉差遣在他前面的，你們自己可以給我作見證。\textsuperscript{29}娶新婦的就是新郎，新郎的朋友站著，聽見新郎的聲音就甚喜樂。故此，我這喜樂滿足了。\textsuperscript{30}他必興旺，我必衰微。」
 
@@ -2843,9 +2843,9 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{10}耶穌回答說：\jesus{「你若知道神的恩賜，和對你說『給我水喝』的是誰，你必早求他，他也必早給了你活水。」}
 
-> \textsuperscript{13}耶穌回答說：\jesus{「凡喝這水的還要再渴；\textsuperscript{14}人若喝我所賜的水就永遠不渴。我所賜的水要在他裏頭成為泉源，直湧到永生。」}
+> \textsuperscript{13}耶穌回答說：\jesus{「凡喝這水的還要再渴；} \textsuperscript{14} \jesus{人若喝我所賜的水就永遠不渴。我所賜的水要在他裏頭成為泉源，直湧到永生。」}
 
-> \jesus{\textsuperscript{23}「時候將到，如今就是了，那真正拜父的，要用心靈和誠實拜他，因為父要這樣的人拜他。\textsuperscript{24}\textbf{神是個靈，所以拜他的必須用心靈和誠實拜他。}」}
+> \textsuperscript{23} \jesus{「時候將到，如今就是了，那真正拜父的，要用心靈和誠實拜他，因為父要這樣的人拜他。} \textsuperscript{24} \jesus{\textbf{神是個靈，所以拜他的必須用心靈和誠實拜他。}」}
 
 > \textsuperscript{25}婦人說：「我知道彌賽亞（就是那稱為基督的）要來；他來了，必將一切的事都告訴我們。」\textsuperscript{26}耶穌說：\jesus{\textbf{「這和你說話的就是他！」}}
 
@@ -3526,13 +3526,13 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{17}耶穌就對他們說：\jesus{「我父做事直到如今，我也做事。」}\textsuperscript{18}所以猶太人越發想要殺他，因他不但犯了安息日，並且稱神為他的父，將自己和神當作平等。
 
-> \textsuperscript{19}耶穌對他們說：\jesus{「我實實在在地告訴你們：子憑著自己不能做甚麼，惟有看見父所做的，子才能做；父所做的事，子也照樣做。\textsuperscript{20}父愛子，將自己所做的一切事指給他看，還要將比這更大的事指給他看，叫你們希奇。\textsuperscript{21}父怎樣叫死人起來，使他們活著，子也照樣隨自己的意思使人活著。」}
+> \textsuperscript{19}耶穌對他們說：\jesus{「我實實在在地告訴你們：子憑著自己不能做甚麼，惟有看見父所做的，子才能做；父所做的事，子也照樣做。} \textsuperscript{20} \jesus{父愛子，將自己所做的一切事指給他看，還要將比這更大的事指給他看，叫你們希奇。} \textsuperscript{21} \jesus{父怎樣叫死人起來，使他們活著，子也照樣隨自己的意思使人活著。」}
 
-> \jesus{\textsuperscript{24}「我實實在在的告訴你們，那聽我話、又信差我來者的，就有永生；不至於定罪，是已經出死入生了。」}
+> \textsuperscript{24} \jesus{「我實實在在的告訴你們，那聽我話、又信差我來者的，就有永生；不至於定罪，是已經出死入生了。」}
 
-> \jesus{\textsuperscript{39}「你們查考聖經，因你們以為內中有永生；給我作見證的就是這經。\textsuperscript{40}然而，你們不肯到我這裏來得生命。」}
+> \textsuperscript{39} \jesus{「你們查考聖經，因你們以為內中有永生；給我作見證的就是這經。} \textsuperscript{40} \jesus{然而，你們不肯到我這裏來得生命。」}
 
-> \jesus{\textsuperscript{46}「你們如果信摩西，也必信我，因為他書上有指著我寫的話。\textsuperscript{47}你們若不信他的書，怎能信我的話呢？」}
+> \textsuperscript{46} \jesus{「你們如果信摩西，也必信我，因為他書上有指著我寫的話。} \textsuperscript{47} \jesus{你們若不信他的書，怎能信我的話呢？」}
 
 ### English — NASB
 
@@ -3834,15 +3834,15 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{9}「在這裏有一個孩童，帶著五個大麥餅、兩條魚，只是分給這許多人還算甚麼呢？」\textsuperscript{10}耶穌說：\jesus{「你們叫眾人坐下。」}⋯⋯\textsuperscript{11}耶穌拿起餅來，祝謝了，就分給那坐著的人；分魚也是這樣，都隨著他們所要的。\textsuperscript{12}他們吃飽了，耶穌對門徒說：\jesus{「把剩下的零碎收拾起來，免得有糟蹋的。」}\textsuperscript{13}他們便將那五個大麥餅的零碎，就是眾人吃了剩下的，收拾起來，裝滿了十二個籃子。
 
-> \textsuperscript{26}耶穌回答說：\jesus{「我實實在在的告訴你們，你們找我，並不是因見了神蹟，乃是因吃餅得飽。\textsuperscript{27}不要為那必壞的食物勞力，要為那存到永生的食物勞力，就是人子要賜給你們的，因為人子是父神所印證的。」}
+> \textsuperscript{26}耶穌回答說：\jesus{「我實實在在的告訴你們，你們找我，並不是因見了神蹟，乃是因吃餅得飽。} \textsuperscript{27} \jesus{不要為那必壞的食物勞力，要為那存到永生的食物勞力，就是人子要賜給你們的，因為人子是父神所印證的。」}
 
 > \textsuperscript{35}耶穌說：\jesus{\textbf{「我就是生命的糧。到我這裏來的，必定不餓；信我的，永遠不渴。」}}
 
-> \jesus{\textsuperscript{44}「若不是差我來的父吸引人，就沒有能到我這裏來的；到我這裏來的，在末日我要叫他復活。」}
+> \textsuperscript{44} \jesus{「若不是差我來的父吸引人，就沒有能到我這裏來的；到我這裏來的，在末日我要叫他復活。」}
 
-> \jesus{\textsuperscript{48}「我就是生命的糧。\textsuperscript{49}你們的祖宗在曠野吃過嗎哪，還是死了。\textsuperscript{50}這是從天上降下來的糧，叫人吃了就不死。\textsuperscript{51}\textbf{我是從天上降下來生命的糧；人若吃這糧，就必永遠活著。我所要賜的糧就是我的肉，為世人之生命所賜的。}」}
+> \textsuperscript{48} \jesus{「我就是生命的糧。} \textsuperscript{49} \jesus{你們的祖宗在曠野吃過嗎哪，還是死了。} \textsuperscript{50} \jesus{這是從天上降下來的糧，叫人吃了就不死。} \textsuperscript{51} \jesus{\textbf{我是從天上降下來生命的糧；人若吃這糧，就必永遠活著。我所要賜的糧就是我的肉，為世人之生命所賜的。}」}
 
-> \textsuperscript{53}耶穌說：\jesus{「我實實在在的告訴你們，你們若不吃人子的肉，不喝人子的血，就沒有生命在你們裏面。\textsuperscript{54}吃我肉、喝我血的人就有永生，在末日我要叫他復活。\textsuperscript{55}我的肉真是可吃的，我的血真是可喝的。\textsuperscript{56}吃我肉、喝我血的人常在我裏面，我也常在他裏面。」}
+> \textsuperscript{53}耶穌說：\jesus{「我實實在在的告訴你們，你們若不吃人子的肉，不喝人子的血，就沒有生命在你們裏面。} \textsuperscript{54} \jesus{吃我肉、喝我血的人就有永生，在末日我要叫他復活。} \textsuperscript{55} \jesus{我的肉真是可吃的，我的血真是可喝的。} \textsuperscript{56} \jesus{吃我肉、喝我血的人常在我裏面，我也常在他裏面。」}
 
 > \textsuperscript{60}他的門徒中有好些人聽見了，就說：「這話甚難，誰能聽呢？」
 
@@ -4148,11 +4148,11 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{1}這事以後，耶穌在加利利遊行，不願在猶太遊行，因為猶太人想要殺他。\textsuperscript{2}當時猶太人的住棚節近了。\textsuperscript{3}耶穌的弟兄就對他說：「你離開這裏上猶太去吧，叫你的門徒也看見你所行的事。\textsuperscript{4}人要顯揚名聲，沒有在暗處行事的；你如果行這些事，就當將自己顯明給世人看。」\textsuperscript{5}因為連他的弟兄說這話，是因為不信他。
 
-> \textsuperscript{6}耶穌就對他們說：\jesus{「我的時候還沒有到；你們的時候常是方便的。\textsuperscript{7}世人不能恨你們，卻是恨我，因為我指證他們所做的事是惡的。」}
+> \textsuperscript{6}耶穌就對他們說：\jesus{「我的時候還沒有到；你們的時候常是方便的。} \textsuperscript{7} \jesus{世人不能恨你們，卻是恨我，因為我指證他們所做的事是惡的。」}
 
 > \textsuperscript{14}到了節期，耶穌上殿裏去教訓人。\textsuperscript{15}猶太人就希奇，說：「這個人沒有學過，怎麼明白書呢？」\textsuperscript{16}耶穌說：\jesus{「我的教訓不是我自己的，乃是那差我來者的。」}
 
-> \textsuperscript{37}節期的末日，就是最大之日，耶穌站著高聲說：\jesus{「人若渴了，可以到我這裏來喝。\textsuperscript{38}\textbf{信我的人就如經上所說：『從他腹中要流出活水的江河來。』」}}\textsuperscript{39}耶穌這話是指著信他之人要受聖靈說的。那時還沒有賜下聖靈來，因為耶穌尚未得著榮耀。
+> \textsuperscript{37}節期的末日，就是最大之日，耶穌站著高聲說：\jesus{「人若渴了，可以到我這裏來喝。} \textsuperscript{38} \jesus{\textbf{信我的人就如經上所說：『從他腹中要流出活水的江河來。』」}}\textsuperscript{39}耶穌這話是指著信他之人要受聖靈說的。那時還沒有賜下聖靈來，因為耶穌尚未得著榮耀。
 
 > \textsuperscript{40}眾人聽見這話，有的說：「這真是那先知。」\textsuperscript{41}有的說：「這是基督。」但也有的說：「基督豈是從加利利出來的麼？\textsuperscript{42}經上豈不是說基督是大衛的後裔，從大衛本鄉伯利恆出來的麼？」\textsuperscript{43}於是眾人因著耶穌起了紛爭。
 
@@ -4472,13 +4472,13 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{12}\jesus{\textbf{「我是世界的光。跟從我的，就不在黑暗裏走，必要得著生命的光。」}}
 
-> \jesus{\textsuperscript{24}「所以我對你們說，你們要死在罪中；你們若不信我是基督，必要死在罪中。」}（「基督」二字為譯者所補，原文只有「我是」——見卷首《「我是」——全書的骨幹》）
+> \textsuperscript{24} \jesus{「所以我對你們說，你們要死在罪中；你們若不信我是基督，必要死在罪中。」}（「基督」二字為譯者所補，原文只有「我是」——見卷首《「我是」——全書的骨幹》）
 
-> \textsuperscript{31}耶穌對信他的猶太人說：\jesus{「你們若常常遵守我的道，就真是我的門徒，\textsuperscript{32}\textbf{你們必曉得真理，真理必叫你們得以自由。}」}
+> \textsuperscript{31}耶穌對信他的猶太人說：\jesus{「你們若常常遵守我的道，就真是我的門徒，} \textsuperscript{32} \jesus{\textbf{你們必曉得真理，真理必叫你們得以自由。}」}
 
-> \textsuperscript{34}耶穌回答說：\jesus{「我實實在在地告訴你們：所有犯罪的就是罪的奴僕。\textsuperscript{35}奴僕不能永遠住在家裏，兒子是永遠住在家裏。\textsuperscript{36}所以天父的兒子若叫你們自由，你們就真自由了。」}
+> \textsuperscript{34}耶穌回答說：\jesus{「我實實在在地告訴你們：所有犯罪的就是罪的奴僕。} \textsuperscript{35} \jesus{奴僕不能永遠住在家裏，兒子是永遠住在家裏。} \textsuperscript{36} \jesus{所以天父的兒子若叫你們自由，你們就真自由了。」}
 
-> \jesus{\textsuperscript{56}「你們的祖宗亞伯拉罕歡歡喜喜地仰望我的日子，既看見了，就快樂。」}\textsuperscript{57}猶太人說：「你還沒有五十歲，豈見過亞伯拉罕呢？」\textsuperscript{58}耶穌說：\jesus{「我實實在在地告訴你們：還沒有亞伯拉罕\textbf{就有了我}。」}\textsuperscript{59}於是他們拿石頭要打他，耶穌卻躲藏，從殿裏出去了。
+> \textsuperscript{56} \jesus{「你們的祖宗亞伯拉罕歡歡喜喜地仰望我的日子，既看見了，就快樂。」}\textsuperscript{57}猶太人說：「你還沒有五十歲，豈見過亞伯拉罕呢？」\textsuperscript{58}耶穌說：\jesus{「我實實在在地告訴你們：還沒有亞伯拉罕\textbf{就有了我}。」}\textsuperscript{59}於是他們拿石頭要打他，耶穌卻躲藏，從殿裏出去了。
 
 ### English — NASB
 
@@ -4793,7 +4793,7 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 ### 中文 — 和合本 (CUV)
 
-> \textsuperscript{1}耶穌過去的時候，看見一個人生來是瞎眼的。\textsuperscript{2}門徒問耶穌說：「拉比，這人生來是瞎眼的，是誰犯了罪？是這人呢？是他父母呢？」\textsuperscript{3}耶穌回答說：\jesus{「也不是這人犯了罪，也不是他父母犯了罪，是要在他身上顯出神的作為來。\textsuperscript{4}趁著白日，我們必須做那差我來者的工；黑夜將到，就沒有人能做工了。\textsuperscript{5}我在世上的時候，是世上的光。」}
+> \textsuperscript{1}耶穌過去的時候，看見一個人生來是瞎眼的。\textsuperscript{2}門徒問耶穌說：「拉比，這人生來是瞎眼的，是誰犯了罪？是這人呢？是他父母呢？」\textsuperscript{3}耶穌回答說：\jesus{「也不是這人犯了罪，也不是他父母犯了罪，是要在他身上顯出神的作為來。} \textsuperscript{4} \jesus{趁著白日，我們必須做那差我來者的工；黑夜將到，就沒有人能做工了。} \textsuperscript{5} \jesus{我在世上的時候，是世上的光。」}
 
 > \textsuperscript{6}耶穌說了這話，就吐唾沫在地上，用唾沫和泥抹在瞎子的眼睛上，\textsuperscript{7}對他說：\jesus{「你往西羅亞池子裏去洗。」}（西羅亞翻出來就是「奉差遣」。）他去一洗，回頭就看見了。
 
@@ -5131,17 +5131,17 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 ### 中文 — 和合本 (CUV)
 
-> \textsuperscript{1}\jesus{「我實實在在地告訴你們：人進羊圈，不從門進去，倒從別處爬進去，那人就是賊，就是強盜。\textsuperscript{2}從門進去的，才是羊的牧人。\textsuperscript{3}看門的就給他開門，羊也聽他的聲音。他按著名叫自己的羊，把羊領出來。」}
+> \textsuperscript{1}\jesus{「我實實在在地告訴你們：人進羊圈，不從門進去，倒從別處爬進去，那人就是賊，就是強盜。} \textsuperscript{2} \jesus{從門進去的，才是羊的牧人。} \textsuperscript{3} \jesus{看門的就給他開門，羊也聽他的聲音。他按著名叫自己的羊，把羊領出來。」}
 
-> \textsuperscript{7}所以，耶穌又對他們說：\jesus{「我實實在在地告訴你們：\textbf{我就是羊的門。}\textsuperscript{8}凡在我以先來的都是賊，是強盜，羊卻不聽他們。\textsuperscript{9}我就是門，凡從我進來的，必然得救，並且出入得草吃。」}
+> \textsuperscript{7}所以，耶穌又對他們說：\jesus{「我實實在在地告訴你們：\textbf{我就是羊的門。}} \textsuperscript{8} \jesus{凡在我以先來的都是賊，是強盜，羊卻不聽他們。} \textsuperscript{9} \jesus{我就是門，凡從我進來的，必然得救，並且出入得草吃。」}
 
-> \jesus{\textsuperscript{10}「盜賊來，無非要偷竊、殺害、毀壞；\textbf{我來了，是要叫羊得生命，並且得的更豐盛。}」}
+> \textsuperscript{10} \jesus{「盜賊來，無非要偷竊、殺害、毀壞；\textbf{我來了，是要叫羊得生命，並且得的更豐盛。}」}
 
-> \jesus{\textsuperscript{11}\textbf{「我是好牧人，好牧人為羊捨命。」}\textsuperscript{12}若是雇工，不是牧人，羊也不是他自己的，他看見狼來，就撇下羊逃走；狼抓住羊，趕散了羊群。\textsuperscript{13}雇工逃走，因他是雇工，並不顧念羊。\textsuperscript{14}\textbf{「我是好牧人；我認識我的羊，我的羊也認識我，}\textsuperscript{15}正如父認識我，我也認識父一樣；並且我為羊捨命。」}
+> \textsuperscript{11} \jesus{\textbf{「我是好牧人，好牧人為羊捨命。」}} \textsuperscript{12} \jesus{若是雇工，不是牧人，羊也不是他自己的，他看見狼來，就撇下羊逃走；狼抓住羊，趕散了羊群。} \textsuperscript{13} \jesus{雇工逃走，因他是雇工，並不顧念羊。} \textsuperscript{14} \jesus{\textbf{「我是好牧人；我認識我的羊，我的羊也認識我，}} \textsuperscript{15} \jesus{正如父認識我，我也認識父一樣；並且我為羊捨命。」}
 
-> \jesus{\textsuperscript{16}「我另外有羊，不是這圈裏的，我必須領牠們來，牠們也要聽我的聲音，並且要合成一群，歸一個牧人了。」}
+> \textsuperscript{16} \jesus{「我另外有羊，不是這圈裏的，我必須領牠們來，牠們也要聽我的聲音，並且要合成一群，歸一個牧人了。」}
 
-> \jesus{\textsuperscript{27}「我的羊聽我的聲音，我也認識他們，他們也跟著我。\textsuperscript{28}我又賜給他們永生，他們永不滅亡，誰也不能從我手裏把他們奪去。\textsuperscript{29}我父把羊賜給我，他比萬有都大，誰也不能從我父手裏把他們奪去。\textsuperscript{30}\textbf{我與父原為一。}」}
+> \textsuperscript{27} \jesus{「我的羊聽我的聲音，我也認識他們，他們也跟著我。} \textsuperscript{28} \jesus{我又賜給他們永生，他們永不滅亡，誰也不能從我手裏把他們奪去。} \textsuperscript{29} \jesus{我父把羊賜給我，他比萬有都大，誰也不能從我父手裏把他們奪去。} \textsuperscript{30} \jesus{\textbf{我與父原為一。}」}
 
 ### English — NASB
 
@@ -5429,7 +5429,7 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{21}馬大對耶穌說：「主啊，你若早在這裏，我兄弟必不死。\textsuperscript{22}就是現在，我也知道，你無論向神求甚麼，神也必賜給你。」\textsuperscript{23}耶穌說：\jesus{「你兄弟必然復活。」}\textsuperscript{24}馬大說：「我知道在末日復活的時候，他必復活。」
 
-> \textsuperscript{25}耶穌對他說：\jesus{\textbf{「復活在我，生命也在我。信我的人雖然死了，也必復活，\textsuperscript{26}凡活著信我的人必永遠不死。你信這話麼？」}}\textsuperscript{27}馬大說：「主啊，是的，我信你是基督，是神的兒子，就是那要臨到世界的。」
+> \textsuperscript{25}耶穌對他說：\jesus{\textbf{「復活在我，生命也在我。信我的人雖然死了，也必復活，}} \textsuperscript{26} \jesus{\textbf{凡活著信我的人必永遠不死。你信這話麼？」}}\textsuperscript{27}馬大說：「主啊，是的，我信你是基督，是神的兒子，就是那要臨到世界的。」
 
 > \textsuperscript{35}**耶穌哭了。**
 
@@ -5708,17 +5708,17 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{3}馬利亞就拿著一斤極貴的真哪噠香膏，抹耶穌的腳，又用自己的頭髮去擦，屋裏就滿了膏的香氣。\textsuperscript{4}有一個門徒，就是那將要賣耶穌的加略人猶大，\textsuperscript{5}說：「這香膏為甚麼不賣三十兩銀子賙濟窮人呢？」\textsuperscript{6}他說這話，並不是掛念窮人，乃因他是個賊，又帶著錢囊，常取其中所存的。
 
-> \textsuperscript{7}耶穌說：\jesus{「由她吧！她是為我安葬之日存留的。\textsuperscript{8}因為常有窮人和你們同在，只是你們不常有我。」}
+> \textsuperscript{7}耶穌說：\jesus{「由她吧！她是為我安葬之日存留的。} \textsuperscript{8} \jesus{因為常有窮人和你們同在，只是你們不常有我。」}
 
 > \textsuperscript{12}第二天，有許多上來過節的人聽見耶穌將到耶路撒冷，\textsuperscript{13}就拿著棕樹枝出去迎接他，喊著說：「和散那！奉主名來的以色列王是應當稱頌的！」\textsuperscript{14}耶穌得了一個驢駒，就騎上，如經上所記的說：\textsuperscript{15}「錫安的民哪，不要懼怕！你的王騎著驢駒來了。」
 
 > \textsuperscript{20}那時，上來過節禮拜的人中，有幾個希臘人。\textsuperscript{21}他們來見加利利伯賽大的腓力，求他說：「先生，我們願意見耶穌。」
 
-> \textsuperscript{23}耶穌說：\jesus{「人子得榮耀的時候到了。\textsuperscript{24}\textbf{我實實在在地告訴你們：一粒麥子不落在地裏死了，仍舊是一粒；若是死了，就結出許多子粒來。}\textsuperscript{25}愛惜自己生命的，就失喪生命；在這世上恨惡自己生命的，就要保守生命到永生。\textsuperscript{26}若有人服事我，就當跟從我；我在哪裏，服事我的人也要在那裏。若有人服事我，我父必尊重他。」}
+> \textsuperscript{23}耶穌說：\jesus{「人子得榮耀的時候到了。} \textsuperscript{24} \jesus{\textbf{我實實在在地告訴你們：一粒麥子不落在地裏死了，仍舊是一粒；若是死了，就結出許多子粒來。}} \textsuperscript{25} \jesus{愛惜自己生命的，就失喪生命；在這世上恨惡自己生命的，就要保守生命到永生。} \textsuperscript{26} \jesus{若有人服事我，就當跟從我；我在哪裏，服事我的人也要在那裏。若有人服事我，我父必尊重他。」}
 
-> \jesus{\textsuperscript{27}「我現在心裏憂愁，我說甚麼才好呢？父啊，救我脫離這時候！但我原是為這時候來的。\textsuperscript{28}父啊，願你榮耀你的名！」}當時就有聲音從天上來，說：「我已經榮耀了我的名，還要再榮耀。」
+> \textsuperscript{27} \jesus{「我現在心裏憂愁，我說甚麼才好呢？父啊，救我脫離這時候！但我原是為這時候來的。} \textsuperscript{28} \jesus{父啊，願你榮耀你的名！」}當時就有聲音從天上來，說：「我已經榮耀了我的名，還要再榮耀。」
 
-> \jesus{\textsuperscript{32}\textbf{「我若從地上被舉起來，就要吸引萬人來歸我。」}}\textsuperscript{33}耶穌這話原是指著自己將要怎樣死說的。
+> \textsuperscript{32} \jesus{\textbf{「我若從地上被舉起來，就要吸引萬人來歸我。」}}\textsuperscript{33}耶穌這話原是指著自己將要怎樣死說的。
 
 ### English — NASB
 
@@ -6051,9 +6051,9 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{6}挨到西門彼得，彼得對他說：「主啊，你洗我的腳嗎？」\textsuperscript{7}耶穌回答說：\jesus{「我所做的，你如今不知道，後來必明白。」}\textsuperscript{8}彼得說：「你永不可洗我的腳！」耶穌說：\jesus{「我若不洗你，你就與我無份了。」}
 
-> \textsuperscript{12}耶穌洗完了他們的腳，就穿上衣服，又坐下，對他們說：\jesus{「我向你們所做的，你們明白嗎？\textsuperscript{13}你們稱呼我夫子，稱呼我主，你們說的不錯，我本來是。\textsuperscript{14}\textbf{我是你們的主、你們的夫子，尚且洗你們的腳，你們也當彼此洗腳。}\textsuperscript{15}我給你們做了榜樣，叫你們照著我向你們所做的去做。」}
+> \textsuperscript{12}耶穌洗完了他們的腳，就穿上衣服，又坐下，對他們說：\jesus{「我向你們所做的，你們明白嗎？} \textsuperscript{13} \jesus{你們稱呼我夫子，稱呼我主，你們說的不錯，我本來是。} \textsuperscript{14} \jesus{\textbf{我是你們的主、你們的夫子，尚且洗你們的腳，你們也當彼此洗腳。}} \textsuperscript{15} \jesus{我給你們做了榜樣，叫你們照著我向你們所做的去做。」}
 
-> \jesus{\textsuperscript{34}\textbf{「我賜給你們一條新命令，乃是叫你們彼此相愛，我怎樣愛你們，你們也要怎樣相愛。}\textsuperscript{35}你們若有彼此相愛的心，眾人因此就認出你們是我的門徒了。」}
+> \textsuperscript{34} \jesus{\textbf{「我賜給你們一條新命令，乃是叫你們彼此相愛，我怎樣愛你們，你們也要怎樣相愛。}} \textsuperscript{35} \jesus{你們若有彼此相愛的心，眾人因此就認出你們是我的門徒了。」}
 
 ### English — NASB
 
@@ -6334,17 +6334,17 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 ### 中文 — 和合本 (CUV)
 
-> \jesus{\textsuperscript{1}「你們心裏不要憂愁，你們信神，也當信我。\textsuperscript{2}在我父的家裏有許多住處；若是沒有，我就早已告訴你們了。我去原是為你們預備地方去。\textsuperscript{3}我若去為你們預備了地方，就必再來接你們到我那裏去，我在哪裏，叫你們也在哪裏。\textsuperscript{4}我往哪裏去你們知道，那條路你們也知道。」}
+> \textsuperscript{1} \jesus{「你們心裏不要憂愁，你們信神，也當信我。} \textsuperscript{2} \jesus{在我父的家裏有許多住處；若是沒有，我就早已告訴你們了。我去原是為你們預備地方去。} \textsuperscript{3} \jesus{我若去為你們預備了地方，就必再來接你們到我那裏去，我在哪裏，叫你們也在哪裏。} \textsuperscript{4} \jesus{我往哪裏去你們知道，那條路你們也知道。」}
 
 > \textsuperscript{5}多馬對他說：「主啊，我們不知道你往哪裏去，怎麼知道那條路呢？」
 
 > \textsuperscript{6}耶穌說：\jesus{\textbf{「我就是道路、真理、生命；若不藉著我，沒有人能到父那裏去。」}}
 
-> \textsuperscript{9}耶穌對他說：\jesus{「腓力，我與你們同在這樣長久，你還不認識我嗎？\textbf{人看見了我，就是看見了父}，你怎麼說『將父顯給我們看』呢？\textsuperscript{10}我在父裏面，父在我裏面，你不信嗎？我對你們所說的話，不是憑著自己說的，乃是住在我裏面的父做他自己的事。」}
+> \textsuperscript{9}耶穌對他說：\jesus{「腓力，我與你們同在這樣長久，你還不認識我嗎？\textbf{人看見了我，就是看見了父}，你怎麼說『將父顯給我們看』呢？} \textsuperscript{10} \jesus{我在父裏面，父在我裏面，你不信嗎？我對你們所說的話，不是憑著自己說的，乃是住在我裏面的父做他自己的事。」}
 
-> \jesus{\textsuperscript{15}「你們若愛我，就必遵守我的命令。\textsuperscript{16}我要求父，父就另外賜給你們一位保惠師，叫他永遠與你們同在，\textsuperscript{17}就是真理的聖靈。」}
+> \textsuperscript{15} \jesus{「你們若愛我，就必遵守我的命令。} \textsuperscript{16} \jesus{我要求父，父就另外賜給你們一位保惠師，叫他永遠與你們同在，} \textsuperscript{17} \jesus{就是真理的聖靈。」}
 
-> \jesus{\textsuperscript{27}「我留下平安給你們，我將我的平安賜給你們。我所賜的，不像世人所賜的。你們心裏不要憂愁，也不要膽怯。」}
+> \textsuperscript{27} \jesus{「我留下平安給你們，我將我的平安賜給你們。我所賜的，不像世人所賜的。你們心裏不要憂愁，也不要膽怯。」}
 
 ### English — NASB
 
@@ -6400,7 +6400,7 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 ### 1. 基督是唯一的道路
 
-「若不藉著我，沒有人能到父那裏去」— 這是基督教最具排他性的宣告。
+「若不藉著我，沒有人能到父那裏去」— 這是基督信仰最具排他性的宣告。
 
 - 不是「我指出一條道路」，而是「我就是道路」
 - 不是「眾多道路之一」，而是「唯一的道路」
@@ -6617,13 +6617,13 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 ### 中文 — 和合本 (CUV)
 
-> \jesus{\textsuperscript{1}\textbf{「我是真葡萄樹，我父是栽培的人。}\textsuperscript{2}凡屬我不結果子的枝子，他就剪去；凡結果子的，他就修理乾淨，使枝子結果子更多。」}
+> \textsuperscript{1} \jesus{\textbf{「我是真葡萄樹，我父是栽培的人。}} \textsuperscript{2} \jesus{凡屬我不結果子的枝子，他就剪去；凡結果子的，他就修理乾淨，使枝子結果子更多。」}
 
-> \jesus{\textsuperscript{4}\textbf{「你們要常在我裏面，我也常在你們裏面。}枝子若不常在葡萄樹上，自己就不能結果子；你們若不常在我裏面，也是這樣。\textsuperscript{5}\textbf{我是葡萄樹，你們是枝子。常在我裏面的，我也常在他裏面，這人就多結果子；因為離了我，你們就不能做甚麼。}」}
+> \textsuperscript{4} \jesus{\textbf{「你們要常在我裏面，我也常在你們裏面。}枝子若不常在葡萄樹上，自己就不能結果子；你們若不常在我裏面，也是這樣。} \textsuperscript{5} \jesus{\textbf{我是葡萄樹，你們是枝子。常在我裏面的，我也常在他裏面，這人就多結果子；因為離了我，你們就不能做甚麼。}」}
 
-> \jesus{\textsuperscript{9}「我愛你們，正如父愛我一樣，你們要常在我的愛裏。\textsuperscript{10}你們若遵守我的命令，就常在我的愛裏，正如我遵守了我父的命令，常在他的愛裏。\textsuperscript{11}這些事我已經對你們說了，是要叫我的喜樂存在你們心裏，並叫你們的喜樂可以滿足。」}
+> \textsuperscript{9} \jesus{「我愛你們，正如父愛我一樣，你們要常在我的愛裏。} \textsuperscript{10} \jesus{你們若遵守我的命令，就常在我的愛裏，正如我遵守了我父的命令，常在他的愛裏。} \textsuperscript{11} \jesus{這些事我已經對你們說了，是要叫我的喜樂存在你們心裏，並叫你們的喜樂可以滿足。」}
 
-> \jesus{\textsuperscript{13}\textbf{「人為朋友捨命，人的愛心沒有比這個大的。}\textsuperscript{14}你們若遵行我所吩咐的，就是我的朋友了。」}
+> \textsuperscript{13} \jesus{\textbf{「人為朋友捨命，人的愛心沒有比這個大的。}} \textsuperscript{14} \jesus{你們若遵行我所吩咐的，就是我的朋友了。」}
 
 ### English — NASB
 
@@ -6865,13 +6865,13 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 ### 中文 — 和合本 (CUV)
 
-> \jesus{\textsuperscript{7}「然而我將真情告訴你們，我去是與你們有益的。我若不去，保惠師就不到你們這裏來；我若去，就差他來。\textsuperscript{8}他既來了，就要叫世人為罪、為義、為審判，自己責備自己。」}
+> \textsuperscript{7} \jesus{「然而我將真情告訴你們，我去是與你們有益的。我若不去，保惠師就不到你們這裏來；我若去，就差他來。} \textsuperscript{8} \jesus{他既來了，就要叫世人為罪、為義、為審判，自己責備自己。」}
 
-> \jesus{\textsuperscript{12}「我還有好些事要告訴你們，但你們現在擔當不了。\textsuperscript{13}\textbf{只等真理的聖靈來了，他要引導你們明白一切的真理；因為他不是憑自己說的，乃是把他所聽見的都說出來，並要把將來的事告訴你們。}\textsuperscript{14}他要榮耀我，因為他要將受於我的告訴你們。」}
+> \textsuperscript{12} \jesus{「我還有好些事要告訴你們，但你們現在擔當不了。} \textsuperscript{13} \jesus{\textbf{只等真理的聖靈來了，他要引導你們明白一切的真理；因為他不是憑自己說的，乃是把他所聽見的都說出來，並要把將來的事告訴你們。}} \textsuperscript{14} \jesus{他要榮耀我，因為他要將受於我的告訴你們。」}
 
-> \jesus{\textsuperscript{20}「我實實在在地告訴你們：你們將要痛哭、哀號，世人倒要喜樂。你們將要憂愁，然而你們的憂愁要變為喜樂。\textsuperscript{21}婦人生產的時候就憂愁，因為她的時候到了；既生了孩子，就不再記念那苦楚，因為歡喜世上生了一個人。\textsuperscript{22}你們現在也是憂愁，但我要再見你們，你們的心就喜樂了，這喜樂也沒有人能奪去。」}
+> \textsuperscript{20} \jesus{「我實實在在地告訴你們：你們將要痛哭、哀號，世人倒要喜樂。你們將要憂愁，然而你們的憂愁要變為喜樂。} \textsuperscript{21} \jesus{婦人生產的時候就憂愁，因為她的時候到了；既生了孩子，就不再記念那苦楚，因為歡喜世上生了一個人。} \textsuperscript{22} \jesus{你們現在也是憂愁，但我要再見你們，你們的心就喜樂了，這喜樂也沒有人能奪去。」}
 
-> \jesus{\textsuperscript{33}「我將這些事告訴你們，是要叫你們在我裏面有平安。\textbf{在世上你們有苦難，但你們可以放心，我已經勝了世界。}」}
+> \textsuperscript{33} \jesus{「我將這些事告訴你們，是要叫你們在我裏面有平安。\textbf{在世上你們有苦難，但你們可以放心，我已經勝了世界。}」}
 
 ### English — NASB
 
@@ -7117,15 +7117,15 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 ### 中文 — 和合本 (CUV)
 
-> \textsuperscript{1}耶穌說了這話，就舉目望天說：\jesus{「父啊，時候到了，願你榮耀你的兒子，使兒子也榮耀你！\textsuperscript{2}正如你曾賜給他權柄管理凡有血氣的，叫他將永生賜給你所賜給他的人。\textsuperscript{3}\textbf{認識你獨一的真神，並且認識你所差來的耶穌基督，這就是永生。}」}
+> \textsuperscript{1}耶穌說了這話，就舉目望天說：\jesus{「父啊，時候到了，願你榮耀你的兒子，使兒子也榮耀你！} \textsuperscript{2} \jesus{正如你曾賜給他權柄管理凡有血氣的，叫他將永生賜給你所賜給他的人。} \textsuperscript{3} \jesus{\textbf{認識你獨一的真神，並且認識你所差來的耶穌基督，這就是永生。}」}
 
-> \jesus{\textsuperscript{11}「從今以後，我不在世上，他們卻在世上，我往你那裏去。\textbf{聖父啊，求你因你所賜給我的名保守他們}，叫他們合而為一，像我們一樣。」}
+> \textsuperscript{11} \jesus{「從今以後，我不在世上，他們卻在世上，我往你那裏去。\textbf{聖父啊，求你因你所賜給我的名保守他們}，叫他們合而為一，像我們一樣。」}
 
-> \jesus{\textsuperscript{17}「求你用真理使他們成聖；\textbf{你的道就是真理。}」}
+> \textsuperscript{17} \jesus{「求你用真理使他們成聖；\textbf{你的道就是真理。}」}
 
-> \jesus{\textsuperscript{20}「我不但為這些人祈求，也為那些因他們的話信我的人祈求，\textsuperscript{21}\textbf{使他們都合而為一；正如你父在我裏面，我在你裏面，使他們也在我們裏面}，叫世人可以信你差了我來。」}
+> \textsuperscript{20} \jesus{「我不但為這些人祈求，也為那些因他們的話信我的人祈求，} \textsuperscript{21} \jesus{\textbf{使他們都合而為一；正如你父在我裏面，我在你裏面，使他們也在我們裏面}，叫世人可以信你差了我來。」}
 
-> \jesus{\textsuperscript{24}「父啊，我在哪裏，願你所賜給我的人也同我在那裏，叫他們看見你所賜給我的榮耀；因為創立世界以前，你已經愛我了。」}
+> \textsuperscript{24} \jesus{「父啊，我在哪裏，願你所賜給我的人也同我在那裏，叫他們看見你所賜給我的榮耀；因為創立世界以前，你已經愛我了。」}
 
 ### English — NASB
 
@@ -8230,7 +8230,7 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 ## 與其他經文的關聯
 
 | 主題 | 本章經文 | 相關經文 |
-|------|----------|----------|
+| ------------------------------------ | ------------------ | ------------------------------------------ |
 | 復活的預言與應驗 | 20:1-10 | 詩16:10、徒2:27-31；拿1:17、太12:40 |
 | 按名認羊，好牧人的聲音 | 20:16 | 約10:3-4 |
 | 「我的主，我的神」與道成肉身 | 20:28 | 約1:1 |
@@ -8298,7 +8298,7 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 > \textsuperscript{17}第三次對他說：\jesus{「約翰的兒子西門，你愛我嗎？」}彼得因為耶穌第三次對他說「你愛我嗎」，就憂愁，對耶穌說：「主啊，你是無所不知的，你知道我愛你。」耶穌說：\jesus{「\textbf{你餵養我的羊。}」}
 
-> \jesus{\textsuperscript{18}「我實實在在地告訴你：你年少的時候，自己束上帶子，隨意往來；但年老的時候，你要伸出手來，別人要把你束上，帶你到不願意的地方。」}\textsuperscript{19}耶穌說這話，是指著彼得要怎樣死榮耀神。說了這話，就對他說：\jesus{「\textbf{你跟從我吧！}」}
+> \textsuperscript{18} \jesus{「我實實在在地告訴你：你年少的時候，自己束上帶子，隨意往來；但年老的時候，你要伸出手來，別人要把你束上，帶你到不願意的地方。」}\textsuperscript{19}耶穌說這話，是指著彼得要怎樣死榮耀神。說了這話，就對他說：\jesus{「\textbf{你跟從我吧！}」}
 
 > \textsuperscript{22}耶穌對他說：\jesus{「我若要他等到我來的時候，與你何干？\textbf{你跟從我吧！}」}
 
@@ -8775,7 +8775,7 @@ John Newton 曾是奴隸販子，這首詩是他重生經歷的見證。**歌詞
 
 這本小冊子背後，是一個安靜了許多年的事工。
 
-帶領我們的老弟兄，從中國大陸走到香港，再到美國灣區，六十多年沒有換過那本書，也沒有換過那個中心：**以整本聖經領受真理，以認識耶穌基督為一切查考的終點。** 他帶查經從不急著給答案——他用提問把人帶到答案面前，然後退到一邊，讓話語自己作工。
+帶領我們的老弟兄，看重一個中心：**以整本聖經領受真理，以認識耶穌基督為一切查考的終點。** 他帶查經從不急著給答案——他用提問把人帶到答案面前，然後退到一邊，讓話語自己作工。
 
 在他與同工們的帶領下，週四查經班一卷一卷地走：約翰福音、羅馬書、希伯來書、提摩太前後書、提多書……每一卷讀完，桌上就多一疊筆記。這些筆記本來只是為了下一次查經；後來我們才看明白，**神給的糧，從來不是只夠一張桌子吃的。**
 

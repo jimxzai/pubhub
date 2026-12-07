@@ -41,7 +41,7 @@ When writing Gospel of John chapters, wrap Jesus's direct speech with the LaTeX 
 ```markdown
 ### 中文 — 和合本 (CUV 1919)
 
-> \jesus{^16^\textbf{「神愛世人，甚至將他的獨生子賜給他們，叫一切信他的，不至滅亡，反得永生。}^17^因為神差他的兒子降世，不是要定世人的罪，乃是要叫世人因他得救。}
+> ^16^ \jesus{\textbf{「神愛世人，甚至將他的獨生子賜給他們，叫一切信他的，不至滅亡，反得永生。}} ^17^ \jesus{因為神差他的兒子降世，不是要定世人的罪，乃是要叫世人因他得救。}
 ```
 
 #### Example 3: John 1:51
@@ -216,7 +216,7 @@ When writing Gospel of John chapters, wrap Jesus's direct speech with the LaTeX 
 
 **Markdown**:
 ```markdown
-> ^25^Jesus said to her, \jesus{"I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live, ^26^and everyone who lives and believes in me shall never die. Do you believe this?"}
+> ^25^Jesus said to her, \jesus{"I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live, } ^26^ \jesus{and everyone who lives and believes in me shall never die. Do you believe this?"}
 ```
 
 **PDF Output**:
