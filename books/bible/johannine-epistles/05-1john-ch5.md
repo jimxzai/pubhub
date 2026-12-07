@@ -263,4 +263,4 @@
 
 ---
 
-*本章研讀整合三方資源：黃長老查經教導、John MacArthur (gty.org)、John Stott*
+*本章研讀整合三方資源：老弟兄查經教導、John MacArthur (gty.org)、John Stott*

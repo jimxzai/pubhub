@@ -233,7 +233,7 @@ Morgan強調馬太福音「不是按時間順序，而是按主題系統編排�
 
 ### 主要參考
 
-1. **黃長老查經班** — 週四查經教導
+1. **老弟兄查經班** — 週四查經教導
 2. **John MacArthur** — Grace to You (gty.org), *MacArthur New Testament Commentary*
 3. **G. Campbell Morgan** — *The Gospel According to Matthew* (1929)
 
@@ -259,7 +259,7 @@ Morgan強調馬太福音「不是按時間順序，而是按主題系統編排�
 |------|------|------|
 | 1 | 禱告預備 | 以當日配詩開始 |
 | 2 | 經文朗讀 | 按各章標示閱讀完整或節選經文；RCUV/ESV 雙語內容須以權利清單為準 |
-| 3 | 三方資源 | 黃長老 + MacArthur + Carson |
+| 3 | 三方資源 | 老弟兄 + MacArthur + Carson |
 | 4 | 筆記記錄 | 使用標準模板 |
 | 5 | 聖詩回應 | 唱誦或默想配詩 |
 

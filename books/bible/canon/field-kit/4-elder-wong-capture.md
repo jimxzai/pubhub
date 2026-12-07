@@ -8,7 +8,7 @@
 |---|---|
 | `.claude/skills/ask-elder-wong/references/voice.md`、`seven-keys.md` | 已可引用 |
 | `docs/sources/elder-wong/bible-reading-pursuit-of-life.md`（Drive 教材摘錄，依手寫筆記整理） | 已可引用，註明「依老弟兄手寫筆記整理」；辨識有誤處不引 |
-| Drive「黃長老錄像」資料夾（馬可福音多集 mp4） | **尚未轉錄**。需要有人聽打或用轉錄工具；逐字稿放入 `docs/sources/elder-wong/` 後才可引用 |
+| Drive「老弟兄錄像」資料夾（馬可福音多集 mp4） | **尚未轉錄**。需要有人聽打或用轉錄工具；逐字稿放入 `docs/sources/elder-wong/` 後才可引用 |
 | 老弟兄手寫筆記原件（2025/05/06、2025/06/03 掃描） | 教材檔自述有辨識誤差，需對照原件校正 |
 
 ## 想請老弟兄（或轉錄者）補的話（每課一兩句）

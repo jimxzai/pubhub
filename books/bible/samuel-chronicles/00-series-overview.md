@@ -179,7 +179,7 @@ publisher: 三書精讀出版系統
 
 ### 主要參考
 
-1. **黃長老查經班** — 週四查經教導
+1. **老弟兄查經班** — 週四查經教導
 2. **John MacArthur** — Grace to You (gty.org)
 3. **Dale Ralph Davis** — *1 Samuel*, *2 Samuel* (Focus on the Bible)
 
@@ -221,7 +221,7 @@ publisher: 三書精讀出版系統
 
 ## 目錄 (Table of Contents)
 
-本頁以下維持原本的學術參考資料（年代、地理、詩篇對照，見上）。**逐章深度查經（黃長老查經法 + MacArthur + Campbell Morgan 三方整合）已完整完成，全部四卷，共121章**，見 [`books/bible/sam1-2-chroni1-2/`](../sam1-2-chroni1-2/)：
+本頁以下維持原本的學術參考資料（年代、地理、詩篇對照，見上）。**逐章深度查經（老弟兄查經法 + MacArthur + Campbell Morgan 三方整合）已完整完成，全部四卷，共121章**，見 [`books/bible/sam1-2-chroni1-2/`](../sam1-2-chroni1-2/)：
 
 1. [撒母耳記上·逐章深度查經](../sam1-2-chroni1-2/1-samuel/00-overview.md)（32章）
 2. [撒母耳記下·逐章深度查經](../sam1-2-chroni1-2/2-samuel/00-overview.md)（24章）
@@ -244,7 +244,7 @@ publisher: 三書精讀出版系統
 
 重新編譯：對應的 `scripts/build-{1-samuel,2-samuel,1-chronicles,2-chronicles,samuel-chronicles}.sh`。
 
-### 靈修導引：舊約歷史書全套（黃長老查經風格，較簡版）
+### 靈修導引：舊約歷史書全套（老弟兄查經風格，較簡版）
 
 > 以下為早期、較簡版的十二卷歷史書導讀（約書亞記至以斯帖記），見 [`books/historyBooks/`](../../historyBooks/)，總覽見其 [`README.md`](../../historyBooks/README.md)。撒母耳記與歷代志四卷的完整逐章版，請優先參考上方 `sam1-2-chroni1-2/` 目錄。
 

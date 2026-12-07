@@ -26,7 +26,7 @@ export default function Home() {
 
       <section className="grid md:grid-cols-3 gap-6 mb-12">
         <div className="p-6 bg-primary-50 rounded-lg">
-          <h2 className="font-bold text-lg mb-2">黃長老教導</h2>
+          <h2 className="font-bold text-lg mb-2">老弟兄教導</h2>
           <p className="text-sm text-gray-600">
             週四查經班現場教導，第一手屬靈餵養
           </p>

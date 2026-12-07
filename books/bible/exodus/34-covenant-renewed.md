@@ -289,4 +289,4 @@ publisher: 三書精讀出版系統
 | 恢復關係需要人參與其中 | 34:1, 4 | 雅2:17-18；腓2:12-13 |
 | 節期記念救贖，重申於背約之後 | 34:18-26 | 出23:14-17；利23章 |
 
-*本章研讀整合三方資源：黃長老查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*
+*本章研讀整合三方資源：老弟兄查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*

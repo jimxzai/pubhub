@@ -104,7 +104,7 @@
 
 ### 主要參考 {-}
 
-1. **黃長老查經班** — 週四查經教導
+1. **老弟兄查經班** — 週四查經教導
 2. **John MacArthur** — Grace to You (gty.org)
 3. **G. Campbell Morgan** — *The Letters of John*
 

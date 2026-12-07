@@ -255,4 +255,4 @@ publisher: 三書精讀出版系統
 | 王與祭司分立，終在基督合一 | 13:9 | 來5:6,10；7:20-21 |
 | 不提前奪取自己的時候 | — | 約2:4；7:6；13:1；太26:39 |
 
-*本章研讀整合三方資源：黃長老查經教導、John MacArthur (gty.org)、G. Campbell Morgan*
+*本章研讀整合三方資源：老弟兄查經教導、John MacArthur (gty.org)、G. Campbell Morgan*

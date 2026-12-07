@@ -265,4 +265,4 @@ publisher: 三書精讀出版系統
 | 神的良善經過，取代赤裸的榮耀 | 33:19 | 王上19:11-13（以利亞在何烈山）、羅9:15-16 |
 | 使者代替神自己同去，指向道成肉身 | 33:2-3, 14 | 賽63:9、約1:14、太1:23（以馬內利） |
 
-*本章研讀整合三方資源：黃長老查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*
+*本章研讀整合三方資源：老弟兄查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*

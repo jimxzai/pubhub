@@ -36,7 +36,7 @@ copyright: |
 
   **三大核心資源整合：**
 
-  • **黃長老查經法** — 全備釋經、以基督為中心的查經傳統
+  • **老弟兄查經法** — 全備釋經、以基督為中心的查經傳統
 
   • **John MacArthur** — 逐節解經 (gty.org / MacArthur New Testament Commentary)
 

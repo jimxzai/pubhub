@@ -13,7 +13,7 @@ Record exact edition data, page ranges, and permission status in [BIBLIOGRAPHY.m
 | C2 | G. Campbell Morgan, *The Gospel According to Matthew* | Commentary and quotations | Confirm edition, public-domain status of the edition used, pages, and quotation status |
 | C3 | D.A. Carson, *Matthew* | Commentary and paraphrase | Confirm exact edition, publisher, pages, and whether each passage is quotation or paraphrase |
 | C4 | John Calvin, *Commentary on a Harmony of the Evangelists* | Historical commentary | Identify translator/edition and verify every quotation |
-| C5 | Local teaching material attributed to 黃長老查經班 | Study synthesis | Obtain contributor identity, authorization, and written release |
+| C5 | Local teaching material attributed to 老弟兄查經班 | Study synthesis | Obtain contributor identity, authorization, and written release |
 | H1 | Hymn originals and translations | Devotional response sections | Verify public-domain status and separately clear every modern Chinese translation or arrangement |
 
 ## Citation rule

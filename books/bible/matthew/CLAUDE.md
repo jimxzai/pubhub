@@ -219,7 +219,7 @@ matthew-gospel/
 ├── THEOLOGICAL-FRAMEWORK.md          # 真理框架
 ├── book/
 │   ├── 00-overview.md                 # 全書概覽：結構、五大講論、十個神蹟、應驗公式
-│   ├── elder-wong-systematic-study.md # 全書領受總綱——黃長老查經法（按結構逐部深度領受）
+│   ├── elder-wong-systematic-study.md # 全書領受總綱——老弟兄查經法（按結構逐部深度領受）
 │   ├── prologue-canonical-context.md # 正典脈絡導論
 │   ├── 01-genealogy-birth.md         # 第一部：君王的身分 (1-4章)
 │   ├── 02-magi-flight-egypt.md

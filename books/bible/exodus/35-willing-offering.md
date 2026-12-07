@@ -247,4 +247,4 @@ publisher: 三書精讀出版系統
 | 智慧與工藝的終極源頭是基督 | 35:31 | 林前1:24、西2:3、箴8:22-31 |
 | 各樣恩賜，無論顯眼與否，同蒙紀念 | 35:25-27 | 林前12:22-25、太25:14-30 |
 
-*本章研讀整合三方資源：黃長老查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*
+*本章研讀整合三方資源：老弟兄查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*

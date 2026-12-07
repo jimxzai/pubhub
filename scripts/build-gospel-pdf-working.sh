@@ -31,7 +31,7 @@ copyright: |
   版權所有 © 2026 Jim Xiao
 
   本書基於三大核心資源整合：
-  - 黃長老週四查經班教導
+  - 老弟兄週四查經班教導
   - John MacArthur 逐節解經 (gty.org)
   - G. Campbell Morgan 解經王子 (1909)
 

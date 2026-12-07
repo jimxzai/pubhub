@@ -228,4 +228,4 @@ publisher: 三書精讀出版系統
 | 知足與智慧的施予 | 36:6 | 箴30:8、林後8:13-15 |
 | 巧手工藝服事看不見的神 | 36:8, 35 | 西3:23-24、林前15:58 |
 
-*本章研讀整合三方資源：黃長老查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*
+*本章研讀整合三方資源：老弟兄查經傳統、gty.org（John MacArthur）講道，以及G. Campbell Morgan《Exposition on the Whole Bible》。*
