@@ -65,6 +65,11 @@ emit() {
               if (ed=="student") { print "```{=latex}"; print "\\endgroup"; print "```" }
               next }
           inS && ed!="student" { next }
+          # Student outline keeps the CUV half of the 經文 section (the passage itself), drops the NASB half.
+          outline==1 && /^## 經文/ { inScr=1; print; print "```{=latex}"; print "\\begingroup\\footnotesize"; print "```"; next }
+          outline==1 && inScr && (/^## / || /^### English/) { inScr=0; print "```{=latex}"; print "\\endgroup"; print "```" }
+          outline==1 && inScr && /^> 版本說明/ { print "> 版本說明：和合本（CUV），取自 ai-eden.com 和合本資料庫，逐節照錄。"; next }
+          outline==1 && inScr { print; next }
           outline==1 && head==0 && !inS { next }
           { print }'
 }
