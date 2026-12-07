@@ -1,4 +1,5 @@
-% PubHub 2 Timothy Template
+% PubHub Pastoral Epistles Template (derived from 2-thessalonians.latex / james.latex, 2026-11)
+% Regenerate with books/bible/pastoral-epistles/sources/make_template.py
 % Professional Bible Study Book Layout
 % Bilingual Chinese/English with Greek word studies
 % Requires XeLaTeX for CJK support
@@ -18,47 +19,42 @@
 \setsansfont{PingFang SC}
 \setmonofont{Songti SC}
 
-%% Greek and Hebrew font support - auto-switch for Unicode blocks
+%% Enable CJK line breaking - critical for Chinese text
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
+
+%% ============================================
+%% GREEK / HEBREW WORD STUDY — ucharclasses, full block coverage
+%% via \setTransitionTo (sets the ENTERING direction only, so
+%% declaration order cannot clobber an earlier block — see
+%% .claude/skills/eat-bible/references/gotchas.md before editing this).
+%% \uckeep carries series/shape (bold/italic) across the font switch.
+%% ============================================
 \usepackage{ucharclasses}
 \newfontfamily\greekfont{Times New Roman}[Script=Greek]
-\newfontfamily\hebrewfont{Arial Hebrew}[Script=Hebrew]
-\newfontfamily\cjkfallbackfont{Songti SC}
-%% ucharclasses — full block coverage via \setTransitionTo.
-%%
-%% Two traps this replaces (see .claude/skills/eat-bible/references/gotchas.md):
-%%  1. \setTransitionsFor{Greek} is a no-op — "Greek" is a class GROUP; the
-%%     block is GreekAndCoptic. Basic Greek silently used the main font.
-%%  2. \setTransitionsFor sets BOTH directions for every pair, so a later
-%%     declaration's out-code overwrites an earlier one's in-code. Symptom:
-%%     a Greek/Hebrew run preceded by CJK or full-width punctuation (：、。）
-%%     does not switch font — silently, since the main font carries basic
-%%     Greek glyphs.
-%%
-%% \setTransitionTo sets the ENTERING direction only, so nothing can clobber
-%% anything. It removes the leaving-code, which is why every block this book
-%% uses must be listed: an unlisted block inherits the previous font.
-%% Block list derived from a census of this book's own markdown sources.
-%%
-%% \latinrun keeps the main font's own Latin glyphs — upright text is
-%% unchanged — but adds a real italic, which \setmainfont cannot supply
-%% because its ItalicFont is Kaiti SC, a brush face whose Latin glyphs are
-%% UPRIGHT. Without this every italicised work title renders as roman.
-%% \uckeep carries series/shape across the boundary; a bare \newfontfamily
-%% switch resets both and drops \emph / \textbf mid-run.
+\newfontfamily\hebrewfont{Times New Roman}[Script=Hebrew, Scale=1.35]
 \newfontfamily\latinrun{Songti SC}[
   ItalicFont={Times New Roman Italic},
   BoldFont=Songti SC, BoldFeatures={FakeBold=2.2},
-  BoldItalicFont={Times New Roman Bold Italic}
-]
+  BoldItalicFont={Times New Roman Bold Italic}]
 \newfontfamily\cjkrun{Songti SC}[
-  BoldFont=Songti SC, BoldFeatures={FakeBold=2.2},
-  ItalicFont=Kaiti SC
-]
+  BoldFont=Songti SC, BoldFeatures={FakeBold=2.2}, ItalicFont=Kaiti SC]
 \makeatletter
 \newcommand{\uckeep}[1]{%
   \edef\uc@sh{\f@shape}\edef\uc@se{\f@series}%
   #1\fontshape{\uc@sh}\fontseries{\uc@se}\selectfont}
 \makeatother
+
+%% Classical English typeface for the front/back cover — Baskerville for
+%% running text, Didot reserved for the large display title (invoked
+%% explicitly). Matches templates/pdf/revelation.latex's cover convention.
+\newfontfamily\basklatin{Baskerville}[
+  ItalicFont={Baskerville Italic},
+  BoldFont={Baskerville SemiBold},
+  BoldItalicFont={Baskerville SemiBold Italic}
+]
+\newfontfamily\didotfont{Didot}
+\newcommand{\baskervillefont}{\basklatin}
 \newcommand{\ucLatinRun}{\uckeep{\latinrun}}
 \newcommand{\ucCJKRun}{\uckeep{\cjkrun}}
 \newcommand{\ucGreekRun}{\uckeep{\greekfont}}
@@ -77,94 +73,7 @@
 \setTransitionTo{GeneralPunctuation}{\ucCJKRun}
 \setTransitionTo{BoxDrawing}{\ucCJKRun}
 \setTransitionTo{Arrows}{\ucCJKRun}
-\setTransitionTo{MathematicalOperators}{\ucCJKRun}
-\setTransitionTo{GeometricShapes}{\ucCJKRun}
-\setTransitionTo{MiscellaneousSymbols}{\ucCJKRun}
 \setTransitionTo{SuperscriptsAndSubscripts}{\ucCJKRun}
-\setTransitionTo{Dingbats}{\ucCJKRun}
-\setTransitionTo{MiscellaneousSymbolsAndArrows}{\ucCJKRun}
-\setTransitionTo{LetterlikeSymbols}{\ucCJKRun}
-\setTransitionTo{EnclosedAlphanumerics}{\ucCJKRun}
-\setTransitionTo{BlockElements}{\ucCJKRun}
-\setTransitionTo{MiscellaneousTechnical}{\ucCJKRun}
-\setTransitionTo{Hiragana}{\ucCJKRun}
-\setTransitionTo{Katakana}{\ucCJKRun}
-\setTransitionTo{CJKCompatibilityForms}{\ucCJKRun}
-\setTransitionTo{SmallFormVariants}{\ucCJKRun}
-\setTransitionTo{VerticalForms}{\ucCJKRun}
-\setTransitionTo{MiscellaneousSymbolsAndPictographs}{\ucCJKRun}
-\setTransitionTo{Emoticons}{\ucCJKRun}
-\setTransitionTo{CombiningDiacriticalMarks}{\ucCJKRun}
-\setTransitionTo{SpacingModifierLetters}{\ucCJKRun}
-\setTransitionTo{IPAExtensions}{\ucCJKRun}
-\setTransitionTo{NumberForms}{\ucCJKRun}
-\setTransitionTo{CurrencySymbols}{\ucCJKRun}
-
-%% Classical Latin display faces (English titling/body accents only —
-%% CJK body text stays on Songti SC/Kaiti SC above; these are opt-in via
-%% explicit \baskervillefont / \didotfont, never a global font swap)
-\newfontfamily\baskervillefont{Baskerville}
-\newfontfamily\didotfont{Didot}
-
-%% Ornamental flourishes and drop caps (classical book conventions)
-\usepackage{pgfornament}
-\usepackage{lettrine}
-\setcounter{DefaultLines}{3}
-\renewcommand{\LettrineFontHook}{\color{ChapterBlue}\bfseries}
-\setlength{\DefaultFindent}{2pt}
-\setlength{\DefaultNindent}{2pt}
-
-% A single shared fleuron divider, replacing plain \rule dividers
-\newcommand{\fleuron}[1][ScriptureGold]{%
-  \pgfornament[width=0.55cm,color=#1]{88}%
-}
-
-%% ============================================
-%% FULL-BLEED COVER MACHINERY (front/back cover only)
-%% ============================================
-\usepackage{eso-pic}
-
-% Full-bleed dark background, painted in the shipout background hook so
-% it bleeds to the true physical page edge and does not disturb the
-% \geometry text-block margins used by every other page.
-\newcommand{\CoverBackground}{%
-  \AddToShipoutPictureBG*{%
-    \AtPageLowerLeft{\color{ChapterBlue}\rule{\paperwidth}{\paperheight}}%
-  }%
-}
-
-% Classical book-plate border: two inset hairlines plus a small corner
-% ornament at each corner, painted in the foreground hook (after page
-% content) using the page's own bounding box.
-\newcommand{\CoverBorder}{%
-  \AddToShipoutPictureFG*{%
-    \begin{tikzpicture}[remember picture,overlay]
-      \draw[color=ScriptureGold,line width=0.5pt]
-        ($$(current page.south west)+(0.45in,0.45in)$$) rectangle ($$(current page.north east)-(0.45in,0.45in)$$);
-      \draw[color=ScriptureGold,line width=0.4pt]
-        ($$(current page.south west)+(0.52in,0.52in)$$) rectangle ($$(current page.north east)-(0.52in,0.52in)$$);
-      \node[color=ScriptureGold] at ($$(current page.south west)+(0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
-      \node[color=ScriptureGold,rotate=90] at ($$(current page.north west)+(0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
-      \node[color=ScriptureGold,rotate=-90] at ($$(current page.south east)+(-0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
-      \node[color=ScriptureGold,rotate=180] at ($$(current page.north east)+(-0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
-    \end{tikzpicture}%
-  }%
-}
-
-% A small consistent publisher's device, reused on the half-title page,
-% the front cover, and the closing colophon page.
-\newcommand{\publishersmark}[1][ScriptureGold]{%
-  \pgfornament[width=0.4cm,color=#1]{38}%
-}
-
-% Light-on-dark cover text colors (defined once, used on both covers)
-\definecolor{CoverCream}{RGB}{242,236,222}
-\definecolor{CoverGoldBright}{RGB}{198,163,92}
-\definecolor{CoverMuted}{RGB}{188,183,166}
-
-%% Enable CJK line breaking - critical for Chinese text
-\XeTeXlinebreaklocale "zh"
-\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
 
 %% ============================================
 %% PAGE GEOMETRY - Fixed margins (more conservative)
@@ -189,27 +98,23 @@
 \setlength{\parskip}{0.3em}
 
 %% ============================================
-%% COLOR SCHEME - Pastoral Epistles Theme (Forest Green/Amber, Shepherd's Staff)
+%% COLOR SCHEME - Professional Bible Study
 %% ============================================
 \usepackage{xcolor}
 
-% Primary colors - unifying "三提" synthesis theme (antique/muted register)
-\definecolor{ChapterBlue}{RGB}{28,48,36}          % Deep bottle/hunter green for chapters (kept name for macro compatibility)
-\definecolor{ScriptureGold}{RGB}{150,115,55}      % Aged brass for scripture refs / shepherd's staff
-\definecolor{CommentaryBrown}{RGB}{75,52,30}      % Warm brown for commentary
+% Primary colors - forest green and aged brass for the Pastoral Epistles (the Shepherd's staff)
+\definecolor{ChapterGreen}{RGB}{34,76,52}         % Forest green for chapters (name kept from james.latex)
+\definecolor{ScriptureGold}{RGB}{160,120,45}      % Aged brass for scripture refs
+\definecolor{CommentaryBrown}{RGB}{85,60,45}      % Warm brown for commentary
 
 % Box colors
-\definecolor{ScriptureBg}{RGB}{250,250,244}       % Warm cream for scripture boxes
-\definecolor{GreekBg}{RGB}{244,248,245}           % Faint green for Greek
-\definecolor{ApplicationBg}{RGB}{248,250,246}     % Light sage for application
+\definecolor{ScriptureBg}{RGB}{252,250,245}       % Cream for scripture boxes
+\definecolor{GreekBg}{RGB}{245,248,252}           % Light blue for Greek
+\definecolor{ApplicationBg}{RGB}{247,250,247}     % Light sage for application
 
 % Text colors
 \definecolor{TextGray}{RGB}{50,50,50}
 \definecolor{LightGray}{RGB}{120,120,120}
-
-% Diagram colors
-\definecolor{OldCovenantRed}{RGB}{150,40,40}      % Warning / conflict
-\definecolor{NewCovenantGreen}{RGB}{70,110,70}    % Grace / growth
 
 %% ============================================
 %% MATH AND SYMBOLS
@@ -236,24 +141,103 @@
 \end{tikzpicture}%
 }
 
-% Shepherd's staff symbol (unifying pastoral-ministry motif)
-\newcommand{\crownsymbol}{%
-\begin{tikzpicture}[scale=0.2]
-  \draw[color=ScriptureGold,line width=1.2pt] (0,-1) -- (0,0.8);
-  \draw[color=ScriptureGold,line width=1.2pt] (0,0.8) .. controls (0,1.3) and (-0.55,1.3) .. (-0.55,0.75);
+% Words of Jesus (echoed in commentary, e.g. Sermon on the Mount parallels)
+\definecolor{JesusRed}{RGB}{155,35,35}
+\newcommand{\jesus}[1]{\textcolor{JesusRed}{#1}}
+
+%% ============================================
+%% FULL-BLEED COVER MACHINERY (front/back cover only)
+%% Matches templates/pdf/revelation.latex's cover convention, retoned to
+%% this book's forest-green/brass palette instead of Revelation's navy.
+%% ============================================
+\usepackage{eso-pic}
+\usepackage{lettrine}
+\usepackage{pgfornament}
+
+% Cover gradient (near-black green at top to the book's own
+% ChapterGreen at bottom)
+\definecolor{GreenDark}{RGB}{9,26,17}
+\definecolor{GreenLight}{RGB}{34,76,52}
+
+% Full-bleed background, painted in the shipout background hook so it
+% bleeds to the true physical page edge and does not disturb the
+% \geometry text-block margins used by every other page.
+\newcommand{\CoverBackground}{%
+  \AddToShipoutPictureBG*{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \shade[top color=GreenDark,bottom color=GreenLight]
+        ($$(current page.south west)$$) rectangle ($$(current page.north east)$$);
+    \end{tikzpicture}%
+  }%
+}
+
+% Classical book-plate border: two inset hairlines plus a small corner
+% ornament at each corner, painted in the foreground hook.
+\newcommand{\CoverBorder}{%
+  \AddToShipoutPictureFG*{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \draw[color=ScriptureGold,line width=0.5pt]
+        ($$(current page.south west)+(0.45in,0.45in)$$) rectangle ($$(current page.north east)-(0.45in,0.45in)$$);
+      \draw[color=ScriptureGold,line width=0.4pt]
+        ($$(current page.south west)+(0.52in,0.52in)$$) rectangle ($$(current page.north east)-(0.52in,0.52in)$$);
+      \node[color=ScriptureGold] at ($$(current page.south west)+(0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=90] at ($$(current page.north west)+(0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=-90] at ($$(current page.south east)+(-0.55in,0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+      \node[color=ScriptureGold,rotate=180] at ($$(current page.north east)+(-0.55in,-0.55in)$$) {\pgfornament[width=0.45cm,color=ScriptureGold]{88}};
+    \end{tikzpicture}%
+  }%
+}
+
+% A small consistent publisher's device, reused on the front cover and the
+% closing colophon page.
+\newcommand{\publishersmark}[1][ScriptureGold]{%
+  \pgfornament[width=0.4cm,color=#1]{38}%
+}
+
+% A single fleuron, used as a divider accent (flanked by rules) on the
+% full-bleed cover pages and the colophon page. Ornament 70 (a symmetric
+% baroque flourish) reads far more clearly at small sizes than 88 (a bare
+% flourish-with-center-dot that thins to an almost invisible line when used
+% alone with generous surrounding whitespace, as on a colophon page).
+\newcommand{\fleuron}[1][ScriptureGold]{%
+  \pgfornament[width=0.7cm,color=#1]{70}%
+}
+
+% A simple, classical Latin cross with a small gold roundel at the crossing
+% — the book's explicit Christian emblem, reserved for the front cover and
+% colophon (the two pages that frame the reader's first and last impression).
+\newcommand{\coveremblem}[1][CoverGoldBright]{%
+\begin{tikzpicture}[scale=0.24]
+  \draw[color=#1,line width=1.3pt,line cap=round] (0,-1.15) -- (0,1.15);
+  \draw[color=#1,line width=1.3pt,line cap=round] (-0.62,0.45) -- (0.62,0.45);
+  \fill[color=#1] (0,0.45) circle (0.09);
 \end{tikzpicture}%
 }
+
+% Light-on-dark cover text colors (defined once, used on both covers)
+\definecolor{CoverCream}{RGB}{240,238,222}
+\definecolor{CoverGoldBright}{RGB}{200,168,88}
+\definecolor{CoverMuted}{RGB}{190,178,192}
 
 %% ============================================
 %% HYPERLINKS
 %% ============================================
 \usepackage{hyperref}
+% hyperxmp turns the hypersetup keys below into a real XMP packet (must load
+% after hyperref) — otherwise pdfinfo reports no Title/Author/Subject at all.
+% hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   colorlinks=true,
-  linkcolor=ChapterBlue,
+  linkcolor=ChapterGreen,
   urlcolor=ScriptureGold,
   bookmarks=true,
-  bookmarksnumbered=true
+  bookmarksnumbered=true,
+  pdftitle={盡職：三提研讀 — Fulfilling My Ministry: The Pastoral Epistles},
+  pdfauthor={PubHub 三書精讀系統},
+  pdfsubject={提摩太前書、提摩太後書、提多書逐章研讀：盡職事奉——神先救、先託付，恩典教導人行善，祂再顯現},
+  pdfkeywords={提摩太前書, 提摩太後書, 提多書, 教牧書信, 三提, 盡職, 1 Timothy, 2 Timothy, Titus, Pastoral Epistles, 聖經研讀, Bible study, 和合本, NASB, 查經},
+  pdfcreator={XeLaTeX + pandoc (PubHub 三書精讀出版系統)},
+  pdflang={zh-Hant}
 }
 
 %% ============================================
@@ -278,6 +262,9 @@
 \patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
 \@ifundefined{c@none}{\newcounter{none}}{}
 \makeatother
+% Word-study / cross-reference tables carry dense CJK + Greek/Hebrew; \small
+% keeps long 註解 cells from wrapping to a few characters per line.
+\AtBeginEnvironment{longtable}{\small}
 
 % Style table rules
 \renewcommand{\toprule}{\hline\hline}
@@ -310,12 +297,12 @@
   \vspace*{15pt}%
   {\parindent \z@ \raggedright \normalfont
     \ifnum \c@secnumdepth >\m@ne
-      \large\bfseries\color{ChapterBlue} \@chapapp\space \thechapter
+      \large\bfseries\color{ChapterGreen} 第 \thechapter\ 章
       \par\nobreak
       \vskip 8pt
     \fi
     \interlinepenalty\@M
-    \LARGE \bfseries\color{ChapterBlue} #1\par\nobreak
+    \LARGE \bfseries\color{ChapterGreen} #1\par\nobreak
     \vskip 12pt
     {\color{ScriptureGold}\hrule height 1.5pt}
     \vskip 15pt
@@ -325,7 +312,7 @@
   {\parindent \z@ \raggedright
     \normalfont
     \interlinepenalty\@M
-    \LARGE \bfseries\color{ChapterBlue} #1\par\nobreak
+    \LARGE \bfseries\color{ChapterGreen} #1\par\nobreak
     \vskip 8pt
     {\color{ScriptureGold}\hrule height 1.5pt}
     \vskip 15pt
@@ -335,7 +322,7 @@
 \renewcommand\section{\@startsection {section}{1}{\z@}%
   {-2.5ex \@plus -0.5ex \@minus -.2ex}%
   {1.5ex \@plus.2ex}%
-  {\normalfont\large\bfseries\color{ChapterBlue}}}
+  {\normalfont\large\bfseries\color{ChapterGreen}}}
 \renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
   {-2ex\@plus -0.5ex \@minus -.2ex}%
   {1ex \@plus .2ex}%
@@ -344,6 +331,26 @@
   {-1.5ex\@plus -0.5ex \@minus -.2ex}%
   {0.8ex \@plus .2ex}%
   {\normalfont\normalsize\bfseries\color{TextGray}}}
+\makeatother
+
+%% ============================================
+%% SECTION NUMBERING AND TOC DEPTH
+%% secnumdepth=0 — no "3.7.2 ..." numbering on body headings or in running
+%% heads. tocdepth=0 — contents lists chapters only. The build script's
+%% --toc-depth/-V tocdepth do NOT set this on their own; the LaTeX counter
+%% must be set here (see .claude/skills/eat-bible/references/gotchas.md).
+%% ============================================
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{0}
+
+% book class's default \chaptermark prints "Chapter N. <title>" (English word)
+% in the running head, redundant with the Chinese 「第N章」already in the title.
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+% \chapter* (preface, orientation chapters, appendices, afterword) never
+% calls \chaptermark, so without this patch the verso running head keeps
+% showing the last NUMBERED chapter's title on every front/back-matter page.
+\makeatletter
+\apptocmd{\@schapter}{\markboth{#1}{}}{}{\PackageWarning{2thess}{could not patch \string\@schapter}}
 \makeatother
 
 %% ============================================
@@ -376,11 +383,6 @@
 \sloppy
 \hbadness=10000
 \hfuzz=2pt
-
-%% ============================================
-%% \paul MACRO - speaker tag used in chapter Scripture sections
-%% ============================================
-\newcommand{\paul}[1]{\textbf{#1}}
 
 %% ============================================
 %% METADATA
@@ -421,52 +423,49 @@ $endif$
 \thispagestyle{empty}
 \color{CoverCream}
 \begin{center}
-\vspace*{1.1cm}
+\vspace*{0.9cm}
+
+\coveremblem[CoverGoldBright]
+
+\vspace{0.4cm}
 
 \publishersmark[CoverGoldBright]
 
 \vspace{0.5cm}
 
-% Decorative fleuron
-\fleuron[CoverGoldBright]\hspace{0.35cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.35cm}\fleuron[CoverGoldBright]
+\fleuron[CoverGoldBright]\hspace{0.3cm}{\color{CoverGoldBright}\rule{1.6in}{0.4pt}}\hspace{0.3cm}\fleuron[CoverGoldBright]
 
 \vspace{0.5cm}
 
 % Main title
 {\fontsize{40}{46}\selectfont\bfseries\color{CoverCream} 盡職}\\[0.25cm]
-{\didotfont\itshape\large\color{CoverGoldBright} Fulfilling My Ministry}\\[0.05cm]
-{\didotfont\itshape\normalsize\color{CoverCream} The Three Pastoral Epistles Together}
+{\didotfont\large\itshape\color{CoverGoldBright} Fulfilling My Ministry}
 
-\vspace{0.6cm}
+\vspace{0.7cm}
 
 % Book title
-{\fontsize{20}{26}\selectfont\bfseries\color{CoverCream} 三提合參：盡職事奉的四大點}\\[0.2cm]
-{\baskervillefont\itshape\normalsize\color{CoverGoldBright} A Combined Study of 1 Timothy, 2 Timothy \& Titus}
+{\fontsize{22}{28}\selectfont\bfseries\color{CoverCream} 三提研讀}\\[0.2cm]
+{\baskervillefont\itshape\normalsize\color{CoverGoldBright} The Pastoral Epistles: 1 Timothy · 2 Timothy · Titus}
 
-\vspace{0.6cm}
+\vspace{0.8cm}
 
 % Key verse — thin gold rule frame, reading light on dark
-\begin{center}
 \begin{minipage}{4.3in}
 \centering
-{\color{CoverGoldBright}\hrule height 0.6pt}
+{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
 \vspace{0.35cm}
 \small\itshape\color{CoverCream}
-你却要凡事谨慎，忍受苦难，做传道的工夫，\\
-尽你的职分。\\[0.2em]
-{\baskervillefont\footnotesize\color{CoverCream} As for you, always be sober-minded, endure suffering,\\
-do the work of an evangelist, fulfill your ministry.\\
-— 2 Timothy 4:5}
+你卻要凡事謹慎，忍受苦難，做傳道的工夫，盡你的職分。\\[0.2em]
+{\baskervillefont\footnotesize\color{CoverCream} "But you, be sober in all things, endure hardship, do the work of an evangelist, fulfill your ministry." --- 2 Timothy 4:5}
 \vspace{0.35cm}
-{\color{CoverGoldBright}\hrule height 0.6pt}
+{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
 \end{minipage}
-\end{center}
 
 \vspace{0.75cm}
 
 % Core theme
-{\normalsize\color{CoverGoldBright}\bfseries 我知道我所信的是誰}\\[0.12cm]
-{\baskervillefont\itshape\footnotesize\color{CoverCream} "I know whom I have believed" (2 Tim 1:12)}
+{\normalsize\color{CoverGoldBright}\bfseries 你把所受的託付，守住了嗎？}\\[0.12cm]
+{\baskervillefont\itshape\footnotesize\color{CoverCream} Are you guarding what was entrusted to you?}
 
 \vfill
 
@@ -491,155 +490,173 @@ $endif$
 \end{titlepage}
 \cleardoublepage
 
-% Half-title page — classical publishing convention, deliberately spare
+% Title page
+\begin{titlepage}
 \thispagestyle{empty}
-\vspace*{\fill}
 \begin{center}
-\publishersmark
+\vspace*{0.8cm}
+
+\crosssymbol\hspace{0.3cm}{\color{ScriptureGold}\rule{2.5in}{1pt}}\hspace{0.3cm}\crosssymbol
 
 \vspace{0.5cm}
 
-{\fontsize{18}{22}\selectfont\color{ChapterBlue} 盡職}\\[0.1cm]
-{\baskervillefont\itshape\small\color{LightGray} Fulfilling My Ministry}
-\end{center}
-\vspace*{\fill}
-\cleardoublepage
-
-% Thematic diagrams page — the two framework diagrams, moved off the
-% title page so the frontispiece stays typographically clean
-\thispagestyle{empty}
-\begin{center}
-\vspace*{0.3cm}
-{\Large\bfseries\color{ChapterBlue} 盡職四大點與三提合一}\\[0.1cm]
-{\baskervillefont\itshape\normalsize Four Points of Ministry \& The Three Letters as One}
-
-\vspace{0.5cm}
-
-% Elder Wong's Four Points of Fulfilling Ministry
-\begin{tikzpicture}[scale=0.66]
-  \node[font=\small\bfseries,color=ChapterBlue] at (7,4.1) {盡職四大點 Four Points of Fulfilling Ministry};
-  \node[font=\footnotesize,color=LightGray] at (7,3.55) {黃長老查經筆記 · 「法則：三提」（2024/4/18）};
-
-  \node[draw=ScriptureGold,line width=0.6pt,minimum width=4.1cm,minimum height=1.9cm,inner sep=3pt,align=center,font=\small] at (0,1.7) {\textbf{①} \\ 恩賜挑旺起來 \\ {\tiny 提前4:14 · 提後1:6}};
-  \node[draw=ScriptureGold,line width=0.6pt,minimum width=4.1cm,minimum height=1.9cm,inner sep=3pt,align=center,font=\small] at (4.9,1.7) {\textbf{②} \\ 善道靠聖靈\\守住 \\ {\tiny 提前1:5 · 提後1:14}};
-  \node[draw=ScriptureGold,line width=0.6pt,minimum width=4.1cm,minimum height=1.9cm,inner sep=3pt,align=center,font=\small] at (9.8,1.7) {\textbf{③} \\ 恩典上剛強 \\ {\tiny 多2:11-12 · 提後2:1}};
-  \node[draw=ScriptureGold,line width=0.6pt,minimum width=4.1cm,minimum height=1.9cm,inner sep=3pt,align=center,font=\small] at (14.7,1.7) {\textbf{④} \\ 無愧的工人\\按正意分解 \\ {\tiny 多1:9 · 提後2:15}};
-
-  \draw[->,thick,color=ChapterBlue] (2.2,1.7) -- (2.75,1.7);
-  \draw[->,thick,color=ChapterBlue] (7.05,1.7) -- (7.6,1.7);
-  \draw[->,thick,color=ChapterBlue] (11.95,1.7) -- (12.5,1.7);
-\end{tikzpicture}
-
-\vspace{0.6cm}
-
-% Three books converging - "三提" unity diagram
-\begin{tikzpicture}[scale=0.7]
-  \node[font=\footnotesize\bfseries,color=ChapterBlue] at (5.3,1.7) {三提合一 The Three Letters as One};
-
-  \node[draw=ScriptureGold,line width=0.6pt,minimum width=2.6cm,minimum height=0.9cm,font=\tiny] at (0,0.6) {提摩太前書};
-  \node[draw=ScriptureGold,line width=0.6pt,minimum width=2.6cm,minimum height=0.9cm,font=\tiny] at (0,-0.6) {提摩太後書};
-  \node[draw=ScriptureGold,line width=0.6pt,minimum width=2.6cm,minimum height=0.9cm,font=\tiny] at (0,-1.8) {提多書};
-
-  \node[draw=ChapterBlue,line width=0.6pt,minimum width=5.4cm,minimum height=1.5cm,align=center,font=\scriptsize,text width=5cm,inner sep=4pt] at (6.6,-0.6) {神的國放在第一位\\長老制會：問題．盡忠．執行\\{\tiny 黃長老 2024/5/23 查經筆記}};
-
-  \draw[->,thick,color=ScriptureGold] (1.4,0.6) -- (3.5,-0.35);
-  \draw[->,thick,color=ScriptureGold] (1.4,-0.6) -- (3.5,-0.6);
-  \draw[->,thick,color=ScriptureGold] (1.4,-1.8) -- (3.5,-0.85);
-\end{tikzpicture}
-
-\end{center}
-\cleardoublepage
-
-% Overview diagram page
-\thispagestyle{empty}
-\begin{center}
-\vspace*{0.3cm}
-{\Large\bfseries\color{ChapterBlue} 三提十三章一覽}\\[0.1cm]
-{\baskervillefont\itshape\normalsize The Thirteen Chapters of the Three Pastoral Epistles}
-
-\vspace{0.4cm}
-
-\begin{tikzpicture}[scale=0.62]
-  \node[anchor=south,font=\small\bfseries,color=ChapterBlue] at (0,2.7) {提摩太前書 1 Timothy};
-  \foreach \x/\txt in {0/1 假教師,2.1/2 禱告,4.2/3 監督,6.3/4 敬虔,8.4/5 寡婦,10.5/6 財富} {
-    \node[draw=ChapterBlue,line width=0.5pt,minimum width=1.9cm,minimum height=1cm,font=\tiny] at (\x,1.7) {\txt};
-  }
-
-  \node[anchor=south,font=\small\bfseries,color=ScriptureGold!85!black] at (0,0.2) {提摩太後書 2 Timothy};
-  \foreach \x/\txt in {0/1 挑旺,2.1/2 精兵,4.2/3 末世,6.3/4 囑咐} {
-    \node[draw=ScriptureGold,line width=0.5pt,minimum width=1.9cm,minimum height=1cm,font=\tiny] at (\x,-0.8) {\txt};
-  }
-
-  \node[anchor=south,font=\small\bfseries,color=NewCovenantGreen] at (0,-2.3) {提多書 Titus};
-  \foreach \x/\txt in {0/1 長老,2.1/2 教訓,4.2/3 善行} {
-    \node[draw=NewCovenantGreen,line width=0.5pt,minimum width=1.9cm,minimum height=1cm,font=\tiny] at (\x,-3.3) {\txt};
-  }
-\end{tikzpicture}
-
-\vspace{0.6cm}
-
-% Clean conscience thread across the three letters
-{\large\bfseries\color{ChapterBlue} 清潔的良心——貫穿三提的一條線}\\
-{\baskervillefont\itshape\small\color{LightGray} The Clean Conscience — One Thread Through All Three Letters}
-
-\vspace{0.3cm}
-
-\begin{tikzpicture}[scale=0.85]
-  \foreach \x/\txt in {0/提前1:5,2.6/提前3:9,5.2/多1:15,7.8/提後1:3} {
-    \fill[ScriptureGold] (\x,0) circle (0.3);
-    \node[font=\tiny,color=TextGray,align=center] at (\x,-0.7) {\txt};
-  }
-  \draw[ScriptureGold,line width=1.5pt] (0.3,0) -- (7.5,0);
-\end{tikzpicture}
-
-\vspace{0.3cm}
-
-{\footnotesize\color{LightGray} 黃長老 2025/3/20 查經筆記：與來10:22、林後1:12 並列串讀，同一屬靈原則}
-
-\vspace{0.6cm}
-
-{\footnotesize\color{LightGray} 「你却要凡事谨慎，忍受苦难，做传道的工夫，尽你的职分。」— 提摩太後書 4:5}
-\end{center}
-\cleardoublepage
-
-% Dedication page
-\thispagestyle{empty}
-\vspace*{\fill}
-\begin{center}
-\fleuron
+{\fontsize{36}{42}\selectfont\bfseries\color{ChapterGreen} 盡職}\\[0.2cm]
+{\large\itshape\color{LightGray} Fulfilling My Ministry}
 
 \vspace{0.7cm}
 
-{\itshape\large\color{CommentaryBrown}
-獻給那些默默守住所交託之物、\\
-並將其傳下去的人——}
+{\fontsize{22}{28}\selectfont\bfseries 三提研讀}\\[0.15cm]
+{\normalsize The Pastoral Epistles: 1 Timothy, 2 Timothy, Titus}
+
+\vspace{0.6cm}
+
+% Key verse in box
+\fcolorbox{ScriptureGold}{ScriptureBg}{%
+\begin{minipage}{4in}
+\centering
+\vspace{0.3cm}
+\small\itshape\color{CommentaryBrown}
+那美好的仗我已經打過了，當跑的路我已經跑盡了，\\
+所信的道我已經守住了。\\[0.2em]
+\footnotesize I have fought the good fight, I have finished the course,\\
+I have kept the faith. --- 2 Timothy 4:7
+\vspace{0.3cm}
+\end{minipage}
+}
+
+\vspace{0.8cm}
+
+% Book structure: three letters, thirteen chapters (width is not scaled by [scale]; 2.9*0.7 clears 1.9cm boxes)
+\begin{tikzpicture}[scale=0.7]
+  \node[font=\footnotesize\bfseries,color=ChapterGreen] at (0,3.5) {Book Structure 書卷結構};
+
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=2.6cm,minimum height=0.6cm,font=\tiny] at (-4.6,2) {1 Timothy 1–6};
+  \node[font=\tiny,color=LightGray] at (-4.6,1.5) {神的家 · 問題};
+
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=2.6cm,minimum height=0.6cm,font=\tiny] at (0,2) {2 Timothy 1–4};
+  \node[font=\tiny,color=LightGray] at (0,1.5) {神的託付 · 盡忠};
+
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=2.6cm,minimum height=0.6cm,font=\tiny] at (4.6,2) {Titus 1–3};
+  \node[font=\tiny,color=LightGray] at (4.6,1.5) {神的恩典 · 執行};
+
+  \draw[->,color=ScriptureGold,thick] (-3.2,2) -- (-1.5,2);
+  \draw[->,color=ScriptureGold,thick] (1.5,2) -- (3.2,2);
+
+  \node[draw=ScriptureGold,fill=ScriptureBg,rounded corners,minimum width=5.6cm,minimum height=0.6cm,font=\small\bfseries] at (0,0.3) {Between Two Appearings};
+  \node[font=\tiny,color=LightGray] at (0,-0.2) {兩次顯現之間盡職};
+\end{tikzpicture}
+
+\vfill
+
+{\normalsize\color{ScriptureGold}\bfseries 作者：保羅（寫給提摩太與提多）}\\[0.1cm]
+{\footnotesize\color{LightGray} Author: Paul, to Timothy and Titus}
 
 \vspace{0.5cm}
 
-{\itshape\normalsize\color{CommentaryBrown}
-牧者、長老，\\
-以及每一位在神所安放之處，\\
-努力盡自己職分的平凡信徒。}
+$if(author)$
+{\normalsize $author$}\\[0.3cm]
+$endif$
 
-\vspace{0.8cm}
+$if(publisher)$
+{\small $publisher$}\\[0.15cm]
+$endif$
 
-{\baskervillefont\itshape\small\color{LightGray}
-To those who quietly guard what was entrusted to them,\\
-and pass it on —\\[0.25em]
-pastors, elders,\\
-and every believer simply trying to fulfil their ministry\\
-wherever God has placed them.}
+$if(date)$
+{\small $date$}
+$else$
+{\small \today}
+$endif$
 
-\vspace{0.9cm}
+\vspace{0.3cm}
+\crosssymbol\hspace{0.3cm}{\color{ScriptureGold}\rule{2.5in}{1pt}}\hspace{0.3cm}\crosssymbol
 
-{\small\color{ScriptureGold} 你在許多見證人面前聽見我所教訓的，也要交託那忠心能教導別人的人。}\\[0.15em]
-{\baskervillefont\footnotesize\itshape\color{LightGray} ``...what you have heard from me... entrust to faithful men who will be able to teach others also.'' --- 2 Timothy 2:2}
-
-\vspace{0.8cm}
-
-\fleuron
 \end{center}
-\vspace*{\fill}
+\end{titlepage}
+
+% Diagram page — appearings (counts from SBLGNT, see the Greek vocabulary appendix) and grace before works
+\thispagestyle{empty}
+\begin{center}
+\vspace*{0.5cm}
+{\Large\bfseries\color{ChapterGreen} 兩次顯現之間}\\[0.1cm]
+{\normalsize Between Two Appearings}
+
+\vspace{0.8cm}
+
+\begin{tikzpicture}[scale=0.9]
+  \node[font=\large\bfseries,color=ChapterGreen] at (-3.3,4.6) {已經顯現 Appeared};
+  \node[font=\large\bfseries,color=ChapterGreen] at (3.3,4.6) {將要顯現 Will Appear};
+
+  % NOTE: `text=` (not `color=`) after `fill=` -- `color` is a meta-key that would repaint the fill.
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=5.2cm,minimum height=0.9cm,font=\small,text=TextGray,align=center] at (-3.3,3.5) {救主基督耶穌的顯現\\提後 1:10};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=5.2cm,minimum height=0.9cm,font=\small,text=TextGray,align=center] at (-3.3,2.3) {神救眾人的恩典已經顯明\\多 2:11};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=5.2cm,minimum height=0.9cm,font=\small,text=TextGray,align=center] at (-3.3,1.1) {神的恩慈和慈愛顯明\\多 3:4};
+
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=5.2cm,minimum height=0.9cm,font=\small,text=TextGray,align=center] at (3.3,3.5) {直到我們的主耶穌基督顯現\\提前 6:14};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=5.2cm,minimum height=0.9cm,font=\small,text=TextGray,align=center] at (3.3,2.3) {憑著他的顯現和他的國度\\提後 4:1};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=5.2cm,minimum height=0.9cm,font=\small,text=TextGray,align=center] at (3.3,1.1) {凡愛慕他顯現的人\\提後 4:8};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=5.2cm,minimum height=0.9cm,font=\small,text=TextGray,align=center] at (3.3,-0.1) {至大的神和救主的榮耀顯現\\多 2:13};
+
+  \node[draw=ScriptureGold,fill=ScriptureBg,rounded corners,font=\small\bfseries,text=CommentaryBrown,align=center] at (0,-1.9) {盡職在兩次顯現之間：守住所託付的，直到祂顯現\\Guard what was entrusted, until His appearing};
+
+  \draw[->,ScriptureGold,line width=1.5pt] (-1.2,0.6) -- (-0.5,-1.2);
+  \draw[->,ScriptureGold,line width=1.5pt] (1.2,-0.7) -- (0.5,-1.2);
+\end{tikzpicture}
+
+\vspace{1cm}
+
+{\Large\bfseries\color{ChapterGreen} 恩典在行為之先}\\[0.1cm]
+{\normalsize Grace Before Works}
+
+\vspace{0.5cm}
+
+\begin{tikzpicture}[scale=0.8]
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=4.6cm,font=\tiny,align=center] at (-3.4,1) {2 次：行為不是得救的根據\\提後 1:9「不是按我們的行為」\\多 3:5「並不是因我們自己所行的義」};
+  \node[draw=ChapterGreen,fill=ApplicationBg,rounded corners,minimum width=4.6cm,font=\tiny,align=center] at (3.4,1) {14 次：好行為是得救的果子\\提前 6 · 提後 2 · 多 6\\多 3:8「留心做正經事業」};
+  \draw[->,ScriptureGold,thick] (-0.9,1) -- (0.9,1);
+\end{tikzpicture}
+
+\vspace{0.5cm}
+{\footnotesize\color{LightGray} 「他便救了我們；並不是因我們自己所行的義，乃是照他的憐憫。」— 多 3:5}
+\end{center}
+\cleardoublepage
+
+% Diagram page — the Elder's four points (as recorded in the study files) and the three letters as one
+\thispagestyle{empty}
+\begin{center}
+\vspace*{0.5cm}
+{\Large\bfseries\color{ChapterGreen} 盡職四大點}\\[0.1cm]
+{\normalsize Four Points of Fulfilling Ministry}\\[0.1cm]
+{\footnotesize\color{LightGray} 據倉庫整理檔所錄（2024/8/29；2025/8/15）；每一節裏，都已有神的供應}
+
+\vspace{0.7cm}
+
+\begin{tikzpicture}[scale=0.9]
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=3.3cm,minimum height=1.5cm,font=\small,text=TextGray,align=center] at (-5.4,2) {\textbf{① 恩賜挑旺起來}\\提後 1:6\\{\footnotesize 神所給的恩賜}};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=3.3cm,minimum height=1.5cm,font=\small,text=TextGray,align=center] at (-1.8,2) {\textbf{② 善道牢牢守住}\\提後 1:14\\{\footnotesize 靠聖靈}};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=3.3cm,minimum height=1.5cm,font=\small,text=TextGray,align=center] at (1.8,2) {\textbf{③ 在恩典上剛強}\\提後 2:1\\{\footnotesize 在基督耶穌的恩典裏}};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=3.3cm,minimum height=1.5cm,font=\small,text=TextGray,align=center] at (5.4,2) {\textbf{④ 無愧的工人}\\提後 2:15\\{\footnotesize 在神面前得蒙喜悅}};
+  \draw[->,ScriptureGold,thick] (-3.7,2) -- (-3.5,2);
+  \draw[->,ScriptureGold,thick] (-0.1,2) -- (0.1,2);
+  \draw[->,ScriptureGold,thick] (3.5,2) -- (3.7,2);
+\end{tikzpicture}
+
+\vspace{1cm}
+
+{\Large\bfseries\color{ChapterGreen} 三提合一}\\[0.1cm]
+{\normalsize The Three Letters as One}\\[0.1cm]
+{\footnotesize\color{LightGray} 「串成一體：問題，盡忠，執行 3提」（整理檔所記 2024/5/23）}
+
+\vspace{0.7cm}
+
+\begin{tikzpicture}[scale=0.9]
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=3.6cm,minimum height=1.4cm,font=\small,text=TextGray,align=center] at (-4.2,1) {\textbf{提摩太前書}\\問題\\{\footnotesize 神的家（6 章）}};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=3.6cm,minimum height=1.4cm,font=\small,text=TextGray,align=center] at (0,1) {\textbf{提摩太後書}\\盡忠\\{\footnotesize 神的託付（4 章）}};
+  \node[draw=ChapterGreen,fill=ScriptureBg,rounded corners,minimum width=3.6cm,minimum height=1.4cm,font=\small,text=TextGray,align=center] at (4.2,1) {\textbf{提多書}\\執行\\{\footnotesize 神的恩典（3 章）}};
+  \draw[->,ScriptureGold,thick] (-2.3,1) -- (-1.9,1);
+  \draw[->,ScriptureGold,thick] (1.9,1) -- (2.3,1);
+  \node[draw=ScriptureGold,fill=ApplicationBg,rounded corners,minimum width=8cm,font=\small\bfseries,text=CommentaryBrown,align=center] at (0,-1) {神的國放在第一位\\{\footnotesize 整理檔所記 2024/5/23}};
+\end{tikzpicture}
+\end{center}
 \cleardoublepage
 
 % Copyright page
@@ -651,26 +668,20 @@ wherever God has placed them.}
 $if(copyright)$
 $copyright$
 $else$
-\textbf{三提合參：盡職事奉的四大點 / The Pastoral Epistles Together}\\[0.8em]
+\textbf{盡職：三提研讀 / Fulfilling My Ministry: The Pastoral Epistles}\\[0.8em]
 
 Copyright \copyright\ \the\year\ $if(author)$$author$$endif$\\
 All rights reserved.\\[0.8em]
 
-\textbf{關於本卷 / About This Volume}\\
-本卷為合參綜合本，非逐字合併三本獨立研讀（提摩太前書、提摩太後書、提多書各有其獨立成書，見同系列另三冊）。\\
-This is a thematic synthesis volume, not a page-for-page merge of the three standalone studies (1 Timothy, 2 Timothy, and Titus each have their own separate volume in this series).\\[0.8em]
-
 \textbf{聖經版本 / Bible Versions}\\
-各書所標版本並不完全一致（詳見附錄「參考資料」誠實說明）：中文以和合本 (CUV) 為主，部分章節標示和合本修訂版 (RCUV)；English: English Standard Version (ESV)\\[0.8em]
+中文：和合本 (CUV)\\
+English: New American Standard Bible 1995 (NASB)\\[0.8em]
 
 \textbf{主要參考資料 / Primary Sources}\\
-\textbullet\ 黃長老 Thursday 查經筆記 (2024-2025)——「盡職四大點」「三提合一」「清潔的良心」等真實查經框架\\
-\textbullet\ John MacArthur - MacArthur New Testament Commentary\\
-\textbullet\ G. Campbell Morgan\\[0.8em]
-
-\textbf{核心主題 / Central Theme}\\
-神的國放在第一位；三提串成一體：問題、盡忠、執行；盡職事奉的四大點，貫穿三卷書信。\\
-Put God's Kingdom first; the three letters as one movement: the problem, faithfulness, and execution; the four points of fulfilling ministry running through all three books.\\[0.8em]
+\textbullet\ John Chrysostom - Homilies on First and Second Timothy, Titus\\
+\textbullet\ John Calvin - Commentaries on the Epistles to Timothy, Titus, and Philemon\\
+\textbullet\ G. Campbell Morgan - Living Messages of the Books of the Bible\\
+\textbullet\ John MacArthur - Grace To You (gty.org)\\[0.8em]
 
 本書為三書精讀項目成果之一。\\
 Part of the Three Books Deep Reading Project.
@@ -681,7 +692,7 @@ $endif$
 
 % Table of contents
 \pagestyle{fancy}
-{\color{ChapterBlue}\tableofcontents}
+{\color{ChapterGreen}\tableofcontents}
 \cleardoublepage
 
 %% --------------------------------------------
@@ -695,27 +706,39 @@ $body$
 %% CLOSING COLOPHON — kept separate and short on purpose; appears
 %% before the back cover so the back cover is the true final page
 %% --------------------------------------------
-\clearpage
 \backmatter
 \thispagestyle{empty}
 \pagestyle{empty}
 \vspace*{\fill}
 \begin{center}
-\fleuron
+\coveremblem[ScriptureGold]
+
+\vspace{0.5cm}
+
+\fleuron\hspace{0.3cm}{\color{ScriptureGold}\rule{1.3in}{0.4pt}}\hspace{0.3cm}\fleuron
 
 \vspace{1cm}
 
-{\itshape\normalsize\color{CommentaryBrown} 你正在讀一本關於服事的書，還是正在盡自己的職分？}\\[0.3em]
-{\baskervillefont\itshape\small\color{LightGray} Are you reading about ministry --- or fulfilling yours?}
+{\small\itshape\color{CommentaryBrown} 願主與你的靈同在。願恩惠常與你們同在！}\\[0.4em]
+{\baskervillefont\footnotesize\itshape\color{LightGray} "The Lord be with your spirit. Grace be with you." --- 2 Timothy 4:22}
+
+\vspace{1.2cm}
+
+{\itshape\normalsize\color{CommentaryBrown} 你看見耶穌了嗎？}\\[0.3em]
+{\baskervillefont\itshape\small\color{LightGray} Have you seen Jesus?}
 
 \vspace{1.4cm}
+
+{\color{ScriptureGold}\rule{0.9in}{0.4pt}}
+
+\vspace{0.5cm}
 
 {\footnotesize\color{LightGray} Three Books Deep Reading \& Publishing}\\
 {\footnotesize\color{LightGray} 三書精讀出版系統}
 
 \vspace{0.3cm}
 
-{\footnotesize\color{LightGray} Soli Deo Gloria — 唯獨榮耀神}
+{\footnotesize\color{LightGray} Soli Deo Gloria --- 唯獨榮耀神}
 \end{center}
 \vspace*{\fill}
 \clearpage
@@ -729,64 +752,61 @@ $body$
 \thispagestyle{empty}
 \pagestyle{empty}
 \color{CoverCream}
-\vspace*{0.5cm}
+\vspace*{0.4cm}
 \begin{center}
-{\Large\itshape\color{CoverGoldBright} $if(backcover-symbol)$$backcover-symbol$$else$διακονία$endif$}\\[0.1cm]
-{\itshape\small\color{CoverMuted} {\baskervillefont "Ministry"} · 盡職——三提共同的呼召}
+{\Large\itshape\color{CoverGoldBright} τὴν διακονίαν σου πληροφόρησον}\\[0.1cm]
+{\itshape\small\color{CoverMuted} {\baskervillefont "Fulfill your ministry"} · 盡你的職分 (2 Timothy 4:5)}
 
-\vspace{0.45cm}
+\vspace{0.4cm}
 
 \fleuron[CoverGoldBright]\hspace{0.25cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.25cm}\fleuron[CoverGoldBright]
 
-\vspace{0.45cm}
+\vspace{0.4cm}
 
 {\large\bfseries\color{CoverCream} 關於本書}\qquad{\baskervillefont\itshape\large\color{CoverGoldBright} About This Book}
 
-\vspace{0.45cm}
+\vspace{0.4cm}
 
 \begin{minipage}{5in}
 \small\color{CoverCream}
-$if(backcover)$
-$backcover$
-$else$
-本書是三提（提摩太前書、提摩太後書、提多書）合參綜合本，以一篇新寫的〈三提合參〉領受總綱開卷，貫串黃長老 Thursday 查經筆記中真實反覆重述的「盡職四大點」服事框架（恩賜挑旺起來、善道靠聖靈守住、恩典上剛強、無愧的工人按正意分解真道），以及他所說「神的國放在第一位」「長老制會：問題、盡忠、執行」「清潔的良心」貫穿三書的教導線索，並收錄三書共十三章全文與合併參考資料附錄。這不是三本書的機械合訂，而是照著黃長老自己看待這三卷書信的方式——他稱之為「三提」——把它們當作一份完整的牧養教材來領受：一位屬靈父親如何訓練提摩太、差派提多，並在生命的盡頭，把「盡職」的呼召交託下去。
+提摩太前書、提摩太後書、提多書合稱「三提」，是保羅寫給兩位年輕同工的三封信，回答同一個問題：人怎樣在神面前盡自己的職分？本書逐章研讀三卷書共十三章，以「啟示的次序」為骨幹：神先救、先召、先託付；祂的恩典顯明在先，然後教導人行善；盡職的人活在兩次顯現之間，守住所託付的，直到祂再顯現。整合老弟兄查經教導法、屈梭多模與加爾文的歷代注疏、G. Campbell Morgan 的全卷信息，以及 John MacArthur 逐節解經講道（gty.org）。
 
-{\baskervillefont\color{CoverCream}\lettrine[lines=3,findent=2pt,nindent=2pt]{\color{CoverGoldBright}T}{his} is a synthesis volume combining 1 Timothy, 2 Timothy, and Titus — opening with a newly written essay tracing Elder Wong's real, recurring "Four Points of Fulfilling Ministry" framework across all three letters, along with his teaching that these three letters together put "God's Kingdom first," establish elder-rule church government through "the problem, faithfulness, and execution," and share one continuous "clean conscience" thread — followed by the complete text of all thirteen chapters and a merged references appendix. This is not a mechanical merge of three books but a synthesis built the way Elder Wong himself treats these letters — as one unit he calls "the three pastorals" ({\normalfont 三提}) — a single training curriculum for ministry: how a spiritual father trains Timothy, commissions Titus, and at the end of his life hands off the charge to fulfil one's ministry.}
-$endif$
+\vspace{0.3cm}
+
+{\baskervillefont\color{CoverCream}\lettrine[lines=3,findent=2pt,nindent=2pt]{\color{CoverGoldBright}T}{}\ he three Pastoral Epistles answer one question: how does a person fulfill the ministry received from God? This study of all thirteen chapters follows the order in which God reveals Himself in these letters: He saves, calls and entrusts first; His grace appears before it teaches people to do good; and the minister serves between two appearings, guarding what was entrusted until He appears again. It draws on Elder Wong's method of Bible study, Chrysostom and Calvin, G. Campbell Morgan, and John MacArthur's exposition (gty.org).}
 \end{minipage}
 
-\vspace{0.45cm}
+\vspace{0.4cm}
 
-{\small\bfseries\color{CoverCream} 盡職四大點}\qquad{\baskervillefont\itshape\small\color{CoverGoldBright} Four Points of Fulfilling Ministry}
+{\small\bfseries\color{CoverCream} 三卷：神的次序}\qquad{\baskervillefont\itshape\small\color{CoverGoldBright} Three Volumes of God's Order}
 
 \vspace{0.3cm}
 
 \begin{minipage}{4.7in}
 \small\color{CoverCream}
-\begin{tabular}{@{}cp{3.6in}l@{}}
-① & 恩賜挑旺起來 \textit{\baskervillefont\color{CoverCream} Fan into flame the gift} & {\tiny\color{CoverMuted} 提前4:14 · 提後1:6}\\[0.3em]
-② & 善道靠聖靈守住 \textit{\baskervillefont\color{CoverCream} Guard the deposit by the Spirit} & {\tiny\color{CoverMuted} 提前1:5 · 提後1:14}\\[0.3em]
-③ & 恩典上剛強 \textit{\baskervillefont\color{CoverCream} Be strong in grace} & {\tiny\color{CoverMuted} 多2:11-12 · 提後2:1}\\[0.3em]
-④ & 無愧的工人按正意分解 \textit{\baskervillefont\color{CoverCream} Rightly handle the word, unashamed} & {\tiny\color{CoverMuted} 多1:9 · 提後2:15}\\
+\begin{tabular}{@{}cp{3.4in}l@{}}
+卷一 & 神的家 \textit{\baskervillefont\color{CoverCream} The household of God} & {\tiny\color{CoverMuted} 1 Timothy 1–6}\\[0.25em]
+卷二 & 神的託付 \textit{\baskervillefont\color{CoverCream} What was entrusted} & {\tiny\color{CoverMuted} 2 Timothy 1–4}\\[0.25em]
+卷三 & 神的恩典 \textit{\baskervillefont\color{CoverCream} Grace that appeared and teaches} & {\tiny\color{CoverMuted} Titus 1–3}\\
 \end{tabular}
 \end{minipage}
 
-\vspace{0.45cm}
-
-{\color{CoverGoldBright}\hrule height 0.6pt width 2.3in}
-
-\vspace{0.3cm}
-
-{\normalsize\itshape\color{CoverCream} 我知道我所信的是誰}\\
-{\baskervillefont\footnotesize\itshape\color{CoverMuted} "I know whom I have believed" — 2 Timothy 1:12}
-
-\vspace{0.3cm}
-
-{\color{CoverGoldBright}\hrule height 0.6pt width 2.3in}
-
 \vspace{0.4cm}
 
-{\footnotesize\color{CoverMuted} \S\ Combined Edition v1.0 \S\ 2026 \S}
+{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
+
+\vspace{0.25cm}
+
+{\normalsize\itshape\color{CoverCream} 從此以後，有公義的冠冕為我存留……也賜給凡愛慕他顯現的人。}\\
+{\baskervillefont\footnotesize\itshape\color{CoverMuted} "...and not only to me, but also to all who have loved His appearing." --- 2 Timothy 4:8}
+
+\vspace{0.25cm}
+
+{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
+
+\vspace{0.35cm}
+
+{\footnotesize\color{CoverMuted} \S\ Pastoral Epistles Edition v1.0 \S\ 2026 \S}
 \end{center}
 
 \end{document}
