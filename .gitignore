@@ -78,3 +78,6 @@ __pycache__/
 # Local MCP config and downloaded third-party source material (not redistributed)
 .mcp.json
 books/bible/pastoral-epistles/sources/
+
+# Private source notes: kept locally, never published
+docs/sources/elder-wong/
