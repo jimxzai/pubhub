@@ -19,16 +19,17 @@ unzip ask-elder-wong.zip -d <專案>/.claude/skills/
 - `books/bible/john-thursday-wong/`
 - `books/bible/*/elder-wong-systematic-study.md`
 - `books/bible/psalter-elder-huang.pdf`
-- 各書卷逐章書稿中的 `## 黃長老精義`、`## 黃長老查經 · 深讀`
+- `docs/sources/elder-wong/`（第一手筆記整理，甲級語錄的來源）
+- 各書卷逐章書稿中的 `## 老弟兄查經`、`## 老弟兄精義`（舊書卷作 `## 黃長老…`）
 
 **沒有這些檔案時，第一步會查無所獲**——這不影響其餘流程，技能仍可正常帶領查經，
 只是失去「站在既有書稿上往前走」的優勢。若要在別的語料庫使用，請改寫第一步的
 路徑表，指向該環境實際的查經材料。
 
-## 語錄白名單的邊界
+## 語錄表的邊界
 
-`references/voice.md` 是可直接引用的黃長老語錄**白名單**。SKILL.md 的第一條硬規則
-規定：凡加「」歸給黃長老的句子必須有出處。在沒有 pubhub 語料的環境中，可引用的
+`references/voice.md` 是可加引號歸給老弟兄的**語錄表**，分甲（有原稿）乙（沿用舊表、原始記錄待核）兩級。
+SKILL.md 的第一條線規定：凡加「」歸給老弟兄的句子必須有出處。在沒有 pubhub 語料的環境中，可引用的
 範圍就只剩 `voice.md` 這一份——不可因為查不到倉庫檔案就自行擴充。
 
 ## 經文查證

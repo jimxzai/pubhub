@@ -1,0 +1,129 @@
+# eat-bible — What each check does, and how it fails silently
+
+Moved out of SKILL.md (2026-12-03) unchanged except for the heading. Read when a check's output surprises you, or before trusting a pass.
+
+**`scripts/lint-templates.sh [slug …]`** reads `templates/pdf/*.latex`,
+reports `file:LINE` per finding, exits 1 on any. Rules, all silent at
+compile time: `real-bold-face` (a real `BoldFont` flattens CJK bold),
+`cjk-blind-monofont` (`\setmonofont{Menlo}` → blank CJK),
+`minipage-overflows-textblock`, `table-wider-than-textblock`,
+`table-cell-wider-than-column` (Greek/Latin words cannot break, CJK can),
+`ucharclasses-dead-transition`, `ucharclasses-two-way-clobber`.
+This script exists because the same bug, documented in prose with "check the
+other templates", was still in 56 of 57 templates months later; repo-wide
+findings went 139 → 1 once each rule was a script.
+
+**`scripts/lint-chapter-markup.py [path …]`** reads chapter markdown.
+`markdown-inside-raw-macro` (error): `**x**` inside `\jesus{…}` — pandoc
+passes the argument through untouched, so the PDF prints asterisks in
+red-letter text; use `\textbf{}`/`\textit{}`. `duplicate-h2` (review): the
+same `## ` title twice in one file. `dangling-section-ref` (review): a
+「見『X』一節」 pointing at a heading the file no longer has.
+`ascii-comma-in-cjk` (style). Luke shipped 18 raw-macro spans and five
+dangling boxes through a clean driver run; the repo still carries ~170.
+
+**`scripts/verify-citations.py <book-dir> --source <text> [--heading 摩根] [--accept <file>]`**
+checks every `> "quoted"` commentary line against a local plain-text copy of the
+work being quoted. `OK` = verbatim. **`DRIFT` = the dangerous one**: a long
+prefix matches and then diverges — a real quote silently reworded. Luke shipped
+four of those in one chapter ("heart-break in them" printed as "heartbreak in
+these words", "irrevocable" as "inevitable") while its appendix simultaneously
+claimed the book contained no verbatim quotes at all. `MISS` = unverified;
+locate it or convert the point to unquoted summary. The matcher ignores case,
+curly quotes, dashes and punctuation (all OCR-unstable) and is strict about
+words. `--accept` takes a reviewed allowlist (see
+`books/bible/gospel-of-luke/.citation-accept`) for deviations that are provably
+the *source's* defect — never for a mismatch you haven't run down. It also
+flags quotes that inline the translation as `> "English"（中文）` instead of the
+house two-line form.
+
+Getting a source text: many public-domain commentaries are online as one long
+page — `curl` the HTML and strip tags locally rather than using WebFetch, which
+truncates long pages and will make you think a genuine quote is missing.
+Morgan's *The Gospel According to Luke* is at
+`biblenotes.online/resources/commentaries/cmorgan_luke.htm` (63 expositions,
+~1M chars); the archive.org copy is access-restricted and unusable for this.
+
+**`scripts/verify-sermon-quotes.py <book-dir> [--heading 麥克阿瑟]`** does the same
+for sermon quotes, which have no single local text: each chapter cites several
+sermons, so a quote can only be checked against the ONE transcript it claims. It
+maps each quote to the `sermon CODE` on the source line that follows it (「同上講章」
+inherits the previous code), curls that gty.org transcript, caches it, and
+string-matches. Luke's appendix asserted all MacArthur quotes were verified
+word-for-word; running this found 6 of 18 in one batch had drifted — a fragment
+recast as a standalone sentence, a clause cut at a comma and given a period, and
+one chapter where all three quotes had key phrases absent from the transcript.
+Two gotchas the script now handles, both of which produced false MISSes: split an
+ellipsis-joined quote on the raw text BEFORE normalising (normalisation strips the
+punctuation the split depends on), and try every code on a line that cites two.
+
+**`scripts/check-citation-ledger.py <book-dir>`** compares the book's citation
+ledger (`99-appendix-references.md`) against what the chapters actually contain,
+per commentator. `UNDECLARED` = a chapter quotes verbatim but the ledger doesn't
+say so (the Luke failure: the ledger declared all 24 Morgan sections
+summary-only while 8 chapters carried 29 quotes — the dangerous direction, the
+book quoting further than it admits to having verified). `OVERCLAIMED` = ledger
+credits a chapter with quotes it doesn't have. `NO-ORIGINAL` = a citation gives
+only a Chinese translation, so a reader cannot check it against the source.
+Nothing else can catch a ledger that disagrees with its own book: the quotes are
+valid markdown, the build is clean, and the appendix reads as coherent prose.
+
+**The script isolates each commentator's declared list by finding a `## `
+(H2) heading whose text contains that commentator's name** (`摩根`,
+`麥克阿瑟` by default). If no H2 in the ledger contains the name — e.g. one
+shared `## 六、引文核對記錄` section listing both commentators together, or
+headings that only give the English name (`## 一、John MacArthur`) — the
+isolation silently fails and falls back to scanning the *entire* ledger
+text for both commentators, merging their declared-chapter sets into one
+identical (wrong) list. Matthew (2026-09-20) had exactly this: one merged
+section produced 11 false disagreements; splitting it into `## 六、引文核對
+記錄——摩根` and `## 七、引文核對記錄——麥克阿瑟` (Chinese name inside the H2
+text) fixed all of them with no change to the actual chapters. Also: the
+verbatim list must write each chapter as its own `第N章` token
+(`第8章、第9章、第10章`) — the comma-run form `第 8、9、10 章` only parses
+correctly after the literal marker `要旨綜述的章`, which is the summary-list
+syntax, not the verbatim one.
+
+**`scripts/normalize-commentary-notice.py <book-dir> [--dry-run]`** rewrites each
+chapter's 體例說明 notice from what the chapter actually contains. Luke had that
+notice in seven different wordings, fourteen of them declaring 「帶引號引文均為編者
+自英文原著的中譯」 — true when the chapters held Chinese only, false once English
+originals were added, i.e. the honesty notice told readers the opposite of what
+the page showed. Derive the notice, don't hand-maintain it.
+
+**`scripts/check-book-spine.py <book-dir> | --all [--brief]`** asks the one
+question no other checker asks: does the book lead anywhere, and can the reader
+see it from where they are standing? Four checks — a front chapter stating the
+order of revelation and God's plan; every part divider carrying that spine
+forward; every chapter's 座標 line locating it; every chapter closing by
+returning to Christ (`ask-elder-wong` calls that last one 「永不缺席的句號」,
+and it is absent constantly). Run `--all --brief` once: the gaps it prints in
+books already treated as finished are the argument for the script. Details and
+how to fix each gap: `references/spine-and-score.md`.
+
+**The divider check needs `book_dir.name` to match a `build-<slug>*.sh`
+filename, and silently can't run at all when it doesn't.** A book whose
+chapters live in a nested subdirectory (`books/bible/matthew/book/`,
+`books/bible/john-thursday-wong/book/`) reports `[--- ] 無法檢查分卷扉頁：
+找不到 build script` rather than failing — that dimension is simply never
+checked, and the overall pass/fail treats a missing check as non-blocking
+(`div_ok is None` counts as passing). Don't read an overall "passed" as
+proof the dividers carry the spine forward for these books; read the actual
+`add_volume` descriptions in the build script by hand instead.
+
+**`scripts/lint-scripture-text.py [path …]`** flags 和合本 variant-character
+slips inside scripture blocks (鑒/鑑, 熔/鎔, 汙/污, 裡/裏, 做/作). Rules are
+word-scoped because CUV itself is mixed; the 做/作 class is flagged for
+review, never auto-fixed. A findings-free run is a floor, not proof — only
+a two-source diff (see `references/scripture-sources.md`) settles a verse.
+
+**A template with no build script** is checked with a probe document
+(CJK, full-width punctuation, Greek, Hebrew, italic Latin, a table):
+
+```bash
+pandoc probe.md -o /tmp/t.pdf --pdf-engine=xelatex \
+  --template=templates/pdf/<name>.latex --verbose 2>&1 | grep -c "Missing character"
+```
+
+Never change a template you cannot compile even once.
+
