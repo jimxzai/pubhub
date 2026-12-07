@@ -9,6 +9,7 @@ export default [
     ignores: [
       '**/node_modules/**',
       '**/.next/**',
+      '**/.claude/worktrees/**',
       '**/out/**',
       '**/dist/**',
       '**/build/**',

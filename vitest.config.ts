@@ -10,7 +10,14 @@ export default defineConfig({
     setupFiles: ['./tests/setup.ts'],
     include: ['**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
     // scripts/ tests are legacy jest/CommonJS suites that cannot load under "type": "module"
-    exclude: ['node_modules', '.next', 'out', 'dist', 'scripts/**'],
+    exclude: [
+      'node_modules',
+      '.next',
+      '.claude/worktrees/**',
+      'out',
+      'dist',
+      'scripts/**',
+    ],
     coverage: {
       provider: 'v8',
       reporter: ['text', 'json', 'html'],
