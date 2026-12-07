@@ -142,6 +142,19 @@ publisher: 三書精讀出版系統
 
 ---
 
+## 奧古斯丁：教會的信條這樣說
+
+### 奧古斯丁 (Augustine of Hippo)
+
+上面第六條共同核心裏，「祂要親自來、帶著審判」，奧古斯丁在《上帝之城》第二十卷開頭就把它說成教會的信條：
+
+> "That, therefore, which the whole Church of the true God holds and professes as its creed, that Christ shall come from heaven to judge quick and dead, this we call the last day, or last time, of the divine judgment."
+>
+> 中譯：因此，真神的整個教會所持守、所宣認為信條的——基督要從天上降臨，審判活人死人——我們就稱它為神審判的末日，或末後的時候。
+> — Augustine, *City of God*, Book XX, Ch. 1 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
+
+這是奧古斯丁對他那個時代教會的描述，不是本書替歷代教會作的統計。它與本章第六節第 1、5 條相合，這一點是編者的對照。
+
 ## 麥克阿瑟的算法——「快」說了幾次
 
 ### 麥克阿瑟 (John MacArthur)
