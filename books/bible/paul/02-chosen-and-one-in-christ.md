@@ -166,7 +166,7 @@ publisher: 三書精讀出版系統
 >
 > 教會的計劃，從永恆裏就存在神的心意中。祂預定了教會要被模成祂兒子的形像……教會因此不是人類歷史中的一場實驗，是神計劃的一部分。（中譯取自兄弟書）
 >
-> — G. Campbell Morgan, *The Message of Ephesians*，收於 *Living Messages of the Books of the Bible*（出處行取自兄弟書，本章未重新核對）
+> — G. Campbell Morgan, *The Message of Ephesians*，收於 *Living Messages of the Books of the Bible*（2026-12-13 已對照原著核對）
 
 這一條摩根談的是教會的計劃，不是個人的得救或被棄；本章不拿它來裁決個人預定，並陳不裁決。同一條也出現在第 3 章，那裏取「計劃先於歷史」這一面。
 ### 麥克阿瑟 (John MacArthur)
