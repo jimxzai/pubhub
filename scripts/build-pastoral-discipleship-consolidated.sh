@@ -62,19 +62,20 @@ add_chapter() {
 
 add_front "$INPUT_DIR/000-preface.md"
 add_front "$INPUT_DIR/00-overview.md"
+add_front "$INPUT_DIR/00a-revelation-order.md"
 
 add_chapter 01
 add_volume "第一原則 · 挑旺恩賜 (Fan the Gift into Flame) · 第 2-4 課" \
-    "提後 1:6：「將神藉我按手所給你的恩賜再如火挑旺起來。」恩賜是神給的，火要人去搧。"
+    "啟示的次序·第三步（領受託付）。提後 1:6：「將神藉我按手所給你的恩賜再如火挑旺起來。」恩賜是神給的，火要人去搧。"
 add_chapter 02; add_chapter 03; add_chapter 04
 add_volume "第二原則 · 守住善道 (Guard the Deposit) · 第 5-7 課" \
-    "提後 1:14：「從前所交託你的善道，你要靠著那住在我們裏面的聖靈牢牢的守著。」"
+    "啟示的次序·第三步（保守託付）。提後 1:14：「從前所交託你的善道，你要靠著那住在我們裏面的聖靈牢牢的守著。」"
 add_chapter 05; add_chapter 06; add_chapter 07
 add_volume "第三原則 · 在恩典上剛強 (Be Strong in Grace) · 第 8-10 課" \
-    "提後 2:1：「你要在基督耶穌的恩典上剛強起來。」職分是主派的，也是主扶著盡的。"
+    "啟示的次序·第四步的力量，並望向第五步。提後 2:1：「你要在基督耶穌的恩典上剛強起來。」職分是主派的，也是主扶著盡的。"
 add_chapter 08; add_chapter 09; add_chapter 10
 add_volume "第四原則 · 無愧的工人 (An Approved Workman) · 第 11-13 課" \
-    "提後 2:15：「作無愧的工人，按著正意分解真理的道。」道切直了，才能交給忠心的人。"
+    "啟示的次序·第四步（交給忠心的人）。提後 2:15：「作無愧的工人，按著正意分解真理的道。」道切直了，才能交給忠心的人。"
 add_chapter 11; add_chapter 12; add_chapter 13
 
 add_volume "附錄 (Appendix)" "資料說明與各課經文總表。"
