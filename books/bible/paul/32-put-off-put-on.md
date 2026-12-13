@@ -156,7 +156,7 @@ publisher: 三書精讀出版系統
 
 **屈梭多模 (John Chrysostom)**——論弗 4:31-32（旁證弗 4:22-24 的「脫」與「穿」）：
 
-> "He takes away 'anger,' he puts in 'kindness'; he takes away 'bitterness,' he puts in 'tender-heartedness'; he extirpates 'malice' and 'railing,' he plants 'forgiveness' in their stead."
+> "He takes away anger, he puts in kindness; he takes away bitterness, he puts in tender-heartedness; he extirpates malice and railing, he plants forgiveness in their stead."
 >
 > 「他挪去『忿怒』，換上『恩慈』；挪去『苦毒』，換上『憐憫的心』；剷除『惡毒』與『嚷鬧』，栽種『饒恕』在原處。」
 >

@@ -186,6 +186,8 @@ publisher: 三書精讀出版系統
 > "It is done away because His glory has no waning; it does not pass away."
 >
 > 帕子被廢去，是因為祂的榮耀沒有衰退；那榮耀永不消逝。（編者譯）
+>
+> — G. Campbell Morgan, *Searchlights from the Word*, "2 Corinthians" 條目, https://biblenotes.online/resources/searchlights/2corinthians.htm（2026-12-13 已對原文核對）
 
 論 3:9 兩種職事：
 

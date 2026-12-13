@@ -146,7 +146,7 @@ publisher: 三書精讀出版系統
 
 **屈梭多模 (John Chrysostom)**——論林前 11:23，他讀保羅為甚麼提起「那一夜」：
 
-> "Therefore he leads us to the remembrance of all those things, by His time, and His table, and His betrayal, putting us to shame and saying, Your Master gave up even Himself for you: and thou dost not even share a little meat with your brother for your own sake."
+> "Therefore he leads us to the remembrance of all those things, by His time, and His table, and His betrayal, putting us to shame and saying, "Thy Master gave up even Himself for thee: and thou dost not even share a little meat with thy brother for thine own sake.""
 >
 > 所以他藉著祂的時刻、祂的筵席、祂的被賣，把我們帶到對這一切的記念，使我們羞愧，好像在說：你們的主連自己都為你們交出了，你們卻連一點食物也不肯與你們的弟兄分享，為了你們自己的緣故。（編者譯）
 >

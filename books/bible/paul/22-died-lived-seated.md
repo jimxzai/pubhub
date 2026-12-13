@@ -71,7 +71,7 @@ publisher: 三書精讀出版系統
 
 ### 舊約的根
 
-結 37 是骸骨被叫活的異象：「我必使氣息進入你們裏面，你們就要活了」（結 37:5）；保羅在這三段裏沒有引用，編者放在這裏，因為「死了、被叫活」是這一章的骨架。何 6:2「第三天他必使我們興起」是編者對林前 15:3-4 的對照，不是保羅的出處（見第 21 章）。林前 10:2 說以色列人「都在雲裏、海裏受洗歸了摩西」，羅 6:3 說「受洗歸入基督耶穌」，兩處是否有意對應，經文沒有明說。弗 1:20 的「坐在自己的右邊」語出詩 110:1；弗 2:6 的「同坐」接在這節的語言後面（見〈原文研讀〉）。
+結 37 是骸骨被叫活的異象：「我必使氣息進入你們裏面，你們就要活了」（結 37:5）；保羅在這三段裏沒有引用，編者放在這裏，因為「死了、被叫活」是這一章的骨架。何 6:2「第三天他必使我們興起」是編者對林前 15:3-4 的對照，不是保羅的出處（見第 21 章）。林前 10:2 說以色列人「都在雲裏、海裏受洗歸了摩西」，羅 6:3 說「受洗歸入基督耶穌」，兩處是否有意對應，經文沒有明說。弗 1:20 的「坐在自己的右邊」措辭與詩 110:1 相近（編者的對照，保羅沒有標明引用，見第 23 章）；弗 2:6 的「同坐」接在這節的語言後面（見〈原文研讀〉）。
 
 ### 歷史、地理與習俗
 
@@ -135,7 +135,7 @@ publisher: 三書精讀出版系統
 
 **屈梭多模 (John Chrysostom)**——論羅 6:3-4：
 
-> "For Baptism is the Cross. What the Cross then, and Burial, is to Christ, that Baptism has been to us, even if not in the same respects. For He died Himself and was buried in the Flesh, but we have done both to sin."
+> "For Baptism is the Cross. What the Cross then, and Burial, is to Christ, that Baptism hath been to us, even if not in the same respects. For He died Himself and was buried in the Flesh, but we have done both to sin."
 >
 > 「因為洗禮就是十字架。十字架與埋葬之於基督，洗禮之於我們也是如此，儘管不在同一個層面。祂是自己在肉身裏死了、被埋葬；我們則是在罪上經歷了這兩樣。」（Chrysostom, *Homilies on Romans*, Homily 10, on 6:3-4）
 
@@ -147,7 +147,7 @@ publisher: 三書精讀出版系統
 
 到第十一講，他把同死寫成命令（論 6:7）：
 
-> "If then you have died in baptism, remain dead, for any one that dies can sin no more; but if you sin, you mar God's gift."
+> "If then thou hast died in baptism, remain dead, for any one that dies can sin no more; but if thou sinnest, thou marrest God's gift."
 >
 > 「你既已在洗禮裏死了，就要一直死下去；因為死了的人再不能犯罪。你若犯罪，就是損毀了神的恩賜。」（Chrysostom, *Homilies on Romans*, Homily 11, on 6:7）
 
@@ -229,7 +229,7 @@ publisher: 三書精讀出版系統
 
 **精義一句話**（編者撮述，非老弟兄語錄）：死是祂的死，活是祂的活，坐是祂的座；人在這三件事裏的位置，不是做的人，是被放進去的人。
 
-### 老弟兄的一句話（甲級語錄：依老弟兄手寫筆記整理，見 老弟兄讀經筆記整理檔《讀經：生命的追求》；整理檔註明手寫辨識可能有誤）
+### 老弟兄的一句話（甲級語錄：依老弟兄手寫筆記整理，見 老弟兄讀經筆記整理檔《讀經——生命的追尋》；整理檔註明手寫辨識可能有誤）
 
 > 「是生命的關係，不是社團的關係。」
 

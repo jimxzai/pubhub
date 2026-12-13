@@ -133,7 +133,7 @@ publisher: 三書精讀出版系統
 
 > "he adopts a graduating process, by which he teaches us, that a participation of the cross is so connected with our vocation, justification, and, in short, with our future glory, that they can by no means be separated."
 >
-> 「他採用層層遞進的方式，教導我們：分擔十字架與我們的蒙召、稱義，總之與我們將來的榮耀，緊密相連，絕不能分開。」
+> 「他採用層層遞進的方式，教導我們：分擔十字架與我們的蒙召、稱義，總之與我們將來的榮耀，緊密相連，絕不能分開。」（編者譯）
 >
 > — John Calvin, *Commentary on Romans*, on 8:30
 

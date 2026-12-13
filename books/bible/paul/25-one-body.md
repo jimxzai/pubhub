@@ -139,7 +139,7 @@ publisher: 三書精讀出版系統
 
 **屈梭多模 (John Chrysostom)**——論林前 12:27：
 
-> "For lest any should say, What is the example of the body to us? Since the body is a slave to nature but our good deeds are of choice; he applies it to our own concerns; and to signify that we ought to have the same concord of design as they have from nature, he says, Now you are the body of Christ."
+> "For lest any should say, "What is the example of the body to us? since the body is a slave to nature but our good deeds are of choice;" he applies it to our own concerns; and to signify that we ought to have the same concord of design as they have from nature, he saith, "Now ye are the body of Christ.""
 >
 > 「免得有人說，身體的例子與我們何干？因為身體是服從本性的，我們的善行卻是出於選擇；所以他把它應用到我們自己的事上，並且為了表明我們也應當有他們出於本性的那種同心，他說：你們就是基督的身子。」
 >
