@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 1:19-51
 
+![](books/bible/gospel-of-john/illustrations/01b-disciples.pdf){width=100% fig-alt="插圖：約旦河邊，施洗約翰指著一隻羔羊，兩位門徒跟隨（約 1:29, 35-42）。"}
+
 **經文核對**：[ai-eden.com/bible/john/1](https://www.ai-eden.com/bible/john/1?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

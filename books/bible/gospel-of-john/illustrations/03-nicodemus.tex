@@ -1,0 +1,22 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Night}{Deep}
+\stars{0.8/5.2/1,2.2/4.7/0.8,3.4/5.3/1,5.2/4.9/0.9,7.1/5.25/0.8,8.8/4.8/1,10.1/5.3/0.8,11.3/4.7/0.9}
+% crescent moon
+\fill[Cream] (10.3,4.4) circle (0.42); \fill[Night] (10.5,4.5) circle (0.38);
+% wind
+\foreach \y/\o in {3.7/0,3.25/0.6,2.8/0.2} {\draw[Muted!70,line width=1pt,decorate,decoration={snake,amplitude=2pt,segment length=18pt}] (3.2+\o,\y) -- (8.3+\o,\y+0.35);}
+% ground and house
+\fill[Navy] (0,0.95) rectangle (12,1.5);
+\filldraw[fill=Navy!70!Deep,draw=Deep] (9.1,1.5) rectangle (11.4,3.3);
+\fill[Gold] (9.65,1.5) rectangle (10.15,2.6); \fill[Gold!70] (10.5,2.2) rectangle (10.9,2.7);
+\fill[Gold!30,opacity=0.3] (9.9,1.5) -- (7.6,0.95) -- (8.6,0.95) -- (10.1,1.5) -- cycle;
+% Nicodemus with lantern
+\person{6.3}{1.5}{1.55}{Muted!60!Navy}{Sand!80}
+\draw[Cream,line width=0.6pt] (6.55,2.1)--(6.85,2.3); \fill[Gold] (6.9,2.15) circle (0.12);
+\fill[Gold!35,opacity=0.3] (6.9,2.15) circle (0.45);
+% the waiting figure at the door
+\person{10.4}{1.5}{1.5}{Cream}{Sand}
+\sceneclose{風隨意吹，人要重生}{約 3:1-8}
+\end{document}

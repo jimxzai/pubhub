@@ -2,6 +2,8 @@
 """Create reflowable digital proofs, preserving print Scripture macros."""
 import argparse
 import json
+import re
+import shutil
 import subprocess
 from pathlib import Path
 from pypdf import PdfReader
@@ -19,6 +21,13 @@ def main():
     output = args.output
     output.mkdir(parents=True, exist_ok=True)
     combined = (REPO / 'output/gospel-of-john-consolidated.md').read_text()
+    # Print build references vector PDFs; the digital proofs need raster PNGs.
+    art = REPO / 'books/bible/gospel-of-john/illustrations'
+    for png in art.glob('[0-9][0-9]*.png'):
+        shutil.copy(png, output / png.name)
+    combined = re.sub(r'books/bible/gospel-of-john/illustrations/([0-9][0-9][^)]*)\.pdf', r'\1.png', combined)
+    # Pandoc only emits a real alt attribute from the image description, so move fig-alt there.
+    combined = re.sub(r'!\[\]\(([^)]+\.png)\)\{width=100% fig-alt="([^"]+)"\}', r'![\2](\1){width=100%}', combined)
     template = (REPO / 'output/gospel-of-john-generated.latex').read_text()
     body = json.loads(pandoc(combined, '-f', 'markdown-superscript-subscript', '-t', 'json', '--lua-filter', str(ROOT / 'digital.lua')))
     appendix = template.split('%% BACK MATTER — APPENDICES', 1)[1].split('%% BACK COVER PAGE', 1)[0]

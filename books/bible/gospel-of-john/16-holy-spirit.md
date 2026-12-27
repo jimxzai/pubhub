@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 16:1-33
 
+![](books/bible/gospel-of-john/illustrations/16-spirit.pdf){width=100% fig-alt="插圖：鴿子降下，火焰落在門徒頭上，象徵保惠師聖靈（約 14-16 章）。"}
+
 **經文核對**：[ai-eden.com/bible/john/16](https://www.ai-eden.com/bible/john/16?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

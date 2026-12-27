@@ -1,0 +1,49 @@
+% Shared style for Gospel of John scene illustrations (standalone, XeLaTeX)
+\usepackage{fontspec}
+\setmainfont{Songti SC}[BoldFont=Songti SC,BoldFeatures={FakeBold=2.2}]
+\setsansfont{PingFang SC}
+\newfontfamily\greekfont{Times New Roman}
+\usepackage{tikz}
+\usetikzlibrary{calc,decorations.pathmorphing,shapes.geometric}
+\definecolor{Navy}{RGB}{7,18,32}
+\definecolor{Deep}{RGB}{20,47,65}
+\definecolor{Gold}{RGB}{216,183,109}
+\definecolor{Cream}{RGB}{249,246,236}
+\definecolor{Muted}{RGB}{191,206,211}
+\definecolor{Wine}{RGB}{140,18,36}
+\definecolor{JRed}{RGB}{204,0,0}
+\definecolor{Sand}{RGB}{226,203,163}
+\definecolor{Earth}{RGB}{92,70,54}
+\definecolor{Leaf}{RGB}{94,128,88}
+\definecolor{Water}{RGB}{96,150,184}
+\definecolor{Stone}{RGB}{168,160,148}
+\definecolor{Night}{RGB}{12,24,48}
+% scene frame: #1 sky top, #2 sky bottom
+\newcommand{\sceneopen}[2]{\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round]
+\clip[rounded corners=7pt] (0,0) rectangle (12,5.6);
+\shade[top color=#1,bottom color=#2] (0,0.95) rectangle (12,5.6);}
+% caption strip: #1 hook, #2 reference
+\newcommand{\sceneclose}[2]{\fill[Navy] (0,0) rectangle (12,0.95);
+\draw[Gold,line width=0.9pt] (0,0.95)--(12,0.95);
+\node[anchor=west,text=Gold,font=\bfseries\Large] at (0.4,0.47) {#1};
+\node[anchor=east,text=Muted,font=\sffamily\small] at (11.6,0.47) {#2};
+\end{tikzpicture}}
+% person silhouette: x y scale robe head
+\newcommand{\person}[5]{\begin{scope}[shift={(#1,#2)},scale=#3]
+\fill[#4] (-0.2,0) -- (0.2,0) -- (0.15,0.55) -- (0.11,0.66) -- (-0.11,0.66) -- (-0.15,0.55) -- cycle;
+\fill[#5] (0,0.8) circle (0.14);\end{scope}}
+% kneeling / bowed person is drawn ad hoc per scene
+% water jar: x y liquid
+\newcommand{\jar}[3]{\begin{scope}[shift={(#1,#2)}]
+\filldraw[fill=Stone,draw=Earth!80] (-0.34,0) .. controls (-0.62,0.4) and (-0.62,0.95) .. (-0.36,1.2) -- (0.36,1.2) .. controls (0.62,0.95) and (0.62,0.4) .. (0.34,0) -- cycle;
+\filldraw[fill=Stone!85!Earth,draw=Earth!80] (0,1.2) ellipse (0.42 and 0.13);
+\fill[#3] (0,1.2) ellipse (0.33 and 0.08);
+\draw[Earth!70,line width=0.4pt] (-0.5,0.55) .. controls (0,0.4) .. (0.5,0.55);
+\end{scope}}
+% stars
+\newcommand{\stars}[1]{\foreach \sx/\sy/\ss in {#1} {\fill[Cream] (\sx,\sy) circle (\ss pt);}}
+% cross: x y scale colour
+\newcommand{\cross}[4]{\begin{scope}[shift={(#1,#2)},scale=#3]
+\fill[#4] (-0.07,0) rectangle (0.07,1.9); \fill[#4] (-0.5,1.35) rectangle (0.5,1.49);\end{scope}}
+% ray burst: x y r1 r2 n colour
+\newcommand{\rays}[6]{\foreach \a in {0,...,#5} {\draw[#6,line width=0.8pt] ($(#1,#2)+({360/(#5+1)*\a}:#3)$) -- ($(#1,#2)+({360/(#5+1)*\a}:#4)$);}}

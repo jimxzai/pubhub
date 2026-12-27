@@ -1,0 +1,21 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Water!40!Cream}{Sand}
+\fill[Gold!90] (9.6,4.6) circle (0.55); \rays{9.6}{4.6}{0.7}{1.1}{15}{Gold!70}
+\node[text=Earth,font=\small] at (7.7,4.75) {第六時};
+\fill[Sand!70!Earth] (0,0.95) rectangle (12,1.8);
+% well
+\filldraw[fill=Stone,draw=Earth] (4.7,1.4) rectangle (6.9,2.2);
+\fill[Navy!80] (4.9,2.2) ellipse (0.9 and 0.2); \filldraw[fill=Stone!85,draw=Earth] (4.7,2.2) ellipse (1.1 and 0.25); \fill[Water!70!Navy] (5.8,2.2) ellipse (0.85 and 0.17);
+\draw[Earth,line width=1pt] (4.9,2.2)--(4.9,3.2)--(6.7,3.2)--(6.7,2.2);
+% woman with jar
+\person{2.8}{1.5}{1.6}{Wine!60!Cream}{Sand}
+\filldraw[fill=Stone,draw=Earth] (3.15,2.25) .. controls (3.0,2.55) .. (3.15,2.8) -- (3.45,2.8) .. controls (3.6,2.55) .. (3.45,2.25) -- cycle;
+% Jesus seated
+\fill[Cream] (8.0,1.5) -- (8.45,1.5) -- (8.45,2.15) -- (7.75,2.15) -- cycle; \fill[Cream] (8.0,2.2) rectangle (8.35,2.65); \fill[Sand] (8.17,2.85) circle (0.17);
+\fill[Water!80] (6.1,0.95) circle (0.001);
+\draw[Water,line width=1.4pt,->] (6.9,3.8) .. controls (7.4,3.2) .. (7.7,3.05);
+\node[text=Navy!70,font=\small] at (6.3,4.1) {活水，在人裏面湧出};
+\sceneclose{正午井邊，活水湧到永生}{約 4:1-26}
+\end{document}

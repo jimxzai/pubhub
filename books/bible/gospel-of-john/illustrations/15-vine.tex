@@ -1,0 +1,13 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Deep}{Leaf!40!Sand}
+\draw[Earth,line width=5pt] (6,0.95) .. controls (6,2) and (5.5,2.6) .. (6,3.2);
+\draw[Earth,line width=3pt] (6,3.0) .. controls (4.5,3.2) and (2.5,3.6) .. (1.0,3.3);
+\draw[Earth,line width=3pt] (6,3.0) .. controls (7.5,3.2) and (9.5,3.6) .. (11,3.3);
+\foreach \x/\y in {2.2/3.55,3.6/3.45,4.8/3.3,7.2/3.3,8.4/3.45,9.8/3.55} {\fill[Leaf] (\x,\y+0.1) ellipse (0.4 and 0.25);
+ \foreach \dx/\dy in {-0.2/-0.35,0/-0.4,0.2/-0.35,-0.1/-0.58,0.1/-0.58,0/-0.76} {\fill[Wine!70!Navy] (\x+\dx,\y+\dy) circle (0.13);}}
+\fill[Leaf] (6,3.5) ellipse (0.5 and 0.3);
+\node[text=Navy,font=\small] at (6,4.8) {枝子若不住在葡萄樹上，自己不能結果子};
+\sceneclose{我是葡萄樹，你們是枝子}{約 15:1-5}
+\end{document}

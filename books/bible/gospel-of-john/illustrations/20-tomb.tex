@@ -1,0 +1,15 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Gold!70!Sand}{Deep!40!Sand}
+\fill[Cream!90,opacity=0.5] (6.5,1.7) circle (3.4);
+\fill[Gold!95] (6.5,1.5) circle (0.9); \rays{6.5}{1.5}{1.1}{2.8}{23}{Gold!70}
+\fill[Stone!60!Earth] (0,0.95) rectangle (12,1.5);
+\fill[Stone!75!Navy] (4.2,1.5) .. controls (4.2,4.6) and (10.0,4.6) .. (10.0,1.5) -- cycle;
+\fill[Navy] (5.4,1.5) .. controls (5.4,3.5) and (8.8,3.5) .. (8.8,1.5) -- cycle;
+\fill[Cream] (6.0,1.5) .. controls (6.4,2.4) .. (7.2,2.1) -- (7.9,1.5) -- cycle;
+\filldraw[fill=Stone,draw=Earth] (3.0,1.95) circle (0.9); \draw[Earth] (3.0,1.95) circle (0.5);
+\person{11.0}{1.5}{1.5}{Wine!60!Cream}{Sand}
+\node[text=Navy,font=\bfseries\large] at (6.8,4.75) {祂不在這裏，已經復活了};
+\sceneclose{墳墓空了：我已經看見主了}{約 20:1-18}
+\end{document}

@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 20:1-31
 
+![](books/bible/gospel-of-john/illustrations/20-tomb.pdf){width=100% fig-alt="插圖：清晨，石頭滾開，墳墓空了，馬利亞站在外面（約 20:1-18）。"}
+
 **經文核對**：[ai-eden.com/bible/john/20](https://www.ai-eden.com/bible/john/20?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

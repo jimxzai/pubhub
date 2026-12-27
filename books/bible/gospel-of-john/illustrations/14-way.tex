@@ -1,0 +1,16 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Night}{Deep}
+\stars{1/5.2/0.8,2.5/4.6/0.8,9.5/5.2/0.9,11/4.7/0.8}
+\fill[Navy] (0,0.95) rectangle (12,1.2);
+% road to a house with many rooms
+\fill[Sand!60!Earth] (4.2,0.95) -- (7.8,0.95) -- (6.45,2.6) -- (5.55,2.6) -- cycle;
+\draw[Cream,dashed,line width=0.8pt] (6,0.95)--(6,2.6);
+\filldraw[fill=Navy!70!Deep,draw=Gold!70] (4.4,2.6) rectangle (7.6,4.5); \fill[Navy!70!Deep] (4.2,4.5) -- (6,5.3) -- (7.8,4.5) -- cycle;
+\foreach \x in {4.7,5.45,6.2,6.95} {\foreach \y in {2.9,3.5,4.1} {\fill[Gold] (\x,\y) rectangle (\x+0.4,\y+0.35);}}
+\node[text=Gold,font=\small,anchor=east] at (3.7,3.9) {我父的家有許多住處};
+\node[text=Gold,font=\small,anchor=west] at (8.3,3.9) {我就是道路、真理、生命};
+\person{6}{0.95}{1.0}{Cream}{Sand}
+\sceneclose{沒有人能不藉著我到父那裏去}{約 14:1-6}
+\end{document}

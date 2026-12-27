@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 15:1-27
 
+![](books/bible/gospel-of-john/illustrations/15-vine.pdf){width=100% fig-alt="插圖：葡萄樹與結滿果子的枝子（約 15:1-8）。"}
+
 **經文核對**：[ai-eden.com/bible/john/15](https://www.ai-eden.com/bible/john/15?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

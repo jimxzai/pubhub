@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 9:1-41
 
+![](books/bible/gospel-of-john/illustrations/09-blind.pdf){width=100% fig-alt="插圖：一隻睜開的眼睛，生來瞎眼的人在西羅亞池旁（約 9:1-25）。"}
+
 **經文核對**：[ai-eden.com/bible/john/9](https://www.ai-eden.com/bible/john/9?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 3:1-36
 
+![](books/bible/gospel-of-john/illustrations/03-nicodemus.pdf){width=100% fig-alt="插圖：夜晚，尼哥底母提燈來到門前，風在夜空中吹過（約 3:1-8）。"}
+
 **經文核對**：[ai-eden.com/bible/john/3](https://www.ai-eden.com/bible/john/3?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

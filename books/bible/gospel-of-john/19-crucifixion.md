@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 19:1-42
 
+![](books/bible/gospel-of-john/illustrations/19-cross.pdf){width=100% fig-alt="插圖：三個十字架，中間的上面寫著罪狀牌，天空寫著「τετέλεσται（成了）」（約 19:17-30）。"}
+
 **經文核對**：[ai-eden.com/bible/john/19](https://www.ai-eden.com/bible/john/19?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

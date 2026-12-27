@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 4:43-54
 
+![](books/bible/gospel-of-john/illustrations/04b-nobleman.pdf){width=100% fig-alt="插圖：由迦拿到迦百農的山路，第七時辰，兒子就好了（約 4:46-54）。"}
+
 **經文核對**：[ai-eden.com/bible/john/4](https://www.ai-eden.com/bible/john/4?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

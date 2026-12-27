@@ -1,0 +1,15 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Navy}{Deep}
+\stars{0.8/5.2/1,2.3/4.6/0.8,3.5/5.3/1,8.5/5.2/0.9,10/4.7/1,11.2/5.3/0.8,1.5/3.9/0.7,10.8/3.8/0.7}
+\fill[Gold!25,opacity=0.3] (6,3.3) circle (2.2); \fill[Gold!35,opacity=0.35] (6,3.3) circle (1.4);
+\rays{6}{3.3}{1.1}{2.3}{23}{Gold!80}
+\fill[Gold] (6,3.3) circle (0.75);
+\node[text=Navy,font=\greekfont\bfseries\Large] at (6,3.3) {Λόγος};
+\fill[Navy] (0,0.95) rectangle (12,1.35);
+% tent (dwelt among us)
+\filldraw[fill=Sand,draw=Earth] (5.0,1.35) -- (6,2.15) -- (7.0,1.35) -- cycle;
+\fill[Gold] (5.75,1.35) -- (6,1.85) -- (6.25,1.35) -- cycle;
+\sceneclose{道成了肉身，住在我們中間}{約 1:1-14}
+\end{document}

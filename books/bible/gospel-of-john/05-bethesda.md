@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 5:1-47
 
+![](books/bible/gospel-of-john/illustrations/05-bethesda.pdf){width=100% fig-alt="插圖：畢士大池的五處廊子，病人拿起褥子走了（約 5:1-9）。"}
+
 **經文核對**：[ai-eden.com/bible/john/5](https://www.ai-eden.com/bible/john/5?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

@@ -1,0 +1,17 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Deep}{Sand!60}
+\fill[Earth!85!Navy] (0,0.95) rectangle (12,2.0);
+% palm fronds
+\foreach \a in {-30,-10,10,30} {\draw[Leaf,line width=1.8pt] (2.4,1.7) -- ++(\a+90:2.8); \foreach \t in {0.8,1.3,1.8,2.3} {\draw[Leaf!80,line width=0.7pt] (2.4,1.7) ++(\a+90:\t) -- ++(\a+130:0.5); \draw[Leaf!80,line width=0.7pt] (2.4,1.7) ++(\a+90:\t) -- ++(\a+50:0.5);}}
+\node[text=Cream,font=\small] at (2.4,5.0) {和散那！};
+% falling grain
+\fill[Gold] (7.3,3.9) ellipse (0.2 and 0.35); \draw[Gold!60,dashed] (7.3,3.5)--(7.3,2.6);
+\fill[Gold] (7.3,2.55) ellipse (0.2 and 0.12);
+% sprouting ears
+\draw[Leaf,line width=1.4pt] (9.5,2.0) .. controls (9.4,2.8) .. (9.5,3.5); \draw[Leaf,line width=1.4pt] (10.2,2.0) .. controls (10.3,2.9) .. (10.2,3.7); \draw[Leaf,line width=1.4pt] (10.9,2.0) .. controls (10.8,2.7) .. (10.9,3.4);
+\foreach \x/\y in {9.5/3.5,10.2/3.7,10.9/3.4} {\foreach \k in {0,1,2,3} {\fill[Gold] (\x-0.08,\y+\k*0.17) ellipse (0.07 and 0.11); \fill[Gold] (\x+0.08,\y+\k*0.17+0.08) ellipse (0.07 and 0.11);}}
+\draw[Gold,->,line width=0.9pt] (7.8,3.0) -- (9.0,3.0);
+\sceneclose{一粒麥子落在地裏死了，就結出許多子粒}{約 12:24}
+\end{document}

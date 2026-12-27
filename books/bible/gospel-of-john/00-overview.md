@@ -17,6 +17,9 @@ publisher: 三書精讀出版系統
 
 ---
 
+![](books/bible/gospel-of-john/illustrations/90-signs.pdf){width=100% fig-alt="插圖：七個神蹟依序排列：水變酒、大臣之子、瘸腿者、五餅二魚、海上行走、生來瞎眼、拉撒路。"}
+
+
 ## 核心經文 (Key Verse)
 
 > 但記這些事要叫你們信耶穌是基督，是神的兒子，並且叫你們信了他，就可以因他的名得生命。

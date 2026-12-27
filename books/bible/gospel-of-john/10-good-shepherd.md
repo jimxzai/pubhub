@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 10:1-42
 
+![](books/bible/gospel-of-john/illustrations/10-shepherd.pdf){width=100% fig-alt="插圖：好牧人帶著羊群，旁邊是羊圈的門（約 10:1-18）。"}
+
 **經文核對**：[ai-eden.com/bible/john/10](https://www.ai-eden.com/bible/john/10?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

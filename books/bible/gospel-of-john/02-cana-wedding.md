@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 2:1-25
 
+![](books/bible/gospel-of-john/illustrations/02-cana.pdf){width=100% fig-alt="插圖：六口石缸由水藍漸變成酒紅，僕人把酒送給管筵席的（約 2:1-11）。"}
+
 **經文核對**：[ai-eden.com/bible/john/2](https://www.ai-eden.com/bible/john/2?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

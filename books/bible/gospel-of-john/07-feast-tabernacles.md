@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 7:1-52
 
+![](books/bible/gospel-of-john/illustrations/07-tabernacles.pdf){width=100% fig-alt="插圖：水罐倒出水，旁邊是住棚節的棕樹枝（約 7:37-38）。"}
+
 **經文核對**：[ai-eden.com/bible/john/7](https://www.ai-eden.com/bible/john/7?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

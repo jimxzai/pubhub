@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 11:1-57
 
+![](books/bible/gospel-of-john/illustrations/11-lazarus.pdf){width=100% fig-alt="插圖：墳墓的石頭移開，裹著殮布的拉撒路走出來，耶穌呼喊他（約 11:38-44）。"}
+
 **經文核對**：[ai-eden.com/bible/john/11](https://www.ai-eden.com/bible/john/11?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 18:1-40
 
+![](books/bible/gospel-of-john/illustrations/18-garden.pdf){width=100% fig-alt="插圖：客西馬尼園夜裏火把逼近，耶穌說「我就是」（約 18:1-9）。"}
+
 **經文核對**：[ai-eden.com/bible/john/18](https://www.ai-eden.com/bible/john/18?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

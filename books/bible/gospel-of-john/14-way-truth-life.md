@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 14:1-31
 
+![](books/bible/gospel-of-john/illustrations/14-way.pdf){width=100% fig-alt="插圖：一條路通向有許多住處的父的家（約 14:1-6）。"}
+
 **經文核對**：[ai-eden.com/bible/john/14](https://www.ai-eden.com/bible/john/14?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

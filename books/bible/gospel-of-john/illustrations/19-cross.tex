@@ -1,0 +1,22 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Navy}{Wine!70!Navy}
+\stars{1/5.2/1,2.5/4.8/0.8,4/5.3/0.9,8.2/5.2/1,9.5/4.9/0.8,11/5.3/0.9}
+% darkness halo behind the centre cross
+\fill[Gold!25,opacity=0.35] (6,3.6) circle (1.9); \fill[Gold!20,opacity=0.3] (6,3.6) circle (1.3);
+\node[text=Gold!80,font=\greekfont\large] at (6,5.0) {τετέλεσται};
+% hill
+\fill[Navy] (0,0.95) -- (0,1.6) .. controls (3,2.0) and (4.5,2.3) .. (6,2.3) .. controls (7.5,2.3) and (9,2.0) .. (12,1.6) -- (12,0.95) -- cycle;
+% crosses
+\cross{3.9}{1.95}{1.0}{Earth!60!Navy}
+\cross{8.1}{1.95}{1.0}{Earth!60!Navy}
+\cross{6}{2.15}{1.3}{Cream!85!Gold}
+\filldraw[fill=Cream,draw=Gold] (5.52,4.62) rectangle (6.48,4.9);
+\foreach \y in {4.68,4.76,4.84} {\draw[Earth,line width=0.4pt] (5.6,\y)--(6.4,\y);}
+% figures at the foot
+\person{4.9}{2.0}{0.8}{Muted!70}{Sand}
+\person{5.15}{2.0}{0.8}{Muted!50}{Sand}
+\person{7.0}{2.0}{0.8}{Wine!40!Cream}{Sand}
+\sceneclose{成了}{約 19:30}
+\end{document}

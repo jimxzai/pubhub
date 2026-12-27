@@ -1,0 +1,18 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Deep!70!Sand}{Gold!50!Sand}
+\fill[Gold!90] (6.0,2.55) circle (0.9); \fill[Water] (0,1.4) rectangle (12,2.55);
+\foreach \y in {1.6,1.95,2.3} {\draw[Cream!60,line width=0.5pt,decorate,decoration={snake,amplitude=1pt,segment length=18pt}] (0.5,\y)--(11.5,\y);}
+\fill[Sand!85!Earth] (0,0.95) rectangle (12,1.5);
+% boat
+\fill[Earth] (7.4,2.55) .. controls (8.2,2.2) .. (9.8,2.55) -- (9.4,2.95) -- (7.8,2.95) -- cycle; \draw[Earth,line width=1.2pt] (8.6,2.95)--(8.6,4.2); \fill[Cream] (8.6,4.2) -- (8.6,3.1) -- (9.4,3.1) -- cycle;
+% charcoal fire, fish, bread
+\fill[Earth!70!Navy] (3.2,1.5) ellipse (0.9 and 0.2);
+\foreach \dx in {-0.35,0,0.35} {\fill[JRed!85!Gold] (3.2+\dx,1.6) .. controls (3.1+\dx,2.0) .. (3.2+\dx,2.4) .. controls (3.3+\dx,2.0) .. (3.2+\dx,1.6);}
+\fill[Water!40!Cream] (3.2,2.55) ellipse (0.45 and 0.15); \fill[Sand!70!Earth] (2.2,1.65) ellipse (0.35 and 0.18);
+\person{4.7}{1.5}{1.6}{Cream}{Sand}
+\person{1.2}{1.45}{1.5}{Earth!60!Cream}{Sand}
+\node[text=Navy,font=\small] at (4.6,4.5) {三次否認，三次「你愛我嗎？」};
+\sceneclose{你餵養我的羊}{約 21:15-17}
+\end{document}

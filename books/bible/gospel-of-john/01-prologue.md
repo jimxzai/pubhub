@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 1:1-18
 
+![](books/bible/gospel-of-john/illustrations/01-prologue.pdf){width=100% fig-alt="插圖：黑夜裏一個發光的「道」（Λόγος），下方是發光的帳棚，表示道成肉身、住在我們中間（約 1:1-14）。"}
+
 **經文核對**：[ai-eden.com/bible/john/1](https://www.ai-eden.com/bible/john/1?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)
@@ -124,7 +126,7 @@ publisher: 三書精讀出版系統
 
 ### 4. 道成肉身的奧秘 (Mystery of Incarnation)
 
-「道成了肉身」(*ho logos sarx egeneto*) ——永恆者進入時間，無限者取了有限，這是基督信仰信仰的核心奧秘。「肉身」(*sarx*) 強調真實的人性，反駁諾斯底主義的幻影說。
+「道成了肉身」(*ho logos sarx egeneto*) ——永恆者進入時間，無限者取了有限，這是基督信仰的核心奧秘。「肉身」(*sarx*) 強調真實的人性，反駁諾斯底主義的幻影說。
 
 ### 5. 恩典與真理 (Grace and Truth)
 

@@ -239,6 +239,7 @@ pandoc "$COMBINED_MD" \
   -o "$OUTPUT_PDF" \
   --verbose \
   --pdf-engine=xelatex \
+  --resource-path=".:$PROJECT_ROOT" \
   --template="$TEMPLATE" \
   --from=markdown-superscript-subscript \
   --toc \

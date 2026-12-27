@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 21:1-25
 
+![](books/bible/gospel-of-john/illustrations/21-shore.pdf){width=100% fig-alt="插圖：加利利海邊炭火上烤著魚，耶穌與彼得對話（約 21:1-17）。"}
+
 **經文核對**：[ai-eden.com/bible/john/21](https://www.ai-eden.com/bible/john/21?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

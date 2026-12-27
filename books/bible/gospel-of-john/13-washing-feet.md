@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 13:1-38
 
+![](books/bible/gospel-of-john/illustrations/13-feet.pdf){width=100% fig-alt="插圖：耶穌跪下，用手巾和盆為門徒洗腳（約 13:1-17）。"}
+
 **經文核對**：[ai-eden.com/bible/john/13](https://www.ai-eden.com/bible/john/13?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

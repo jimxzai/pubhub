@@ -169,6 +169,7 @@
 %% GRAPHICS AND TIKZ FOR DIAGRAMS
 %% ============================================
 \usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
 \usepackage{tikz}
 \usetikzlibrary{shapes,arrows,positioning,fit,backgrounds,calc,decorations.pathmorphing}
 

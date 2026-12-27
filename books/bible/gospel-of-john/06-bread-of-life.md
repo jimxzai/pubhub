@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 6:1-71
 
+![](books/bible/gospel-of-john/illustrations/06-bread.pdf){width=100% fig-alt="插圖：五個餅、兩條魚，與十二個裝滿零碎的籃子（約 6:1-35）。"}
+
 **經文核對**：[ai-eden.com/bible/john/6](https://www.ai-eden.com/bible/john/6?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

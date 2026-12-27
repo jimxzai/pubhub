@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 12:1-50
 
+![](books/bible/gospel-of-john/illustrations/12-wheat.pdf){width=100% fig-alt="插圖：左邊是進城歡呼的棕樹枝，右邊是落地的一粒麥子與長出的麥穗（約 12:12-24）。"}
+
 **經文核對**：[ai-eden.com/bible/john/12](https://www.ai-eden.com/bible/john/12?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

@@ -1,0 +1,15 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Navy}{Deep!70!Gold}
+\fill[Gold!22,opacity=0.35] (6,4.2) circle (1.7);
+\rays{6}{4.6}{0.9}{1.8}{15}{Gold!70}
+\node[text=Gold,font=\greekfont\large] at (6,5.1) {Πάτερ};
+% Jesus looking up
+\person{6}{1.5}{2.2}{Cream}{Sand}
+\draw[Cream,line width=1.4pt] (5.7,2.9)--(5.35,3.4); \draw[Cream,line width=1.4pt] (6.3,2.9)--(6.65,3.4);
+% ring of linked believers
+\foreach \i in {0,...,6} {\person{{1.2+\i*1.6}}{1.1}{0.9}{Muted!60!Navy}{Sand!70}}
+\foreach \i in {0,...,5} {\draw[Gold,line width=1pt] ({1.2+\i*1.6+0.12},1.5)--({1.2+(\i+1)*1.6-0.12},1.5);}
+\sceneclose{使他們合而為一，像我們一樣}{約 17:21}
+\end{document}

@@ -1,0 +1,25 @@
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Deep}{Sand!70!Gold}
+% hanging banquet lamps
+\foreach \x in {1.5,4,6.5,9,11} {\draw[Gold!70,line width=0.5pt] (\x,5.6)--(\x,4.85);
+ \fill[Gold] (\x,4.7) circle (0.17); \fill[Gold!35,opacity=0.25] (\x,4.7) circle (0.5);}
+% floor
+\fill[Earth!85!Navy] (0,0.95) rectangle (12,2.05);
+\draw[Earth!50,line width=0.4pt] (0,2.05)--(12,2.05);
+% six jars, water to wine
+\foreach \i/\c in {0/Water,1/Water!80!Wine,2/Water!55!Wine,3/Water!30!Wine!95,4/Wine!85!Water,5/Wine} {\jar{1.1+\i*1.35}{1.55}{\c}}
+\foreach \i/\n in {0/一,1/二,2/三,3/四,4/五,5/六} {\node[text=Cream!80,font=\small] at (1.1+\i*1.35,1.2) {\n};}
+% servant and goblet
+\person{9.3}{1.4}{1.5}{Earth!60!Cream}{Sand}
+\draw[Cream,line width=0.7pt] (9.55,2.15) -- (10.1,2.45);
+\fill[Gold] (10.35,2.35) -- (10.75,2.35) -- (10.62,2.7) -- (10.48,2.7) -- cycle;
+\fill[Wine] (10.4,2.72) rectangle (10.7,2.95);
+\draw[Gold,line width=1pt] (10.3,2.95) -- (10.8,2.95); \draw[Gold,line width=1pt] (10.55,2.35)--(10.55,2.05);
+\rays{10.55}{3.2}{0.45}{0.8}{9}{Gold!70}
+% arrow from last jar to goblet
+\draw[Gold,dashed,line width=0.8pt,->] (7.85,3.3) .. controls (8.8,4.2) and (9.8,4.1) .. (10.2,3.5);
+\node[text=Gold,font=\small] at (9,4.4) {舀出來，送給管筵席的};
+\sceneclose{六口缸，倒出最好的酒}{約 2:1-11}
+\end{document}

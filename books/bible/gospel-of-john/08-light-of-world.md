@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 8:1-59
 
+![](books/bible/gospel-of-john/illustrations/08-light.pdf){width=100% fig-alt="插圖：婦女院的大燈臺放出光芒，眾人在下面（約 8:12）。"}
+
 **經文核對**：[ai-eden.com/bible/john/8](https://www.ai-eden.com/bible/john/8?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)

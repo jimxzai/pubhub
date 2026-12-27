@@ -10,6 +10,8 @@ publisher: 三書精讀出版系統
 
 約翰福音 17:1-26
 
+![](books/bible/gospel-of-john/illustrations/17-prayer.pdf){width=100% fig-alt="插圖：耶穌仰望天父，門徒們手連手合而為一（約 17 章）。"}
+
 **經文核對**：[ai-eden.com/bible/john/17](https://www.ai-eden.com/bible/john/17?t=CUV,NASB&cols=2)
 
 ## 基督焦點 (Christ at the Center)
