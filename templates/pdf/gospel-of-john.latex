@@ -388,31 +388,10 @@ $endif$
 \pagestyle{empty}
 
 %% ============================================
-%% COVER ART PAGE
-\thispagestyle{empty}\JohnCoverGround\null
-\begin{tikzpicture}[remember picture,overlay]
-\begin{scope}[shift={(current page.north west)},x=1in,y=1in]
-\node[text=JohnCoverMuted,align=center] at (3.5,-1.12) {\fontsize{10}{14}\selectfont Three Books Deep Reading\;\textbullet\;Gospel of John\\[5pt]\fontsize{10}{14}\selectfont 三書精讀\;\textbullet\;約翰福音深度研讀};
-\draw[JohnCoverGold,line width=.6pt] (2.42,-1.65)--(4.58,-1.65);
-\node[text=JohnCoverMuted] at (3.5,-2.03) {\fontsize{11}{15}\selectfont 從太初的道，看見生命的光};
-\begin{scope}[shift={(3.5,-2.91)},x=1cm,y=1cm]
-\draw[JohnCoverGold,line width=.65pt] (0,0) circle (.77);
-\draw[JohnCoverGold,line width=.3pt,opacity=.55] (0,0) circle (.87);
-\foreach \a in {0,10,...,350} {\draw[JohnCoverGold,line width=.38pt] (\a:.46)--(\a:.68);}
-\foreach \a in {90,141.4286,...,398.5716} {\draw[JohnCoverGold,line width=.65pt] (\a:.90)--(\a:1.07);}
-\node[text=JohnCoverCream] at (0,0) {\fontsize{17}{20}\selectfont 光};
-\end{scope}
-\node[text=JohnCoverCream] at (3.5,-4.02) {\fontsize{39}{45}\selectfont\bfseries 生命之道};
-\node[text=JohnCoverGold] at (3.5,-4.53) {\fontsize{19}{23}\selectfont\itshape The Word of Life};
-\node[text=JohnCoverCream] at (3.5,-5.19) {\fontsize{23}{29}\selectfont\bfseries 約翰福音研讀};
-\node[text=JohnCoverMuted] at (3.5,-5.58) {\fontsize{12}{16}\selectfont Gospel of John Deep Study};
-\node[text=JohnCoverGold] at (3.5,-6.22) {\fontsize{14}{18}\selectfont Ἐγώ εἰμι\quad\itshape I Am\quad\upshape 我是};
-\draw[JohnCoverGold,line width=.5pt] (1.35,-6.70)--(5.65,-6.70);
-\node[text=JohnCoverCream,align=center,text width=4.7in] at (3.5,-7.20) {\fontsize{12}{19}\selectfont 太初有道，道與神同在，道就是神。\\[7pt]\fontsize{9}{12}\selectfont\color{JohnCoverMuted} 約翰福音 1:1\;\textbullet\;和合本 1919};
-\draw[JohnCoverGold,line width=.5pt] (1.35,-7.70)--(5.65,-7.70);
-\node[text=JohnCoverGold] at (3.5,-8.13) {\fontsize{11}{15}\selectfont 道成肉身\quad 恩典與真理\quad 信而得生命};
-\node[text=JohnCoverCream,align=center] at (3.5,-8.85) {\fontsize{11}{15}\selectfont PubHub\;\textbullet\;三書精讀出版系統\\[8pt]\fontsize{9}{12}\selectfont\color{JohnCoverMuted} Edition 4.0\quad CUV 1919\;|\;NASB 1995};
-\end{scope}\end{tikzpicture}
+%% COVER ART PAGE — stained-glass window, full-bleed vector (illustrations/covers/)
+\graphicspath{{books/bible/gospel-of-john/illustrations/covers/}{../books/bible/gospel-of-john/illustrations/covers/}}
+\thispagestyle{empty}
+\AddToShipoutPictureBG*{\AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{cover-front.pdf}}}\null
 \cleardoublepage
 
 %% ============================================
@@ -1599,24 +1578,8 @@ $body$
 }
 
 %% ============================================
-%% BACK COVER PAGE
-\cleardoublepage\pagestyle{empty}\thispagestyle{empty}\JohnCoverGround\null
-\begin{tikzpicture}[remember picture,overlay]
-\begin{scope}[shift={(current page.north west)},x=1in,y=1in]
-\node[text=JohnCoverGold] at (3.5,-1.12) {\fontsize{16}{20}\selectfont Ἐγώ εἰμι\quad\itshape I Am\quad\upshape 我是};
-\draw[JohnCoverGold,line width=.6pt] (2.35,-1.57)--(4.65,-1.57);
-\node[text=JohnCoverCream] at (3.5,-2.08) {\fontsize{25}{32}\selectfont\bfseries 信而得生命};
-\node[text=JohnCoverGold] at (3.5,-2.49) {\fontsize{14}{18}\selectfont\itshape Life in His Name};
-\node[anchor=north,text=JohnCoverCream,text width=5.05in,align=left,inner sep=0pt] at (3.5,-3.02) {\fontsize{11}{18}\selectfont
-本書逐章研讀約翰福音二十一章，從太初的道、七個「我是」，到十字架與復活，循著約翰福音 20:31 的寫作目的，認識耶穌是基督、是神的兒子，並因信祂而得生命。\par\vspace{8pt}
-結合 CCIC 週四查經班教導、John MacArthur 逐節解經與 G. Campbell Morgan 的結構洞見，輔以經文對照、研讀問題及附錄，供個人默想與小組查經使用。\par\vspace{13pt}
-{\fontsize{10.5}{15}\selectfont\color{JohnCoverMuted}\raggedright\hyphenpenalty=10000  A study of all 21 chapters of John's Gospel, from the eternal Word and the seven “I Am” sayings to the cross and resurrection. Framed by John 20:31, it brings together Bible-class teaching, commentary, Scripture connections, and study questions for personal reflection and group discussion.\par}};
-\draw[JohnCoverGold,line width=.5pt] (0.975,-5.98)--(6.025,-5.98);
-\node[text=JohnCoverGold] at (3.5,-6.30) {\fontsize{12}{16}\selectfont 七個「我是」\;\textbullet\;Seven “I Am” Sayings};
-\node[text=JohnCoverCream,align=center,text width=5.1in] at (3.5,-6.98) {\fontsize{10.5}{18}\selectfont 生命的糧\;\textbullet\;世界的光\;\textbullet\;羊的門\;\textbullet\;好牧人\\[4pt]復活與生命\;\textbullet\;道路、真理、生命\;\textbullet\;真葡萄樹};
-\draw[JohnCoverGold,line width=.5pt] (0.975,-7.57)--(6.025,-7.57);
-\node[anchor=north,text=JohnCoverMuted,text width=5.05in,align=left,inner sep=0pt] at (3.5,-7.91) {\fontsize{8.5}{12}\selectfont\raggedright\hyphenpenalty=10000 \textbf{Edition 4.0}\quad Scripture selections: CUV 1919 and NASB 1995. This is a study guide, not a complete bilingual Gospel text; Chinese and English excerpts are not always verse-aligned.\par};
-\node[text=JohnCoverCream,align=center] at (3.5,-9.02) {\fontsize{10}{14}\selectfont PubHub\;\textbullet\;三書精讀出版系統\\[6pt]\fontsize{9}{12}\selectfont\color{JohnCoverGold} Soli Deo Gloria};
-\end{scope}\end{tikzpicture}
+%% BACK COVER PAGE — stained-glass window, full-bleed vector
+\cleardoublepage\pagestyle{empty}\thispagestyle{empty}
+\AddToShipoutPictureBG*{\AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{cover-back.pdf}}}\null
 
 \end{document}

@@ -1,0 +1,65 @@
+\documentclass[border=0pt]{standalone}
+\input{glass}
+\begin{document}
+\begin{tikzpicture}[x=1in,y=1in,line cap=round,line join=round]
+\path (0,0) rectangle (7,10);
+\glassground
+\begin{scope}
+\clip \archpathB;
+\fill[SkyA] (0,5) rectangle (7,10);
+\foreach \a in {0,30,...,330} {
+ \fill[SkyB] (3.5,7.6) -- ++(\a:8) arc (\a:{\a+15}:8) -- cycle;
+ \fill[SkyC!70] (3.5,7.6) -- ($(3.5,7.6)+({\a+15}:8)$) arc ({\a+15}:{\a+30}:8) -- cycle;}
+\foreach \a in {0,15,...,345} {\draw[Lead,line width=1.3pt] ($(3.5,7.6)+(\a:1.6)$) -- ($(3.5,7.6)+(\a:8)$);}
+\foreach \a/\c in {0/Amber,15/Orange,30/Amber,45/Orange,60/Amber,75/Orange,90/Amber,105/Orange,120/Amber,135/Orange,150/Amber,165/Orange,180/Amber,195/Orange,210/Amber,225/Orange,240/Amber,255/Orange,270/Amber,285/Orange,300/Amber,315/Orange,330/Amber,345/Orange} {
+ \fill[\c] ($(3.5,7.6)+(\a:0.95)$) arc (\a:{\a+15}:0.95) -- ($(3.5,7.6)+({\a+15}:1.6)$) arc ({\a+15}:\a:1.6) -- cycle;
+ \draw[Lead,line width=1pt] ($(3.5,7.6)+(\a:0.95)$) -- ($(3.5,7.6)+(\a:1.6)$);}
+\draw[Lead,line width=1.8pt] (3.5,7.6) circle (1.6);
+\shade[inner color=GCream,outer color=PaleGold] (3.5,7.6) circle (0.95); \draw[Lead,line width=1.8pt] (3.5,7.6) circle (0.95);
+% hill
+\fill[GLeafD] (0,6.0) .. controls (1.5,6.5) and (2.6,6.2) .. (3.5,5.9) .. controls (4.6,6.3) and (5.8,6.5) .. (7,5.9) -- (7,5) -- (0,5) -- cycle;
+\fill[GLeaf] (0,5.6) .. controls (1.5,5.95) and (3,5.8) .. (3.5,5.7) .. controls (4.6,5.9) and (5.8,5.9) .. (7,5.55) -- (7,5) -- (0,5) -- cycle;
+\draw[Lead,line width=1.6pt] (0,6.0) .. controls (1.5,6.5) and (2.6,6.2) .. (3.5,5.9) .. controls (4.6,6.3) and (5.8,6.5) .. (7,5.9);
+\draw[Lead,line width=1.6pt] (0,5.6) .. controls (1.5,5.95) and (3,5.8) .. (3.5,5.7) .. controls (4.6,5.9) and (5.8,5.9) .. (7,5.55);
+% empty tomb with rolled stone
+\filldraw[fill=GStone,draw=Lead,line width=1.6pt] (4.6,5.55) .. controls (4.6,6.7) and (6.2,6.7) .. (6.2,5.55) -- cycle;
+\filldraw[fill=Lead,draw=Lead,line width=1pt] (5.0,5.55) .. controls (5.0,6.35) and (5.8,6.35) .. (5.8,5.55) -- cycle;
+\filldraw[fill=GStone!80!GCream,draw=Lead,line width=1.6pt] (4.35,5.95) circle (0.42); \draw[Lead,line width=1.2pt] (4.35,5.95) circle (0.2);
+\fill[GCream] (5.15,5.55) -- (5.35,5.95) -- (5.6,5.55) -- cycle; \draw[Lead,line width=1pt] (5.15,5.55) -- (5.35,5.95) -- (5.6,5.55);
+% lilies left
+\foreach \x/\y in {0.95/5.55,1.35/5.45,1.75/5.6} {\draw[GLeafD,line width=1.6pt] (\x,5.2) -- (\x,\y); \filldraw[fill=GCream,draw=Lead,line width=1pt] (\x,\y+0.12) ellipse (0.09 and 0.17); \filldraw[fill=GCream,draw=Lead,line width=1pt] (\x-0.12,\y+0.06) ellipse (0.07 and 0.14); \filldraw[fill=GCream,draw=Lead,line width=1pt] (\x+0.12,\y+0.06) ellipse (0.07 and 0.14);}
+% cross
+\filldraw[fill=GGold,draw=Lead,line width=2pt] (3.38,5.7) rectangle (3.62,8.7);
+\filldraw[fill=GGold,draw=Lead,line width=2pt] (2.55,7.7) rectangle (4.45,7.95);
+\draw[GRed,line width=3pt] (3.5,5.9) -- (3.5,8.5); \draw[GRed,line width=3pt] (2.7,7.83) -- (4.3,7.83);
+\fill[GCream] (3.5,7.83) circle (0.09); \draw[Lead,line width=1pt] (3.5,7.83) circle (0.09);
+% dove
+\begin{scope}[shift={(1.45,8.2)},scale=0.7]
+\filldraw[fill=GCream,draw=Lead,line width=1.3pt] (-0.5,0) .. controls (-0.2,0.22) and (0.3,0.22) .. (0.55,0.04) .. controls (0.3,-0.2) and (-0.2,-0.2) .. (-0.5,0) -- cycle;
+\filldraw[fill=GCream,draw=Lead,line width=1.3pt] (0.55,0.04) circle (0.11);
+\filldraw[fill=GGold,draw=Lead,line width=0.8pt] (0.65,0.05) -- (0.8,0.03) -- (0.65,0.0) -- cycle;
+\filldraw[fill=GCream!90!SkyC,draw=Lead,line width=1.3pt] (-0.05,0.08) .. controls (-0.2,0.5) and (-0.5,0.7) .. (-0.75,0.72) .. controls (-0.5,0.4) and (-0.3,0.2) .. (-0.25,0.05) -- cycle;
+\filldraw[fill=GCream!85!SkyC,draw=Lead,line width=1.3pt] (0.1,0.06) .. controls (0.2,0.45) and (0.5,0.65) .. (0.75,0.7) .. controls (0.55,0.4) and (0.4,0.2) .. (0.35,0.04) -- cycle;
+\filldraw[fill=GCream,draw=Lead,line width=1.1pt] (-0.5,0) -- (-0.8,-0.1) -- (-0.7,0.06) -- (-0.82,0.15) -- (-0.5,0.08) -- cycle;
+\end{scope}
+\end{scope}
+\archborder{\archpathB}
+\node[text=GGold,font=\bfseries\small,rotate=63] at (0.52,8.9) {Soli Deo Gloria};
+\node[text=GGold,font=\bfseries\small,rotate=-63] at (6.48,8.9) {唯獨榮耀神};
+% About this book
+\fill[GGold] (0.6,4.62) rectangle (6.4,4.98); \draw[Lead,line width=1pt] (0.6,4.62) rectangle (6.4,4.98);
+\node[text=Lead,font=\bfseries\large] at (3.5,4.8) {關於本書\ \ {\itshape About This Book}};
+\node[anchor=north,text=GCream,text width=5.6in,inner sep=0pt,align=left] at (3.5,4.5) {\fontsize{10}{16}\selectfont
+本書逐章研讀約翰福音二十一章，從太初的道、七個「我是」，到十字架與復活，循著約翰福音 20:31 的寫作目的，認識耶穌是基督、是神的兒子，並因信祂而得生命。\par\vspace{4pt}
+結合 CCIC 週四查經班教導、John MacArthur 逐節解經與 G. Campbell Morgan 的結構洞見，輔以經文對照、研讀問題及附錄，供個人默想與小組查經使用。\par};
+\node[anchor=north,text=GMuted,text width=5.6in,inner sep=0pt,align=left] at (3.5,3.12) {\fontsize{8.2}{11}\selectfont\hyphenpenalty=10000
+A study of all 21 chapters of John's Gospel, from the eternal Word and the seven “I Am” sayings to the cross and resurrection. Framed by John 20:31, it brings together Bible-class teaching, commentary, Scripture connections, and study questions for personal reflection and group discussion.\par};
+\draw[GGold,line width=0.6pt] (0.6,2.42) -- (6.4,2.42);
+\node[text=GGold,font=\small\bfseries] at (3.5,2.2) {七個「我是」\ \textbullet\ Seven “I Am” Sayings};
+\node[text=GCream,align=center,text width=5.8in,font=\fontsize{9}{14}\selectfont] at (3.5,1.72) {生命的糧\;\textbullet\;世界的光\;\textbullet\;羊的門\;\textbullet\;好牧人\\復活與生命\;\textbullet\;道路、真理、生命\;\textbullet\;真葡萄樹};
+\draw[GGold,line width=0.6pt] (0.6,1.2) -- (6.4,1.2);
+\node[anchor=north,text=GMuted,text width=5.6in,inner sep=0pt,align=left] at (3.5,1.12) {\fontsize{7}{9.5}\selectfont\hyphenpenalty=10000 \textbf{Edition 4.0}\quad Scripture selections: CUV 1919 and NASB 1995. This is a study guide, not a complete bilingual Gospel text; Chinese and English excerpts are not always verse-aligned.\par};
+\node[text=GGold,font=\bfseries\small] at (3.5,0.5) {Soli Deo Gloria\ ——\ 唯獨榮耀神};
+\node[text=GMuted,font=\scriptsize] at (3.5,0.3) {PubHub\ \textbullet\ 三書精讀出版系統};
+\end{tikzpicture}
+\end{document}

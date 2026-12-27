@@ -1,0 +1,47 @@
+% Shared stained-glass palette and helpers for the Gospel of John covers (7 x 10 in, XeLaTeX standalone)
+\usepackage{fontspec}
+\setmainfont{Songti SC}[BoldFont=Songti SC,BoldFeatures={FakeBold=2.2}]
+\setsansfont{PingFang SC}
+\newfontfamily\greekfont{Times New Roman}
+\usepackage{tikz}
+\usetikzlibrary{calc,decorations.pathmorphing}
+\definecolor{Lead}{RGB}{10,12,20}
+\definecolor{Frame}{RGB}{8,16,40}
+\definecolor{GGold}{RGB}{232,190,80}
+\definecolor{GGoldD}{RGB}{190,140,40}
+\definecolor{GCream}{RGB}{250,246,232}
+\definecolor{GMuted}{RGB}{196,206,214}
+\definecolor{SkyA}{RGB}{22,60,140}
+\definecolor{SkyB}{RGB}{36,96,184}
+\definecolor{SkyC}{RGB}{80,140,210}
+\definecolor{Amber}{RGB}{242,160,40}
+\definecolor{Orange}{RGB}{226,110,30}
+\definecolor{PaleGold}{RGB}{252,226,120}
+\definecolor{GLeaf}{RGB}{52,140,70}
+\definecolor{GLeafB}{RGB}{90,170,60}
+\definecolor{GLeafD}{RGB}{30,100,60}
+\definecolor{GGrape}{RGB}{150,20,60}
+\definecolor{GGrapeB}{RGB}{200,40,70}
+\definecolor{GRed}{RGB}{190,30,40}
+\definecolor{GWater}{RGB}{40,150,190}
+\definecolor{GWaterB}{RGB}{20,100,160}
+\definecolor{GBrown}{RGB}{120,72,36}
+\definecolor{GStone}{RGB}{150,150,160}
+\newcommand{\archpath}{(0.62,3.45) -- (0.62,7.2) .. controls (0.62,8.55) and (2.35,9.15) .. (3.5,9.55) .. controls (4.65,9.15) and (6.38,8.55) .. (6.38,7.2) -- (6.38,3.45) -- cycle}
+% page frame: dark ground, leaded spandrels, alternating red/blue border panes
+\newcommand{\glassground}{%
+\fill[Frame] (0,0) rectangle (7,10);
+\draw[GRed,line width=9pt] (0.16,0.16) rectangle (6.84,9.84);
+\draw[SkyB,line width=9pt,dash pattern=on 14pt off 14pt] (0.16,0.16) rectangle (6.84,9.84);
+\draw[Lead,line width=1.4pt] (0.045,0.045) rectangle (6.955,9.955);
+\draw[Lead,line width=1.4pt] (0.285,0.285) rectangle (6.715,9.715);}
+% arch window: border pane ring (red base, blue dashes) with lead edges
+\newcommand{\archborder}[1]{%
+\draw[Lead,line width=14.5pt] #1;
+\draw[GRed,line width=11pt] #1;
+\draw[SkyB,line width=11pt,dash pattern=on 13pt off 13pt] #1;}
+\newcommand{\archpathB}{(0.62,5.3) -- (0.62,7.7) .. controls (0.62,8.8) and (2.3,9.2) .. (3.5,9.55) .. controls (4.7,9.2) and (6.38,8.8) .. (6.38,7.7) -- (6.38,5.3) -- cycle}
+% a leaf: x y angle
+\newcommand{\gleaf}[4]{\filldraw[fill=#4,draw=Lead,line width=1.1pt,rotate around={#3:(#1,#2)}] (#1,#2) ellipse (0.3 and 0.13); \draw[Lead,line width=0.6pt,rotate around={#3:(#1,#2)}] (#1-0.27,#2)--(#1+0.27,#2);}
+% grape cluster hanging from x y
+\newcommand{\gcluster}[2]{\foreach \dx/\dy/\c in {-0.14/0/GGrape,0.14/0/GGrapeB,0/-0.02/GGrape,-0.22/-0.2/GGrapeB,0.0/-0.22/GGrape,0.22/-0.2/GGrapeB,-0.11/-0.42/GGrape,0.11/-0.42/GGrapeB,0/-0.62/GGrape} {\filldraw[fill=\c,draw=Lead,line width=1pt] (#1+\dx,#2+\dy) circle (0.105); \fill[GCream,opacity=0.55] (#1+\dx-0.03,#2+\dy+0.04) circle (0.02);}}

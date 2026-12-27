@@ -1,0 +1,84 @@
+\documentclass[border=0pt]{standalone}
+\input{glass}
+\begin{document}
+\begin{tikzpicture}[x=1in,y=1in,line cap=round,line join=round]
+\path (0,0) rectangle (7,10);
+\glassground
+% ---------- window scene ----------
+\begin{scope}
+\clip \archpath;
+\fill[SkyA] (0,3) rectangle (7,10);
+% sky wedges around the sun
+\foreach \a in {0,30,...,330} {
+ \fill[SkyB] (3.5,8.05) -- ++(\a:8) -- ++({\a+90}:0) arc (\a:{\a+15}:8) -- cycle;
+ \fill[SkyC!70] (3.5,8.05) -- ($(3.5,8.05)+({\a+15}:8)$) arc ({\a+15}:{\a+30}:8) -- cycle;}
+\foreach \a in {0,15,...,345} {\draw[Lead,line width=1.3pt] ($(3.5,8.05)+(\a:1.9)$) -- ($(3.5,8.05)+(\a:8)$);}
+% halo ring panes
+\foreach \a/\c in {0/Amber,15/Orange,30/Amber,45/Orange,60/Amber,75/Orange,90/Amber,105/Orange,120/Amber,135/Orange,150/Amber,165/Orange,180/Amber,195/Orange,210/Amber,225/Orange,240/Amber,255/Orange,270/Amber,285/Orange,300/Amber,315/Orange,330/Amber,345/Orange} {
+ \fill[\c] ($(3.5,8.05)+(\a:1.1)$) arc (\a:{\a+15}:1.1) -- ($(3.5,8.05)+({\a+15}:1.9)$) arc ({\a+15}:\a:1.9) -- cycle;
+ \draw[Lead,line width=1pt] ($(3.5,8.05)+(\a:1.1)$) -- ($(3.5,8.05)+(\a:1.9)$);}
+\draw[Lead,line width=1.8pt] (3.5,8.05) circle (1.9);
+\shade[inner color=GCream,outer color=PaleGold] (3.5,8.05) circle (1.1);
+\foreach \a in {0,45,...,315} {\draw[Lead,line width=1.2pt] (3.5,8.05) -- ++(\a:1.1);}
+\draw[Lead,line width=1.8pt] (3.5,8.05) circle (1.1); \draw[Lead,line width=1.2pt] (3.5,8.05) circle (0.45);
+% distant hills
+\fill[GLeafD] (0,4.9) .. controls (1.2,5.6) and (2.4,5.3) .. (3.5,4.8) .. controls (4.8,5.4) and (6,5.6) .. (7,4.8) -- (7,3) -- (0,3) -- cycle;
+\fill[GLeaf] (0,4.4) .. controls (1.3,4.9) and (2.6,4.7) .. (3.5,4.4) .. controls (4.6,4.8) and (5.8,4.9) .. (7,4.3) -- (7,3) -- (0,3) -- cycle;
+\foreach \x/\y in {0.9/4.0,1.7/3.6,5.4/3.9,6.1/3.5,0.4/3.5,6.7/4.0} {\draw[Lead,line width=1pt] (\x,\y) -- ++(0.5,-0.5); \draw[Lead,line width=1pt] (\x+0.6,\y+0.3) -- ++(-0.15,-0.7);}
+\draw[Lead,line width=1.6pt] (0,4.9) .. controls (1.2,5.6) and (2.4,5.3) .. (3.5,4.8) .. controls (4.8,5.4) and (6,5.6) .. (7,4.8);
+\draw[Lead,line width=1.6pt] (0,4.4) .. controls (1.3,4.9) and (2.6,4.7) .. (3.5,4.4) .. controls (4.6,4.8) and (5.8,4.9) .. (7,4.3);
+% river of living water
+\fill[GWater] (3.3,4.5) .. controls (3.1,4.0) and (2.6,3.8) .. (2.0,3.4) -- (5.0,3.4) .. controls (4.4,3.8) and (3.9,4.0) .. (3.7,4.5) -- cycle;
+\foreach \y/\c in {3.55/GWaterB,3.85/GWater,4.15/GWaterB} {\fill[\c] (1.6,\y) .. controls (2.6,{\y+0.12}) and (4.4,{\y-0.12}) .. (5.4,\y) -- (5.4,{\y+0.15}) .. controls (4.4,{\y+0.0}) and (2.6,{\y+0.27}) .. (1.6,{\y+0.15}) -- cycle;
+ \draw[Lead,line width=1pt] (1.6,\y) .. controls (2.6,{\y+0.12}) and (4.4,{\y-0.12}) .. (5.4,\y);}
+\draw[Lead,line width=1.6pt] (3.3,4.5) .. controls (3.1,4.0) and (2.6,3.8) .. (2.0,3.4); \draw[Lead,line width=1.6pt] (3.7,4.5) .. controls (3.9,4.0) and (4.4,3.8) .. (5.0,3.4);
+% true vine: trunk and boughs
+\filldraw[fill=GBrown,draw=Lead,line width=1.6pt] (3.25,4.5) .. controls (3.4,5.0) and (3.35,5.6) .. (3.38,6.1) -- (3.62,6.1) .. controls (3.65,5.6) and (3.6,5.0) .. (3.75,4.5) -- cycle;
+\draw[GBrown,line width=9pt] (3.5,5.75) .. controls (2.6,5.95) and (1.9,5.8) .. (1.2,5.55);
+\draw[GBrown,line width=9pt] (3.5,5.75) .. controls (4.4,5.95) and (5.1,5.8) .. (5.8,5.55);
+\draw[Lead,line width=1pt] (3.5,5.75) .. controls (2.6,5.95) and (1.9,5.8) .. (1.2,5.55);
+\draw[Lead,line width=1pt] (3.5,5.75) .. controls (4.4,5.95) and (5.1,5.8) .. (5.8,5.55);
+\draw[GBrown,line width=6pt] (3.5,6.05) .. controls (3.3,6.5) and (3.0,6.8) .. (2.7,7.0);
+\draw[GBrown,line width=6pt] (3.5,6.05) .. controls (3.7,6.5) and (4.0,6.8) .. (4.3,7.0);
+% leaves
+\foreach \x/\y/\r/\c in {1.5/5.9/25/GLeaf,1.95/6.15/-10/GLeafB,2.4/6.3/20/GLeaf,2.75/6.65/50/GLeafB,3.1/6.85/-20/GLeaf,3.5/6.95/85/GLeafB,3.9/6.85/200/GLeaf,4.25/6.65/130/GLeafB,4.6/6.3/160/GLeaf,5.05/6.15/190/GLeafB,5.5/5.9/155/GLeaf,2.2/5.55/-30/GLeafB,4.8/5.55/210/GLeafB,3.0/6.25/10/GLeafD,4.0/6.25/170/GLeafD,2.55/6.9/60/GLeafD,4.45/6.9/120/GLeafD,3.5/7.3/90/GLeaf,1.2/6.2/20/GLeafD,5.8/6.2/160/GLeafD} {\gleaf{\x}{\y}{\r}{\c}}
+% grapes
+\gcluster{1.75}{5.55}\gcluster{2.55}{5.7}\gcluster{4.45}{5.7}\gcluster{5.25}{5.55}\gcluster{3.5}{5.55}
+% dove
+\begin{scope}[shift={(1.7,7.2)},scale=0.8]
+\filldraw[fill=GCream,draw=Lead,line width=1.3pt] (-0.5,0) .. controls (-0.2,0.22) and (0.3,0.22) .. (0.55,0.04) .. controls (0.3,-0.2) and (-0.2,-0.2) .. (-0.5,0) -- cycle;
+\filldraw[fill=GCream,draw=Lead,line width=1.3pt] (0.55,0.04) circle (0.11);
+\filldraw[fill=GGold,draw=Lead,line width=0.8pt] (0.65,0.05) -- (0.8,0.03) -- (0.65,0.0) -- cycle;
+\filldraw[fill=GCream!90!SkyC,draw=Lead,line width=1.3pt] (-0.05,0.08) .. controls (-0.2,0.5) and (-0.5,0.7) .. (-0.75,0.72) .. controls (-0.5,0.4) and (-0.3,0.2) .. (-0.25,0.05) -- cycle;
+\filldraw[fill=GCream!85!SkyC,draw=Lead,line width=1.3pt] (0.1,0.06) .. controls (0.2,0.45) and (0.5,0.65) .. (0.75,0.7) .. controls (0.55,0.4) and (0.4,0.2) .. (0.35,0.04) -- cycle;
+\filldraw[fill=GCream,draw=Lead,line width=1.1pt] (-0.5,0) -- (-0.8,-0.1) -- (-0.7,0.06) -- (-0.82,0.15) -- (-0.5,0.08) -- cycle;
+\end{scope}
+% foreground wheat
+\foreach \x/\h in {0.9/0.0,1.15/0.1,5.85/0.1,6.1/0.0} {\draw[GGoldD,line width=1.6pt] (\x,3.4) -- (\x+0.05,{4.2+\h});
+ \foreach \k in {0,1,2,3} {\filldraw[fill=GGold,draw=Lead,line width=0.8pt] (\x+0.0,{4.1+\h+\k*0.17}) ellipse (0.05 and 0.1); \filldraw[fill=GGold,draw=Lead,line width=0.8pt] (\x+0.1,{4.18+\h+\k*0.17}) ellipse (0.05 and 0.1);}}
+\end{scope}
+\archborder{\archpath}
+% ---------- text zone ----------
+\node[text=GGold,font=\bfseries\small,rotate=63] at (0.52,8.7) {Soli Deo Gloria};
+\node[text=GGold,font=\bfseries\small,rotate=-63] at (6.48,8.7) {唯獨榮耀神};
+\foreach \i/\ch in {0/生,1/命,2/之,3/道} {
+ \pgfmathsetmacro\bx{0.6+\i*1.45}
+ \filldraw[fill=Lead,draw=GGold,line width=1.4pt] (\bx,2.55) rectangle (\bx+1.3,3.35);
+ \node[text=GGold,font=\fontsize{40}{40}\selectfont\bfseries] at (\bx+0.65,2.95) {\ch};}
+\fill[GGold] (0.6,2.12) rectangle (6.4,2.44);
+\draw[Lead,line width=1pt] (0.6,2.12) rectangle (6.4,2.44);
+\node[text=Lead,font=\bfseries\small] at (3.5,2.28) {{\itshape The Word of Life}\ \ 從太初的道，看見生命的光};
+\filldraw[fill=SkyA,draw=GGold,line width=1.2pt] (0.6,1.0) rectangle (1.95,2.02);
+\node[text=GGold,align=center,font=\small\bfseries] at (1.275,1.72) {{\greekfont Ἐν ἀρχῇ}};
+\node[text=GCream,align=center,font=\small\bfseries] at (1.275,1.38) {「太初」};
+\node[text=GMuted,align=center,font=\scriptsize] at (1.275,1.14) {In the Beginning};
+\filldraw[fill=Lead,draw=GGold,line width=1.2pt] (2.05,1.0) rectangle (4.95,2.02);
+\node[text=GCream,font=\fontsize{20}{22}\selectfont\bfseries] at (3.5,1.62) {約翰福音研讀};
+\node[text=GGold,font=\small] at (3.5,1.22) {Gospel of John Deep Study};
+\filldraw[fill=GGrape!60!Lead,draw=GGold,line width=1.2pt] (5.05,1.0) rectangle (6.4,2.02);
+\node[text=GGold,align=center,font=\scriptsize\bfseries] at (5.725,1.72) {七個神蹟\\七個「我是」};
+\node[text=GCream,align=center,font=\scriptsize] at (5.725,1.3) {信而得生命};
+\node[text=GMuted,font=\scriptsize] at (3.5,0.7) {太初有道，道與神同在，道就是神。\ \ \itshape In the beginning was the Word, and the Word was with God. \upshape —\ 約 John 1:1};
+\node[text=GMuted,font=\scriptsize] at (3.5,0.46) {2026年12月\ \textbullet\ Edition 4.0};
+\end{tikzpicture}
+\end{document}
