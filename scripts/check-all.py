@@ -44,6 +44,8 @@ CHECKS = [
     ("terms", "lint-terms.py", "review"),
     ("sermons", "verify-sermon-quotes.py", "hard"),
     ("ledger", "check-citation-ledger.py", "hard"),
+    ("cuv-quotes", "check-cuv-quotes.py", "review"),  # whole-CUV verbatim; loose paraphrases are candidates
+    ("figures", "check-figures.py", "hard"),  # text inside illustrations; n/a without an illustrations/ dir
 ]
 # check-citation-ledger checks Morgan and MacArthur by default. A book that uses other
 # commentators must be checked against ITS commentators, or the default run reads another
@@ -129,6 +131,8 @@ def run_check(book: Path, name: str, script: str, severity: str) -> tuple[str, s
     low = text.lower()
     if "no chapter files found" in low:
         return name, "n/a", "no chapter files"
+    if "no illustrations" in low:
+        return name, "n/a", "no illustrations"
     if name == "ledger" and "no ledger" in low:
         return name, "n/a", "no citation ledger"
     if proc.returncode == 0:

@@ -24,8 +24,10 @@ are outward or shared-history steps: do each only when the user has asked for it
 
 2. **Machine checks** (sources first; they are causes, the build only shows symptoms):
    - `python3 scripts/check-all.py books/bible/<dir>` — spine, markup, scripture, terms, sermons, ledger.
-   - What check-all does **not** run: `scripts/lint-templates.sh <slug>`, `check-cuv-quotes.py` (whole-CUV
-     verbatim), `check-prose-scripture-quotes.py`, `verify-citations.py --source <work.txt>`,
+   - Books with `illustrations/`: `check-all` runs `check-figures.py` (captions verbatim CUV, `.pdf` tracked, `fig-alt` present).
+     Method: `eat-bible/references/illustrations.md`.
+   - What check-all does **not** run: `scripts/lint-templates.sh <slug>`, `check-cuv-quotes.py` is now in check-all as REVIEW (whole-CUV
+     verbatim; read every NOT FOUND, 8 stayed open in John because they are loose prose paraphrases), `check-prose-scripture-quotes.py`, `verify-citations.py --source <work.txt>`,
      `verify-prose-citations.py --self <書卷代碼>`, `normalize-commentary-notice.py --dry-run`.
    - `grep -rc 待核對 books/bible/<dir> | grep -v ':0$'` prints nothing; `lint-terms` shows no unregistered 「基督教」;
      new prose calls the teacher 「老弟兄」.
@@ -34,7 +36,8 @@ are outward or shared-history steps: do each only when the user has asked for it
 
 3. **Build clean and look.** `.claude/skills/eat-bible/driver.sh <slug>` → 0 missing glyphs, overfull no worse than
    baseline, fonts embedded. Then *look* at PNGs of: page 1 (cover), the copyright page, the last two pages, and one
-   page from every new chapter.
+   page from every new chapter. With figures: a contact sheet of every figure (caption vs reference-label
+   collisions, clipped text) and one real book page per figure type.
 
 4. **Independent review rounds.** Fresh read-only reviewers (Agent tool), each given: the book dir, the house rules
    (CUV verbatim, 老弟兄 quote tiers, 基督信仰, no 越線詞), the chapters in scope, and this clause — *"re-verify every
@@ -68,7 +71,9 @@ are outward or shared-history steps: do each only when the user has asked for it
 9. **Shelf (ai-eden.com)**, only on explicit request and after gate 6. In `/Users/jimxiao/dev/ai-eden`:
    `node scripts/upload-bible-study.mjs --dry-run <slug> <pdf>` → (real upload, after the user confirms) →
    `node scripts/import-bible-study.mjs release.json [--write]` → commit to ai-eden `main` (auto-deploys to
-   www.ai-eden.com). Every step is public and the upload cannot be overwritten. Details: pubhub project memory
+   www.ai-eden.com). Every step is public and the upload cannot be overwritten (a same-day republish makes another file: John left four from
+   2026-12-27; batch fixes, ship once). Verify after the push: `curl` the new `pdfUrl | shasum -a 256` equals the local
+   PDF's. Push as the `sales985` gh account (the one Vercel deploys); do not switch identities. Details: pubhub project memory
    `reference_aieden_shelf_publishing.md`.
 
 10. **Memory.** In `~/.claude/projects/-Users-jimxiao-dev-pubhub/memory/`, update or create

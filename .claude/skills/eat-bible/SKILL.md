@@ -14,6 +14,7 @@ which sit beside this file.
 | `references/extend-and-review.md` | You are **adding chapters to a finished book**, renumbering, porting the Revelation-style covers, or running independent review rounds. The recipe, the renumber checklist, the error taxonomy for new chapters, and measured convergence data. |
 | `references/scripture-sources.md` | You are writing or converting Scripture text: ai-eden.com URL patterns and quirks, the RCUV caveat, NASB-1995 sourcing on biblehub, CUV by the chapter, disclosure when a fallback source is used. |
 | `references/checks.md` | A check's output surprises you, or before you trust a pass: what each lint/verify script does, its flags, and the ways each one passes vacuously (ledger H2 naming, spine divider check on nested dirs, …). |
+| `references/illustrations.md` | The book needs scene illustrations, a summary graphic, or front/back covers (stained-glass series): the one-picture-one-point rule, the TikZ pipeline, text-inside-figure rules, `check-figures.py`, the glass-cover recipe. |
 | `references/teaching-books.md` | The book is an entry-level / teaching book (canon-style lessons, student and teacher editions), not a study volume. |
 
 ## Start here: what is this book for?
@@ -43,14 +44,15 @@ Each step catches a class the next one cannot. Skipping a step means
 shipping the defects only that step can see — every one of these was
 learned by shipping it.
 
-`check-all.py` runs six checks in one command — spine, markup, scripture
-(review), terms (review), sermons, ledger. **It does not run the rest**; it
+`check-all.py` runs eight checks in one command — spine, markup, scripture
+(review), terms (review), sermons, ledger, cuv-quotes (review), figures. **It does not run the rest**; it
 prints the list at the end so nobody mistakes "check-all passed" for "done".
 
 ```bash
-python3 scripts/check-all.py <slug|dir>                     # 0. spine + markup + scripture + terms + sermons + ledger
+python3 scripts/find-repeated-sentences.py books/bible/<dir>   # -1. 'make it succinct': measure repetition first (cross-file; 140-line retelling found in John)
+python3 scripts/check-all.py <slug|dir>                     # 0. spine + markup + scripture + terms + sermons + ledger + cuv-quotes + figures
 scripts/lint-templates.sh <slug>                            # 1. template bugs   ~1 s, no build      (not in check-all)
-python3 scripts/check-cuv-quotes.py books/bible/<dir>       # 2. every quoted verse verbatim against the WHOLE CUV  (not in check-all)
+python3 scripts/check-cuv-quotes.py books/bible/<dir>       # 2. every quoted verse verbatim against the WHOLE CUV  (also in check-all as REVIEW)
 python3 scripts/check-prose-scripture-quotes.py books/bible/<dir>   # 2a. prose quotes match the printed block
 python3 scripts/verify-citations.py books/bible/<dir> --source <work.txt>  # 3. commentary quotes verbatim  (needs source text)
 python3 scripts/verify-prose-citations.py books/bible/<dir> --self <書卷代碼>  # 3a. bare "N:M" refs (書 for Joshua, 路 for Luke)
