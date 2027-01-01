@@ -236,12 +236,6 @@
 % hyperxmp removed 2026-11-11 (empties pdfinfo Author; see church.latex)
 \hypersetup{
   pdflang={zh-Hant},
-  pdfmetalang={zh-Hant},
-  pdfcopyright={Copyright (c) 2026. Scripture quotations are in the public
-    domain: 和合本 (1919); World English Bible (eBible.org).},
-  pdfsubtitle={恩典的懷抱 — Philemon Deep Study},
-  pdfpublisher={三書精讀出版系統 / PubHub},
-  pdfpubtype={book},
   pdfsubject={Philemon verse-by-verse exposition; BISAC REL006080, REL006700,
     REL012120, LCO002000}
 }

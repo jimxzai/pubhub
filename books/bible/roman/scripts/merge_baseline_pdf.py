@@ -87,6 +87,42 @@ def patch_word(page, rect, origin, text, fontsize, color, fontbuffer):
     page.insert_font(fontname='SongtiPatch', fontbuffer=fontbuffer)
     page.insert_text(origin, text, fontsize=fontsize, fontname='SongtiPatch', color=color)
 
+def patch_term(page, fontbuffer):
+    """基督教 -> 基督信仰 on a frozen page (decided 2026-11-12). Redraws each
+    affected line; a full-width line is condensed to its original width.
+    Returns True if the page changed."""
+    lines = [l for b in page.get_text('rawdict')['blocks'] for l in b.get('lines', [])]
+    texts = [''.join(c['c'] for s in l['spans'] for c in s['chars']) for l in lines]
+    jobs, carry = [], ''
+    for line, old in zip(lines, texts):
+        new = old
+        if carry and new.startswith('教'[0:1]) and carry.endswith('基督'):
+            new = '信仰' + new[1:]
+        new = new.replace('基督教', '基督信仰')
+        carry = old
+        if new != old:
+            assert len(line['spans']) == 1, old
+            jobs.append((line, new))
+    if not jobs:
+        return False
+    right = max(l['bbox'][2] for l in lines)
+    for line, _ in jobs:
+        x0, y0, x1, y1 = line['bbox']
+        page.add_redact_annot(fitz.Rect(x0, y0 + 2, x1, y1 - 2), fill=(1,1,1))
+    page.apply_redactions(images=0, graphics=0)
+    page.insert_font(fontname='SongtiPatch', fontbuffer=fontbuffer)
+    font = fitz.Font(fontbuffer=fontbuffer)
+    for line, new in jobs:
+        span = line['spans'][0]
+        origin = fitz.Point(span['chars'][0]['origin'])
+        width = font.text_length(new, fontsize=span['size'])
+        x1 = line['bbox'][2]
+        target = x1 - origin.x if x1 > right - 3 else min(width, right - origin.x)
+        color = tuple(((span['color'] >> s) & 255) / 255 for s in (16, 8, 0))
+        page.insert_text(origin, new, fontsize=span['size'], fontname='SongtiPatch',
+                         color=color, morph=(origin, fitz.Matrix(target / width, 1)))
+    return True
+
 def main():
     if hashlib.sha256(BASE.read_bytes()).hexdigest() != EXPECTED_HASH:
         raise SystemExit('Baseline differs from the designated original; stop rather than edit another edition')
@@ -145,6 +181,8 @@ def main():
     for page_index, rect, origin, text, fontsize, color in fixes:
         patch_word(doc[page_index], fitz.Rect(*rect), origin, text, fontsize, color, songti)
     regions, numbering = upgrade(doc, replace, put)
+    termed = {n+1 for n in range(FRONT_PAGES) if patch_term(doc[n], songti)}
+    CHANGED.update(termed)
     changed = CHANGED | set(regions)
     # Preserve the original outline, but expose Romans chapter numbers directly.
     # (Chapters 1-11 only here -- this id_to_number remap is a quirk of how

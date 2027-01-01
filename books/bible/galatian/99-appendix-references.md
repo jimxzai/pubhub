@@ -87,7 +87,7 @@ publisher: 三書精讀出版系統
 
 **版本**：Martin Luther, *A Commentary on St. Paul's Epistle to the Galatians*，Theodore Graebner 英譯節本（Zondervan, 1939）。全文取自 Christian Classics Ethereal Library（ccel.org），已存檔於本書 `.sources/luther-commentary-galatians.txt`。
 
-**誠實說明**：Graebner 譯本是路德 1531 年加拉太書講義（1535 年出版拉丁文全本）的**節譯本**——譯者序言自陳原著拉丁文全本逾七百頁，此譯本為便於現代英語讀者，已大幅精簡並「使路德講現代美式英語」（譯者序原話撮述）。因此本書引用路德之處，引的是這個節譯本的英文原句，不是1531年原始拉丁文的逐字翻譯；出處統一標註為「Luther, *A Commentary on St. Paul's Epistle to the Galatians*, trans. Graebner (Zondervan, 1939), on Gal 対應章節」。這是路德一生最鍾愛的著作（見卷首〈定位〉一章路德「我的凱瑟琳」之語），也是本系列少數能大量取得逐節原文的教改家注疏來源。
+**誠實說明**：Graebner 譯本是路德 1531 年加拉太書講義（1535 年出版拉丁文全本）的**節譯本**——譯者序言自陳原著拉丁文全本逾七百頁，此譯本為便於現代英語讀者，已大幅精簡並「使路德講現代美式英語」（譯者序原話撮述）。因此本書引用路德之處，引的是這個節譯本的英文原句，不是1531年原始拉丁文的逐字翻譯；出處統一標註為「Luther, *A Commentary on St. Paul's Epistle to the Galatians*, trans. Graebner (Zondervan, 1939), on Gal 對應章節」。這是路德一生最鍾愛的著作（見卷首〈定位〉一章路德「我的凱瑟琳」之語），也是本系列少數能大量取得逐節原文的教改家注疏來源。
 
 ---
 

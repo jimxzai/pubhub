@@ -196,7 +196,7 @@ publisher: 三書精讀出版系統
 
 **約翰·加爾文 (John Calvin, 1509-1564)**：
 
-**剛強是為了扶持，不是為了壓制**：加爾文論14:1，把整段的目的定為「在基督教義上長進最多的人，應當遷就較無知的人」——
+**剛強是為了扶持，不是為了壓制**：加爾文論14:1，把整段的目的定為「在基督信仰的教義上長進最多的人，應當遷就較無知的人」——
 
 > "For God, by making us stronger than others, does not bestow strength that we may oppress the weak; nor is it the part of Christian wisdom to be above measure insolent, and to despise others. The import then of what he addresses to the more intelligent and the already confirmed, is this, -- that the ampler the grace which they had received from the Lord, the more bound they were to help their neighbors."
 >
