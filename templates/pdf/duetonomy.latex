@@ -621,6 +621,25 @@ you life and death, the blessing and the curse. So choose life⋯”}\\[0.10em]
 
 \vspace{0.3in}
 \end{center}
+
+%% ============================================
+%% STAINED GLASS WINDOW — on the cover's verso (PDF page 2), a page that
+%% was blank before, so every later page keeps its place. Two search paths:
+%% xelatex runs from the repo root (pandoc) or from output/ (leviticus).
+%% The en dash is kept out of the CJK class, which would pad it with gaps.
+%% ============================================
+\clearpage
+\thispagestyle{empty}
+\graphicspath{{assets/images/stained-glass/}{../assets/images/stained-glass/}}
+\vspace*{\fill}
+\begin{center}
+\includegraphics[width=5.0in]{deuteronomy-window.jpg}
+
+\vspace{0.4cm}
+{\normalsize\bfseries\color{StoneGray}\kaiti\selectfont 遠望應許之地 \textperiodcentered\ 申命記 34:1{\XeTeXinterchartokenstate=0 –}4}\\[0.12cm]
+{\small\itshape\color{TextGray} Moses Sees the Promised Land, Deuteronomy 34:1{\XeTeXinterchartokenstate=0 –}4}
+\end{center}
+\vspace*{\fill}
 \cleardoublepage
 
 %% ============================================

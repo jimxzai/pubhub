@@ -597,6 +597,25 @@ $endif$
 
 \vspace{0.3in}
 \end{center}
+
+%% ============================================
+%% STAINED GLASS WINDOW — on the cover's verso (PDF page 2), a page that
+%% was blank before, so every later page keeps its place. Two search paths:
+%% xelatex runs from the repo root (pandoc) or from output/ (leviticus).
+%% The en dash is kept out of the CJK class, which would pad it with gaps.
+%% ============================================
+\clearpage
+\thispagestyle{empty}
+\graphicspath{{assets/images/stained-glass/}{../assets/images/stained-glass/}}
+\vspace*{\fill}
+\begin{center}
+\includegraphics[width=5.0in]{numbers-window.jpg}
+
+\vspace{0.4cm}
+{\normalsize\bfseries\color{ChapterNavy}\kaiti\selectfont 杆上的銅蛇 \textperiodcentered\ 民數記 21:8{\XeTeXinterchartokenstate=0 –}9}\\[0.12cm]
+{\small\itshape\color{TextGray} The Bronze Serpent, Numbers 21:8{\XeTeXinterchartokenstate=0 –}9}
+\end{center}
+\vspace*{\fill}
 \cleardoublepage
 
 %% ============================================

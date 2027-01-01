@@ -496,11 +496,33 @@ $else$
 {\small\color{CoverCream} \today}
 $endif$
 
+% This ornament used to spill onto page 2; the extra height keeps it on the cover.
+\enlargethispage{0.8cm}
 \vspace{0.3cm}
 \starsymbol\hspace{0.3cm}{\color{CoverGoldBright}\rule{2.5in}{1pt}}\hspace{0.3cm}\starsymbol
 
 \end{center}
 \end{titlepage}
+
+%% ============================================
+%% STAINED GLASS WINDOW — on the cover's verso (PDF page 2), which
+%% held only the cover's spilled ornament, so every later page keeps its place. Two search paths:
+%% xelatex runs from the repo root (pandoc) or from output/ (leviticus).
+%% The en dash is kept out of the CJK class, which would pad it with gaps.
+%% ============================================
+\clearpage
+\thispagestyle{empty}
+\graphicspath{{assets/images/stained-glass/}{../assets/images/stained-glass/}}
+\vspace*{\fill}
+\begin{center}
+\includegraphics[width=5.0in]{genesis-window.jpg}
+
+\vspace{0.4cm}
+{\normalsize\bfseries\color{ChapterBlue} 起初的光與生命樹 \textperiodcentered\ 創世記 1{\XeTeXinterchartokenstate=0 –}3}\\[0.12cm]
+{\small\itshape\color{TextGray} Light and the Tree of Life, Genesis 1{\XeTeXinterchartokenstate=0 –}3}
+\end{center}
+\vspace*{\fill}
+\clearpage
 
 % Illustrations Page - Noah's Ark and Altar
 \thispagestyle{empty}
