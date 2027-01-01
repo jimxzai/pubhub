@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish a Bible Study"
+  short_description: "Check release readiness and publish PubHub Bible studies"
+  default_prompt: "Use $publish-bible-book to assess this edition for release and report outstanding checks without changing or publishing it."

@@ -14,7 +14,7 @@ structure; these house conventions are not permission to rewrite a narrow task.
   source metadata and wording. Do not relabel text or convert 神/上帝 or 做/作
   globally to make it look consistent. Variant-character lints are review leads.
 - The project's preferred entry point is ai-eden.com, historically using
-  `/bible/BOOK/CHAPTER?t=CUV,NASB&cols=2`. Confirm current availability and
+  `/bible/BOOK/CHAPTER?t=CUV,NASB1995&cols=2`. For a 1995 assignment, verify the site uses that specific code. The generic NASB option can differ. Confirm availability and
   edition. If empty or rate-limited, retry sparingly, respect retry headers,
   and use an identified reliable fallback. Record the source actually used.
   FHL, BibleGateway, and BibleHub are candidate comparison sources, not
@@ -53,12 +53,27 @@ expects commentator names such as 摩根 / 麥克阿瑟 in separate H2 headings 
 individual `第N章` tokens for verbatim chapter lists. Normalize notices in
 dry-run first; a skipped notice is not a verified notice.
 
+## Bilingual excerpts
+
+For a question, caption or reading prompt, list the verse numbers needed to answer it. Check the **printed selection** in each language and then read the lines. A lesson heading can cover more verses than its excerpts. If an answer depends on omitted words, supply a full-passage pointer or adapt the prompt. Preserve the edition's selection.
+
+For John and Revelation sources with the house bilingual Scripture headings and quoted `^n^` markers, run [excerpt_map.py](../scripts/excerpt_map.py) from PubHub. It reads local Markdown without network access or writes.
+
+```sh
+python3 .agents/skills/eat-bible/scripts/excerpt_map.py books/bible/gospel-of-john/13-washing-feet.md --need 13:14 13:34
+python3 .agents/skills/eat-bible/scripts/excerpt_map.py books/bible/gospel-of-john/13-washing-feet.md --need 13:3-5
+```
+
+The first question has markers in both languages. The second requires the full passage for English readers. Without `--need`, supply one or several study files for an inventory. Exit 1 means review an unsupported layout, an unreadable file or requested markers absent in either language. Use verse ranges within a chapter. The two-chapter format assumes both languages restart at verse 1. Inspect other layouts manually. Marker presence cannot establish complete wording, translation identity, rendered placement or interpretation.
+
 ## Structure and deduplication
 
 For books using the established eleven-section layout, preserve the progression:
 基督焦點 → 配詩 → 經文 → 背景 → 原文研讀 → 領受要點 → 歷代注疏 →
 詩篇與聖詩 → 老弟兄查經 → 生命應用 → 與其他經文的關聯.
 Do not force unrelated books into this structure without a restructuring brief.
+
+Give each recurring idea a job. A coordinate locates the reader. A scene shows the change. A question leads back to the evidence. An application asks for a response. If the same answer satisfies several questions, keep the most specific one and advance the others or cut them. Read the sentence after every deletion to catch references such as “these three”, “as above” and “the second”. Check that a new table or image still supports the claim.
 
 Deduplicate the same thought, not distinct evidence. Keep unique hymns, source
 credits, useful cross-references, and meaningful recurring orientation. Compare

@@ -1,0 +1,137 @@
+{
+  "pages": [
+    {
+      "source": "books/bible/gospel-of-john/13-washing-feet.md",
+      "image": "books/bible/gospel-of-john/illustrations/13-feet.png",
+      "captionStrip": true,
+      "zh": {
+        "label": "約翰福音 13",
+        "title": "這雙手",
+        "prompt": "先看這雙手，再看看水盆。你會怎樣把這一幕說給坐在旁邊的人聽？",
+        "caption": "圖說 · 你們也當彼此洗腳（約 13:4–5、14）。",
+        "alt": "耶穌腰間束著手巾，跪在水盆前，手托著門徒的腳。",
+        "recall": "剛才，誰的手碰到了誰的腳？",
+        "need": ["13:3-5", "13:14"],
+        "evidence": [
+          ["約 13:3–5", "父把萬有交在耶穌手裡。耶穌知道這件事，就起身，拿手巾束腰，倒水為門徒洗腳。"],
+          ["約 13:14", "主給門徒洗了腳，接著吩咐他們彼此洗腳。"]
+        ],
+        "question": "畫中看得見手巾。第 3 節說，耶穌拿起手巾前，已經知道甚麼？",
+        "response": "今天聚會散了，哪件平常留給別人的事，我願意留下來做？"
+      },
+      "en": {
+        "label": "John 13",
+        "title": "These hands",
+        "prompt": "Look at the hands, then at the basin. How would you describe this moment to someone sitting beside you?",
+        "caption": "Chinese caption, summarized · Wash one another’s feet. John 13:4–5, 14.",
+        "alt": "Jesus kneels with a towel around his waist and holds a disciple’s foot over a basin.",
+        "recall": "Whose hands touched whose feet?",
+        "need": ["13:14", "13:34"],
+        "evidence": [
+          ["John 13:14", "Their Lord and Teacher has washed their feet. Now he tells them to wash one another’s feet."],
+          ["John 13:34", "Jesus calls them to love one another as he has loved them."]
+        ],
+        "question": "What has the Teacher already done before asking the disciples to act?",
+        "response": "After our next gathering, what job could I stay to do? For the towel and what Jesus knew, read John 13:3–5 in the full chapter."
+      }
+    },
+    {
+      "source": "books/bible/revelation/06b-144000-sealed.md",
+      "image": "books/bible/revelation/figures/06b-144000-sealed.jpg",
+      "zh": {
+        "label": "啟示錄 7",
+        "title": "在光中",
+        "prompt": "從近處的一個人看到遠處的人群。留意他們手裡的東西和身體的姿勢。",
+        "alt": "白衣群眾站在光中，近處幾人手裡拿著棕樹枝。",
+        "recall": "你記得哪一個姿勢？誰手裡拿著甚麼？",
+        "need": ["7:9", "7:11"],
+        "evidence": [
+          ["啟 7:9", "數不過來的人穿著白衣，手拿棕樹枝，站在寶座和羔羊面前。"],
+          ["啟 7:11", "天使站在寶座、眾長老和四活物周圍，隨後在寶座前面伏於地，敬拜神。"]
+        ],
+        "question": "畫中是哪一群人？後來俯伏的是誰？請分別指出節號。",
+        "response": "再講一次這一幕。說到第 11 節時，記得換一個主詞。"
+      },
+      "en": {
+        "label": "Revelation 7",
+        "title": "In the light",
+        "prompt": "Start with one person near you, then look into the distance. Notice what people hold and their posture.",
+        "alt": "A crowd in white robes stands in the light. Several people in the foreground hold palm branches.",
+        "recall": "What posture do you remember? Who was holding what?",
+        "need": ["7:9", "7:11"],
+        "evidence": [
+          ["Rev 7:9", "A great crowd in white robes stands before the throne and the Lamb, holding palm branches."],
+          ["Rev 7:11", "Angels stand around the throne, the elders and the four living creatures. Then the angels fall on their faces before the throne and worship God."]
+        ],
+        "question": "Which group appears in the picture? Who falls down later? Find the verse for each.",
+        "response": "Retell the scene. When you reach verse 11, name the new subject."
+      }
+    },
+    {
+      "source": "books/sunzi/01-shi-ji.md",
+      "anchors": ["天者，陰陽、寒暑、時制也。", "地者，遠近、險易、廣狹、死生也。", "天地孰得？"],
+      "zh": {
+        "label": "孫子兵法 · 始計篇",
+        "title": "一問，兩項",
+        "prompt": "讀七計的第三問「天地孰得？」再從五事中找出兩項。各記住一個具體例子。",
+        "table": [
+          ["五事", "要看甚麼"],
+          ["道", "上下是否同心"],
+          ["天", "寒暑、時節"],
+          ["地", "遠近、險易、廣狹"],
+          ["將", "智、信、仁、勇、嚴"],
+          ["法", "組織、職掌、供應"]
+        ],
+        "recall": "剛才那一問，牽動哪兩項？每一項你還記得甚麼？",
+        "evidence": [
+          ["五事 · 天", "寒暑和時節會變。可以問，出發時是甚麼季節？"],
+          ["五事 · 地", "同一個季節，路可以近，也可以遠。可以問，要走多遠，沿途是否難行？"]
+        ],
+        "question": "「天地孰得」把哪兩種條件放在一起衡量？為甚麼只知道季節還不夠？",
+        "response": "試著用一句話解釋第三問。五事的其餘三項，留在表裡供人回查。"
+      },
+      "en": {
+        "label": "Sunzi · Chapter 1",
+        "title": "Two factors, one question",
+        "prompt": "The third comparison asks who has the advantage of heaven and earth. Find the two factors in the table. Remember one example of each.",
+        "table": [
+          ["Five factors", "What to consider"],
+          ["道 · Way", "Shared purpose"],
+          ["天 · Heaven", "Seasons, heat and cold"],
+          ["地 · Earth", "Distance, terrain and space"],
+          ["將 · Command", "Wisdom, trust, care, courage and discipline"],
+          ["法 · Order", "Organization, duties and supplies"]
+        ],
+        "recall": "Which two factors did the question bring together? Give an example of each.",
+        "evidence": [
+          ["Heaven · 天", "Heat, cold and the seasons change. What time of year would the journey begin?"],
+          ["Earth · 地", "In the same season a route can be short or long. How far must people travel, and how difficult is the ground?"]
+        ],
+        "question": "Why does knowing the season answer only part of the third comparison?",
+        "response": "Explain this comparison in one sentence. Leave the other three factors in the table for reference."
+      }
+    }
+  ],
+  "closing": {
+    "source": "books/bible-tongjian-parallel/special-topic-san-jia-fen-jin.md",
+    "anchors": ["智伯聯合韓魏攻趙", "韓魏反水"],
+    "zh": {
+      "title": "一同行動，就是同心嗎？",
+      "lines": [
+        ["孫子 · 始計篇", "回到表裡的「道」。上下是否同心，是孫子考察的條件之一。旁人看見大家一起行動，就能確定大家同心嗎？"],
+        ["通鑑對讀 · 三家分晉", "按專題稿〈三家分晉〉的敘述，韓、魏先與智伯一起攻趙，後來轉向。只看前一幕，我們會漏掉甚麼？"],
+        ["約翰福音 13:14、34", "耶穌先為門徒洗腳，吩咐他們彼此相愛。當我急著請人配合，今天可以先替誰做一件事？"]
+      ],
+      "note": "編者領受　同走一段路，未必同心。若把洗腳當成換取服從的方法，就讀偏了。歷史材料依專題稿概述，尚未核對《通鑑》原典。"
+    },
+    "en": {
+      "title": "Does acting together mean sharing a purpose?",
+      "lines": [
+        ["Sunzi · Chapter 1", "Return to the first row. Sunzi considers whether those who lead and those who follow share a purpose. Can a bystander tell from one action?"],
+        ["Tongjian study · The partition of Jin", "In the project’s case study, Han and Wei first join Zhi Bo against Zhao and later change sides. What would we miss if we stopped at the first scene?"],
+        ["John 13:14, 34", "Jesus first washes the disciples’ feet and calls them to love one another. Before I ask others to cooperate, whom could I serve today?"]
+      ],
+      "note": "Editorial reflection · A shared action can conceal different intentions. Reading foot washing as a way to secure obedience misses the point. The historical account follows the project’s study and has not been checked against a primary edition."
+    }
+  }
+}

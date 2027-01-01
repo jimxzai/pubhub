@@ -125,7 +125,7 @@ row 10 is new (see above). Write the sheet to
 | 8 | 引文格式規範 | Every citation gives version, volume, page/section — checkable by a reader |
 | 9 | 讀者可用性 | Indices generated not hand-kept; a reader can find anything |
 | **10** | **屬靈骨幹（啟示的次序）** | **`check-book-spine.py` clean: spine chapter, every divider, every chapter's coordinate and close** |
-| 11 | 圖像與封面（若本書有圖） | Every chapter opens on a figure that holds one point the prose no longer repeats; `check-figures.py` clean; captions are verbatim CUV or marked editorial; covers match the series. A book with no figures scores n/a, not 10 |
+| 11 | 圖像與封面（若本書有圖） | Each chosen visual clarifies a specific point. Show a representative edit, check the rendered page and text alternative, and verify quotations in the assigned edition. Check the series covers and `check-figures.py` coverage. No figure quota. Use n/a for books without art and preserve the original denominator in comparisons. |
 
 Score honestly. A 10 does not mean perfect; it means nothing left that this
 project's standards can name. Say what is unfinished in a 「仍未完成」 section

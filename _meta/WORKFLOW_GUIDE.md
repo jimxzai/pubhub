@@ -1,10 +1,10 @@
 # PubHub 工作流指南
 
-> 使用 Claude Skills 和 Coworkers 的完整工作流程
+> 書稿工作先看[共用編輯策略與六項技能](../docs/editorial-strategy.md)。下文保留 Claude 的每日筆記、週報與月報流程。
 
 ## 概述
 
-本项目使用5个 Claude Skills (AI协作者) 构建完整的出版流水线：
+下列五個 Claude 指令供日常筆記整理使用。書籍發行另見 [publish-bible-book](../.agents/skills/publish-bible-book/SKILL.md)。
 
 ```
 阅读原文 → 写初稿 → 注疏 → AI映射 → 评估 → 润色 → 发布

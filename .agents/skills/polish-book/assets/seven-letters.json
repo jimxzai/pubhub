@@ -1,0 +1,444 @@
+{
+  "pages": [
+    {
+      "key": "02a-ephesus",
+      "source": "books/bible/revelation/02a-ephesus.md",
+      "image": "books/bible/revelation/figures/02a-ephesus.jpg",
+      "zh": {
+        "nav": "以弗所",
+        "title": "港邊的燈火",
+        "alt": "港口旁，一座金燈臺燃著。",
+        "prompt": "從遠處的海港看到近處，哪一點光最吸引你？",
+        "recall": "那座燈臺在哪裡？你還記得周圍的甚麼？",
+        "question": "第 2 節說他們已經做了許多事。第 5 節還要他們做甚麼？",
+        "response": "想起一件從前出於愛心常做的事。今天可以為誰再做一次？",
+        "label": "以弗所 · 啟示錄 2:1–7",
+        "evidence": [
+          [
+            "2:1–3",
+            "主行走在七座燈臺中間。祂知道他們勞苦、忍耐，也曾試驗假使徒。"
+          ],
+          [
+            "2:4–5",
+            "他們離棄了起初的愛。主叫他們回想從哪裡墜落，悔改，再做起初所做的事。"
+          ]
+        ]
+      },
+      "en": {
+        "nav": "Ephesus",
+        "title": "Harbor lights",
+        "alt": "A gold lampstand burns beside a harbor.",
+        "prompt": "Look from the harbor to the foreground. Which light draws your eye?",
+        "recall": "Where was the lampstand? What else do you remember nearby?",
+        "question": "They were already hard at work in verse 2. What does verse 5 ask them to do?",
+        "response": "Think of something you once did out of love. Who could you do it for today?",
+        "label": "Ephesus · Revelation 2:1–7",
+        "evidence": [
+          [
+            "2:1–3",
+            "The Lord walks among seven lampstands. He knows their toil and endurance and how they tested false apostles."
+          ],
+          [
+            "2:4–5",
+            "They have left their first love. The Lord asks them to remember where they fell from, repent and do what they did at first."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "02b-smyrna",
+      "source": "books/bible/revelation/02b-smyrna.md",
+      "image": "books/bible/revelation/figures/02b-smyrna.jpg",
+      "zh": {
+        "nav": "士每拿",
+        "title": "隔著窗看",
+        "alt": "一個人望向窗外，鐵欄外有一圈金色的葉子。",
+        "prompt": "哪樣東西擋住了視線？越過它，你看見甚麼？",
+        "recall": "窗外的金色葉子排成甚麼形狀？",
+        "question": "主稱他們富足，接著卻說有人會下監。祂給忠心的人甚麼應許？",
+        "response": "今天我能陪哪一位受苦的人坐一會兒，聽他把話說完？",
+        "label": "士每拿 · 啟示錄 2:8–11",
+        "evidence": [
+          [
+            "2:8–9",
+            "那位死過又活的主知道他們的患難和貧窮，卻說他們富足。"
+          ],
+          [
+            "2:10",
+            "他們中間有人將要下監。主應許把生命的冠冕賜給忠心至死的人。"
+          ]
+        ]
+      },
+      "en": {
+        "nav": "Smyrna",
+        "title": "Through the window",
+        "alt": "A seated man looks through the bars at a wreath of golden leaves.",
+        "prompt": "What interrupts your view? What can you see beyond it?",
+        "recall": "What shape did the golden leaves make?",
+        "question": "The Lord calls them rich, yet some will go to prison. What does he promise the faithful?",
+        "response": "Who is going through a hard time? Could I sit with them today and listen?",
+        "label": "Smyrna · Revelation 2:8–11",
+        "evidence": [
+          [
+            "2:8–9",
+            "The Lord who died and came to life knows their suffering and poverty, yet calls them rich."
+          ],
+          [
+            "2:10",
+            "Some of them will be imprisoned. The Lord promises the crown of life to those faithful even to death."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "02c-pergamum",
+      "source": "books/bible/revelation/02c-pergamum.md",
+      "image": "books/bible/revelation/figures/02c-pergamum.jpg",
+      "zh": {
+        "nav": "別迦摩",
+        "title": "掌心裡",
+        "alt": "近處的手托著白石，遠處山上有一座城。",
+        "prompt": "如果把遠方的城遮住，畫面裡還剩下甚麼？",
+        "recall": "手裡托著甚麼？是甚麼顏色？",
+        "question": "信中寫出了哪位見證人的名字？白石上的新名又有誰知道？",
+        "response": "今天，我願意記住哪一位在困難中仍忠心的人的名字？",
+        "label": "別迦摩 · 啟示錄 2:12–17",
+        "evidence": [
+          [
+            "2:13",
+            "即使忠心的見證人安提帕被殺，他們仍持守主的名。"
+          ],
+          [
+            "2:14–16",
+            "有人持守錯誤的教訓，主呼召教會悔改。"
+          ],
+          [
+            "2:17",
+            "主賜得勝的人一塊白石，上面的新名只有領受的人知道。"
+          ]
+        ]
+      },
+      "en": {
+        "nav": "Pergamum",
+        "title": "In the palm",
+        "alt": "A hand holds a white stone with a hilltop city in the distance.",
+        "prompt": "Cover the city in the distance. What remains in view?",
+        "recall": "What did the hand hold? What color was it?",
+        "question": "Which witness does the letter name? Who knows the new name on the stone?",
+        "response": "Whose name will I remember today as an example of faithfulness under pressure?",
+        "label": "Pergamum · Revelation 2:12–17",
+        "evidence": [
+          [
+            "2:13",
+            "They held fast to the Lord’s name even when Antipas, his faithful witness, was killed."
+          ],
+          [
+            "2:14–16",
+            "Some hold to false teachings. The Lord calls the church to repent."
+          ],
+          [
+            "2:17",
+            "The Lord gives the victor a white stone with a new name known only to the one who receives it."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "02d-thyatira",
+      "source": "books/bible/revelation/02d-thyatira.md",
+      "image": "books/bible/revelation/figures/02d-thyatira.jpg",
+      "zh": {
+        "nav": "推雅推喇",
+        "title": "屋頂上方",
+        "alt": "晨星照在城裡的屋頂上方。",
+        "prompt": "順著屋頂的輪廓往上看。天空中甚麼最亮？",
+        "recall": "那顆星下面有甚麼？",
+        "question": "第 24 節把話轉向哪些人？主請他們持守到甚麼時候？",
+        "response": "事情愈做愈多，有甚麼不妥的事，我也漸漸看慣了？",
+        "label": "推雅推喇 · 啟示錄 2:18–29",
+        "evidence": [
+          [
+            "2:19–20",
+            "他們後來的善事比起初更多，卻容讓耶洗別教導、引誘主的僕人。"
+          ],
+          [
+            "2:24–25",
+            "主對其餘不從那教訓的人說，要持守已有的，直到祂來。"
+          ],
+          [
+            "2:26–28",
+            "主應許把晨星賜給得勝、遵守祂命令到底的人。"
+          ]
+        ]
+      },
+      "en": {
+        "nav": "Thyatira",
+        "title": "Above the rooftops",
+        "alt": "A bright star hangs above rooftops in the early light.",
+        "prompt": "Follow the roofline upward. What shines brightest in the sky?",
+        "recall": "What lay below the star?",
+        "question": "Whom does the Lord address in verse 24? How long are they to hold on?",
+        "response": "As my work grows, what might I be letting pass without a second thought?",
+        "label": "Thyatira · Revelation 2:18–29",
+        "evidence": [
+          [
+            "2:19–20",
+            "Their later deeds surpass their first, yet they tolerate Jezebel teaching and misleading the Lord’s servants."
+          ],
+          [
+            "2:24–25",
+            "The Lord tells the rest, who reject that teaching, to hold on to what they have until he comes."
+          ],
+          [
+            "2:26–28",
+            "The Lord promises the morning star to the one who overcomes and keeps doing his works to the end."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "03a-sardis",
+      "source": "books/bible/revelation/03a-sardis.md",
+      "image": "books/bible/revelation/figures/03a-sardis.jpg",
+      "zh": {
+        "nav": "撒狄",
+        "title": "城中同行",
+        "alt": "幾個穿白衣的人走在昏暗的城裡。",
+        "prompt": "在這座城裡，你怎樣一眼就找到走路的人？",
+        "recall": "那些人的衣服和周圍的街道，明暗有甚麼不同？",
+        "question": "這間教會有甚麼名聲？第 4 節又把哪幾個人分別說出來？",
+        "response": "有哪一件別人以為我做得很好、其實快要放下的事，需要今天重新扶起來？",
+        "label": "撒狄 · 啟示錄 3:1–6",
+        "evidence": [
+          [
+            "3:1–3",
+            "他們有活著的名聲，主卻說他們死了。祂叫他們醒來，堅固那剩下將要衰微的，並且悔改。"
+          ],
+          [
+            "3:4–5",
+            "仍有幾個人沒有玷污衣服，將穿白衣與主同行。主也要在父和眾天使面前承認得勝者的名。"
+          ]
+        ]
+      },
+      "en": {
+        "nav": "Sardis",
+        "title": "Walking together",
+        "alt": "Several people in white walk through a dark city.",
+        "prompt": "What makes it easy to spot the walkers in this city?",
+        "recall": "How did their clothing stand out against the street?",
+        "question": "What reputation does this church have? Whom does verse 4 single out?",
+        "response": "What do people think I still do well that I have almost let go? What could I strengthen today?",
+        "label": "Sardis · Revelation 3:1–6",
+        "evidence": [
+          [
+            "3:1–3",
+            "They have a reputation for being alive, but the Lord calls them dead. He tells them to wake up, strengthen what is about to die and repent."
+          ],
+          [
+            "3:4–5",
+            "A few have kept their clothes clean and will walk with the Lord in white. He will acknowledge the victor’s name before his Father and the angels."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "03b-philadelphia",
+      "source": "books/bible/revelation/03b-philadelphia.md",
+      "image": "books/bible/revelation/figures/03b-philadelphia.jpg",
+      "zh": {
+        "nav": "非拉鐵非",
+        "title": "門外的路",
+        "alt": "兩扇門敞開，露出一條通往亮處的路。",
+        "prompt": "視線穿過兩扇門以後，會沿著甚麼往前走？",
+        "recall": "門是開的還是關的？你看見門外的甚麼？",
+        "question": "誰開了門？只有一點力量的人已經做了哪兩件事？",
+        "response": "今天只有一點力量，我還能守住主的哪一句話？",
+        "label": "非拉鐵非 · 啟示錄 3:7–13",
+        "evidence": [
+          [
+            "3:7–8",
+            "拿著大衛鑰匙的主開了一扇無人能關的門。他們力量雖小，仍遵守主的道，沒有否認祂的名。"
+          ],
+          [
+            "3:11",
+            "主叫他們持守已有的，免得有人奪去他們的冠冕。"
+          ]
+        ]
+      },
+      "en": {
+        "nav": "Philadelphia",
+        "title": "The road beyond",
+        "alt": "Open double doors frame a path leading into the light.",
+        "prompt": "What leads your eye forward once you look through the doorway?",
+        "recall": "Were the doors open or shut? What could you see beyond them?",
+        "question": "Who opened the door? What two things did the people with little strength do?",
+        "response": "With the strength I have today, what word of the Lord can I keep?",
+        "label": "Philadelphia · Revelation 3:7–13",
+        "evidence": [
+          [
+            "3:7–8",
+            "The Lord who holds David’s key has opened a door no one can shut. With little strength they kept his word and did not deny his name."
+          ],
+          [
+            "3:11",
+            "The Lord tells them to hold on to what they have so no one takes their crown."
+          ]
+        ]
+      }
+    },
+    {
+      "key": "03c-laodicea",
+      "source": "books/bible/revelation/03c-laodicea.md",
+      "image": "books/bible/revelation/figures/03c-laodicea.jpg",
+      "zh": {
+        "nav": "老底嘉",
+        "title": "門前的手",
+        "alt": "一隻手舉在緊閉的木門前。",
+        "prompt": "只說你看得見的。那隻手在哪裡？門的另一邊看得見嗎？",
+        "recall": "剛才那一幕，門開了嗎？",
+        "question": "是誰在叩門？第 20 節說，誰聽見以後可以開門？開了門會怎樣？",
+        "response": "當我說「我甚麼都不缺」時，會錯過哪一聲叩門？今天我願意怎樣回應？",
+        "label": "老底嘉 · 啟示錄 3:14–22",
+        "evidence": [
+          [
+            "3:17",
+            "他們自認富足，甚麼都不缺，卻不知道自己貧窮。"
+          ],
+          [
+            "3:19",
+            "主責備、管教所愛的人，催促他們熱心悔改。"
+          ],
+          [
+            "3:20",
+            "主站在門外叩門。若有人聽見祂的聲音就開門，祂要進去與那人一同吃飯。"
+          ]
+        ]
+      },
+      "en": {
+        "nav": "Laodicea",
+        "title": "A hand at the door",
+        "alt": "A hand is raised in front of a closed wooden door.",
+        "prompt": "Describe only what you can see. Where is the hand? Can you see the other side?",
+        "recall": "Had the door opened in the picture?",
+        "question": "Who knocks? In verse 20, who can hear and open the door? What happens then?",
+        "response": "When I think I need nothing, what knock might I miss? How will I respond today?",
+        "label": "Laodicea · Revelation 3:14–22",
+        "evidence": [
+          [
+            "3:17",
+            "They consider themselves rich and in need of nothing, unaware of their poverty."
+          ],
+          [
+            "3:19",
+            "The Lord corrects and disciplines those he loves and calls them to earnest repentance."
+          ],
+          [
+            "3:20",
+            "The Lord stands at the door and knocks. If anyone hears his voice and opens the door, he will come in and share a meal with them."
+          ]
+        ]
+      }
+    }
+  ],
+  "closing": {
+    "source": "books/bible/revelation/03c-laodicea.md",
+    "anchors": [
+      "上一封信裡，主開了門。",
+      "主站在門外"
+    ],
+    "comparisons": [
+      {
+        "readings": [
+          [
+            "03b-philadelphia",
+            "3:7–8"
+          ],
+          [
+            "03c-laodicea",
+            "3:20"
+          ]
+        ],
+        "zh": {
+          "theme": "門",
+          "question": "第一扇門，誰已經開了？第二扇門，誰在門外，等誰開門？"
+        },
+        "en": {
+          "theme": "Doors",
+          "question": "Who has already opened the first door? At the second, who stands outside, and who can open it?"
+        }
+      },
+      {
+        "readings": [
+          [
+            "02b-smyrna",
+            "2:8–9"
+          ],
+          [
+            "03c-laodicea",
+            "3:17"
+          ]
+        ],
+        "zh": {
+          "theme": "富足",
+          "question": "誰被主稱為富足？誰自認富足？"
+        },
+        "en": {
+          "theme": "Wealth",
+          "question": "Whom does the Lord call rich? Who calls themselves rich?"
+        }
+      },
+      {
+        "readings": [
+          [
+            "02a-ephesus",
+            "2:4–5"
+          ],
+          [
+            "02d-thyatira",
+            "2:19–20"
+          ]
+        ],
+        "zh": {
+          "theme": "起初",
+          "question": "哪一間要回去做起初的事？哪一間後來做得更多，仍有要面對的問題？"
+        },
+        "en": {
+          "theme": "First deeds",
+          "question": "Who needs to return to their first deeds? Who has done more since then, yet still faces correction?"
+        }
+      },
+      {
+        "readings": [
+          [
+            "02c-pergamum",
+            "2:17"
+          ],
+          [
+            "03a-sardis",
+            "3:4–5"
+          ]
+        ],
+        "zh": {
+          "theme": "名字",
+          "question": "白石上的新名，誰知道？得勝者的名，主在誰面前承認？"
+        },
+        "en": {
+          "theme": "Names",
+          "question": "Who knows the new name on the stone? Before whom does the Lord acknowledge the victor’s name?"
+        }
+      }
+    ],
+    "zh": {
+      "brand": "七封信",
+      "nav": "對讀",
+      "title": "把兩封信放在一起",
+      "note": "編者依經文概述。按圖下出處，回到那封信的研讀頁。"
+    },
+    "en": {
+      "brand": "Seven Letters",
+      "nav": "Read in pairs",
+      "title": "Two letters side by side",
+      "note": "Editorial summaries. Select a reference to revisit that letter’s study notes."
+    }
+  }
+}

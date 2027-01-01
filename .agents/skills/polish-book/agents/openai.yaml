@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polish a Book"
+  short_description: "Cut repeated prose while preserving voice and evidence"
+  default_prompt: "Use $polish-book to tighten this chapter for its readers, preserve its sources and show one before-and-after edit."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Illustrate a Book"
+  short_description: "Make a difficult passage clear with one visual"
+  default_prompt: "Use $illustrate-book to show the key turn in this chapter, cut the repeated explanation and check the picture and text separately and together."

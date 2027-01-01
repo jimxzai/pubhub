@@ -15,12 +15,14 @@ Readers experience that as padding. A publisher's rule: **one fact, one place.**
 Applying the template below to Luke (2026-08-31) cut every chapter to
 84–91 % of its length with no idea lost, and the PDF from 319 to 285 pages.
 
+For illustrated chapters, use the [shared illustration guide](../../illustrate-book/SKILL.md). Integrate the caption into the page that owns the idea. Avoid adding a twelfth section that repeats the focus. The example link below is for NASB 1995. Select the actual translation code for other editions and test the reader.
+
 ## The 11 sections, in order
 
 ```
 # 章題 (English)
 路加福音 N:x-y                              ← reference line
-**經文核對**：[ai-eden.com/...](...?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/...](...?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)        鑰詞 / 人子座標 box + one hook paragraph
 ## 配詩 (Opening Hymn)                     ONE hymn stanza + 中譯 + author/year
@@ -80,7 +82,7 @@ each doing their job, and leave the chapter title numbering alone.
 
 ## What never changes during an edit
 
-1. The 7-line YAML front matter — build scripts strip it with `tail -n +8`.
+1. Keep YAML intact. Locate both delimiters and inspect the actual builder. Some legacy scripts assume a seven-line header.
 2. Everything under `## 經文`: verse markers `^n^`, `\jesus{}` spans, bold.
 3. Hymn lyrics, translations, author/year lines.
 4. Quoted commentary (`> "…"`), every `> —` / `> 出處` line, sermon codes.
@@ -108,15 +110,9 @@ each doing their job, and leave the chapter title numbering alone.
 
 ## Verifying a restructure (what the Luke pass checked, per chapter)
 
-```
-head -7 new == head -7 HEAD                         YAML intact
-grep -c '^## ' == 11, in the order above            structure
-sed -n '/^## 經文/,/^## 背景/p' new == same from HEAD  scripture untouched (or only ESV→NASB block changed)
-grep -c '^> "' new == HEAD                          every verbatim quote survives
-every *Author, YEAR* hymn credit in HEAD is in new   no lyrics lost
-0.65 ≤ len(new)/len(HEAD) ≤ 0.92                    below 0.65 means real content went
-python3 scripts/lint-chapter-markup.py <dir>        raw-macro emphasis, duplicate H2, dangling refs
-```
+Save the current chapters before editing. Use [the shared comparison guide](../../../../.agents/skills/illustrate-book/references/editing.md) on those copies. Inspect the full diff for bilingual excerpts, links, lyrics, credits and table data. Match the assigned structure and any deliberate section changes. Luke used eleven sections. Its size reduction is historical evidence, never a quota for a new book.
+
+Run `python3 scripts/lint-chapter-markup.py <dir>` and `python3 scripts/check-book-spine.py <dir>` after tightening. Inspect the chapter opening and closing even when both pass.
 
 Then build with the driver and *read* two rendered pages — the Luke pass
 found the `\jesus{**…**}` asterisks only by looking at a page.

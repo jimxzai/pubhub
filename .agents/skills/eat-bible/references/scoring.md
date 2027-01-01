@@ -17,6 +17,8 @@ not a new eleventh dimension added to inflate an overall score.
 | Usability | Contents/bookmarks, navigation, indices, reading order, legibility and reader orientation |
 | Spiritual spine | Whole-book progression, part transitions, chapter coordinates and substantive return to Christ |
 
+For illustrated books, include a short evidence note naming a spread, what the visual makes clearer, what prose changed and how the text alternative and rendered page were checked. Score errors in the affected dimensions above. If a series already tracks a separate illustration row, retain it alongside the original comparison. Record unillustrated work as inapplicable for that row. A chapter may intentionally use words alone.
+
 For each row record score out of 10 (or unverified), evidence, coverage/sample,
 and main remaining defect. Use explicit statuses: checked now, carried forward
 with date/artifact, or unverified. A prior score is not fresh verification.

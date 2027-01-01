@@ -1,6 +1,6 @@
 # Illustrations and covers — one picture, a thousand words
 
-Read this when a book needs scene illustrations, a summary graphic, or a front/back cover. Worked example:
+Use the [illustrate-book guide](../../illustrate-book/SKILL.md) for editorial decisions and raster proofing. This reference adds the John-specific TikZ recipe. Worked example:
 `books/bible/gospel-of-john/illustrations/` (23 scenes + 3 spine graphics + `covers/`), built 2026-12-27.
 Paths are relative to the repo root.
 
@@ -10,15 +10,15 @@ A figure earns its page only if it holds a point the words hold worse: an **orde
 **count** (98 / 57 / 10), a **picture that makes the verse stick** (six jars shading from water to wine). Decoration
 does not count.
 
-When a figure carries a point, **delete the prose that says it.** John's `00b` §七 retold chapters 2–4 in 140 lines
+When a figure carries a point, cut redundant retelling. Keep a text alternative, necessary reasoning, citations and the author’s qualifications. John's `00b` §七 retold chapters 2–4 in 140 lines
 that the chapters already held; it became one table. A book that adds figures and keeps every word gets longer
 (John went 327 → 335 pages) and no clearer.
 
-Where figures go, in order of return:
+Choose placement by purpose. The John layout is one series example.
 
 | Figure | Where | Test |
 |---|---|---|
-| Scene opener | one per chapter, after the title and passage line | can the reader name the chapter's one image after closing the book? |
+| Scene opener | after the title and passage line when a scene earns the opener | can the reader name the chapter's one image after closing the book? |
 | Spine graphic | the volume/overview chapter | does it show the order or the count the book is built on? |
 | Replacement diagram | where a table or retelling repeats the chapters | would deleting the prose lose anything the picture does not hold? |
 | Cover | front and back | same layout as the series reference (Genesis) |
@@ -46,9 +46,9 @@ books/bible/<dir>/illustrations/
   `\providecommand{\pandocbounded}[1]{#1}` in the template (pandoc ≥ 3.5 emits it); `--resource-path=".:$PROJECT_ROOT"`
   on the pandoc call; digital builder swaps `.pdf` → `.png` and moves `fig-alt` into the image description (pandoc turns
   `fig-alt` into `data-fig-alt`, not `alt`).
-- **`*.pdf` is gitignored.** `git add -f illustrations/*.pdf` (they are build inputs) or a fresh clone cannot build.
+- Check ignored PDF inputs. When a commit was authorized, add only the required named files, using `git add -f` for ignored inputs.
   `git add` with one ignored path in the list aborts the whole add.
-- Python env: no Pillow, no ImageMagick on this machine. For a contact sheet, `\includegraphics` the PDFs in a
+- When Pillow and ImageMagick are unavailable, use the following option. For a contact sheet, `\includegraphics` the PDFs in a
   scratch `.tex`, compile, `pdftoppm -r 75`.
 
 ## 3. Words inside a figure are Scripture claims nobody lints — until `check-figures.py`
@@ -66,6 +66,10 @@ Rules:
    prose when it matters (10 命令 = 5 + 4 + 1). State the edition caveat; do not repeat a remembered number.
 4. A noun the author does not use stays unused: John has no 「信心」 (0), no noun 「盼望」 (0). Do not draw Paul's
    triad onto John.
+5. **Meaning, not only words.** `check-figures.py` reads text; it cannot see a drawn detail. Read each picture against the
+   passage *and the parallel Gospels*: John's 16 first drew flames on the disciples' heads (Acts 2) and John's 19 a
+   darkened starry sky (Matthew 27:45) — neither is in John. Keep `scenes.json` (below) honest: a *must-not-show* list
+   per scene, and every symbol / composite / tradition marked in the alt text.
 
 ```bash
 python3 scripts/check-figures.py books/bible/<dir> --list
@@ -73,7 +77,7 @@ python3 scripts/check-figures.py books/bible/<dir> --list
 
 It checks every `\sceneclose` hook and every 「…」 in a `.tex` against the whole CUV, that a 約 N:M quote lies in John N,
 that `.tex`/`.pdf`/`.png` exist, that the `.pdf` is git-tracked, and that every embedded figure has `fig-alt`. It is
-in `check-all` (`figures`, n/a without an `illustrations/` dir). EDITORIAL hooks are listed, not failed: read the list.
+in `check-all` (`figures`, also checks local Markdown `figures/` files and descriptions). EDITORIAL hooks are listed, not failed: read the list.
 `check-cuv-quotes.py` (also in `check-all` now, as REVIEW) is the same test for prose.
 
 ## 4. Review loop for a figure set
@@ -87,7 +91,7 @@ in `check-all` (`figures`, n/a without an `illustrations/` dir). EDITORIAL hooks
 
 ## 5. Stained-glass covers (Genesis series)
 
-Genesis's covers are full-page painted stained-glass art (2000 × 2860 JPEG) with the title set into the bottom panel.
+Check the assigned Genesis proof and its template. Some versions use an interior window, others may use full-page art. Name the physical pages being matched.
 For books without painted art, `books/bible/gospel-of-john/illustrations/covers/` is a vector equivalent:
 
 - `glass.tex`: palette, `\glassground` (dark ground, red/blue pane border), `\archborder{\archpath}` (lead edge, red
@@ -114,3 +118,21 @@ For books without painted art, `books/bible/gospel-of-john/illustrations/covers/
 | text invisible | `color=` after `fill=` in one node | see `feedback_tikz_color_option_order` |
 | BSD `sed -i` fails or empties file | no backup suffix | `sed -i ''` |
 | digital proof has no alt text | `fig-alt` is not `alt` | move into the description |
+
+## 7. Painted art slots (generated pictures, live-type captions)
+
+For pictorial art from an image model (GPT Image, Gemini) instead of TikZ, `books/bible/gospel-of-john/illustrations/`
+has drop-in slots; nothing in the chapter files changes.
+
+- `scenes.json` is the per-image working record (passage, takeaway, must-show, must-not-show, marking, slot).
+  `python3 gen-prompts.py` renders it to `PROMPTS.md` (shared style block + one prompt per scene + two cover windows).
+- Save a pick as `art/NN-name.jpg|png` (3:2, ≥ 1536 px wide); `build.sh` then builds that figure as the painting cropped to
+  the middle 58% plus the **same vector caption strip** read from `NN-name.tex`. No art file → the vector scene. Cover
+  windows: `art/cover-front-window.jpg`, `art/cover-back-window.jpg` (2:3 portrait) fill the arch; border, title boxes and
+  text stay vector. Test with a placeholder, then delete it.
+- **Never ask the model for text.** Chinese is misdrawn and verses misquoted; `check-figures.py` can only check type the
+  book sets. Spine graphics with counts (90–92) stay vector.
+- The image tool in this repo's Vercel MCP needs AI Gateway credits (403 on the free tier) and cannot run Gemini image
+  models; generating outside the session and dropping files in is the working path.
+- Raster proof: `.agents/skills/illustrate-book/scripts/proof_figures.py` needs PyMuPDF (`fitz`), which the default
+  `python3` does not have — use a venv.

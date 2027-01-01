@@ -15,7 +15,11 @@ Per chapter file that embeds a figure:
   - the .tex source, .pdf and .png exist and the .pdf is TRACKED by git (*.pdf is gitignored: `git add -f`)
   - the image has non-empty fig-alt text
 
-Usage: check-figures.py books/bible/<dir> [--illustrations illustrations] [--list]
+For local Markdown figures/ images, check the named file and a description
+(bracket text or fig-alt). Review any caption, graphic contents and template
+assets separately. A source description does not guarantee accessible output.
+
+Usage: check-figures.py books/bible/<dir> [--list]
 Exit 1 on any ERROR. EDITORIAL hooks are never errors -- read the list and make sure none *sounds* like Scripture.
 """
 import glob, importlib.util, json, os, re, subprocess, sys
@@ -26,7 +30,7 @@ cq = importlib.util.module_from_spec(spec); spec.loader.exec_module(cq)
 norm = cq.norm
 CUV = json.load(open(os.path.join(cq.AIEDEN, "data/cuv.json"), encoding="utf-8"))
 WHOLE = norm("".join(v for ch in CUV.values() for v in ch.values()))
-BOOKS = {"約": "john"}
+BOOKS = {"約": "john", "啟": "revelation", "路": "luke"}
 
 
 def chapter_text(ref):
@@ -37,15 +41,48 @@ def chapter_text(ref):
     return norm("".join(CUV[key].values())) if key in CUV else None
 
 
+LOCAL_IMAGE = re.compile(r'!\[([^\]]*)\]\(((?:\./)?figures/[^)]+)\)(\{[^}]*\})?')
+
+
+def check_local_images(book, errors, notes):
+    """Check a book's Markdown plates independently of the John vector convention."""
+    used = set()
+    for name in sorted(glob.glob(os.path.join(book, "*.md"))):
+        with open(name, encoding="utf-8") as source:
+            fence = None
+            for n, line in enumerate(source, 1):
+                mark = re.match(r"^\s*(`{3,}|~{3,})", line)
+                if mark and not fence:
+                    fence = mark[1]
+                    continue
+                if fence:
+                    if line.strip() == fence:
+                        fence = None
+                    continue
+                for match in LOCAL_IMAGE.finditer(line):
+                    label, path, attrs = match.groups()
+                    location = f"{os.path.basename(name)}:{n}"
+                    alt = re.search(r'fig-alt="([^"]+)"', attrs or "")
+                    if not label.strip() and not (alt and alt[1].strip()):
+                        errors.append(f"{location}: missing text alternative for {path}")
+                    asset = os.path.join(book, path)
+                    if not os.path.isfile(asset) or not os.path.getsize(asset):
+                        errors.append(f"{location}: missing or empty {path}")
+                    used.add(os.path.normpath(path))
+                    notes.append(f"PLATE     {location}: {path}  {label or (alt[1] if alt else '')}")
+    return used
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         print(__doc__); return 2
     book = args[0].rstrip("/")
     ill = os.path.join(book, "illustrations")
-    if not os.path.isdir(ill):
-        print("no illustrations"); return 0
     errors, notes = [], []
+    local = check_local_images(book, errors, notes)
+    if not local and not os.path.isdir(ill):
+        print("no illustrations"); return 0
     for tex in sorted(glob.glob(os.path.join(ill, "[0-9][0-9]*.tex"))):
         name = os.path.basename(tex)
         src = open(tex, encoding="utf-8").read()
@@ -91,7 +128,7 @@ def main():
     if "--list" in sys.argv or errors:
         print("\n".join(notes))
     print("\n".join("ERROR " + e for e in errors))
-    print(f"{len(used)} figure(s) embedded, {len(errors)} error(s)")
+    print(f"{len(used) + len(local)} figure(s) embedded, {len(errors)} error(s)")
     return 1 if errors else 0
 
 

@@ -8,7 +8,7 @@ which sit beside this file.
 
 | Reference | Read it when |
 |---|---|
-| `references/spine-and-score.md` | **Before starting work on a book, and before calling one finished.** The spine (does it say something, in an order a reader can follow?), the ten-row rubric, the maturity ladder, and the defect classes no script can catch. |
+| `references/spine-and-score.md` | For full-book planning, scoring and final review. The spine (does it say something, in an order a reader can follow?), the ten-row rubric, the maturity ladder, and the defect classes no script can catch. |
 | `references/gotchas.md` | A build fails, a page looks wrong, or you are about to edit a `templates/pdf/*.latex`. Every silent failure this repo has hit, plus a symptom → cause → fix table. |
 | `references/chapter-template.md` | You are restructuring or tightening a book's chapters for print: the 11-section house template, what stays verbatim, the dedupe rules, the per-chapter checks, the fan-out that worked, and why the H1's own chapter numbering must stay unified (never splice the real source-book range into it). |
 | `references/extend-and-review.md` | You are **adding chapters to a finished book**, renumbering, porting the Revelation-style covers, or running independent review rounds. The recipe, the renumber checklist, the error taxonomy for new chapters, and measured convergence data. |
@@ -16,6 +16,10 @@ which sit beside this file.
 | `references/checks.md` | A check's output surprises you, or before you trust a pass: what each lint/verify script does, its flags, and the ways each one passes vacuously (ledger H2 naming, spine divider check on nested dirs, …). |
 | `references/illustrations.md` | The book needs scene illustrations, a summary graphic, or front/back covers (stained-glass series): the one-picture-one-point rule, the TikZ pipeline, text-inside-figure rules, `check-figures.py`, the glass-cover recipe. |
 | `references/teaching-books.md` | The book is an entry-level / teaching book (canon-style lessons, student and teacher editions), not a study volume. |
+
+## Scope
+
+For series planning use the [shared editorial strategy](../../../docs/editorial-strategy.md). Keep an assessment read-only. Apply the complete build and scoring sequence below to a requested publication pass. For a narrow assignment, check the affected area and regressions. Preserve unrelated work and save a score report only when in scope.
 
 ## Start here: what is this book for?
 
@@ -27,13 +31,12 @@ python3 scripts/check-book-spine.py books/bible/<dir>   # does it have a spine?
 ls docs/scores/<slug>-*.md                              # where is it on the ladder?
 ```
 
-**If the book has no spine chapter, that is the work** — not the overfull
-boxes. The Job volume passed every check in this file and scored 9.6/10 while
+**For a full structural revision, address a missing spine chapter before detailed typesetting.** The Job volume passed every check in this file and scored 9.6/10 while
 never telling the reader in what order God reveals Himself; the rubric had no
 row for it, so scoring never asked. Read `references/spine-and-score.md`.
 
-**Score before and after.** Write `docs/scores/<slug>-<YYYY-MM-DD>.md` using
-the ten-row rubric, let its gaps decide the next round, and re-score. The
+**For an assigned score update**, compare before and after. Write `docs/scores/<slug>-<YYYY-MM-DD>.md` using
+the existing rubric, record illustration evidence separately when comparing ten-row reviews and re-score after the revision. The
 rungs go build → skill audit → proofread → succinct → spine, and each finds a
 class the one below cannot see. Skipping ahead polishes defects: trimming
 before proofreading, or adding a spine before trimming, both waste the work.
@@ -80,7 +83,15 @@ Batch "algorithmic" fixes have a poor record here (four attempts at
 re-proportioning table columns barely moved the overfull count and twice
 made it worse). Read the pt figure xelatex reports and size from it. After
 any batch change rebuild everything and diff against `baselines.tsv`; if a
-number got worse, `git checkout` and rethink rather than layering a guess.
+number got worse, compare with the saved working copy and revise only your own edits.
+
+## When a picture can carry the explanation
+
+For voice, cuts and chapter rhythm use [polish-book](../polish-book/SKILL.md). Save the current text, preserve the orientation and close, then compare the ordered excerpts after editing. For bilingual questions check [what each selection contains](../../../.agents/skills/eat-bible/references/editorial.md#bilingual-excerpts) before assuming readers can find a verse. Route release decisions to [publish-bible-book](../publish-bible-book/SKILL.md).
+
+Use [illustrate-book](../illustrate-book/SKILL.md) when a scene, diagram or table could replace a retelling. Try one spread. Compare the art, caption, description and prose, then inspect the rebuilt reader file. A cover brief calls for the assigned outer and inner pages and an interior comparison.
+
+For a publisher pass, recount claims such as “only”, “next”, “three times” and “everyone” against the text. Check pronouns, word forms, repeated ideas and translated reading links against the assigned edition. Preserve the existing score denominator. Report illustration evidence separately when comparing with a ten-row review.
 
 ## House rules every edit must keep
 

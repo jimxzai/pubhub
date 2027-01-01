@@ -1,14 +1,11 @@
 ---
 name: eat-bible
-description: Build, edit, improve, proofread, visually verify, and score PubHub bilingual Bible-study books and consolidated PDFs. Use for Scripture and commentary verification, chapter structure and spiritual spine, publisher-quality covers, PDF defects, and scoped edition cleanup in this repository.
+description: Build, verify and score PubHub bilingual Bible-study manuscripts and consolidated PDFs. Use for Scripture and commentary verification, chapter structure and spiritual spine, publisher-quality covers, PDF defects, and scoped edition cleanup in this repository.
 ---
 
 # Eat Bible — PubHub publishing
 
-Adapted from this repository's Claude `eat-bible` skill, incorporating the
-Matthew publication work through 2026-09-21. This is a repository-local Codex
-edition, not a standalone general PDF tool. Keep the original Claude skill,
-shared driver, and baseline intact; do not create a second baseline history.
+Use the established PubHub builder, shared driver and baseline history. For a series plan or a handoff between editors, see the [editorial strategy](../../../docs/editorial-strategy.md).
 
 Repository paths below are relative to `pubhub/`; `references/` and `scripts/`
 links are relative to this skill. Locate the repository by walking upward for
@@ -61,6 +58,14 @@ review as well as build and visual checks; a narrow cover change needs a
 reference comparison and an interior-regression check. Do not turn either into
 the other. If required evidence is unavailable, identify the unverified area
 instead of inventing a pass or silently expanding the task.
+
+## When a picture can carry the explanation
+
+For voice, cuts and chapter rhythm use [polish-book](../polish-book/SKILL.md). Save the current text, preserve the orientation and close, then compare the ordered excerpts after editing. For bilingual questions check [what each selection contains](../eat-bible/references/editorial.md#bilingual-excerpts) before assuming readers can find a verse. Route release decisions to [publish-bible-book](../publish-bible-book/SKILL.md).
+
+Use [illustrate-book](../illustrate-book/SKILL.md) when a scene, diagram or table could replace a retelling. Try one spread. Compare the art, caption, description and prose, then inspect the rebuilt reader file. A cover brief calls for the assigned outer and inner pages and an interior comparison.
+
+For a publisher pass, recount claims such as “only”, “next”, “three times” and “everyone” against the text. Check pronouns, word forms, repeated ideas and translated reading links against the assigned edition. Preserve the existing score denominator. Report illustration evidence separately when comparing with a ten-row review.
 
 ## Shared tools and evidence
 

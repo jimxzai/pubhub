@@ -1,0 +1,4 @@
+interface:
+  display_name: "三書合讀"
+  short_description: "Compare Scripture, Sunzi and the Zizhi Tongjian in context"
+  default_prompt: "請用 $connect-three-books 從這個問題帶我合讀聖經、孫子兵法與資治通鑑，標明出處和差異，留下一個可實踐的回應。"
