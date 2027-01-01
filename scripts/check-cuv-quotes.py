@@ -33,7 +33,8 @@ def norm(s):
 
 def load_corpus():
     d = json.load(open(os.path.join(AIEDEN, "data/cuv.json"), encoding="utf-8"))
-    return norm("".join(v for ch in d.values() for v in ch.values()))
+    # norm() per verse: an unbalanced （ in one verse must not swallow text up to the next ） in a later verse
+    return "".join(norm(v) for ch in d.values() for v in ch.values())
 
 
 REF = r"[一-鿿]{1,4} ?\d+:\d+(?:-\d+)?(?:, ?\d+)?"
@@ -55,7 +56,7 @@ def main():
         t = re.sub(r"## 經文 \(Scripture\).*?## 背景 \(Context\)", "## 背景 (Context)", t, flags=re.S)
         t = re.sub(r"## 配詩 \(Opening Hymn\).*?## 經文|## 配詩 \(Opening Hymn\).*?## 背景", "", t, flags=re.S)
         for m in QUOTE.finditer(t):
-            q = m.group(1)
+            q = m.group(1).replace("*", "")  # bold markers are not Scripture text
             after = t[m.end(): m.end() + 14]
             before = t[max(0, m.start() - 16): m.start()]
             cited = bool(re.match(r"[。，；、]?（" + REF, after)) or bool(re.search(REF + r"——$", before))
