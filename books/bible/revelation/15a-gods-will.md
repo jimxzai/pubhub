@@ -6,7 +6,7 @@ date: 2026年8月
 publisher: 三書精讀出版系統
 ---
 
-# 神的旨意：書卷在誰手中 (God's Will: Whose Hand Holds the Scroll)
+# 神的旨意：書卷在誰手中 (God's Will: Whose Hand Holds the Scroll) {#topic-a}
 
 啟示錄 4:11；5:1-9；10:7；17:17；21:5-6；並 弗 1:9-11；約 6:38-40
 
@@ -139,7 +139,7 @@ publisher: 三書精讀出版系統
 > "Similarly, here is a title deed. It is a title deed to the earth."
 >
 > 中譯：同樣地，這裏有一份地契。它是這地的地契。（66-20）
-> — John MacArthur, "A Vision of the Lamb, Part 1" (gty.org, sermon 66-20), https://www.gty.org/sermons/66-20/a-vision-of-the-lamb-part-1
+> — John MacArthur, "A Vision of the Lamb, Part 1" (gty.org, sermon 66-20)　[原文](https://www.gty.org/sermons/66-20/a-vision-of-the-lamb-part-1)
 
 這是他的讀法，也是歷代對書卷的幾種理解之一；本章只取一說，不把它當成經文的宣告。它對本章的用處是：**若書卷是產業的憑據，那麼約翰為甚麼大哭（5:4），就不難懂了——沒有人配，產業就無法收回。** 麥克阿瑟自己對這一眼淚的評語是另一回事：天上本不該有眼淚，約翰只是個訪客，情緒毫無保留（同一篇講道）。
 
@@ -151,7 +151,7 @@ publisher: 三書精讀出版系統
 > "The program lies in the hand of the One who sits on the throne. It is written, but sealed, and none can know it."
 >
 > 中譯：這份計劃在坐寶座者的手中。它已經寫好，卻被封住，沒有人能知道。
-> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄5章, https://www.studylight.org/commentaries/eng/gcm/revelation-5.html
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄5章　[原文](https://www.studylight.org/commentaries/eng/gcm/revelation-5.html)
 
 兩種讀法的內容不同（一個是行政安排，一個是產權與贖回），但有一個共同點：**書卷此刻握在坐寶座者手中，等候那位配得的。**
 
@@ -166,7 +166,7 @@ publisher: 三書精讀出版系統
 > "But however strong may be the purposes either of angels or of men, whether of good or bad, whether these purposes fall in with the will of God or run counter to it, the will of the Omnipotent is never defeated; and His will never can be evil; because even when it inflicts evil it is just, and what is just is certainly not evil."
 >
 > 中譯：但是無論天使或人的意圖多麼強烈，不論是善是惡，不論這些意圖與神的旨意相合或相違，全能者的旨意從不被擊敗；祂的旨意也絕不會是惡；因為即使它降下禍患，它仍是公義的，而公義的就絕不是惡。
-> — Augustine, *Handbook on Faith, Hope and Love (Enchiridion)*, Ch. 102 (trans. J. F. Shaw), https://www.newadvent.org/fathers/1302.htm
+> — Augustine, *Handbook on Faith, Hope and Love (Enchiridion)*, Ch. 102 (trans. J. F. Shaw)　[原文](https://www.newadvent.org/fathers/1302.htm)
 
 這是奧古斯丁的立場，帶著他對預定的整套理解；各傳統並不都這樣說，第五節的張力也沒有因此消失。它對本章的用處只有一點（編者的讀法）：**啟示錄 17:17 說神使諸王「遵行他的旨意」，奧古斯丁把這個方向推到最遠——人的意圖再強，也沒有把旨意擊敗。**
 

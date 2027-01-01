@@ -6,41 +6,48 @@ date: 2026年7月
 publisher: 三書精讀出版系統
 ---
 
-# 士每拿教會：患難中的忠心 (Smyrna: Faithful Unto Death)
+# 士每拿教會：患難中的忠心 (Smyrna: Faithful Unto Death) {#study-04}
 
-啟示錄 2:8-11
+啟示錄 2:8-11　[第 2 章中英對讀](https://www.ai-eden.com/bible/revelation/2?t=CUV,NASB1995&cols=2)
 
-**經文核對**：[ai-eden.com/bible/revelation/2](https://www.ai-eden.com/bible/revelation/2?t=CUV,NASB&cols=2)
+**全書座標**　卷二 · 察驗　／　第 4 講　[圖索引](#reading-plan)
 
-## 基督焦點 (Christ at the Center)
+```{=latex}
+\begin{center}
+```
 
-> **全書座標**：「察驗」的第二封信——士每拿是七教會中僅有的兩間沒有受到責備的教會之一（另一間是非拉鐵非，見3:7-13），主的鑑察不只用來定罪，也用來確認患難中仍存的忠心。
+![囚窗外，金冠冕映在海天之間，象徵賜給忠心者的生命。](figures/02b-smyrna.jpg){width=2.52in}
 
-七封書信中，士每拿與非拉鐵非是僅有的兩封沒有一句責備的信——而士每拿教會偏偏是七間教會中最貧窮、最受苦的一間。主向這間在患難、貧窮、毀謗中掙扎的教會顯現，自稱是「那首先的、末後的、死過又活的」——這正是1:17-18約翰見異象時仆倒又被扶起時基督對自己的宣告。對一群隨時可能因信仰付上性命代價的信徒，沒有任何身份比「死過又活的」更能安慰人心：你們所懼怕的死亡，祂已經親自經過，並且勝過了。
+```{=latex}
+{\small\bfseries\color{CommentaryBrown} 囚窗之外，生命的冠冕}\quad {\small 啟 2:10}
 
----
+\end{center}
+```
+
+**基督焦點**　士每拿的人將要面對監牢。這封短信開頭先提一位曾經死過、如今又活的主，末了才提第二次的死。把信從頭讀到尾，聽祂怎樣向害怕的人說話。
+
+\smallskip
 
 ## 配詩 (Opening Hymn)
 
-> **Faith of Our Fathers**
+> **Faith of Our Fathers**\
 > *Frederick W. Faber, 1849*
 >
-> Faith of our fathers, living still
-> In spite of dungeon, fire, and sword;
-> O how our hearts beat high with joy
-> Whene'er we hear that glorious word!
-> Faith of our fathers, holy faith!
+> Faith of our fathers, living still\
+> In spite of dungeon, fire, and sword;\
+> O how our hearts beat high with joy\
+> Whene'er we hear that glorious word!\
+> Faith of our fathers, holy faith!\
 > We will be true to thee till death.
 >
-> 先祖信仰，至今猶存，
-> 雖經牢獄、烈火、刀劍；
-> 每逢聽見那榮耀的道，
-> 我心便歡然踴躍！
-> 先祖信仰，聖潔信仰！
+> 先祖信仰，至今猶存，\
+> 雖經牢獄、烈火、刀劍；\
+> 每逢聽見那榮耀的道，\
+> 我心便歡然踴躍！\
+> 先祖信仰，聖潔信仰！\
 > 我必至死持守不移。
 
----
-
+\clearpage
 
 ## 經文 (Scripture)
 
@@ -60,13 +67,11 @@ publisher: 三書精讀出版系統
 
 ## 背景 (Context)
 
-### 歷史背景
+### 誰看見他們的富足？
 
-士每拿（今日土耳其伊茲密爾）是亞細亞省最富庶的港口城市之一，以華美的建築與對羅馬皇帝的忠誠著稱——城中設有羅馬帝國最早的皇帝崇拜廟宇之一（獻給提庇留、莉薇雅與元老院，主後26年建成）。基督徒因拒絕向皇帝像獻祭焚香，被視為不忠於羅馬的顛覆分子，隨時可能被舉報下獄甚至處死。「你的貧窮」很可能是因為基督徒在商業行會（多與異教崇拜綁定）中被排斥，也可能因財物遭掠奪——猶太社群中一部分人（「自稱是猶太人」）與羅馬當局合作，向官方檢舉基督徒，加劇了教會的處境。教會史上著名的士每拿主教坡旅甲（Polycarp），相傳是使徒約翰親自按立、在此書信寫成後數十年（約主後155年）在士每拿殉道，被判活活燒死時說：「我服事祂已經八十六年，祂從未虧待過我，我怎能褻瀆拯救我的王？」
+士每拿教會正在受苦，還有人將要下監。第 9 節的責備針對當地毀謗信徒的人。讀這封信，要留意約翰所說的具體衝突，切勿把責任推到整個猶太群體身上。
 
-### 文學結構
-
-士每拿信延續七封書信的基本結構，但省略了「然而」的責備段落——這是全書七封信中結構最簡短、卻情感最沉重的一封。基督的自我介紹（「首先的、末後的、死過又活的」，取自1:17-18）直接對應教會所面對的死亡威脅；「十日」患難的應許（10節）刻意設下一個有限的期限，暗示苦難雖真實卻非無止境；結尾「必不受第二次死的害」（11節）與20:14「第二次的死就是火湖」遙相呼應，把眼前肉身的死亡放進永恆的視野裡衡量。
+第 8 節，主先說自己曾死而復活。第 10 節，祂應許生命的冠冕。第 11 節，祂說第二次的死不能傷害得勝者。這三句話把苦難放在復活的盼望裡。
 
 ---
 
@@ -92,7 +97,7 @@ publisher: 三書精讀出版系統
 
 ### 1. 屬世的貧窮與屬靈的富足
 
-「我知道你的患難，你的貧窮（你卻是富足的）」——這句插入語是七封書信中最精煉的對比之一。士每拿教會物質上一無所有，主卻宣告她「富足」，恰與下一封信老底嘉教會自稱「富足」卻被主稱為「貧窮」（3:17）形成鮮明對照。真正的富足，不由銀行帳戶衡量。
+主知道士每拿的貧窮，卻說他們富足（2:9）。翻到第七封信，老底嘉人自稱富足，主卻指出他們的貧窮（3:17）。把兩封信並排讀。誰在估量財富？誰看清了實情？
 
 ### 2. 苦難有期限，且有主的預先知會
 
@@ -105,6 +110,64 @@ publisher: 三書精讀出版系統
 ### 4. 第二次的死與生命的冠冕
 
 士每拿教會可能面對「第一次的死」（肉身的死亡），主卻應許得勝者「必不受第二次死的害」（第二次的死就是永遠與神隔絕，見20:14）。這個應許把士每拿信徒眼前最大的恐懼，放進了永恆的天平上：肉身的死亡，換不走屬靈生命的冠冕。
+
+---
+
+## 歷代注疏 (Historical Commentary)
+
+### 教父時期
+
+**維克多林 (Victorinus of Pettau, 卒於約304年)**：
+
+維克多林在現存最早的啟示錄註釋中指出，士每拿信中「十日」的患難，象徵一段有限度、由神親自量度的試煉期，而非無止境的苦難；他特別提醒讀者，主在應許冠冕之前先說「不要懼怕」，顯明苦難本身從不是神對教會憤怒的記號，而是煉淨與印證信心的途徑。
+
+> — Victorinus of Pettau, *Commentary on the Apocalypse*
+
+### 改革宗時期
+
+**馬太·亨利 (Matthew Henry, 1662-1714)**：
+
+亨利在其《聖經註釋》論到士每拿教會時寫道，這是七封書信中兩封沒有責備的信之一，苦難反倒煉淨了她，使她在物質貧乏中保守了信仰的純淨；他提醒讀者，教會歷史一再證明：受逼迫的教會往往比安逸的教會更貼近起初的愛心與純正的信仰。
+
+> — Matthew Henry, *An Exposition of the Old and New Testament* (Acts–Revelation volume completed by other nonconformist ministers after Henry's death, 1721)
+
+### 摩根 (G. Campbell Morgan)
+
+摩根指出，士每拿教會所經歷的異教逼迫，結果不是毀壞，而是煉淨：
+
+> "The letter to the Church at Smyrna covers the period of pagan persecution. The result of that persecution was the purification of the Church. The letter said that the Lord knew the difficulties of the situation and also that in spiritual power the Church was rich."
+>
+> 中譯：給士每拿教會的信涵蓋的是異教逼迫的時期。那逼迫帶來的結果是教會被煉淨。這封信說，主知道當時處境的艱難，也知道教會在屬靈能力上是富足的。
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄2章　[原文](https://www.studylight.org/commentaries/eng/gcm/revelation-2.html)
+
+### 麥克阿瑟 (John MacArthur)
+
+麥克阿瑟在其《啟示錄1-11章註釋》中指出，士每拿教會所擁有的，是這個世界不能給、也不能奪去的財富——與基督聯合的生命，以及那將要顯明的、永不朽壞的冠冕。
+
+> — John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*（大意整理，非逐字翻譯）
+
+麥克阿瑟用士每拿（沒藥）這名字本身的意義，描繪這間受苦教會的樣式：
+
+> "And so you see a little church, the myrrh church, crushed, and when it’s crushed it yields the sweet aroma."
+>
+> 中譯：於是你看見一間小教會，沒藥教會，被壓碎；當它被壓碎的時候，就散發出甜美的香氣。（66-7）
+> — John MacArthur, *Smyrna: The Suffering Church* (gty.org, sermon 66-7)　[原文](https://www.gty.org/sermons/66-7/smyrna-the-suffering-church)
+
+### 孟斯 (Robert Mounce)
+
+孟斯在其啟示錄註釋（NICNT）中論到基督自稱「首先的、末後的、死過又活的」時指出，對一個隨時可能被要求為信仰付上性命的群體而言，這不是抽象的教義宣告，而是最直接的安慰——基督比他們更早經過死亡，並且已經得勝。
+
+> — Robert Mounce, *The Book of Revelation* (NICNT)（大意整理，非逐字翻譯）
+
+### 麥克阿瑟深讀 (John MacArthur)
+
+**主向受苦者亮出的名號**：麥克阿瑟指出，基督向士每拿的自我介紹是「那首先的、末後的、死過又活的」——對一間天天面對死亡威脅的教會，沒有比「我親自死過、又活了」更對症的安慰。
+
+**貧窮卻富足的帳目**：士每拿 (Smyrna) 一名與「沒藥」相關——被壓碎才發香。他指出主完全知道他們的患難與貧窮，卻宣告「你卻是富足的」；與老底嘉「自以為富足、其實貧窮」恰成鏡像。
+
+**「十日」的患難有主量定的邊界**：無論十日作何解，麥克阿瑟強調重點是：患難的長度由主規定，不由逼迫者決定；因此「至死忠心」的呼召，配上的是「生命的冠冕」的應許。
+
+> 出處：John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*，參啟 2:8–11 的注釋（編者撮述）
 
 ---
 
@@ -122,117 +185,28 @@ publisher: 三書精讀出版系統
 
 ---
 
-
-## 歷代注疏 (Historical Commentary)
-
-> **體例說明**：教父與改革宗一節為解經者**立場的綜述**，不加引號、不作逐字引用；
-> 凡加引號並附英文原文者，均為**逐字引文**，已與原著或逐字講道稿核校，
-> 中譯附於原文之後。各條出處與核校方式，見卷末《附錄：參考資料》。
-
-### 教父時期
-
-**維克多林 (Victorinus of Pettau, 卒於約304年)**：
-
-維克多林在現存最早的啟示錄註釋中指出，士每拿信中「十日」的患難，象徵一段有限度、由神親自量度的試煉期，而非無止境的苦難；他特別提醒讀者，主在應許冠冕之前先說「不要懼怕」，顯明苦難本身從不是神對教會憤怒的記號，而是煉淨與印證信心的途徑。
-
-> — Victorinus of Pettau, *Commentary on the Apocalypse*
-
-### 改革宗時期
-
-**馬太·亨利 (Matthew Henry, 1662-1714)**：
-
-亨利在其《聖經註釋》論到士每拿教會時寫道，這是七封書信中唯一沒有絲毫責備的兩封信之一，苦難反倒煉淨了她，使她在物質貧乏中保守了信仰的純淨；他提醒讀者，教會歷史一再證明：受逼迫的教會往往比安逸的教會更貼近起初的愛心與純正的信仰。
-
-> — Matthew Henry, *An Exposition of the Old and New Testament* (Acts–Revelation volume completed by other nonconformist ministers after Henry's death, 1721)
-
-### 摩根 (G. Campbell Morgan)
-
-摩根指出，士每拿教會所經歷的異教逼迫，結果不是毀壞，而是煉淨：
-
-> "The letter to the Church at Smyrna covers the period of pagan persecution. The result of that persecution was the purification of the Church. The letter said that the Lord knew the difficulties of the situation and also that in spiritual power the Church was rich."
->
-> 中譯：給士每拿教會的信涵蓋的是異教逼迫的時期。那逼迫帶來的結果是教會被煉淨。這封信說，主知道當時處境的艱難，也知道教會在屬靈能力上是富足的。
-> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄2章, https://www.studylight.org/commentaries/eng/gcm/revelation-2.html
-
-### 麥克阿瑟 (John MacArthur)
-
-麥克阿瑟在其《啟示錄1-11章註釋》中指出，士每拿教會所擁有的，是這個世界不能給、也不能奪去的財富——與基督聯合的生命，以及那將要顯明的、永不朽壞的冠冕。
-
-> — John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*（大意整理，非逐字翻譯）
-
-麥克阿瑟用士每拿（沒藥）這名字本身的意義，描繪這間受苦教會的樣式：
-
-> "And so you see a little church, the myrrh church, crushed, and when it’s crushed it yields the sweet aroma."
->
-> 中譯：於是你看見一間小教會，沒藥教會，被壓碎；當它被壓碎的時候，就散發出甜美的香氣。（66-7）
-> — John MacArthur, *Smyrna: The Suffering Church* (gty.org, sermon 66-7), https://www.gty.org/sermons/66-7/smyrna-the-suffering-church
-
-### 孟斯 (Robert Mounce)
-
-孟斯在其啟示錄註釋（NICNT）中論到基督自稱「首先的、末後的、死過又活的」時指出，對一個隨時可能被要求為信仰付上性命的群體而言，這不是抽象的教義宣告，而是最直接的安慰——基督比他們更早經過死亡，並且已經得勝。
-
-> — Robert Mounce, *The Book of Revelation* (NICNT)（大意整理，非逐字翻譯）
-
----
-
 ## 聖詩默想 (Hymn Meditation)
 
 ### In the Cross of Christ I Glory
 
 *John Bowring, 1825*
 
-> In the cross of Christ I glory,
-> Towering o'er the wrecks of time;
-> All the light of sacred story
+> In the cross of Christ I glory,\
+> Towering o'er the wrecks of time;\
+> All the light of sacred story\
 > Gathers round its head sublime.
 
-士每拿是七封信中唯一沒有受責備的教會，也是最貧窮、最受逼迫的教會。默想：主對他們說「你卻是富足的」——在主的帳目裡，患難欄與財富欄是同一欄。
+士每拿和非拉鐵非都沒有受到責備（2:8–11，3:7–13）。一間貧窮，一間略有一點力量。若由我們挑選一間教會學習，會想到這兩間嗎？
 
 ---
 
-
-## 三大資源深度整合 (Deep Integration: Three Core Resources)
-
-### 麥克阿瑟深讀 (John MacArthur)
-
-**主向受苦者亮出的名號**：麥克阿瑟指出，基督向士每拿的自我介紹是「那首先的、末後的、死過又活的」——對一間天天面對死亡威脅的教會，沒有比「我親自死過、又活了」更對症的安慰。
-
-**貧窮卻富足的帳目**：士每拿 (Smyrna) 一名與「沒藥」相關——被壓碎才發香。他指出主完全知道他們的患難與貧窮，卻宣告「你卻是富足的」；與老底嘉「自以為富足、其實貧窮」恰成鏡像。
-
-**「十日」的患難有主量定的邊界**：無論十日作何解，麥克阿瑟強調重點是：患難的長度由主規定，不由逼迫者決定；因此「至死忠心」的呼召，配上的是「生命的冠冕」的應許。
-
-> 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
-
-### 老弟兄查經：士每拿教會 (Ask the Elder Brother)
-
-**精義一句話**：士每拿教會一無所有，主卻稱她富足——因為她所擁有的，是這世界奪不走的那一位。
-
-**老弟兄這樣帶你讀**：
-
-- **找主句，濃縮全段**：這封信沒有「然而」的轉折，全篇都是安慰與應許，主句就在9節的插入語「你卻是富足的」——這五個字是理解整封信的鑰匙。讀這段經文時，試著把9節那句插入語當成整封信的濃縮：你越讀懂「貧窮卻富足」的張力，就越明白主為甚麼接著能對她說「不要懼怕」。
-- 士每拿教會物質上一無所有，還要面對監禁與死亡的威脅——她「富足」的憑據到底是甚麼？如果拿走你所有的財物、名聲、安全感，你還剩下甚麼可以被稱為「富足」？
-- 「你們必受患難十日」——主沒有應許免去苦難，只應許苦難有限度。你今天面對的難處，是不是也需要這樣一句「有限度」的提醒？
-
-**整本聖經的連結**：「首先的、末後的、死過又活的」呼應以賽亞書44:6「我是首先的，我是末後的，除我以外再沒有真神」——舊約中只有耶和華自己能宣告的身份，如今由基督親口宣告，直指祂的神性。而「生命的冠冕」與雅各書1:12「忍受試探的人是有福的，因為他經過試驗以後，必得生命的冠冕，這是主應許給那些愛他之人的」遙相呼應，顯明士每拿教會所領受的應許，正是普世信徒共同的盼望，而非特例。
-
-**讓話語住在裡面**：士每拿教會沒有一句話為自己辯護、沒有抱怨神為何容許她受苦——她只是安靜地在患難中持守。默想：你面對難處時，第一反應是抱怨、是逃避，還是像士每拿一樣安靜持守？今天的實踐：把一個你正在經歷、看似不公平的難處，帶到主面前，求祂讓你看見這難處背後「屬靈的富足」在哪裡。
-
-**你看見耶穌了嗎**：透過士每拿教會的苦難，你看見的基督，是那位「死過又活」、比你更早經過死亡幽谷的主——祂沒有隔岸觀望你的患難，祂已經親自走過，並且得勝。
-
-### 華人教會處境應用 (Application for the Chinese Church)
-
-- **在限制與壓力下持守信仰**：不少華人教會身處對信仰不友善甚至受限的環境中，士每拿信「至死忠心」的呼召不是遙遠的歷史，而是切身的處境提醒。
-- **物質豐富年代裡重新定義「富足」**：對物質相對富裕地區的華人信徒，士每拿的「貧窮卻富足」提出反向挑戰——你的富足，是用甚麼衡量的？
-
----
-
-## 配詩 (Hymns & Psalms)
+## 延伸詩選 (Hymns & Psalms)
 
 **聖詩**：*How Firm a Foundation*（何等堅固的根基）——作者不詳，收錄於John Rippon詩集（1787年）；這首聖詩第五節「經水火試煉，我必不離你」，正是士每拿教會處境的寫照。
 
-> When through fiery trials thy pathway shall lie,
-> my grace, all sufficient, shall be thy supply;
-> the flame shall not hurt thee; I only design
+> When through fiery trials thy pathway shall lie,\
+> my grace, all sufficient, shall be thy supply;\
+> the flame shall not hurt thee; I only design\
 > thy dross to consume, and thy gold to refine.
 >
 > — John Rippon's Selection of Hymns (1787)
@@ -247,46 +221,21 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 老弟兄查經 · 深讀 (Going Deeper)
+## 老弟兄查經法 · 編者整理 (Guided Study)
 
 ### 全經連線 (Tracing It Through Scripture)
 
 以賽亞書44:6「我是首先的，我是末後的」被基督親口用在自己身上（啟1:17, 2:8），這條線索把士每拿教會與整本舊約的一神論宣告牢牢連在一起——受苦的教會所倚靠的，不是一位地方性的、有限的神明，而是那位「除我以外再沒有真神」的耶和華自己成了肉身。編者提醒：士每拿教會身處異教崇拜與皇帝崇拜的重重壓力下，這句身份宣告本身就是最有力的爭戰宣言——羅馬皇帝自稱「主與神」（*dominus et deus*），基督卻用舊約中唯獨屬耶和華的稱號回應：真正配得敬拜的，只有一位。
 
-### 提問式對話 (Let the Reader Speak)
+### 一起讀，一起想
 
-先問：士每拿教會一無所有，主卻稱她「富足」，你覺得她自己知道嗎？還是需要主親口說出來才明白？
-再問：如果今天有人因為信仰失去工作、失去朋友、甚至失去自由，你覺得「至死忠心」對他們意味著甚麼？
-再問：「生命的冠冕」和眼前的患難相比，哪一個對你來說更「真實」？
-先別讓我說——你覺得士每拿教會為甚麼是七間教會中，主沒有一句責備的兩間之一？
+主知道他們貧窮，為甚麼又稱他們富足？若把這句話當成不必接濟他們的理由，會錯過甚麼？
 
-### 活在今天．AI時代 (Living It Today)
-
-演算法傾向獎勵「看起來富足」的展示——精緻的生活、成功的形象——士每拿教會卻活出完全相反的見證：外表一無所有，內裡卻被主稱為富足。今天最稀缺的，或許不是展示豐富的能力，而是在真實的匱乏中仍能安靜持守信心的能力。
-
-### 今天的祭壇 (Today's Altar)
-
-今天具體做一件事：為一位你知道正在為信仰付代價（無論是關係破裂、經濟損失或其他形式的壓力）的弟兄姊妹具體代禱，並且如果可能，用實際行動（一句話、一個訊息、一次探望）與他們同行。
-
----
-
-## 老弟兄精義 (The Distilled Key)
-
-士每拿教會提醒我們：世人眼中的貧窮，可能是天上帳簿裡的富足——至死忠心不是悲壯的犧牲，而是安靜地知道，那位「死過又活」的主，比死亡本身更真實。
-
----
+\needspace{14\baselineskip}
 
 ## 生命應用 (Application)
 
-### 默想問題
-
-1. **重新定義富足**：士每拿教會物質貧窮卻屬靈富足。你今天衡量自己「富足」與否的標準，是屬世的，還是屬靈的？
-
-2. **面對限期的苦難**：主應許士每拿教會的患難只有「十日」。你正在經歷的難處，若知道它有神量定的期限，會不會讓你更能忍耐？
-
-3. **至死忠心的操練**：忠心不是一次性的壯舉，而是日復一日的持守。今天有沒有一個「小小的忠心」，是你可以選擇持守的？
-
-4. **第二次的死與永恆的視角**：得勝者「必不受第二次死的害」——這個應許如何重新調整你對「失去」與「死亡」的懼怕？
+**今天的祭壇**　問一位處境艱難的肢體，這星期有哪件事可以代勞。和他約定時間，照約去做。
 
 ### 禱告回應
 
@@ -295,20 +244,4 @@ publisher: 三書精讀出版系統
 > 求你堅固我的心，使我無論在何等處境中，都能至死忠心。
 > 奉主耶穌基督的名禱告，阿們。
 
----
-
-## 反思問題 (Reflection Questions)
-
-1. 為甚麼士每拿教會與非拉鐵非教會是七間教會中唯二沒有被責備的？這對我們理解「受苦」與「屬靈光景」的關係有甚麼提醒？
-
-2. 「你卻是富足的」這句插入語，如何挑戰我們今天對「成功」與「蒙福」的定義？
-
-3. 主應許患難「十日」而非無限期，這對受苦中的信徒有甚麼具體的安慰？
-
-4. 坡旅甲的殉道見證與士每拿信的內容有何呼應？歷史的印證對我們讀這段經文有甚麼幫助？
-
-5. 「生命的冠冕」與「第二次的死」這兩個應許，如何幫助你重新排列今生與永恆的優先次序？
-
----
-
-*本章研讀整合三方資源：老弟兄查經教導法、John MacArthur (gty.org)、Robert Mounce (NICNT)*
+**你看見耶穌了嗎？**　走過死亡的基督知道患難的滋味，也應許把生命的冠冕賜給忠心的人。

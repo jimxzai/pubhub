@@ -6,41 +6,48 @@ date: 2026年7月
 publisher: 三書精讀出版系統
 ---
 
-# 天上的寶座 (The Throne in Heaven)
+# 天上的寶座 (The Throne in Heaven) {#study-10}
 
-啟示錄 4:1-11
+啟示錄 4:1-11　[第 4 章中英對讀](https://www.ai-eden.com/bible/revelation/4?t=CUV,NASB1995&cols=2)
 
-**經文核對**：[ai-eden.com/bible/revelation/4](https://www.ai-eden.com/bible/revelation/4?t=CUV,NASB&cols=2)
+**全書座標**　卷三 · 掌權　／　第 10 講　[圖索引](#reading-plan)
 
-## 基督焦點 (Christ at the Center)
+```{=latex}
+\begin{center}
+```
 
-> **全書座標**：全書第三步「掌權」由此開始——七教會的光景交代完畢，鏡頭一轉，讀者被提到天上，先看見寶座，然後才看見接下來一切審判與爭戰的根基。
+![冠冕擺在如鏡的海面前方，遠處的寶座發光。](figures/04-throne-room.jpg){width=2.52in}
 
-七封信結束後，場景陡然一變：「此後，我觀看，見天上有門開了」——約翰被提到天上，眼前展開的不再是七個地上教會的光景，而是宇宙的中心：一個寶座，一位坐在其上的。整卷啟示錄接下來所有的審判、爭戰、災難，都要從這一幕出發才能被正確理解——無論地上的局勢看來多麼混亂失控，天上的寶座從未空置，也從未動搖。第4章本身還沒有出現羔羊（那要留到第5章），這一章單單定睛在「坐寶座的」身上，讓讀者在看見任何審判或爭戰之前，先看清楚：誰才是真正掌權的那一位。這正是啟示錄「寶座的核心地位」在全書中的起點，也是整卷書得以承受一切震撼異象的根基。
+```{=latex}
+{\small\bfseries\color{CommentaryBrown} 寶座前，冠冕被放下}\quad {\small 啟 4:9–11}
 
----
+\end{center}
+```
+
+**基督焦點**　七間教會各有難處。天門一開，約翰看見一個安定的中心。順著他的目光，從寶座看到四周的座位，再看看長老怎樣處置自己的冠冕。
+
+\smallskip
 
 ## 配詩 (Opening Hymn)
 
-> **Round the Lord in Glory Seated**
+> **Round the Lord in Glory Seated**\
 > *Richard Mant, 1837*
 >
-> Round the Lord in glory seated
-> Cherubim and seraphim
-> Filled His temple, and repeated
-> Each to each the alternate hymn:
-> Lord, Thy glory fills the heaven;
+> Round the Lord in glory seated\
+> Cherubim and seraphim\
+> Filled His temple, and repeated\
+> Each to each the alternate hymn:\
+> Lord, Thy glory fills the heaven;\
 > Earth is with its fulness stored.
 >
-> 環繞榮耀寶座四圍，
-> 基路伯與撒拉弗，
-> 充滿聖殿，彼此輪唱
-> 那此起彼落的頌歌：
-> 主啊，你榮光充滿諸天，
+> 環繞榮耀寶座四圍，\
+> 基路伯與撒拉弗，\
+> 充滿聖殿，彼此輪唱\
+> 那此起彼落的頌歌：\
+> 主啊，你榮光充滿諸天，\
 > 大地也滿了你的豐盛。
 
----
-
+\clearpage
 
 ## 經文 (Scripture)
 
@@ -60,13 +67,11 @@ publisher: 三書精讀出版系統
 
 ## 背景 (Context)
 
-### 歷史背景
+### 從地上的門到天上的門
 
-約翰寫作啟示錄的時代，羅馬皇帝圖密善（Domitian）自封「我們的主我們的神」（*dominus et deus noster*），要求帝國臣民向他的雕像獻祭、宣誓效忠。這正是4:11「我們的主，我們的神」這句敬拜宣告的當代張力所在——當羅馬要求人們把這個頭銜歸給該撒，約翰筆下的天上敬拜卻宣告：唯有坐在寶座上的那一位，才配得這稱號。對於在羅馬帝國高壓政治下、隨時可能因拒絕獻祭而遭逼迫的七教會信徒，第4章的異象不是遙遠的抽象論述，而是一劑實際的堅固劑：無論該撒的寶座看來多麼穩固，真正的寶座在天上，從未挪移。
+第 3 章末，主在門外叩門。第 4 章一開頭，約翰看見天上有門開了。先知以賽亞和以西結也曾在異象中見到寶座（賽 6:1–3，結 1:26–28）。
 
-### 文學結構
-
-第4-5章合為一個完整的異象單元，是啟示錄「七印」審判展開之前的序幕——第4章聚焦「坐寶座者」（創造之主），第5章聚焦「羔羊」（救贖之主），兩章合起來構成全書審判與救贖教導的根基。約翰在此大量借用舊約先知蒙召時所見的異象語言：以西結書1章的活物與寶座、以賽亞書6章撒拉弗的三聖頌、但以理書7章寶座的設立——約翰不是在發明新的異象語言，而是站在歷代先知的傳統上，宣告他所見的，是同一位神在末後日子向教會顯明的榮耀。
+讀第 2 至 6 節，找出寶座四周、寶座前和寶座中有甚麼。再聽第 8 至 11 節，四活物的頌讚怎樣引出長老的回應。
 
 ---
 
@@ -111,23 +116,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 詩篇回應 (Psalm Response)
-
-### 詩篇 93:1-2
-
-> ^1^耶和華作王！他以威嚴為衣穿上；耶和華以能力為衣，以能力束腰，世界就堅定，不得動搖。
-> ^2^你的寶座從太初立定；你從亙古就有。
-
-「你的寶座從太初立定」——第 4 章不是說寶座剛被設立，是說寶座從來就在。約翰看見的不是新聞，是實況。
-
----
-
-
 ## 歷代注疏 (Historical Commentary)
-
-> **體例說明**：教父與改革宗一節為解經者**立場的綜述**，不加引號、不作逐字引用；
-> 凡加引號並附英文原文者，均為**逐字引文**，已與原著或逐字講道稿核校，
-> 中譯附於原文之後。各條出處與核校方式，見卷末《附錄：參考資料》。
 
 ### 教父時期
 
@@ -152,41 +141,26 @@ publisher: 三書精讀出版系統
 > "This chapter introduces us to the Revelation of Christ in His government of all world affairs in which a most remarkable vision of the heavenly order is presented to us. Everything is seen as surrounding the throne."
 >
 > 中譯：這一章向我們展開基督掌管萬事的啟示，其中呈現出一幅極其奇妙的天上秩序的異象。一切都被看見圍繞著那寶座。
-> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄4章, https://www.studylight.org/commentaries/eng/gcm/revelation-4.html
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄4章　[原文](https://www.studylight.org/commentaries/eng/gcm/revelation-4.html)
 
-### 當代釋經
+### 麥克阿瑟 (John MacArthur)
 
-**約翰·麥克阿瑟 (John MacArthur)**：
+麥克阿瑟將約翰被提到天上的經歷，與保羅在哥林多後書所述的經歷並列，強調約翰所領受的獨特使命：
+
+> "But there was another who was taken to heaven, and that is John, and we find that occasion in chapter 4 of Revelation in our text. John not only was caught up into heaven but he was commanded to write it."
+>
+> 中譯：但還有另一位曾被帶到天上的人，就是約翰，我們在啟示錄第4章的經文中看見這一幕。約翰不僅被提到天上，他更被命令要把它寫下來。（66-16）
+> — John MacArthur, "A Trip to Heaven, Part 1" (gty.org, sermon 66-16)　[原文](https://www.gty.org/sermons/66-16/a-trip-to-heaven-part-1)
 
 麥克阿瑟指出，在啟示錄展開任何一項審判之前，約翰首先被帶到寶座前——這個次序本身就是一個宣告：一切即將發生的事，無論多麼可怕，都不會超出那位坐在寶座上者的主權範圍。
 
 > — John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*（大意整理，非逐字翻譯）
 
-**羅伯特·孟斯 (Robert Mounce)**：
+### 孟斯 (Robert Mounce)
 
 孟斯認為，二十四位長老將冠冕擲於寶座前的動作，是啟示錄中最深刻的敬拜圖像之一——真正的敬拜，總是以放下自己所擁有的尊榮為記號，而不是緊握不放。
 
 > — Robert Mounce, *The Book of Revelation* (NICNT)（大意整理，非逐字翻譯）
-
----
-
-## 聖詩默想 (Hymn Meditation)
-
-### Praise, My Soul, the King of Heaven
-
-*Henry Francis Lyte, 1834*
-
-> Angels, help us to adore Him;
-> Ye behold Him face to face;
-> Sun and moon, bow down before Him,
-> Dwellers all in time and space.
-
-二十四位長老把冠冕摘下放在寶座前——他們並不是不配戴，是看見了那位更配得的。默想：你手中最捨不得放下的那頂冠冕，若擺在寶座前，會不會反而第一次找到它的意義？
-
----
-
-
-## 三大資源深度整合 (Deep Integration: Three Core Resources)
 
 ### 麥克阿瑟深讀 (John MacArthur)
 
@@ -196,43 +170,42 @@ publisher: 三書精讀出版系統
 
 **敬拜聚焦於創造主權**：他提醒，4:11 的頌讚只講創造、未及救贖——那要留到第5章。敬拜的次序是先承認「萬物是因你的旨意被創造而有的」，這是一切後續審判合法性的根基：審判者本是萬有的主。
 
-> 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
+> 出處：John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*，參啟 4:1–11 的注釋（編者撮述）
 
-麥克阿瑟將約翰被提到天上的經歷，與保羅在哥林多後書所述的經歷並列，強調約翰所領受的獨特使命：
-
-> "But there was another who was taken to heaven, and that is John, and we find that occasion in chapter 4 of Revelation in our text. John not only was caught up into heaven but he was commanded to write it."
->
-> 中譯：但還有另一位曾被帶到天上的人，就是約翰，我們在啟示錄第4章的經文中看見這一幕。約翰不僅被提到天上，他更被命令要把它寫下來。（66-16）
-> — John MacArthur, "A Trip to Heaven, Part 1" (gty.org, sermon 66-16), https://www.gty.org/sermons/66-16/a-trip-to-heaven-part-1
-
-### 老弟兄查經：天上的寶座 (Ask the Elder Brother)
-
-**精義一句話**：在看見任何審判之前，先看見寶座——這是啟示錄教我們認識末世最重要的一課：一切從敬拜開始，不是從恐懼開始。
-
-**老弟兄這樣帶你讀**：
-
-- **找主句，濃縮全段**：這段沒有單一的動作句，而是一整幅「敬拜場景」的鋪陳——寶座（2-3節）、環繞寶座的敬拜群體（4-8節）、以及敬拜的內容（9-11節）。讀這段時，不要急著分析每個象徵的細節，先讓自己站在約翰的位置，單單「看見」這幅畫面所帶來的震撼與安穩。
-- **長老們把冠冕摘下、放在寶座前——你今天生命中最看重、最引以為傲的「冠冕」是甚麼？你願不願意也把它擺在寶座前？**
-- **四活物「晝夜不住地」讚美——這與你我禱告讚美常常「三分鐘熱度」形成強烈對比。是甚麼讓他們可以「不住」？**
-
-**整本聖經的連結**：以西結書1章的活物與輪子異象，是先知在被擄異地、看似神已離棄選民的絕望處境中所見的——神的寶座竟然出現在巴比倫河邊，宣告祂的同在不受地理與政治局勢限制。啟示錄4章的異象，正是向被羅馬帝國逼迫、看似神已遠離的七教會信徒，重複同一個信息：無論你身處何等黑暗的處境，天上的寶座依然穩固，神的同在從未挪移。另一條線索：以賽亞書6章先知蒙召的異象中，撒拉弗的三聖頌之後緊接著是「我看見自己嘴唇不潔」的認罪與潔淨——敬拜的異象，總是帶出對自己真實光景的省察。
-
-**讓話語住在裡面**：這個世代習慣先看新聞頭條、先感受局勢的震盪，才去想神在哪裡。啟示錄4章邀請我們調轉次序：先仰望寶座，再面對局勢。默想：我今天面對的焦慮或不安，如果先被帶到寶座前重新審視，會有甚麼不同？今天的實踐：在打開任何新聞或社群媒體之前，先用五分鐘默想「天上有門開了，寶座上有一位在掌權」。
-
-**你看見耶穌了嗎**：第4章雖然還沒有出現「羔羊」這個稱號（那要等到第5章），但長老們俯伏、摘冠冕敬拜的對象，正是那位配得一切榮耀權柄的主——透過這幅尚未展開救贖情節、卻已經滿有敬拜的畫面，你看見的，是一位配得萬有敬拜、且祂的敬拜配得從創造的事實本身就湧流出來的神。
-
-### 華人教會處境應用 (Application for the Chinese Church)
-
-- **面對局勢動盪時的次序**：華人信徒常身處政治、經濟局勢多變的處境（無論在原居地或海外），第4章提醒我們：面對不確定的世界局勢，屬靈的第一步不是分析局勢，而是仰望寶座。
-- **放下「面子」與成就的操練**：長老摘下冠冕獻在寶座前，對重視地位與成就肯定的華人文化，是一個具體而深刻的操練提醒：一切成就與榮譽，最終的意義在於能否被獻回給神。
 
 ---
 
-## 配詩 (Hymns & Psalms)
+## 詩篇回應 (Psalm Response)
+
+### 詩篇 93:1-2
+
+> ^1^耶和華作王！他以威嚴為衣穿上；耶和華以能力為衣，以能力束腰，世界就堅定，不得動搖。
+> ^2^你的寶座從太初立定；你從亙古就有。
+
+「你的寶座從太初立定」——第 4 章不是說寶座剛被設立，是說寶座從來就在。約翰看見的不是新聞，是實況。
+
+---
+
+## 聖詩默想 (Hymn Meditation)
+
+### Praise, My Soul, the King of Heaven
+
+*Henry Francis Lyte, 1834*
+
+> Angels, help us to adore Him;\
+> Ye behold Him face to face;\
+> Sun and moon, bow down before Him,\
+> Dwellers all in time and space.
+
+二十四位長老把冠冕摘下放在寶座前——他們並不是不配戴，是看見了那位更配得的。默想：你手中最捨不得放下的那頂冠冕，若擺在寶座前，會不會反而第一次找到它的意義？
+
+---
+
+## 延伸詩選 (Hymns & Psalms)
 
 **聖詩**：*Holy, Holy, Holy!*（聖哉！聖哉！聖哉！）——Reginald Heber（1826年）；這首聖詩直接取材自啟示錄4章的異象，是教會歷史上最廣為傳唱的敬拜詩歌之一。
 
-> Holy, holy, holy! Lord God Almighty! Early in the morning our song shall rise to thee;
+> Holy, holy, holy! Lord God Almighty! Early in the morning our song shall rise to thee;\
 > holy, holy, holy! merciful and mighty! God in three persons, blessed Trinity!
 >
 > — Reginald Heber (1826)
@@ -247,46 +220,21 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 老弟兄查經 · 深讀 (Going Deeper)
+## 老弟兄查經法 · 編者整理 (Guided Study)
 
 ### 全經連線 (Tracing It Through Scripture)
 
 以西結書1章、以賽亞書6章、但以理書7章與啟示錄4章，構成聖經中四段彼此呼應的「寶座異象」——分別出現在以色列被擄的絕境、先知蒙召傳講審判的起點、但以理面對外邦帝國更迭的處境，以及教會遭受羅馬逼迫的年代。編者提醒：這四段經文有一個共同的模式——每當神的百姓最需要被提醒「誰才是真正掌權者」的時刻，神就向祂的僕人展開寶座的異象；這教導我們一個重要的讀經功課：當我們面對看似失控的處境時，聖經給我們的第一個裝備，往往不是策略，而是異象——重新看見誰在掌權。
 
-### 提問式對話 (Let the Reader Speak)
+### 一起讀，一起想
 
-先問：如果今天你也能「上到這裡來」，看一眼天上的寶座，你猜想那會如何改變你此刻最焦慮的事？
-再問：二十四位長老把冠冕獻在寶座前——你生命中有沒有一樣「冠冕」，是你還沒有預備好獻上的？
-再問：四活物「晝夜不住地」讚美，你覺得是甚麼讓牠們能夠如此持續、不厭倦？
-先別讓我說——這段經文最讓你屏息、最想久久停留的一幅畫面是甚麼？
+長老原本坐在哪裡？當活物獻上感謝時，他們做了甚麼？第 11 節怎樣解釋這個動作？
 
-### 活在今天．AI時代 (Living It Today)
-
-演算法時代下，資訊與局勢的變化被無限放大、即時推播到每個人眼前，很容易讓人活在一種持續性的焦慮與不安之中。啟示錄4章邀請我們操練一種「逆向」的資訊次序：不是先被局勢牽動情緒，而是先仰望那位「昔在、今在、以後永在」的主，再回頭面對眼前的變動。
-
-### 今天的祭壇 (Today's Altar)
-
-今天具體做一件事：寫下（或說出）一項你目前最看重、最捨不得放下的「冠冕」（成就、名聲、掌控感），仿效長老的動作，把它具體地獻在神的寶座前。
-
----
-
-## 老弟兄精義 (The Distilled Key)
-
-在你看見任何一場風暴之前，先看見寶座——寶座從未空置，這是啟示錄留給每一個活在動盪世代之人最根本的裝備。
-
----
+\needspace{14\baselineskip}
 
 ## 生命應用 (Application)
 
-### 默想問題
-
-1. **仰望寶座的次序**：我面對困難或不安時，通常先分析局勢，還是先仰望神的主權？今天的異象如何挑戰我調整這個次序？
-
-2. **摘下冠冕的操練**：我生命中最看重、最引以為傲的「冠冕」是甚麼？我願意像長老一樣，把它獻在寶座前嗎？
-
-3. **不住的敬拜**：四活物「晝夜不住地」讚美，我今天的敬拜生活是持續而穩定的，還是斷斷續續、憑感覺而定？
-
-4. **創造本身的敬拜理由**：在還沒有數算神為我做過的恩典之前，我是否也能單單因祂是創造萬有的主，而向祂獻上敬拜？
+**今天的祭壇**　想起一件你引以為榮的成就。列出其中三樣你從神和他人領受的恩惠，為此獻上感謝。
 
 ### 禱告回應
 
@@ -295,20 +243,4 @@ publisher: 三書精讀出版系統
 > 求你光照我心裡還緊握不放的「冠冕」，賜我像長老一樣的心志，甘心把一切榮耀獻回給你。
 > 奉主耶穌基督的名禱告，阿們。
 
----
-
-## 反思問題 (Reflection Questions)
-
-1. 約翰在看見任何審判異象之前，先被帶去看見寶座——這個敘事次序，對我們今天面對世界的動盪，有甚麼具體的提醒？
-
-2. 四活物與二十四位長老所代表的，是受造界與蒙救贖群體的敬拜代表——這對我們理解「全體受造界都當敬拜神」這個真理，有甚麼幫助？
-
-3. 「聖哉、聖哉、聖哉」三聲疊呼與以賽亞書6章的呼應，如何幫助我們更深理解神聖潔的分量？
-
-4. 長老們把冠冕擲於寶座前的動作，對你今天看待自己的成就與尊榮，有甚麼挑戰？
-
-5. 在羅馬皇帝自稱「我們的主我們的神」的年代，這幅天上敬拜的異象對當時的信徒有何等實際的意義？這對我們今天面對世上各種要求效忠的勢力，有甚麼提醒？
-
----
-
-*本章研讀整合三方資源：老弟兄查經教導法、John MacArthur (gty.org)、Robert Mounce / G.K. Beale / Grant Osborne*
+**你看見耶穌了嗎？**　長老敬拜創造萬有的神。下一章，同一群長老俯伏在羔羊面前（5:8）。

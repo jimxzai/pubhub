@@ -352,7 +352,7 @@
 %% ============================================
 \makeatletter
 \def\@makechapterhead#1{%
-  \vspace*{15pt}%
+  \vspace*{6pt}%
   {\parindent \z@ \raggedright \normalfont
     \ifnum \c@secnumdepth >\m@ne
       \large\bfseries\color{ChapterBlue} \@chapapp\space \thechapter
@@ -362,25 +362,26 @@
     \interlinepenalty\@M
     \LARGE \bfseries\color{ChapterBlue} #1\par\nobreak
     \vskip 10pt
-    {\color{ScriptureGold}\rule{\linewidth}{0.6pt}}\vskip 1.5pt{\color{ScriptureGold}\rule{\linewidth}{0.6pt}}
+    {\color{ScriptureGold}\hrule height 0.6pt}
     \vskip 15pt
   }}
 \def\@makeschapterhead#1{%
-  \vspace*{15pt}%
+  \vspace*{6pt}%
   {\parindent \z@ \raggedright
     \normalfont
     \interlinepenalty\@M
     \LARGE \bfseries\color{ChapterBlue} #1\par\nobreak
     \vskip 8pt
-    {\color{ScriptureGold}\rule{\linewidth}{0.6pt}}\vskip 1.5pt{\color{ScriptureGold}\rule{\linewidth}{0.6pt}}
+    {\color{ScriptureGold}\hrule height 0.6pt}
     \vskip 15pt
   }}
 
-\renewcommand\section{\@startsection {section}{1}{\z@}%
+% Reserve room for the next subheading, table header or opening lines.
+\renewcommand\section{\Needspace{9\baselineskip}\@startsection {section}{1}{\z@}%
   {-2.5ex \@plus -0.5ex \@minus -.2ex}%
   {1.5ex \@plus.2ex}%
   {\normalfont\large\bfseries\color{ChapterBlue}}}
-\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+\renewcommand\subsection{\Needspace{5\baselineskip}\@startsection{subsection}{2}{\z@}%
   {-2ex\@plus -0.5ex \@minus -.2ex}%
   {1ex \@plus .2ex}%
   {\normalfont\normalsize\bfseries\color{CommentaryBrown}}}
@@ -390,11 +391,15 @@
   {\normalfont\normalsize\bfseries\color{TextGray}}}
 \makeatother
 
-% Number chapters only (book class default of 2 would print academic-style
-% decimal numbers like "9.6.1" on every ## and ### heading inside a chapter —
-% reads like a thesis, not a devotional study book. Chapter numbering itself
-% is handled separately in \@makechapterhead above and is unaffected by this.
-\setcounter{secnumdepth}{0}
+% Lessons supply their own numbering. Front matter and dividers are unnumbered.
+\setcounter{secnumdepth}{-1}
+\raggedbottom
+\usepackage{needspace}
+\newcommand{\StudyDay}[3]{%
+  \hyperref[study-#1]{\begin{minipage}[c]{0.154\linewidth}
+    \centering\includegraphics[width=0.79\linewidth]{figures/#2.jpg}\\[-1pt]
+    {\footnotesize\color{ChapterBlue} #3}%
+  \end{minipage}}}
 
 %% ============================================
 %% BLOCKQUOTE STYLING
@@ -459,92 +464,47 @@ $endif$
 \frontmatter
 \pagestyle{empty}
 
-% Front cover — full-bleed, light-on-dark — the true first page of the book
+% Anchor cover type to the physical trim, independent of running margins.
+\newcommand{\CoverLine}[2]{%
+  \node[inner sep=0pt,align=center,text=CoverCream] at ([yshift=-#1in]current page.north) {#2};}
+\newcommand{\CoverRule}[1]{%
+  \CoverLine{#1}{\color{CoverGoldBright}\rule{0.66in}{0.35pt}\hspace{7pt}\publishersmark[CoverGoldBright]\hspace{7pt}\rule{0.66in}{0.35pt}}}
 \CoverBackground
 \CoverBorder
-\begin{titlepage}
 \thispagestyle{empty}
-\color{CoverCream}
-\begin{center}
-\vspace*{1.1cm}
+\noindent\begin{tikzpicture}[remember picture,overlay]
+  \CoverLine{0.97}{\small\color{CoverGoldBright} 啟示錄研讀　·　2026 整編版}
+  \CoverLine{1.64}{\fontsize{41}{48}\selectfont\bfseries 我必快來}
+  \CoverLine{2.18}{\didotfont\fontsize{17}{20}\selectfont\itshape\color{CoverGoldBright} I Am Coming Quickly}
+  \CoverLine{4.99}{\includegraphics[height=4.97in]{figures/window-lamb.png}}
+  \CoverLine{7.93}{\Large\bfseries 持守你的冠冕}
+  \CoverLine{8.26}{\baskervillefont\itshape\color{CoverGoldBright} A Study of the Book of Revelation}
+  \CoverRule{8.62}
+  \CoverLine{8.98}{\footnotesize\color{CoverMuted} $author$　·　$publisher$}
+\end{tikzpicture}
+\clearpage
 
-\publishersmark[CoverGoldBright]
-
-\vspace{0.5cm}
-
-\fleuron[CoverGoldBright]\hspace{0.35cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.35cm}\fleuron[CoverGoldBright]
-
-\vspace{0.5cm}
-
-% Main title
-{\fontsize{34}{40}\selectfont\bfseries\color{CoverCream} 我必快來}\\[0.25cm]
-{\didotfont\large\itshape\color{CoverGoldBright} I Am Coming Quickly — The Revelation of Jesus Christ}
-
-\vspace{0.7cm}
-
-% Book title
-{\fontsize{22}{28}\selectfont\bfseries\color{CoverCream} 持守你的冠冕 · 啟示錄研讀}\\[0.2cm]
-{\baskervillefont\itshape\normalsize\color{CoverGoldBright} A Study of the Book of Revelation}
-
-\vspace{0.8cm}
-
-% Key verse — thin gold rule frame, reading light on dark
-\begin{minipage}{4.3in}
-\centering
-{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
-\vspace{0.35cm}
-\small\itshape\color{CoverCream}
-「我是阿拉法，我是俄梅戛，」主神說，\\
-「是昔在、今在、以後永在的全能者。」\\[0.2em]
-{\baskervillefont\footnotesize\color{CoverCream} "I am the Alpha and the Omega," says the Lord God,\\
-"who is and who was and who is to come, the Almighty."\\
-— Revelation 1:8}
-\vspace{0.35cm}
-{\color{CoverGoldBright}\rule{4.3in}{0.6pt}}
-\end{minipage}
-
-\vspace{0.75cm}
-
-% Core theme
-{\normalsize\color{CoverGoldBright}\bfseries 我必快來，你要持守你所有的，免得人奪去你的冠冕}\\[0.12cm]
-{\baskervillefont\itshape\footnotesize\color{CoverCream} "I am coming quickly; hold fast what you have, so that no one will take your crown" (Rev 3:11, NASB)}
-
-\vfill
-
-$if(author)$
-{\normalsize\color{CoverCream} $author$}\\[0.3cm]
-$endif$
-
-$if(publisher)$
-{\small\color{CoverCream} $publisher$}\\[0.15cm]
-$endif$
-
-$if(date)$
-{\small\color{CoverCream} $date$}
-$else$
-{\small\color{CoverCream} \today}
-$endif$
-
-\vspace{0.4cm}
-\fleuron[CoverGoldBright]\hspace{0.35cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.35cm}\fleuron[CoverGoldBright]
-
-\end{center}
-\end{titlepage}
-\cleardoublepage
-
-% Half-title page — classical publishing convention, deliberately spare
+% The original dawn plate introduces the reading paths.
 \thispagestyle{empty}
 \vspace*{\fill}
 \begin{center}
-\publishersmark
+{\fontsize{19}{25}\selectfont\bfseries\color{ChapterBlue} 我必快來}\\[0.12cm]
+{\baskervillefont\itshape\color{CommentaryBrown} I Am Coming Quickly}
 
-\vspace{0.5cm}
+\vspace{0.62cm}
+\includegraphics[width=3.85in]{figures/cover.jpg}
 
-{\fontsize{18}{22}\selectfont\color{ChapterBlue} 我必快來}\\[0.1cm]
-{\baskervillefont\itshape\small\color{LightGray} I Am Coming Quickly}
+\vspace{0.56cm}
+{\large 我必快來，你要持守你所有的，}\\[0.18cm]
+{\large 免得人奪去你的冠冕。}\\[0.22cm]
+{\small\color{CommentaryBrown} 啟示錄 3:11}
+
+\vspace{1.1cm}
+\publishersmark\\[0.38cm]
+{\small\hyperref[study-01]{從第一講開始}\quad · \quad\hyperref[reading-plan]{七週圖像讀經}\quad · \quad\hyperref[promises]{得勝的應許}}
 \end{center}
 \vspace*{\fill}
-\cleardoublepage
+\clearpage
 
 % Overview diagram page
 \thispagestyle{empty}
@@ -651,9 +611,9 @@ $endif$
 
 \vspace{0.5cm}
 
-{\footnotesize\color{LightGray} 「證明這事的說：『是了，我必快來！』阿們！主耶穌啊，我願你來！」--- 啟示錄 22:20}
+{\footnotesize\color{LightGray} 「證明這事的說：『是了，我必快來！』阿們！主耶穌阿，我願你來！」--- 啟示錄 22:20}
 \end{center}
-\cleardoublepage
+\clearpage
 
 % Dedication page
 \thispagestyle{empty}
@@ -678,15 +638,14 @@ every day of your watching is remembered in heaven.}
 
 \vspace{0.9cm}
 
-{\small\color{ScriptureGold} 我約翰就是你們的弟兄，和你們在耶穌的患難、國度、忍耐裡一同有分。}\\[0.15em]
-{\baskervillefont\footnotesize\itshape\color{LightGray} \textquotedblleft I, John, your brother and partner in the tribulation and the kingdom and the patient endurance that are in Jesus.\textquotedblright\ --- Revelation 1:9}
+{\small\color{ScriptureGold} 參啟示錄 1:9　·　Revelation 1:9}
 
 \vspace{0.8cm}
 
 \fleuron
 \end{center}
 \vspace*{\fill}
-\cleardoublepage
+\clearpage
 
 % Copyright page
 \thispagestyle{empty}
@@ -703,7 +662,7 @@ Copyright \copyright\ \the\year\ $if(author)$$author$$endif$\\
 All rights reserved.\\[0.8em]
 
 \textbf{聖經版本 / Bible Versions}\\
-中文：和合本修訂版 (RCUV)\\
+中文：和合本 (CUV 1919)\\
 English: New American Standard Bible (NASB)\\[0.8em]
 
 \textbf{主要參考資料 / Primary Sources}\\
@@ -721,7 +680,7 @@ Part of the Three Books Deep Reading Project.
 $endif$
 
 \end{flushleft}
-\cleardoublepage
+\clearpage
 
 % Table of contents — chapter-level only (book class default of 2 would
 % pull in every section/subsection from all 42 concatenated files, i.e.
@@ -729,114 +688,80 @@ $endif$
 % pages instead of a scannable chapter list).
 \setcounter{tocdepth}{0}
 \pagestyle{fancy}
-{\color{ChapterBlue}\tableofcontents}
-\cleardoublepage
+\renewcommand{\contentsname}{目錄　Contents}
+{\color{ChapterBlue}\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
 
 %% --------------------------------------------
 %% MAIN MATTER
 %% --------------------------------------------
+% Digital edition opens continuously, including the first recto after contents.
+\let\cleardoublepage\clearpage
 \mainmatter
 
 $body$
 
 %% --------------------------------------------
-%% CLOSING COLOPHON — kept separate and short on purpose; appears
-%% before the back cover so the back cover is the true final page
-%% --------------------------------------------
+%% Inside back cover. The seven links lead back to the letters.
 \backmatter
 \thispagestyle{empty}
 \pagestyle{empty}
+\phantomsection\label{promises}
+\pdfbookmark[0]{得勝者的七個應許 (Seven Promises)}{promises-toc}
+\newcommand{\Promise}[5]{%
+  \hyperref[study-#1]{\textbf{#2}} & #3\par{\small\itshape\baskervillefont\color{CommentaryBrown} #4} & {\small #5}\\[0.43cm]}
 \vspace*{\fill}
 \begin{center}
-\fleuron
+{\large\itshape\color{CommentaryBrown} ὁ νικῶν}\\[0.28cm]
+{\LARGE\bfseries\color{ChapterBlue} 得勝者的七個應許}\\[0.18cm]
+{\baskervillefont\itshape\color{CommentaryBrown} Seven Promises to the One Who Conquers}
 
-\vspace{1cm}
+\vspace{0.65cm}
+{\small 點選教會的名字，回到那封信。主所賜的，怎樣回答他們的難處？}
 
-{\itshape\normalsize\color{CommentaryBrown} 你儆醒等候了嗎？}\\[0.3em]
-{\baskervillefont\itshape\small\color{LightGray} Are you watching and waiting?}
+\vspace{0.48cm}
+\begin{tabular}{@{}lp{3.20in}r@{}}
+\Promise{03}{以弗所}{吃生命樹的果子}{Eat of the tree of life}{2:7}
+\Promise{04}{士每拿}{不受第二次死的害}{Be unharmed by the second death}{2:11}
+\Promise{05}{別迦摩}{得隱藏的嗎哪和寫著新名的白石}{Receive hidden manna and a white stone}{2:17}
+\Promise{06}{推雅推喇}{得權柄制伏列國，得著晨星}{Receive authority over the nations and the morning star}{2:26–28}
+\Promise{07}{撒狄}{穿白衣，名字留在生命冊上}{Wear white and keep a place in the book of life}{3:5}
+\Promise{08}{非拉鐵非}{作神殿中的柱子}{Become a pillar in the temple of God}{3:12}
+\Promise{09}{老底嘉}{與主同坐寶座}{Sit with Christ on his throne}{3:21}
+\end{tabular}
 
-\vspace{1.4cm}
+\publishersmark\\[0.4cm]
+{\itshape\color{CommentaryBrown} 你儆醒等候了嗎？}\\[0.08cm]
+{\baskervillefont\itshape\small Are you watching and waiting?}
 
-{\footnotesize\color{LightGray} Three Books Deep Reading \& Publishing}\\
-{\footnotesize\color{LightGray} 三書精讀出版系統}
-
-\vspace{0.3cm}
-
-{\footnotesize\color{LightGray} Soli Deo Gloria --- 唯獨榮耀神}
+\vspace{0.7cm}
+{\footnotesize 三書精讀出版系統　·　Soli Deo Gloria}
 \end{center}
 \vspace*{\fill}
 \clearpage
 
-%% --------------------------------------------
-%% BACK COVER — full-bleed, light-on-dark, mirrors the front cover;
-%% the true final page of the book
-%% --------------------------------------------
+%% The river flows from the city on the final page.
 \CoverBackground
 \CoverBorder
 \thispagestyle{empty}
-\pagestyle{empty}
-\color{CoverCream}
-\vspace*{0.4cm}
-\begin{center}
-{\Large\itshape\color{CoverGoldBright} $if(backcover-symbol)$$backcover-symbol$$else$ὁ νικῶν$endif$}\\[0.1cm]
-{\itshape\small\color{CoverMuted} {\baskervillefont "The One Who Conquers"} · 得勝的——全書貫穿的呼召}
-
-\vspace{0.4cm}
-
-\fleuron[CoverGoldBright]\hspace{0.25cm}{\color{CoverGoldBright}\rule{1.8in}{0.4pt}}\hspace{0.25cm}\fleuron[CoverGoldBright]
-
-\vspace{0.4cm}
-
-{\large\bfseries\color{CoverCream} 關於本書}\qquad{\baskervillefont\itshape\large\color{CoverGoldBright} About This Book}
-
-\vspace{0.4cm}
-
-\begin{minipage}{5in}
-\small\color{CoverCream}
+\noindent\begin{tikzpicture}[remember picture,overlay]
+  \CoverLine{1.12}{\Large\bfseries 從羔羊的書卷，到聖城的河邊}
+  \CoverLine{1.53}{\baskervillefont\itshape\large\color{CoverGoldBright} From the Sealed Scroll to the River of Life}
+  \CoverLine{3.98}{\includegraphics[height=4.27in]{figures/window-city.png}}
+  \CoverLine{6.98}{\begin{minipage}{4.92in}
+    \setlength{\parindent}{0pt}\color{CoverCream}
 $if(backcover)$
-$backcover$
+    $backcover$
 $else$
-本書逐段研讀啟示錄全書二十二章，以漸進啟示的終點為視角，整合老弟兄查經教導法、John MacArthur 逐節解經講道（gty.org）、以及 G.K. Beale、Robert Mounce、Grant Osborne 等當代學者的解經洞見。全書貫穿透視人性、出路何在、神的計劃、宇宙爭戰四大主題，從榮耀基督的異象、七教會的呼召，經過印、號、碗的審判，直到巴比倫傾覆、基督再來、千年國度，終於新天新地與新耶路撒冷。
+    約翰哭了。天上、地上，找不到一位配展開書卷的。長老告訴他，獅子已經得勝。他抬眼一看，站在寶座前的卻是一隻羔羊。
 
-{\baskervillefont\color{CoverCream}\lettrine[lines=3,findent=2pt,nindent=2pt]{\color{CoverGoldBright}A}{}\ chapter-by-chapter study of all twenty-two chapters of Revelation, read as the culmination of progressive revelation, integrating the Elder Brother's Bible teaching, John MacArthur's verse-by-verse exposition (gty.org), and the exegetical insight of G.K. Beale, Robert Mounce, and Grant Osborne --- witnessing the completion of God's eternal plan and the final consummation of faith, hope, and love at the marriage supper of the Lamb.}
+    \smallskip
+    三十五幅圖，七週讀完啟示錄。從拔摩島到新耶路撒冷，跟著約翰聽，跟著他看。讀到河邊，你會怎樣回答那聲邀請？
 $endif$
-\end{minipage}
-
-\vspace{0.4cm}
-
-{\small\bfseries\color{CoverCream} 得勝者的七個應許}\qquad{\baskervillefont\itshape\small\color{CoverGoldBright} Seven Promises to the One Who Conquers}
-
-\vspace{0.3cm}
-
-\begin{minipage}{4.7in}
-\small\color{CoverCream}
-\begin{tabular}{@{}cp{3.4in}l@{}}
-以弗所 & 吃生命樹的果子 \textit{\baskervillefont\color{CoverCream} Eat of the tree of life} & {\tiny\color{CoverMuted} 2:7}\\[0.25em]
-士每拿 & 不受第二次死的害 \textit{\baskervillefont\color{CoverCream} Not be hurt by the second death} & {\tiny\color{CoverMuted} 2:11}\\[0.25em]
-別迦摩 & 賜隱藏的嗎哪和白石 \textit{\baskervillefont\color{CoverCream} Hidden manna and a white stone} & {\tiny\color{CoverMuted} 2:17}\\[0.25em]
-推雅推喇 & 得權柄制伏列國 \textit{\baskervillefont\color{CoverCream} Authority over the nations} & {\tiny\color{CoverMuted} 2:26-28}\\[0.25em]
-撒狄 & 穿白衣，名字在生命冊上 \textit{\baskervillefont\color{CoverCream} Clothed in white, name in the book of life} & {\tiny\color{CoverMuted} 3:5}\\[0.25em]
-非拉鐵非 & 作殿中的柱子 \textit{\baskervillefont\color{CoverCream} A pillar in the temple of God} & {\tiny\color{CoverMuted} 3:12}\\[0.25em]
-老底嘉 & 與主同坐寶座 \textit{\baskervillefont\color{CoverCream} Sit with Christ on his throne} & {\tiny\color{CoverMuted} 3:21}\\
-\end{tabular}
-\end{minipage}
-
-\vspace{0.4cm}
-
-{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
-
-\vspace{0.25cm}
-
-{\normalsize\itshape\color{CoverCream} 證明這事的說：是了，我必快來！}\\
-{\baskervillefont\footnotesize\itshape\color{CoverMuted} "Yes, I am coming quickly." --- Revelation 22:20}
-
-\vspace{0.25cm}
-
-{\color{CoverGoldBright}\rule{2.3in}{0.6pt}}
-
-\vspace{0.35cm}
-
-{\footnotesize\color{CoverMuted} \S\ Revelation Edition v1.0 \S\ 2026 \S}
-\end{center}
-
+  \end{minipage}}
+  \CoverRule{7.91}
+  \CoverLine{8.29}{\large\bfseries 阿們！主耶穌阿，我願你來！}
+  \CoverLine{8.64}{\baskervillefont\itshape\color{CoverGoldBright} Come, Lord Jesus. \enspace · \enspace 啟示錄 22:20}
+  \CoverLine{9.08}{\footnotesize\color{CoverMuted} 和合本 1919　·　NASB 1995　·　七週讀經計劃}
+\end{tikzpicture}
 \end{document}

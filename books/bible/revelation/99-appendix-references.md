@@ -42,7 +42,7 @@ publisher: 三書精讀出版系統
 
 1990年代初至2000年代初逐節講畢全書，sermon編號66-1至66-87，收於 gty.org。每篇講道對應的經文範圍已於下載時一併記錄（見 `.sources/gty-sermon-index.txt`）。
 
-**取得**：`gty.org/sermons/66-<N>/<slug>`，各章依所論經文範圍取得對應編號之逐字講章全文，已存為純文字檔 `.sources/gty-cache/gty-66-<N>.txt`，供 `scripts/verify-sermon-quotes.py` 逐句核對。除「歷代注疏」中的逐字引句外，各章「當代釋經／三大資源深度整合」一節仍保留麥克阿瑟新約注釋（*The MacArthur New Testament Commentary: Revelation 1-11* 及 *Revelation 12-22*）的要旨整理，該部分**未逐字核對**，已在各章正文中如實標明「大意整理，非逐字翻譯」。
+**取得**：`gty.org/sermons/66-<N>/<slug>`，各章依所論經文範圍取得對應編號之逐字講章全文，已存為純文字檔 `.sources/gty-cache/gty-66-<N>.txt`，供 `scripts/verify-sermon-quotes.py` 逐句核對。除「歷代注疏」中的逐字引句外，各章「當代釋經／麥克阿瑟深讀」一節仍保留麥克阿瑟新約注釋（*The MacArthur New Testament Commentary: Revelation 1-11* 及 *Revelation 12-22*）的要旨整理，該部分**未逐字核對**，已在各章正文中如實標明「大意整理，非逐字翻譯」。
 
 ## 三、聖經版本與核對方式
 
@@ -52,7 +52,7 @@ publisher: 三書精讀出版系統
 
 ## 四、引文的核校與其限度
 
-本書帶引號的每一句摩根與麥克阿瑟引句，均以上列來源的下載全文為據，經 `scripts/verify-citations.py`（摩根）與 `scripts/verify-sermon-quotes.py`（麥克阿瑟）逐句機器核對，2026年9月核對結果為全數 35 章、共 35 條摩根引句、35 條以上麥克阿瑟講道引句，逐字相符（verbatim OK / OK），零 DRIFT、零 MISS（卷末專題三章另計，見下文）。教父期與改革宗時期（愛任紐、奧古斯丁、布靈格等）之段落，除另有註明出處查證者外，屬編者依其著作要旨所作之中文撮述，非逐字翻譯，已於各章「歷代注疏」節首以體例說明標示。
+本書帶引號的每一句摩根與麥克阿瑟引句，均以上列來源的下載全文為據，經 `scripts/verify-citations.py`（摩根）與 `scripts/verify-sermon-quotes.py`（麥克阿瑟）逐句機器核對，2026年9月核對結果為全數 35 章、共 35 條摩根引句、35 條以上麥克阿瑟講道引句，逐字相符（verbatim OK / OK），零 DRIFT、零 MISS（卷末專題三章另計，見下文）。教父期與改革宗時期（愛任紐、奧古斯丁、布靈格等）之段落，除另有註明出處查證者外，屬編者依其著作要旨所作之中文撮述，非逐字翻譯，體例見卷末〈參考資料與引文體例〉。
 
 卷末專題〈主必再來〉（15b）載奧古斯丁《上帝之城》第二十卷一章的一條、〈最後的審判〉（15c）載十四章、十五章的兩條，共三條逐字引文（英譯 Marcus Dods，公有領域，`newadvent.org/fathers/120120.htm`）；這三條已核對為逐字相符（其餘各章的教父段落未經此核對，仍依上文所述為要旨撮述）；原文存為 `.sources/augustine-city-of-god-xx.txt`，以 `scripts/verify-citations.py books/bible/revelation --heading 奧古斯丁 --source books/bible/revelation/.sources/augustine-city-of-god-xx.txt` 核對為逐字相符。第十二章（12b）所述奧古斯丁一節仍為要旨撮述，非逐字。卷末專題〈神的旨意〉（15a）另載奧古斯丁《信望愛手冊》（Enchiridion）102 章一條逐字引文（英譯 J. F. Shaw，公有領域，`newadvent.org/fathers/1302.htm`；原文存為 `.sources/augustine-enchiridion.txt`），以 `scripts/verify-citations.py books/bible/revelation --heading 奧古斯丁 --source books/bible/revelation/.sources/augustine-enchiridion.txt` 核對為逐字相符。
 
@@ -70,4 +70,4 @@ publisher: 三書精讀出版系統
 
 **逐字引用（每章至少一句加引號、可逐字核對）**：第1章、第2章、第3章、第4章、第5章、第6章、第7章、第8章、第9章、第10章、第11章、第12章、第13章、第14章、第15章（全書14個書內章號與卷末專題章皆載有逐字引句）。
 
-**要旨綜述的章**：（無——全書皆載有逐字引句；惟「三大資源深度整合」一節的麥克阿瑟新約注釋整理，性質為大意整理，見上文第二節說明）。
+**要旨綜述的章**：（無——全書皆載有逐字引句；惟「麥克阿瑟深讀」一節的麥克阿瑟新約注釋整理，性質為大意整理，見上文第二節說明）。

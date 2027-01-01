@@ -6,7 +6,7 @@ date: 2026年8月
 publisher: 三書精讀出版系統
 ---
 
-# 最後的審判：基督臺、白色大寶座、兩卷冊 (The Last Judgment: The Judgment Seat of Christ, the Great White Throne, and Two Books)
+# 最後的審判：基督臺、白色大寶座、兩卷冊 (The Last Judgment: The Judgment Seat of Christ, the Great White Throne, and Two Books) {#topic-c}
 
 啟示錄 20:11-15；21:8, 27；22:11-15；並 約 5:22-29；太 25:31-46；羅 14:10-12；林前 3:12-15；林後 5:10
 
@@ -123,7 +123,7 @@ publisher: 三書精讀出版系統
 
 兩件事要分清：
 
-1. **「永火」原是「為魔鬼和他的使者所預備的」**（太 25:41；啟示錄的「火湖」與它同指，見 20:10, 14）——不是為人預備的。經文也沒有把人進去的原因縮成一句話：太 25 以不肯愛「這弟兄中一個最小的」為據（25:45），啟 21:8 列出膽怯的、不信的、說謊話的等等，啟 20:15 則以名字不在生命冊上為據。
+1. **「永火」原是「為魔鬼和他的使者所預備的」**（太 25:41；啟示錄的「火湖」與它同指，見 20:10, 14）——不是為人預備的。經文也沒有把人進去的原因縮成一句話：太 25 以不肯愛「這弟兄中一個最小的」為據（太 25:45），啟 21:8 列出膽怯的、不信的、說謊話的等等，啟 20:15 則以名字不在生命冊上為據。
 2. **歷代教會主流**把「永刑」理解為永遠的、有意識的刑罰（太 25:46 的「永刑」與「永生」用同一個形容詞）；也有認真的福音派學者讀為最終的毀滅（條件永生論）。**本書採歷代教會主流的讀法，也承認這一點上有不同的看法。**
 
 不論你站哪一邊，這一節的重量沒有改變：**這是經文裏最嚴肅的一段，不是用來滿足好奇，也不是用來嚇人的，是用來叫人現在就回頭的。**
@@ -168,14 +168,14 @@ publisher: 三書精讀出版系統
 > "We see God, absolutely, but we see God in the form of Jesus Christ."
 >
 > 中譯：我們看見的確實是神，但是我們看見的是以耶穌基督的樣式顯明的神。（66-77）
-> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
+> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77)　[原文](https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1)
 
 這與本章依約 5:22 的讀法一致；仍是讀法，不是 20:11 自己的宣告。要注意，他先說坐在寶座上的確實是神，再說這位神是在基督裏顯明的，並沒有否認父神坐在寶座上。同一篇講道裏，他把信徒與白色大寶座分開，這是他所屬的時代論前千禧年傳統的排法（他的排法含教會已被提；歷史前千禧年派在被提的時間上另有讀法，本書立場見〈啟示錄的位置〉）：
 
 > "We're not going to stand before the great white throne judgment. We've already been to the bema seat, received our rewards, gone into our glorified form."
 >
 > 中譯：我們不會站在白色大寶座的審判前。我們已經到過基督臺前，領了賞賜，進入了榮耀的形體。（66-77）
-> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77), https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1
+> — John MacArthur, "Man's Last Day in God's Court, Part 1" (gty.org, sermon 66-77)　[原文](https://www.gty.org/sermons/66-77/mans-last-day-in-gods-court-part-1)
 
 無千禧年派不會這樣排次序（他們把這些讀為同一個末日審判），見本章第三節；但雙方都守住同一件事：**信的人「不至於定罪」（約 5:24），審判臺前站的是基督。**
 
@@ -189,7 +189,7 @@ publisher: 三書精讀出版系統
 > "Beyond these words it is impossible to go in speculation, of hope or despair. Whatever that final sentence may mean, it is the sentence of Him who occupies the Great White Throne."
 >
 > 中譯：這些話之外，不論以盼望或絕望的心去推測，都無從再往前。無論那最後的判決是甚麼意思，它都是坐在白色大寶座上的那一位所下的判決。
-> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄20章, https://www.studylight.org/commentaries/eng/gcm/revelation-20.html
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄20章　[原文](https://www.studylight.org/commentaries/eng/gcm/revelation-20.html)
 
 這裏的「這些話」，指的是經文所說的死亡與陰間被扔入火湖，以及他自己剛下的那一句詮釋。這與第六節的態度相合：**經文說了甚麼就說到那裏，判決的主是誰，比判決的細節更要緊。**
 
@@ -203,14 +203,14 @@ publisher: 三書精讀出版系統
 > "By those books, then, which he first mentioned, we are to understand the sacred books old and new, that out of them it might be shown what commandments God had enjoined; and that book of the life of each man is to show what commandments each man has done or omitted to do."
 >
 > 中譯：他最先提到的那些案卷，我們要理解為新舊約聖經，好從其中顯明神吩咐了甚麼誡命；而那「各人生命的冊」，是要顯明各人行了或沒有行甚麼誡命。
-> — Augustine, *City of God*, Book XX, Ch. 14 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
+> — Augustine, *City of God*, Book XX, Ch. 14 (trans. Marcus Dods)　[原文](https://www.newadvent.org/fathers/120120.htm)
 
 第三樣，也就是 20:15 的生命冊，他在下一章另作解釋：
 
 > "This book is not for reminding God, as if things might escape Him by forgetfulness, but it symbolizes His predestination of those to whom eternal life shall be given."
 >
 > 中譯：這冊子不是為了提醒神，彷彿事情會因遺忘而從祂手中溜走；它所象徵的，是祂對那些要得永生之人的預定。
-> — Augustine, *City of God*, Book XX, Ch. 15 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
+> — Augustine, *City of God*, Book XX, Ch. 15 (trans. Marcus Dods)　[原文](https://www.newadvent.org/fathers/120120.htm)
 
 這是奧古斯丁的讀法，不是經文的直述。他在同一章的下一句接著說，那不會出錯的預知，就是生命冊，名字寫在其中，就是被預先知道的。其他傳統對生命冊的理解並不一致，本書不替它們定案。對本章的用處是（這是編者的讀法，不是奧古斯丁所言）：**若照他的解釋，20:15 的冊子是神自己的預知，那麼最後的根據在神，不在人的記錄。**
 

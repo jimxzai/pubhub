@@ -6,7 +6,7 @@ date: 2026年8月
 publisher: 三書精讀出版系統
 ---
 
-# 主必再來：從橄欖山到「我願你來」 (The Lord Will Come: From the Mount of Olives to "Come, Lord Jesus")
+# 主必再來：從橄欖山到「我願你來」 (The Lord Will Come: From the Mount of Olives to "Come, Lord Jesus") {#topic-b}
 
 啟示錄 1:7；3:3, 11；16:15；22:7, 12, 17, 20；並 太 24:36-44；徒 1:9-11；帖前 4:16-18；彼後 3:3-10
 
@@ -151,7 +151,7 @@ publisher: 三書精讀出版系統
 > "That, therefore, which the whole Church of the true God holds and professes as its creed, that Christ shall come from heaven to judge quick and dead, this we call the last day, or last time, of the divine judgment."
 >
 > 中譯：因此，真神的整個教會所持守、所宣認為信條的——基督要從天上降臨，審判活人死人——我們就稱它為神審判的末日，或末後的時候。
-> — Augustine, *City of God*, Book XX, Ch. 1 (trans. Marcus Dods), https://www.newadvent.org/fathers/120120.htm
+> — Augustine, *City of God*, Book XX, Ch. 1 (trans. Marcus Dods)　[原文](https://www.newadvent.org/fathers/120120.htm)
 
 這是奧古斯丁對他那個時代教會的描述，不是本書替歷代教會作的統計。它與本章第六節第 1、5 條相合，這一點是編者的對照。
 
@@ -164,7 +164,7 @@ publisher: 三書精讀出版系統
 > "Six times in the book of Revelation that is stated. Six times. Twice it is a warning. In chapter 2, verses 5 and 16, He is coming quickly with judgment on His mind. Four times it is a promise."
 >
 > 中譯：這話在啟示錄裏說了六次。六次。有兩次是警告：第二章五節和十六節，祂帶著審判的心思快快地來。有四次是應許。（66-85）
-> — John MacArthur, "The Believer's Immediate Response to Christ's Imminent Return" (gty.org, sermon 66-85), https://www.gty.org/sermons/66-85/the-believers-immediate-response-to-christs-imminent-return
+> — John MacArthur, "The Believer's Immediate Response to Christ's Imminent Return" (gty.org, sermon 66-85)　[原文](https://www.gty.org/sermons/66-85/the-believers-immediate-response-to-christs-imminent-return)
 
 兩個數字都對，數的東西不同：和合本 2:5 沒有「快」字，2:16 作「快臨到」，所以逐字數「我必快來」是四次；麥克阿瑟把 2:5、2:16 也算進去，是六次。**共同的重點是：先有對教會的警告，後有給等候者的應許——與本章第三節的分法大致相近，只是切法不同。**
 
@@ -178,7 +178,7 @@ publisher: 三書精讀出版系統
 > "The word 'quickly' might with accuracy be rendered 'suddenly.'"
 >
 > 中譯：「快」這個字，不妨準確地譯作「忽然」。
-> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄22章, https://www.studylight.org/commentaries/eng/gcm/revelation-22.html
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄22章　[原文](https://www.studylight.org/commentaries/eng/gcm/revelation-22.html)
 
 這是他對該字的譯法，本書不替希臘文定案。他自己把這句宣告連到讓領受這啟示的人時刻警醒。它與本章第二節「像賊一樣」的「不知道時間」、第四節對「快」的討論相合；這些連結是本書的，不是摩根的。**「快」未必是時間表上的近，也可以是忽然。**
 

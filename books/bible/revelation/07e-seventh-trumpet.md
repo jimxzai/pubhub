@@ -6,37 +6,44 @@ date: 2026年7月
 publisher: 三書精讀出版系統
 ---
 
-# 第七號：世上的國成了主的國 (The Seventh Trumpet: The Kingdom of the World Becomes the Lord's)
+# 第七號：世上的國成了主的國 (The Seventh Trumpet: The Kingdom of the World Becomes the Lord's) {#study-19}
 
-啟示錄 11:15-19
+啟示錄 11:15-19　[第 11 章中英對讀](https://www.ai-eden.com/bible/revelation/11?t=CUV,NASB1995&cols=2)
 
-**經文核對**：[ai-eden.com/bible/revelation/11](https://www.ai-eden.com/bible/revelation/11?t=CUV,NASB&cols=2)
+**全書座標**　卷四 · 審判與保守　／　第 19 講　[圖索引](#reading-plan)
 
-## 基督焦點 (Christ at the Center)
+```{=latex}
+\begin{center}
+```
 
-> **全書座標**：第七號吹響，「世上的國成了我主和主基督的國」——全書第四步「審判與保守」在此正式完結，下一卷隨即揭開幔子後的宇宙爭戰。
+![一位天使吹號，雲間顯出敞開的殿。](figures/07e-seventh-trumpet.jpg){width=2.52in}
 
-七號吹到最後一聲，天上沒有再降下一個新的災禍，而是響起一句宣告：「世上的國成了我主和主基督的國；他要作王，直到永永遠遠。」這是全書的一個高峰——不是審判的高峰，而是掌權的高峰。二十四位長老立刻俯伏敬拜，不是因為看見了毀滅，而是因為看見了那早已屬於基督、如今被公開宣告的王權終於臨到。這節經文濃縮了啟示錄的核心信息：世界的歷史，無論表面上如何被列國、掌權者所左右，最終的主權，從創世以來就屬於那位「昔在、今在」的主和祂的基督。
+```{=latex}
+{\small\bfseries\color{CommentaryBrown} 第七號響，天上的殿開了}\quad {\small 啟 11:15–19}
 
----
+\end{center}
+```
+
+**基督焦點**　第七位天使吹號。地上列國發怒，天上長老卻離開座位，俯伏感謝神。最後，在閃電雷聲之間，約翰看見殿中的約櫃。
+
+\smallskip
 
 ## 配詩 (Opening Hymn)
 
-> **Jesus Shall Reign Where'er the Sun**
+> **Jesus Shall Reign Where'er the Sun**\
 > *Isaac Watts, 1719 (from Psalm 72)*
 >
-> Jesus shall reign where'er the sun
-> Does his successive journeys run;
-> His kingdom stretch from shore to shore,
+> Jesus shall reign where'er the sun\
+> Does his successive journeys run;\
+> His kingdom stretch from shore to shore,\
 > Till moons shall wax and wane no more.
 >
-> 日光所照之處，耶穌必掌權，
-> 日復一日運行不息；
-> 祂的國度從此岸到彼岸，
+> 日光所照之處，耶穌必掌權，\
+> 日復一日運行不息；\
+> 祂的國度從此岸到彼岸，\
 > 直到月亮不再盈虧。
 
----
-
+\clearpage
 
 ## 經文 (Scripture)
 
@@ -56,13 +63,11 @@ publisher: 三書精讀出版系統
 
 ## 背景 (Context)
 
-### 歷史背景
+### 第七聲之後的歌
 
-第七號標誌著七號審判序列的正式完結，但耐人尋味的是：經文並未描述一個具體的新災禍，而是直接跳到宣告與敬拜。這種手法在啟示錄中反覆出現（七印、七號、七碗序列都有類似的「提前總結」現象），提醒讀者：啟示錄的敘事不是嚴格的線性時間表，而是同一組事件從不同角度、反覆重述的交響樂式結構。第七號的內容，實際上預告了19-20章基督再來與最終得勝的完整場景——是整卷書後半部的縮影與序曲。
+第六號以後的插段結束了（11:14）。第七號一響，約翰先記下天上宣告的話，接著才寫長老的回應和殿開的景象。
 
-### 文學結構
-
-長老們的頌讚（17-18節）在結構上呼應詩篇2篇——「外邦爲甚麼爭鬧？萬民為甚麼謀算虛妄的事？世上的君王一齊起來，臣宰一同商議，要敵擋耶和華並他的受膏者」（詩2:1-2），而詩篇2篇的結局正是：耶和華在天上發笑，並宣告祂所立的王必治理列國。約翰在此引用並應驗了這段古老的詩篇——「外邦發怒，你的忿怒也臨到了」直接呼應詩篇2篇的張力與解決。19節「殿中現出他的約櫃」是啟示錄中約櫃唯一一次出現，象徵神與祂百姓所立之約的信實與同在，即使聖殿早已被毀（主後70年），神與祂百姓的約仍然堅立在天上，永不動搖。
+詩篇 2:1–6 描寫列國聚集，敵擋神和祂所立的王。第七號響起時，列國仍在發怒，長老卻為神掌權獻上感謝（11:17–18）。
 
 ---
 
@@ -103,25 +108,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 詩篇回應 (Psalm Response)
-
-### 詩篇 47:1-4
-
-> ^1^（可拉後裔的詩，交與伶長。）萬民哪，你們都要拍掌！要用誇勝的聲音向神呼喊！
-> ^2^因為耶和華至高者是可畏的；他是治理全地的大君王。
-> ^3^他叫萬民服在我們以下，又叫列邦服在我們腳下。
-> ^4^他為我們選擇產業，就是他所愛之雅各的榮耀。（細拉）
-
-「他是治理全地的大君王」——第七號吹響時天上大聲說「世上的國成了我主和主基督的國」(11:15)。詩篇 47 篇是提前唱出來的同一句話。
-
----
-
-
 ## 歷代注疏 (Historical Commentary)
-
-> **體例說明**：教父與改革宗一節為解經者**立場的綜述**，不加引號、不作逐字引用；
-> 凡加引號並附英文原文者，均為**逐字引文**，已與原著或逐字講道稿核校，
-> 中譯附於原文之後。各條出處與核校方式，見卷末《附錄：參考資料》。
 
 ### 教父時期
 
@@ -146,7 +133,7 @@ publisher: 三書精讀出版系統
 > "Voices in heaven declare that the rule of the world has been taken over by God and His Christ. The occasion gives cause for profoundest thankfulness, and the elders in the presence of the Supreme Royalty fall on their faces and worship."
 >
 > 中譯：天上的聲音宣告，世界的統治權已被神和祂的基督接管。這場合帶來至深的感恩，長老們在至尊王權面前俯伏敬拜。
-> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄11章, https://www.studylight.org/commentaries/eng/gcm/revelation-11.html
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄11章　[原文](https://www.studylight.org/commentaries/eng/gcm/revelation-11.html)
 
 ### 麥克阿瑟 (John MacArthur)
 
@@ -155,43 +142,19 @@ publisher: 三書精讀出版系統
 > "Now I want you to notice how it is formulated in the Greek language. 'The kingdom of the world has become.' Now that is a very important way to express something. It is what has been called proleptic aorist, that's sort of a technical term. But it means something in the future is so sure that it can be spoken of as if it has already happened, as if it has already happened."
 >
 > 中譯：我要你們留意這句話在希臘原文的語法構造。「世上的國成了」——這是一種表達方式，被稱為「預期式簡單過去時」(proleptic aorist)，這是個專門術語。但它的意思是：將來的事極其確定，以致可以用「已經發生」的語氣來說，就好像它已經發生了一樣。（sermon 66-39）
-> — John MacArthur, "The Seventh Trumpet, Part 1" (gty.org, sermon 66-39), https://www.gty.org/sermons/66-39/the-seventh-trumpet-part-1
+> — John MacArthur, "The Seventh Trumpet, Part 1" (gty.org, sermon 66-39)　[原文](https://www.gty.org/sermons/66-39/the-seventh-trumpet-part-1)
 
-### 當代釋經
-
-**約翰·麥克阿瑟 (John MacArthur)**：
+### 麥克阿瑟的注釋
 
 麥克阿瑟認為，第七號的宣告是整本啟示錄的樞紐——它向前總結了神對抗一切悖逆祂的勢力的計劃，也向後預告了基督再來、建立祂公開國度的最終場景；這不是又一個災禍，而是得勝的宣告。
 
 > — John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*（大意整理，非逐字翻譯）
 
-**G.K.畢爾 (G.K. Beale)**：
+### 畢爾 (G.K. Beale)
 
 畢爾在他的注釋中指出，「世上的國成了我主和主基督的國」這句宣告使用單數形式的「國」，暗示所有地上分裂、彼此爭戰的列國，最終將被視為一個統一的整體，全部臣服在基督普世的王權之下。
 
 > — G.K. Beale, *The Book of Revelation* (NIGTC)（大意整理，非逐字翻譯）
-
----
-
-## 聖詩默想 (Hymn Meditation)
-
-### Come, Thou Almighty King
-
-*Anonymous, c. 1757*
-
-> Come, Thou almighty King,
-> Help us Thy name to sing,
-> Help us to praise:
-> Father all glorious,
-> O'er all victorious,
-> Come and reign over us, Ancient of Days.
-
-韓德爾把 11:15 譜成《哈利路亞大合唱》時，用的是完成式的語氣：不是「將要成為」，是「成了」。默想：天上宣告國度更替，用的是過去式；地上的爭戰卻還沒打完——這正是信心站立的位置。
-
----
-
-
-## 三大資源深度整合 (Deep Integration: Three Core Resources)
 
 ### 麥克阿瑟深讀 (John MacArthur)
 
@@ -201,36 +164,45 @@ publisher: 三書精讀出版系統
 
 **約櫃顯現**：11:19 天上的殿開了，約櫃顯露——被擄以來從人間消失的約櫃，原來在天上。他讀作立約信實的宣言：神未曾一刻忘記他與百姓所立的約，第七號的終局正是守約的高峰。
 
-> 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
-
-### 老弟兄查經：第七號的宣告 (Ask the Elder Brother)
-
-**精義一句話**：基督作王從來不是「將要」發生的事，而是「已經」確立、只等末世公開彰顯的事實——今天的紛亂，不能改變這個既存的主權。
-
-**老弟兄這樣帶你讀**：
-
-- **找主句，濃縮全段**：整段經文的核心宣告只有一句話——「世上的國成了我主和主基督的國；他要作王，直到永永遠遠」（15節），其餘的內容（長老的敬拜、忿怒與賞賜的宣告、約櫃的顯現）都是這句宣告的迴響與延伸。讀這段時，先抓住這句核心宣告，再看其他經文如何一層層印證它。
-- **「執掌大權作王了」用的是過去時態**——如果基督的王權「已經」確立，為甚麼今天的世界看起來仍然如此紛亂、邪惡似乎仍然當道？這對你理解「已經」與「尚未」之間的張力有甚麼幫助？
-- **長老們「面伏於地」敬拜，不是在災禍降下的時候，而是在宣告臨到的時候**——這提醒我們敬拜最深的觸動點，是甚麼樣的認識？
-
-**整本聖經的連結**：詩篇2:1-9——「外邦為甚麼爭鬧？世上的君王一齊起來…要敵擋耶和華並他的受膏者」，而神的回應是「我已經立我的君在錫安我的聖山上」；約翰在11:18直接呼應「外邦發怒，你的忿怒也臨到了」，宣告詩篇2篇古老的應許，如今在基督身上完全應驗。另一條線索：出埃及記25:22「我要在那裡與你相會，又要從法櫃施恩座上二基路伯中間，和你說我所要吩咐以色列人的一切事」——約櫃是神與人相會、立約同在的記號，如今在天上聖殿顯現，象徵神從創世記到啟示錄，始終信實地與祂百姓同在。
-
-**讓話語住在裡面**：今天的新聞、社群媒體充斥著看似無法控制的紛亂、不公、與惡勢力的張狂，很容易讓人懷疑：這個世界到底誰在做主？第七號的宣告提醒我們：無論表象如何，真正的王權早已確立在基督手中。默想：你今天面對哪個讓你感覺「世界失控」的處境？如何用「祂已經執掌大權作王了」這個真理重新看待這個處境？今天的實踐：為一個讓你感覺失控的處境禱告，具體宣告基督已經確立的主權。
-
-**你看見耶穌了嗎**：透過「我主和主基督」的稱謂、透過天上約櫃的顯現，你看見的，是那位從創世以來就與祂百姓立約、如今被公開宣告為萬王之王的基督——祂的王權不是遙遠未來的應許，而是此刻已然確立、終必完全彰顯的事實。
-
-### 華人教會處境應用 (Application for the Chinese Church)
-
-- **主權信念對面對社會壓力的華人信徒的提醒**：無論身處何種政治或社會環境，這節經文提醒華人信徒：真正的主權不在任何地上的掌權者手中，而在基督手中——這帶來面對壓力時的深沉平安，而非消極的宿命論。
-- **「連大帶小得賞賜」對群體文化的提醒**：華人文化重視名分、地位、成就的高低，這節經文提醒教會群體：在神眼中，忠心事奉的價值不以地位大小衡量。
+> 出處：John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*，參啟 11:15–19 的注釋（編者撮述）
 
 ---
 
-## 配詩 (Hymns & Psalms)
+## 詩篇回應 (Psalm Response)
+
+### 詩篇 47:1-4
+
+> ^1^（可拉後裔的詩，交與伶長。）萬民哪，你們都要拍掌！要用誇勝的聲音向神呼喊！
+> ^2^因為耶和華至高者是可畏的；他是治理全地的大君王。
+> ^3^他叫萬民服在我們以下，又叫列邦服在我們腳下。
+> ^4^他為我們選擇產業，就是他所愛之雅各的榮耀。（細拉）
+
+「他是治理全地的大君王」——第七號吹響時天上大聲說「世上的國成了我主和主基督的國」(11:15)。詩篇 47 篇是提前唱出來的同一句話。
+
+---
+
+## 聖詩默想 (Hymn Meditation)
+
+### Come, Thou Almighty King
+
+*Anonymous, c. 1757*
+
+> Come, Thou almighty King,\
+> Help us Thy name to sing,\
+> Help us to praise:\
+> Father all glorious,\
+> O'er all victorious,\
+> Come and reign over us, Ancient of Days.
+
+韓德爾把 11:15 譜成《哈利路亞大合唱》時，用的是完成式的語氣：不是「將要成為」，是「成了」。默想：天上宣告國度更替，用的是過去式；地上的爭戰卻還沒打完——這正是信心站立的位置。
+
+---
+
+## 延伸詩選 (Hymns & Psalms)
 
 **聖詩**：*Hallelujah Chorus*（哈利路亞大合唱）——韓德爾《彌賽亞》神劇（1741年），直接取材自本段經文；這首舉世聞名的合唱曲，將「世上的國成了我主和主基督的國」譜寫成音樂史上最震撼人心的宣告之一。
 
-> The kingdom of this world is become the kingdom of our Lord, and of His Christ;
+> The kingdom of this world is become the kingdom of our Lord, and of His Christ;\
 > and He shall reign for ever and ever, King of kings, and Lord of lords. Hallelujah!
 >
 > — George Frideric Handel, *Messiah* (1741), based on Revelation 11:15
@@ -245,44 +217,21 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 老弟兄查經 · 深讀 (Going Deeper)
+## 老弟兄查經法 · 編者整理 (Guided Study)
 
 ### 全經連線 (Tracing It Through Scripture)
 
-但以理書2:44「當那列王在位的時候，天上的神必另立一國，永不敗壞…卻要打碎滅絕那一切國，這國必存到永遠」，與但以理書7:14「他的權柄是永遠的，不能廢去；他的國必不敗壞」，都是第七號宣告的舊約根源。編者提醒：但以理在異象中看見的，是一個逐步展開、跨越幾個世代帝國更迭的過程，而約翰在啟示錄中看見的，是這個過程的最終完成——從但以理的「必另立一國」到約翰的「已成了我主和主基督的國」，時態的轉變本身就是一個宣告：應許正在應驗，而且終必完全應驗。
+但以理書 2:44 預告神要建立永不敗壞的國。到了第七號，天上大聲宣告：「世上的國成了我主和主基督的國」（11:15）。從但以理書 7:13–14 再讀到這裡，留意這國的權柄由誰賜下，又交給了誰。
 
-### 提問式對話 (Let the Reader Speak)
+### 一起讀，一起想
 
-先問：如果你真正相信「世上的國已經成了主的國」，這會如何改變你看待今天新聞裡的紛亂與不公？
-再問：長老們俯伏敬拜的原因，不是災禍的降下，而是主權的宣告——你的敬拜，更常被甚麼觸動：神的作為，還是神的本質？
-再問：「外邦發怒，你的忿怒也臨到了」——這句話對你理解神對社會不公義的回應，有甚麼幫助？
-先別讓我說——如果要選一句話總結整段經文，你會選哪一句？為甚麼？
+第 18 節把先知、聖徒與哪些人並列？當列國的聲音太響，還有誰的名字值得我們記得？
 
-### 活在今天．AI時代 (Living It Today)
-
-演算法與新聞循環製造一種持續的焦慮感——彷彿世界隨時可能失控，權力似乎總是掌握在最會操弄注意力、最會製造恐懼的人手中。第七號的宣告是對這種焦慮最直接的回應：無論演算法如何塑造我們對世界的認知，真正的主權從未離開過那位「昔在、今在」的神和祂的基督。
-
-### 今天的祭壇 (Today's Altar)
-
-今天具體做一件事：寫下一個讓你感覺「這個世界正在失控」的具體處境，然後在旁邊寫下「祂已經執掌大權作王了」這句宣告，把這張紙放在你每天看得見的地方，直到這個真理真正安定你的心。
-
----
-
-## 老弟兄精義 (The Distilled Key)
-
-基督的王權不是等待中的未來，而是已經確立的事實——末世的宣告，不過是讓全宇宙親眼看見這個一直存在的真相。
-
----
+\needspace{14\baselineskip}
 
 ## 生命應用 (Application)
 
-### 默想問題
-
-1. **已經確立的主權**：面對今天世界的紛亂與不公，你如何在「基督已經執掌王權」與「世界看似失控」之間找到平衡的信心？
-
-2. **敬拜的觸動點**：長老們因主權的宣告而俯伏敬拜。你今天的敬拜，更多是回應神的作為，還是回應祂永恆不變的本質？
-
-3. **神信實守約的確據**：約櫃在天上聖殿的顯現，象徵神從未忘記祂的約。你生命中，有沒有一個需要重新確信「神記念祂的應許」的處境？
+**今天的祭壇**　在看完一則令人不安的新聞後，讀出第 15 節。為新聞裡一群很少有機會發聲的人代求。
 
 ### 禱告回應
 
@@ -291,20 +240,4 @@ publisher: 三書精讀出版系統
 > 求你堅固我的信心，知道你必按公義審判，也必紀念每一位忠心事奉你的人。
 > 奉主耶穌基督的名禱告，阿們。
 
----
-
-## 反思問題 (Reflection Questions)
-
-1. 「執掌大權作王了」使用過去時態，這對你理解基督的王權「已經」與「尚未」完全彰顯之間的張力有甚麼幫助？
-
-2. 「連大帶小得賞賜」這句應許，對今天默默無聞、卻忠心事奉的信徒有甚麼激勵？
-
-3. 神的忿怒與神對僕人的賞賜並列出現，這對你理解神公義的完整性有甚麼啟發？
-
-4. 天上約櫃的顯現，象徵神信實守約。這對你面對神應許似乎遲延的處境有甚麼幫助？
-
-5. 韓德爾用《哈利路亞大合唱》回應這節經文，你會用甚麼方式（音樂、文字、行動）來回應「世上的國成了我主和主基督的國」這句宣告？
-
----
-
-*本章研讀整合三方資源：老弟兄查經教導法、John MacArthur (gty.org)、G.K. Beale (NIGTC)*
+**你看見耶穌了嗎？**　眾聲宣告基督要作王。祂的國裡，敬畏神的人無論大小都蒙記念。

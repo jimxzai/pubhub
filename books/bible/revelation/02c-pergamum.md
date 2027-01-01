@@ -6,37 +6,44 @@ date: 2026年7月
 publisher: 三書精讀出版系統
 ---
 
-# 別迦摩教會：住在撒但座位之處 (Pergamum: Where Satan's Throne Is)
+# 別迦摩教會：住在撒但座位之處 (Pergamum: Where Satan's Throne Is) {#study-05}
 
-啟示錄 2:12-17
+啟示錄 2:12-17　[第 2 章中英對讀](https://www.ai-eden.com/bible/revelation/2?t=CUV,NASB1995&cols=2)
 
-**經文核對**：[ai-eden.com/bible/revelation/2](https://www.ai-eden.com/bible/revelation/2?t=CUV,NASB&cols=2)
+**全書座標**　卷二 · 察驗　／　第 5 講　[圖索引](#reading-plan)
 
-## 基督焦點 (Christ at the Center)
+```{=latex}
+\begin{center}
+```
 
-> **全書座標**：「察驗」行進到別迦摩——教會外在的忠心（持守主名、不否認信仰）與內在的容讓（巴蘭的教訓）並存，主的鑑察比人的自我評價更深入。
+![掌心托著一塊白石，遠處山上是別迦摩的城。](figures/02c-pergamum.jpg){width=2.52in}
 
-主稱別迦摩是「撒但座位之所在」的城市——這座亞細亞省的宗教與政治中心，滿佈異教神廟與皇帝崇拜的祭壇，教會就活在這座城市的正中心。主稱讚她「還堅守我的名，沒有棄絕我的道」，甚至有弟兄安提帕在此殉道。但緊接著，主卻要責備她——不是因為外在的逼迫使她妥協，而是因為她在教會內部容讓了巴蘭與尼哥拉黨的教訓。基督在此顯現為「那有兩刃利劍的」，這把劍不是用來對付外面的仇敵，而是用來對付教會內部容忍罪惡的光景。
+```{=latex}
+{\small\bfseries\color{CommentaryBrown} 一塊白石，一個新名}\quad {\small 啟 2:17}
 
----
+\end{center}
+```
+
+**基督焦點**　在別迦摩，有人因持守主名而喪命。主在信裡記下安提帕的名字。到了信末，祂又說起一個只有領受的人才知道的名字。
+
+\smallskip
 
 ## 配詩 (Opening Hymn)
 
-> **Stand Up, Stand Up for Jesus**
+> **Stand Up, Stand Up for Jesus**\
 > *George Duffield Jr., 1858*
 >
-> Stand up, stand up for Jesus, ye soldiers of the cross;
-> Lift high His royal banner, it must not suffer loss.
-> From victory unto victory His army shall He lead,
+> Stand up, stand up for Jesus, ye soldiers of the cross;\
+> Lift high His royal banner, it must not suffer loss.\
+> From victory unto victory His army shall He lead,\
 > Till every foe is vanquished and Christ is Lord indeed.
 >
-> 為主耶穌站起來，十架精兵齊向前；
-> 高舉君王的旌旗，不容旗幟受虧損。
-> 祂必領軍節節勝，從得勝直到得勝，
+> 為主耶穌站起來，十架精兵齊向前；\
+> 高舉君王的旌旗，不容旗幟受虧損。\
+> 祂必領軍節節勝，從得勝直到得勝，\
 > 直到仇敵盡敗亡，基督真作萬有主。
 
----
-
+\clearpage
 
 ## 經文 (Scripture)
 
@@ -60,13 +67,11 @@ publisher: 三書精讀出版系統
 
 ## 背景 (Context)
 
-### 歷史背景
+### 在城裡持守，在教會裡分辨
 
-別迦摩是亞細亞省最早的羅馬皇帝崇拜中心，主前29年就已在此為奧古斯都與羅馬女神建廟；城中還有宙斯大祭壇（因規模龐大、造型如寶座，常被視為「撒但座位」的實指）、醫神阿斯克勒庇俄斯神廟（以蛇為象徵，吸引各地求醫者前來獻祭）以及對戴奧尼修斯（酒神）的崇拜，整座城市是異教信仰與帝國權力交織的中心。在這樣的環境中持守信仰，代價極高——安提帕的殉道（傳統認為他是在銅牛中被活活燒死）證明了這一點。然而正是這樣一群在外部壓力下堅忍不屈的信徒，卻在教會內部容讓了教導信徒可以吃祭偶像之物、行淫亂的「巴蘭的教訓」與類似性質的「尼哥拉黨的教訓」——外面的仇敵殺不死她，裡面的容忍卻正在腐蝕她。
+有人把撒但的座位與別迦摩的祭壇或皇帝崇拜相連。信裡沒有指明是哪座建築，卻指名道姓提到安提帕。這位見證人曾在他們當中被殺。
 
-### 文學結構
-
-別迦摩信延續七封書信結構，其獨特之處在於：稱讚（13節）在責備（14-15節）之前顯得格外強烈——主先肯定她在外部逼迫下的忠心，才轉而責備她內部的縱容，這種次序本身就傳達了一個重要信息：外部的忠貞不能替代內部的聖潔。「兩刃利劍」（12節）取自1:16基督口中所出的利劍，16節「用我口中的劍攻擊他們」形成清楚的呼應——同一把審判的劍，若不悔改，將轉向對付教會內部的假教師。
+第 13 節說他們持守主的名，第 14 至 15 節又說有些人持守錯誤的教訓。讀民數記 25:1–3 和 31:16，留意巴蘭的教訓為甚麼與吃祭物、行淫連在一起。
 
 ---
 
@@ -108,24 +113,7 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 詩篇回應 (Psalm Response)
-
-### 詩篇 15:1-3
-
-> ^1^（大衛的詩。）耶和華啊，誰能寄居你的帳幕？誰能住在你的聖山？
-> ^2^就是行為正直、做事公義、心裏說實話的人。
-> ^3^他不以舌頭讒謗人，不惡待朋友，也不隨夥毀謗鄰里。
-
-別迦摩住在「撒但座位之處」，問題卻不在住址，在心術。詩篇 15 篇問的正是這個問題：誰能寄居在神的帳幕裡？答案與環境無關，與行為、言語、心裡的實話有關。
-
----
-
-
 ## 歷代注疏 (Historical Commentary)
-
-> **體例說明**：教父與改革宗一節為解經者**立場的綜述**，不加引號、不作逐字引用；
-> 凡加引號並附英文原文者，均為**逐字引文**，已與原著或逐字講道稿核校，
-> 中譯附於原文之後。各條出處與核校方式，見卷末《附錄：參考資料》。
 
 ### 教父時期
 
@@ -150,7 +138,7 @@ publisher: 三書精讀出版系統
 > "The letter to the Church at Pergamum covers the period during which the Church passed under the blighting patronage of an earthly power. Satan, the prince of the world, had his throne at the heart of the Roman Empire, and there the Church dwelt. There were those faithful souls who held fast the Name, but the church received and tolerated evil things."
 >
 > 中譯：給別迦摩教會的信涵蓋的是教會落入世俗權勢摧折性庇護之下的時期。撒但，這世界的王，把牠的座位設在羅馬帝國的心臟地帶，教會就住在那裡。當中有忠心持守主名的靈魂，但教會卻接納並容忍了邪惡的事。
-> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄2章, https://www.studylight.org/commentaries/eng/gcm/revelation-2.html
+> — G. Campbell Morgan, *Morgan's Exposition on the Whole Bible*, 論啟示錄2章　[原文](https://www.studylight.org/commentaries/eng/gcm/revelation-2.html)
 
 ### 麥克阿瑟 (John MacArthur)
 
@@ -163,33 +151,13 @@ publisher: 三書精讀出版系統
 > "You can never suppress error by compromising with it."
 >
 > 中譯：你永遠不能靠向錯謬妥協來壓制錯謬。（66-8）
-> — John MacArthur, *Pergamos: The Church at Satan's Throne* (gty.org, sermon 66-8), https://www.gty.org/sermons/66-8/pergamos-the-church-at-satans-throne
+> — John MacArthur, *Pergamos: The Church at Satan's Throne* (gty.org, sermon 66-8)　[原文](https://www.gty.org/sermons/66-8/pergamos-the-church-at-satans-throne)
 
 ### 奧斯本 (Grant Osborne)
 
 奧斯本在其啟示錄註釋（BECNT）中指出，巴蘭的策略之所以奏效，正是因為它不要求人公開背叛信仰，只要求人在細節上「融入」——這正是別迦摩教會，以及每個世代的教會，最容易失守的防線。
 
 > — Grant Osborne, *Revelation* (BECNT)（大意整理，非逐字翻譯）
-
----
-
-## 聖詩默想 (Hymn Meditation)
-
-### O for a Closer Walk with God
-
-*William Cowper, 1772*
-
-> O for a closer walk with God,
-> A calm and heavenly frame,
-> A light to shine upon the road
-> That leads me to the Lamb!
-
-考柏一生與憂鬱症搏鬥，卻寫下這首求「更親近神」的詩。默想：主應許給別迦摩得勝者的是「隱藏的嗎哪」——不是公開的獎賞，是只有祂和你知道的供應。
-
----
-
-
-## 三大資源深度整合 (Deep Integration: Three Core Resources)
 
 ### 麥克阿瑟深讀 (John MacArthur)
 
@@ -199,39 +167,45 @@ publisher: 三書精讀出版系統
 
 **主的武器是他口中的劍**：對不肯悔改的教會，主說「我就快臨到你那裡，用我口中的劍攻擊他們」——審判錯謬教訓的，正是曾經被錯謬扭曲的那道。
 
-> 出處：參 John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*；另見 gty.org 啟示錄講道系列（大意整理，非逐字翻譯）
-
-### 老弟兄查經：別迦摩教會 (Ask the Elder Brother)
-
-**精義一句話**：別迦摩教會能在獅子口中站立，卻在狐狸的引誘前鬆懈——外面的逼迫殺不死教會，裡面的容讓才會。
-
-**老弟兄這樣帶你讀**：
-
-- **找主句，濃縮全段**：這段的關鍵詞是14節「然而」之後的「有人服從了」（*echeis ekei kratountas*）。整封信的張力都建立在「持守我的名」（13節）與「服從巴蘭的教訓」（14節）這兩個動詞的對比上——一邊是對基督的持守，一邊是對錯誤教訓的服從，同一間教會裡兩者並存。讀這段經文，要問：我生命裡有沒有這樣「表面持守、暗地服從」的張力？
-- 別迦摩教會身處「撒但座位」卻不否認信仰，這需要極大的勇氣。你覺得，一個人為甚麼會在最艱難的逼迫下站得住，卻在看似無傷大雅的妥協面前跌倒？
-- 主稱這是「幾件事」（*oligá*，「一點點」）要責備她——用詞如此輕描淡寫，你覺得這是在淡化問題的嚴重性，還是在提醒我們：小小的容讓，也是主眼中清楚看見的事？
-
-**整本聖經的連結**：巴蘭的故事（民22-25章，31:16）與別迦摩信直接連線——彼得後書2:15與猶大書11也都以巴蘭為警戒的例子，顯明初代教會對「巴蘭式妥協」的警覺是普遍且持續的。另一條線索：出埃及記16章曠野嗎哪的供應，到希伯來書9:4約櫃內存留的嗎哪為記念，再到啟示錄2:17「隱藏的嗎哪」——神供應百姓的方式，從曠野的日用之糧，發展成得勝者永恆的、隱密的滿足，貫穿整本聖經對「神親自供應」這主題的一貫描繪。
-
-**讓話語住在裡面**：別迦摩教會的處境提醒我們：最危險的試探往往披著「務實」、「融入」、「求生存」的外衣出現，而不是赤裸裸地要求你否認信仰。默想：你生活中有沒有哪個領域，正在用「大家都這樣」、「這樣比較好相處」的理由，悄悄地讓步？今天的實踐：具體指出一件你曾經合理化的小妥協，向主承認，並求祂賜下悔改的具體行動。
-
-**你看見耶穌了嗎**：透過別迦摩信中「口中有兩刃利劍」的形像，你看見的基督，是那位既能安慰忠心受苦之人、也絕不放過教會內部縱容之罪的主——祂的話語，既是安慰，也是審判。
-
-### 華人教會處境應用 (Application for the Chinese Church)
-
-- **人情文化中的「巴蘭式妥協」**：華人文化重視和氣、講求人情世故，容易在教會治理與紀律上傾向「大事化小、小事化無」——別迦摩信提醒我們：容讓罪惡繼續存在，本身就是失職。
-- **在多元宗教社會中的處境**：許多華人教會身處佛教、道教、民間信仰盛行的環境，「融入文化」與「持守分別為聖」之間的張力，正是別迦摩信給今日教會的直接提醒。
+> 出處：John MacArthur, *The MacArthur New Testament Commentary: Revelation 1-11*，參啟 2:12–17 的注釋（編者撮述）
 
 ---
 
-## 配詩 (Hymns & Psalms)
+## 詩篇回應 (Psalm Response)
+
+### 詩篇 15:1-3
+
+> ^1^（大衛的詩。）耶和華啊，誰能寄居你的帳幕？誰能住在你的聖山？
+> ^2^就是行為正直、做事公義、心裏說實話的人。
+> ^3^他不以舌頭讒謗人，不惡待朋友，也不隨夥毀謗鄰里。
+
+別迦摩住在「撒但座位之處」，問題卻不在住址，在心術。詩篇 15 篇問的正是這個問題：誰能寄居在神的帳幕裡？答案與環境無關，與行為、言語、心裡的實話有關。
+
+---
+
+## 聖詩默想 (Hymn Meditation)
+
+### O for a Closer Walk with God
+
+*William Cowper, 1772*
+
+> O for a closer walk with God,\
+> A calm and heavenly frame,\
+> A light to shine upon the road\
+> That leads me to the Lamb!
+
+考柏一生與憂鬱症搏鬥，卻寫下這首求「更親近神」的詩。默想：主應許給別迦摩得勝者的是「隱藏的嗎哪」——不是公開的獎賞，是只有祂和你知道的供應。
+
+---
+
+## 延伸詩選 (Hymns & Psalms)
 
 **聖詩**：*Am I a Soldier of the Cross*（我豈是十架精兵）——Isaac Watts（1724年）；這首詩質問信徒是否甘於安逸、迴避爭戰，正是對別迦摩教會內部妥協文化的直接挑戰。
 
-> Am I a soldier of the cross, a follower of the Lamb,
+> Am I a soldier of the cross, a follower of the Lamb,\
 > and shall I fear to own his cause, or blush to speak his name?
 >
-> Must I be carried to the skies on flowery beds of ease,
+> Must I be carried to the skies on flowery beds of ease,\
 > while others fought to win the prize, and sailed through bloody seas?
 >
 > — Isaac Watts (1724)
@@ -246,46 +220,21 @@ publisher: 三書精讀出版系統
 
 ---
 
-## 老弟兄查經 · 深讀 (Going Deeper)
+## 老弟兄查經法 · 編者整理 (Guided Study)
 
 ### 全經連線 (Tracing It Through Scripture)
 
 從民數記22-25章巴蘭的故事，到彼得後書2:15、猶大書11的警戒引用，再到啟示錄2:14別迦摩信的直接點名——「巴蘭的教訓」這條線索橫跨舊約與新約，成為聖經中「用引誘同化取代正面攻擊」這種試探模式的代名詞。編者提醒：仇敵對付神百姓的策略從未真正改變，只是換了時代的外衣——曠野中是摩押女子的筵席，別迦摩城中是異教社交的餐桌，今天則可能是任何要求你在信仰立場上「稍微讓步」以換取接納的場合。認出這條線索，就是認出仇敵慣用的招式。
 
-### 提問式對話 (Let the Reader Speak)
+### 一起讀，一起想
 
-先問：別迦摩教會能在殉道的威脅下持守信仰，為甚麼卻在教會內部的教訓上鬆懈？
-再問：你覺得「容讓」和「犯罪」哪一個對一間教會的傷害更大、更難察覺？
-再問：白石上「除了領受的以外，沒有人能認識」的新名，對你來說意味著甚麼樣的關係？
-先別讓我說——你今天生命中，有沒有一件正在被「大家都這樣、沒關係」這句話合理化的事？
+第 13 節稱許誰的忠心？第 14 至 16 節又吩咐誰悔改？一間勇敢的教會，在哪裡仍可能向人讓步？
 
-### 活在今天．AI時代 (Living It Today)
-
-演算法與社群文化常常獎勵「融入」、懲罰「格格不入」——今天的巴蘭式試探，可能就藏在「這樣發文比較討喜」、「這樣的立場比較不會得罪人」的細微選擇裡。別迦摩信提醒我們：真正的危險，往往不是被要求公開背叛，而是被邀請「稍微調整」。
-
-### 今天的祭壇 (Today's Altar)
-
-今天具體做一件事：檢視一個你曾用「大家都這樣」合理化的習慣或選擇，誠實地問自己這是否是巴蘭式的妥協，並向一位可信任的弟兄姊妹坦誠這個掙扎。
-
----
-
-## 老弟兄精義 (The Distilled Key)
-
-別迦摩教會提醒我們：能在獅子面前站立的人，未必能在狐狸面前保持儆醒——真正的得勝，不只是拒絕公開的逼迫，更是拒絕悄悄的容讓。
-
----
+\needspace{14\baselineskip}
 
 ## 生命應用 (Application)
 
-### 默想問題
-
-1. **檢視你的「容讓」**：你的生命或教會中，有沒有某個「大家都這樣」的領域，其實正是需要悔改的「巴蘭的教訓」？
-
-2. **外部忠貞與內部聖潔**：你是否也曾在艱難的處境下站立得住，卻在看似無傷大雅的小事上鬆懈？
-
-3. **隱藏的嗎哪**：你今天所倚靠的滿足，是這世界能給的，還是唯獨基督能供應的隱密糧食？
-
-4. **新名的親密**：白石上「除了領受的以外，沒有人能認識」的新名，提醒我們與基督的關係何等個人化。今天你與主的關係，有多少是活在他人的注視下，多少是活在祂與你之間隱密的認識裡？
+**今天的祭壇**　想一想，最近一次你因怕掃興而默許了甚麼。先私下向一位可信的人說明，下次打算怎樣回應。
 
 ### 禱告回應
 
@@ -294,20 +243,4 @@ publisher: 三書精讀出版系統
 > 求你用你口中的話語，親自潔淨我裡面任何巴蘭式的妥協。
 > 奉主耶穌基督的名禱告，阿們。
 
----
-
-## 反思問題 (Reflection Questions)
-
-1. 為甚麼主先稱讚別迦摩教會外部的忠貞，才責備她內部的容讓？這個次序給我們甚麼提醒？
-
-2. 「巴蘭的教訓」與「尼哥拉黨的教訓」在性質上有何相似之處？這對辨識今天教會中類似的試探有甚麼幫助？
-
-3. 「有人服從了」這句話為甚麼比「有人犯了罪」更嚴重地指向整間教會的責任？
-
-4. 隱藏的嗎哪與寫著新名的白石，這兩個應許如何幫助我們理解「得勝」的獎賞不在於外在的認可，而在於與基督親密的相通？
-
-5. 你認為今天的教會（或你自己）最容易在哪個領域，重演「巴蘭式的妥協」？
-
----
-
-*本章研讀整合三方資源：老弟兄查經教導法、John MacArthur (gty.org)、Grant Osborne (BECNT)*
+**你看見耶穌了嗎？**　主記得忠心見證人的名字，也親自把寫著新名的白石交給得勝的人。

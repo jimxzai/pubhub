@@ -1,0 +1,109 @@
+{
+  "tool": "OpenAI built-in image generation",
+  "layout": "Each plate is read left to right, top to bottom. Panels are trimmed 16 px along each edge for placement.",
+  "plates": [
+    {
+      "panels": [
+        "cover.jpg",
+        "01a-prologue.jpg",
+        "01b-vision-of-christ.jpg",
+        "02a-ephesus.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: Emblem: a single delicate glowing golden crown of laurel suspended over the dark Aegean waves pierced by a brilliant morning star. Upper right: Small group of men and women in an ancient lamplit house listening to a man reading from a papyrus scroll. Lower left: Elderly John kneels before the brilliant white robed Son of Man with shining white hair walking among golden lampstands against a blue night sky. Lower right: Ephesus: a single slender gold oil lampstand burns before a great leafy tree laden with golden fruit."
+    },
+    {
+      "panels": [
+        "02b-smyrna.jpg",
+        "02c-pergamum.jpg",
+        "02d-thyatira.jpg",
+        "03a-sardis.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: Smyrna: a golden victory wreath gleaming beyond the barred window of a dark stone prison. Upper right: Pergamum: a smooth oval bright white stone in a weathered open palm, hilltop classical city beyond. Lower left: Thyatira: brilliant golden morning star rises in indigo sky over hillside of ancient rooftops and smoking furnaces. Lower right: Sardis: a few white robed figures walk together in a sleeping shadowy city, tiny lamps in windows."
+    },
+    {
+      "panels": [
+        "03b-philadelphia.jpg",
+        "03c-laodicea.jpg",
+        "04-throne-room.jpg",
+        "05-lamb-and-scroll.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: Philadelphia: massive old stone doorway wide open to distant sunlit mountains, light spilling over worn steps. Upper right: Laodicea: white sleeve and closeup fist poised to knock on a closed wooden door, amber light slips underneath. Lower left: Ethereal throne of blazing unapproachable light with emerald rainbow over a mirrorlike glass sea, tiny gold crowns laid down in foreground, no human deity. Lower right: A white lamb stands in profile in a pool of radiant light beside a rolled scroll bound with crimson seals before the throne, ancient elders kneel in distance."
+    },
+    {
+      "panels": [
+        "06a-six-seals.jpg",
+        "06b-144000-sealed.jpg",
+        "06c-seventh-seal.jpg",
+        "07a-four-trumpets.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: Four horsemen galloping together over barren hills on white, fiery red, black and pale green horses, windblown cloaks. Upper right: A vast multitude clothed in white carrying green palm branches gathered below shafts of light. Lower left: A still golden incense censer on an altar with fine curling smoke ascending into vast quiet starry darkness. Lower right: A star like a flaming torch falls diagonally to branching rivers between distant mountains, gold trumpet in foreground."
+    },
+    {
+      "panels": [
+        "07b-fifth-sixth-trumpet.jpg",
+        "07c-little-scroll.jpg",
+        "07d-two-witnesses.jpg",
+        "07e-seventh-trumpet.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: A huge billowing cloud of dark smoke from an abyss eclipses the sun; winged locust silhouettes pour out. Upper right: A radiant great angel standing astride shore and sea holds out a small open scroll to a robed man. Lower left: Two distinct witnesses in rough sackcloth standing side by side before towering city walls, framed by two olive trees. Lower right: A great gold trumpet held by a robed angel high over clouds, lightning reveals an ancient golden ark in a heavenly sanctuary."
+    },
+    {
+      "panels": [
+        "08a-woman-and-dragon.jpg",
+        "08b-beast-from-sea.jpg",
+        "08c-beast-from-earth.jpg",
+        "08d-lamb-on-zion.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: A woman draped in long robes glowing like the sun with crescent moon under her feet, fleeing a great coiling scarlet dragon against indigo sky. Upper right: The vast silhouette of a monstrous many-headed horned sea beast emerging from towering dark waves, distant coast. Lower left: A dark beast with two small lamb horns stands on cracked land, fire descends in the distance before a crowd. Lower right: A single white lamb on the golden summit of Mount Zion against a glowing sky, multitude of white-robed followers fills the hillside."
+    },
+    {
+      "panels": [
+        "08e-harvest-and-winepress.jpg",
+        "09a-bowls-prepared.jpg",
+        "09b-seven-bowls.jpg",
+        "10a-babylon-the-harlot.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: Luminous curved iron harvesting sickle over golden wheat and a cluster of purple grapes in foreground. Upper right: Robed singers with ancient lyres standing by a shining sea of glass mingled with fire, reflected vermilion and gold. Lower left: A linen-robed angel pours a wide golden bowl into the air above a city splitting in a great earthquake. Lower right: Symbolic Babylon: enormous ornate gold goblet on folds of purple and scarlet cloth with a string of pearls; distant opulent city on many waters."
+    },
+    {
+      "panels": [
+        "10b-babylon-fallen.jpg",
+        "11a-marriage-of-lamb.jpg",
+        "11b-rider-on-white-horse.jpg",
+        "12a-millennium.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: Ancient trading ships with sailors watching from afar as a great coastal city burns, plume of smoke. Upper right: The marriage feast: an inviting long banquet table covered in white linen with bread and golden dishes under glowing lights, white robed guests gathering. Lower left: A regal crowned rider in long windblown robes on a galloping brilliant white horse crossing a cloud-filled sky, heavenly army behind. Lower right: A descending angel bearing an iron key and massive chain over a shadowy deep chasm, a serpent coiled far below."
+    },
+    {
+      "panels": [
+        "12b-great-white-throne.jpg",
+        "13a-new-heaven-new-earth.jpg",
+        "13b-new-jerusalem.jpg",
+        "14-epilogue.jpg"
+      ],
+      "prompt": "Create one exceptionally beautiful illustrated quadriptych plate for a fine press literary edition of the Book of Revelation. Strict landscape ratio 3:2. A precise TWO by TWO grid, four separate equal landscape scenes placed edge to edge with seams at the exact horizontal and vertical midpoints. Full bleed NO borders, NO gutters, NO type or lettering, numbers or marks. Each quadrant must work as a stand-alone small landscape woodcut. Keep important details away from the edges. Restrained Japanese mokuhanga meets early modern European wood engraving, limited inks deep midnight indigo, muted teal, pale parchment and shimmering warm antique gold with occasional vermilion, lovely carved fine hatch marks and visible paper grain, graceful powerful graphic silhouettes, luminous poetic light. Ancient Mediterranean biblical setting, all figures modest, fully clothed in long robes, no nudity, no gore. No modern imagery. Upper left: Huge white throne of pure light over a multitude of tiny robed figures with great ancient opened books in foreground. Upper right: Radiant golden holy city descending from the clouds above a newly green earth, robed people gazing up in awe. Lower left: Within the holy city a crystalline river flows toward viewer from pure golden light, rich fruit bearing trees on both banks and open pearl gates. Lower right: The bright morning star above the Aegean dawn, old John seen from behind on rocky Patmos looking out to the light over the sea, open scroll beside him."
+    }
+  ],
+  "windows": [
+    {
+      "asset": "window-lamb.png",
+      "reference": "assets/images/stained-glass/genesis-window.jpg",
+      "prompt": "Create a companion stained glass illustration for the Book of Revelation, matching the attached Genesis church window as a series. Portrait format 3:4, one symmetrical gothic lancet window, flush flat base, single pointed arch, pointed tip and entire border visible, filling the image tightly. Outside of the window is TRANSPARENT. Match the reference's incredibly legible large flowing jewel-coloured glass pieces, alternating ruby and cobalt tiled narrow trim, bold hand drawn black leadwork and light glowing through the glass. Fine rich handcrafted rippled texture, deep ultramarine and luminous amber, restrained elegant adult liturgical book art. Flat straight-on view. Inside the window everything is opaque. No text or lettering anywhere, no buildings surrounding the window, no decorative page or book mockup. Replace the entire scene of Genesis with this scene from Revelation: At center a magnificent gentle white lamb standing in profile with face turned to the viewer, four anatomically coherent slender legs, illuminated ivory wool, a gold halo with patterned gold rays extending around its head. Above in the arch, one brilliant white eight-pointed morning star shines against a jeweled cobalt heaven. In the foreground below the lamb a single closed horizontal cream parchment scroll with a row of exactly seven small distinct round ruby red wax seals. Beneath at the base a tranquil sapphire and turquoise sea of glass reflecting the light in a path of gold. The lamb fills the middle of the window as a strong focal motif. No other animals, no plants, no humans, no red on lamb, no moon, no sun."
+    },
+    {
+      "asset": "window-city.png",
+      "reference": "assets/images/stained-glass/genesis-window.jpg",
+      "prompt": "Create a companion stained glass illustration for the Book of Revelation, matching the attached Genesis church window as a series. Portrait format 3:4, one symmetrical gothic lancet window, flush flat base, single pointed arch, pointed tip and entire border visible, filling the image tightly. Outside of the window is TRANSPARENT. Match the reference's incredibly legible large flowing jewel-coloured glass pieces, alternating ruby and cobalt tiled narrow trim, bold hand drawn black leadwork and light glowing through the glass. Fine rich handcrafted rippled texture, deep ultramarine and luminous amber, restrained elegant adult liturgical book art. Flat straight-on view. Inside the window everything is opaque. No text or lettering anywhere, no buildings surrounding the window, no decorative page or book mockup. Replace the entire scene of Genesis with this scene from Revelation: Revelation 21 and 22. A glorious golden New Jerusalem, with luminous square towers, walls and a great open arched pearl gate standing high at center in the upper third, under a radiant white-gold glow streaming down from the very tip. A clear bright turquoise river of life begins at this gate and winds toward us in a graceful S, widening to the base of the picture. Rich emerald tree-of-life branches laden with red and gold fruit arc gracefully inward from the left and right riverbanks, framing the luminous winding river. Lush leaves and gilded details. No sun, no moon, no animals, no people, no serpent, no fish, no scroll. The river flowing from the city is absolutely central."
+    }
+  ],
+  "revisions": [
+    {
+      "name": "01b-vision-of-christ",
+      "prompt": "Edit the supplied wood engraving with exactly one small correction. There are eight lamps now and Revelation calls for seven. REMOVE ONLY the LOWEST SHORT GOLD LAMPSTAND AND ITS FLAME on the RIGHT near the edge, in front of the taller far right row, second lamp from the right. Fill the area seamlessly with the continuation of the blue sea, sky and rocks. Leave 4 gold lampstands with 4 flames to the viewer’s left of Jesus, and ONLY 3 gold lampstands with 3 flames to the viewer’s right of Jesus. Verify 4 + 3 = 7. Keep everything else including the composition, coloring, faces, clothing, etched style and its landscape 736:480 original aspect ratio. No lettering."
+    },
+    {
+      "name": "08b-beast-from-sea",
+      "prompt": "Recompose this image into a much more dramatic intimate low-angle detail for an illustrated Book of Revelation, same aspect ratio 736:480 landscape. Same gorgeous old Japanese woodblock engraving of the sea, paper cream and dark navy waves, deep blue and ochre spotted leopard fur, turbulent storm clouds. From the low viewpoint of someone on the shore in the foam, show JUST ONE ENORMOUS BEAR-LIKE CLAWED PAW and the attached spotted leopard foreleg of this huge beast emerging from the raging sea, water running off its claws, entering from TOP LEFT and landing on a wet rock. The rest of its body, heads and horns are completely out of frame above the upper edge. On the far right across the waves, a tiny distant coastal town cut sharply against the stormy sky, one or two tiny robed human witnesses on the shore, for scale. Concentrate on how huge the creature is against the small town. This is a tight editorial crop on a single paw only. Do NOT show ANY heads, horns, faces of beasts, crowns, lettering, or other beasts. No violence. Full bleed."
+    }
+  ]
+}
