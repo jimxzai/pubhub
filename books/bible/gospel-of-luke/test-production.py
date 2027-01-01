@@ -1,5 +1,7 @@
 """Regression checks for silent data loss and invalid release approvals."""
 import csv
+import subprocess
+import sys
 import importlib.util
 import tempfile
 import unittest
@@ -36,6 +38,20 @@ class ProductionTests(unittest.TestCase):
             with self.assertRaises(ValueError): p.rights(f)
             f.unlink()
             with self.assertRaises(OSError): p.rights(f)
+
+    def test_inventory_matches_all_chapters(self):
+        report = subprocess.check_output([sys.executable, str(p.ROOT / 'citation-inventory.py')], text=True)
+        self.assertEqual(report, (p.ROOT / 'citation-inventory.tsv').read_text())
+        lines = [line.split('\t') for line in report.splitlines()[1:] if not line.startswith('#')]
+        self.assertEqual(len(lines), 24)
+        self.assertTrue(all(len(row) == 7 and row[5].strip() for row in lines))
+        self.assertEqual(lines[16][5], 'Now Thank We All Our God')
+        self.assertTrue(lines[21][6].startswith("'Tis Midnight"))
+
+    def test_scripture_links_match_chapter_and_edition(self):
+        for number, path in enumerate(p.sources()[8:], 1):
+            expected = f'https://www.ai-eden.com/bible/luke/{number}?t=CUV,NASB1995&cols=2'
+            self.assertEqual(path.read_text().count(expected), 1, path.name)
 
     def test_real_sources_and_proof_rights(self):
         self.assertEqual(len(p.sources()), 32)

@@ -1,0 +1,103 @@
+{
+  "scope": "Main Scripture sections in 24 chapter files only",
+  "limitations": [
+    "Punctuation and formatting are not compared.",
+    "CUV folded matches still require publisher edition adjudication.",
+    "Prose, hymns, templates and repeated quotations are outside this count.",
+    "A lexical match does not establish permissions."
+  ],
+  "source_sha256": {
+    "01-prologue-annunciations.md": "8da262e739bbf825d7d1655124662bbfcfee3c41571d64946c1a61378e81d0d1",
+    "02-nativity.md": "ec2da075203d5a267f9af028a97c19ef44c9576b5424e675682279573bba31b2",
+    "03-preparation.md": "6916a1fe0c0667d20ed53b8f8af767dab11506d0096813e8bb334d781cbcd7e5",
+    "04-temptation-nazareth.md": "0ffc8345da14ea84655c3d63876fff7ca561f48ed3cae794d4abee52d7514d9a",
+    "05-calling-miracles.md": "2f24112cc9b64e1797ff96a518b14d9a61e3b292663948a743099c036bfa1ee8",
+    "06-sabbath-sermon.md": "04bd384a319fdfbb0254b8132147c629389e47e0d80f31aa2a187d8a54cb123a",
+    "07-faith-forgiveness.md": "2b22ee4d7e56944ad7fa049ae05706e5164552f5bcbd4768a241650816f0bcc7",
+    "08-parables-miracles.md": "1cbf84c540b7dc973276791c705045afcab2dabec3f6f342c0ba8683b7e47c07",
+    "09-transfiguration.md": "38e0b698d6c85c189fbea3f7f520cae88e8d3f098a7687092d8368cb975711b2",
+    "10-seventy-samaritan.md": "b4bba51fec01d3c58a848761acbe999b6ca0065e8fc05d04df21890d842e8fdb",
+    "11-prayer-controversy.md": "85af189db7bf30d23fa88f8095f8114691efc716a59d2763d34f9b9f3d9117e1",
+    "12-warnings-watchfulness.md": "2eb4dd911bb4efdf02a280a9838b77222bc894df6a0822bbc18f9d9cf219dda2",
+    "13-repentance-healing.md": "b5aba0019728be2ec3e9f119beddc8725aed3d32a539e8daeec04fe4d37d5456",
+    "14-banquet-cost.md": "4592503a5a48f53eb91189f7e19068e6451d60fcb37a33ffb6811461842db052",
+    "15-lost-found.md": "92c59637bba0ceeb54c1b27951cd7571f2f12bf2a5bd3cc743323347e96f9f67",
+    "16-riches-eternity.md": "2e522e20cb1fed1fb325ea9a001c1344af7a043efa6f501f0376593680babbfc",
+    "17-faith-kingdom.md": "6fbdf31cdf87c8fed9733dc03968bf0d41a09bb19c99cf53e8c87a1912d158ca",
+    "18-prayer-humility.md": "d3c7fff0dae4e2a81a4c10a68d12ec00e52e515d1bc7a0549ae72a63b31ed4c5",
+    "19-zacchaeus-entry.md": "84de9762667eba9fb63843836204aa8f323f49aff78ff711739a91176b3e2fb8",
+    "20-authority-questions.md": "94e0357ca454739ca5ef706ec954139801e54c8ca6c91ced789d36c7103cf0d5",
+    "21-end-times.md": "4a3072ad7035f8f59c7e1f850ba5c1d1efbdcd1f95376f4032f23ea1e6e326ab",
+    "22-last-supper.md": "45b58846b482ab670c992c331d4be032f8950a036308953d43edc99c659b7a0c",
+    "23-crucifixion.md": "72889778334ecee06f58d1a6933127c8a8e6ec3f58ad6559a6c4dd950f98badd",
+    "24-resurrection-ascension.md": "11874fb1251805fdfacfe0ae3bcd4087c22167c599138d42fc66632c067f6702"
+  },
+  "cuv": {
+    "units": 630,
+    "lexical_matches": 620,
+    "folded_matches_for_review": [
+      {
+        "file": "07-faith-forgiveness.md",
+        "verse": "7:9",
+        "quote": "耶穌聽見這話，就稀奇他，轉身對跟隨的眾人說：「我告訴你們：這麼大的信心，就是在以色列中我也沒有遇見過！」"
+      },
+      {
+        "file": "07-faith-forgiveness.md",
+        "verse": "7:38",
+        "quote": "站在耶穌背後，挨著他的腳哭，眼淚濕了耶穌的腳，就用自己的頭髮擦乾，又用嘴連連親他的腳，把香膏抹上。"
+      },
+      {
+        "file": "07-faith-forgiveness.md",
+        "verse": "7:44",
+        "quote": "於是轉過來向著那女人，便對西門說：「你看見這女人嗎？我進了你的家，你沒有給我水洗腳，但這女人用眼淚濕了我的腳，用頭髮擦乾；"
+      },
+      {
+        "file": "07-faith-forgiveness.md",
+        "verse": "7:50",
+        "quote": "耶穌對那女人說：「你的信救了你，平平安安地回去吧！」"
+      },
+      {
+        "file": "08-parables-miracles.md",
+        "verse": "8:25",
+        "quote": "耶穌對他們說：「你們的信心在哪裏呢？」他們又懼怕又稀奇，彼此說：「這到底是誰？他吩咐風和水，連風和水也聽從他了！」"
+      },
+      {
+        "file": "08-parables-miracles.md",
+        "verse": "8:43",
+        "quote": "有一個女人患了十二年的血漏，在醫生手裏花盡了她一切養生的，並沒有一人能醫好她。"
+      },
+      {
+        "file": "10-seventy-samaritan.md",
+        "verse": "10:33",
+        "quote": "唯有一個撒瑪利亞人行路來到那裏，看見他就動了慈心，"
+      },
+      {
+        "file": "12-warnings-watchfulness.md",
+        "verse": "12:34",
+        "quote": "因為你們的財寶在哪裏，你們的心也在哪裏。」"
+      },
+      {
+        "file": "18-prayer-humility.md",
+        "verse": "18:5",
+        "quote": "只因這寡婦煩擾我，我就給她伸冤罷，免得她常來纏磨我。』」"
+      },
+      {
+        "file": "23-crucifixion.md",
+        "verse": "23:39-41",
+        "quote": "那同釘的兩個犯人，有一個譏誚他說：「你不是基督嗎？可以救自己和我們吧！」那一個就應聲責備他說：「你既是一樣受刑的，還不怕神嗎？我們是應該的，因我們所受的與我們所做的相稱，但這個人沒有做過一件不好的事。」"
+      }
+    ],
+    "unresolved": []
+  },
+  "nasb1995": {
+    "units": 140,
+    "lexical_matches": 140,
+    "unresolved": []
+  },
+  "no_unresolved_lexical_differences": true,
+  "reference_sha256": {
+    "review-evidence/2026-12-20/scripture-collation/cuv-fhl-reference.json": "f2d93b411f3d22e3d587016e87b1b474d038df03cc26bf084d77d7be58133678",
+    "review-evidence/2026-12-20/scripture-collation/cuv-ai-eden-reference.json": "50bffc07ade59e2d60813f130ccfe37ccbb7d4dc7e0faa9f748dea5056a32e26",
+    "/private/tmp/luke-nasb-20261220/verse-map.json": "40a531083f4a7b47262401dafef9b8e8ed2b83fb5a3f87774abf772191e21d62"
+  }
+}

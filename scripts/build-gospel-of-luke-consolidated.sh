@@ -68,16 +68,16 @@ copyright: |
 
   Scripture quotations taken from the NASB® (New American Standard Bible®),
   Copyright © 1960, 1971, 1977, 1995 by The Lockman Foundation.
-  Used by permission. All rights reserved. www.Lockman.org
+  All rights reserved. www.Lockman.org
 
-  NASB 引文數量、格式與許可範圍須另行記錄並核准。MacArthur、Morgan 及聖詩材料亦須逐項清權，或改為具名摘要。
+  本校樣不宣稱已取得出版許可；NASB 引文數量、格式與許可範圍須另行記錄並核准。MacArthur、Morgan 及聖詩材料亦須逐項清權，或改為具名摘要。
 ---
 
 HEADER
 
 chapter_count=0
 
-# Append one source file: strip its 7-line YAML front matter, convert ^n^ verse
+# Append one source file: strip delimited YAML front matter, convert ^n^ verse
 # markers to \textsuperscript, then start a new page.
 add_file() {
     local f="$1"
@@ -131,7 +131,7 @@ add_front "$INPUT_DIR/000-preface.md"
 # 卷首 · 定位 — orientation: map, coordinates, method, spine
 # ============================================================
 add_volume "卷首 · 定位 (Orientation)" \
-    "讀正文之前先讀這四章：地圖、座標、方法、骨幹。"
+    "先讀概覽即可進入正文；座標、方法、骨幹三篇可按需要查閱。"
 
 add_front "$INPUT_DIR/00-overview.md"
 add_front "$INPUT_DIR/00a-son-of-man-position.md"
@@ -142,14 +142,14 @@ add_front "$INPUT_DIR/00c-set-face-spine.md"
 # 正文 · 五部
 # ============================================================
 add_volume "第一部 · 預備——人子登場 (Preparation) · 1:5-4:13" \
-    "四章，四首頌歌：先鋒的出生、道成肉身的降卑、家譜的追溯、曠野的得勝——完全人子真實地誕生、真實地長大、真實地受試探。\n>\n> **啟示的次序·第一步**：香壇重新升起沉默四百年的禱告——完全人子的降生與受試探，先於祂的服事，證明祂的人性是真實的根基，不是後來加上的裝飾。" \
-    "**香壇**——靜默四百年後，神在香煙裏重新開口" \
+    "本部所讀四章：先鋒的出生、道成肉身的降卑、家譜的追溯、曠野的得勝——完全人子真實地誕生、真實地長大、真實地受試探。\n>\n> **啟示的次序·第一步**：香壇旁的燒香與禱告，展開救主降生的敘事——完全人子的降生與受試探，先於祂的服事，證明祂的人性是真實的根基，不是後來加上的裝飾。" \
+    "**香壇**——百姓禱告之時，天使向撒迦利亞報信" \
     "十二歲的少年：「我應當以我父的事為念」（2:49）" \
     "啟 5:9「你曾被殺，用自己的血……買了人來」"
 for i in 01 02 03 04; do add_chapter "$i"; done
 
 add_volume "第二部 · 加利利事工——人子的服事與身分顯明 (Galilean Ministry) · 4:14-9:50" \
-    "拿撒勒會堂的宣告是憲章，此後六章一步步活出「傳福音給貧窮的人」——服事越展開，身分的追問也越逼近，直到9:20彼得的認信。\n>\n> **啟示的次序·第二步**：燈臺初次點亮——服事向貧窮人、外邦人展開，身分卻要等服事夠遠，才逼出「神所立的基督」這句認信（9:20）。" \
+    "拿撒勒會堂的宣告是憲章，此後五章一步步活出「傳福音給貧窮的人」——服事越展開，身分的追問也越逼近，直到9:20彼得的認信。\n>\n> **啟示的次序·第二步**：燈臺初次點亮——服事向貧窮人、外邦人展開；門徒對祂的認識漸漸加深，直到彼得說出「神所立的基督」這句認信（9:20）。" \
     "**燈臺初點**——「照亮外邦人的光」開始照進加利利" \
     "8:25「這到底是誰」→ 9:20「神所立的基督」" \
     "啟 7:9「從各國、各族、各民、各方來的」"
@@ -166,7 +166,7 @@ add_volume "第四部 · 耶路撒冷事工——人子與聖殿的對峙 (Jerus
     "榮進之後，路加獨記耶穌「看見城，就為它哀哭」——完全人子的眼淚，落在一座即將棄絕祂的城市上。\n>\n> **啟示的次序·第四步**：燈臺的光照進了拒絕光的城——人子為耶路撒冷哭泣，顯明祂原是為要尋找這城、不是先來審判這城。" \
     "**燈臺照城**——光照到了拒絕光的地方" \
     "19:41「哀哭」——恩言與棄絕發生在同一座城" \
-    "啟 21:23-24「羔羊就是城的燈；列國要在城的光裏行走」"
+    "啟 21:23-24「又有羔羊為城的燈。列國要在城的光裏行走」"
 for i in 20 21; do add_chapter "$i"; done
 
 add_volume "第五部 · 受難與復活——人子的十架與復活 (Passion & Resurrection) · 22:1-24:53" \
@@ -180,7 +180,7 @@ for i in 22 23 24; do add_chapter "$i"; done
 # 卷末 · 望向那一頭 — the arc into Acts, Romans, Revelation
 # ============================================================
 add_volume "卷末 · 望向那一頭 (Toward the Nations)" \
-    "路加福音自己不收尾——第一卷寫「開頭」，第二卷寫「繼續」。
+    "路加福音以頌讚作結，使徒行傳承接門徒等候與見證的使命。
 >
 > 他們就常在殿裏，稱頌神。（路 24:53）"
 add_front "$INPUT_DIR/99-toward-the-nations.md"
@@ -214,6 +214,7 @@ pandoc "$COMBINED_MD" \
   --pdf-engine=xelatex \
   --template="$TEMPLATE" \
   --from=markdown-superscript-subscript \
+  --resource-path="$INPUT_DIR" \
   --toc \
   --toc-depth=1 \
   --top-level-division=chapter \

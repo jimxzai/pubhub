@@ -1,0 +1,32 @@
+{
+  "pdf": "/private/tmp/luke-publisher-20261220-r_xsxuv7/final-build-root/output/gospel-of-luke-consolidated.pdf",
+  "sha256": "55c782df9972404fae0c2580d2e5cd6f1c1d6b7a240ebc86ff8c273ee627d593",
+  "errors": [],
+  "limitations": [
+    "Bounds checks do not detect every overlap, clipped glyph, or column overflow.",
+    "Low-resolution decoder renders do not replace visual page review.",
+    "A text comparison cannot prove unchanged interior typography.",
+    "Build log identity/freshness requires checking the actual build context."
+  ],
+  "pages": 285,
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "路加福音研讀 — Gospel of Luke Deep Study — 2026 整編版",
+    "author": "PubHub 三書精讀系統",
+    "subject": "路加福音逐章研讀 · Gospel of Luke Deep Study",
+    "keywords": "路加福音, Gospel of Luke, 聖經研讀, Bible Study",
+    "creator": "LaTeX with hyperref",
+    "producer": "xdvipdfmx (20260317)",
+    "creationDate": "D:20261223122922-08'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "text_empty_pages_for_review": [],
+  "chapter_bookmarks": 24,
+  "build_log": {
+    "path": "/private/tmp/luke-publisher-20261220-r_xsxuv7/final-build-root/output/gospel-of-luke-consolidated-build.log",
+    "sha256": "3b259dc48a15e452556eeb43a3b157e0c1213e3a8b34e9be58572e582c797647"
+  },
+  "automated_checks_passed": true
+}

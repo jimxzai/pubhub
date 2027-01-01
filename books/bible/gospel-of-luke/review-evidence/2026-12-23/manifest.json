@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-23",
+  "pdf_sha256": "c8f5754e28663a81abdc78f1e7c8ee8a275038edcc3e91d5de7e95730a8f9154",
+  "pages": 288,
+  "source_sha256": {
+    "000-preface.md": "a864491431efbb8479e7ebc4000c999299bd0a24f500863af65b297f2dea46a7",
+    "00-overview.md": "94b1000f76a6b12f93bdc66b65dc1d422e31b7629fa9f473da7e7d0d5e6eb714",
+    "00a-son-of-man-position.md": "7ed163e11fab7092c8c9678ccb5907834982be5fda79e4b6137d1a2dddd4c78f",
+    "00b-systematic-reception.md": "9874b36f4788de6cd4f8f09f10904a79a56bdc071535c31dd34fc9866263a541",
+    "00c-set-face-spine.md": "0483d91edf7e2bcacca7ceab973aa98dcfabb540cf5e677d6162f2bcb50e1644",
+    "99-toward-the-nations.md": "23368a8cc7a57b8760ce89a8fad4828c545293589ceb2ed8d81f3b56b840766d",
+    "99-appendix-references.md": "74af80296b4820ec2fa32be65cf2dd59bb721ed10f158fe0e053066ff6c6801c",
+    "999-afterword.md": "c017c27a21a6aa0b5f8314e8579fb689aa01da09e9eb49b32154744ce602e106",
+    "01-prologue-annunciations.md": "3771640b294588427fb96bf74ee8897cb2cc71a79a74b0163f33b6d9ed76ccfb",
+    "02-nativity.md": "ed9064315a901e52aa3ee54ae0e85ae7563746e9c280b7c4c40cda4ab1811bd5",
+    "03-preparation.md": "46382759a77182793f3267c8c6b8be00c7cfcd500b35faf206c83f3dac8fa629",
+    "04-temptation-nazareth.md": "d08e5170756ccae119f035027e9178a8eed12f886c663a416b40b58d77f44dee",
+    "05-calling-miracles.md": "e05f5b74a84c5478b400b5accc4052eaad74ece022b61d0e5dc554e313548801",
+    "06-sabbath-sermon.md": "322af103efe42b25ceca32f52f58ebcab30c6f9eb7a2c4b380e0ec21fbb7d6cf",
+    "07-faith-forgiveness.md": "dc3e3d67a40dec17b8b2bfcc6fd9071f037409608019601dedea43d3bbd06ab2",
+    "08-parables-miracles.md": "5f05923c723111d1dbf9acc49c16f3a044eef683c5a5ab0059c14443d0682cc4",
+    "09-transfiguration.md": "6f31fbe548c78bd7d4d35d1d48fbd28e256c68610d8d2ae98ca6b309be6432ed",
+    "10-seventy-samaritan.md": "83e5e4bde398f22594f134f9a5aeeb25873d12f940bad025fe86ef60c11d729a",
+    "11-prayer-controversy.md": "faa9735f1bd69682b35f8f8efb95e9ec9f55d0458e048afb2198bb3970f1370f",
+    "12-warnings-watchfulness.md": "f8e4092891169cef71c16f2c79917c348c010fc730076c923ac65cd08ee557a9",
+    "13-repentance-healing.md": "dfee88453f840763d2fe337a545927aea529341d8603042bb4b3638341368996",
+    "14-banquet-cost.md": "626e3ddd8e1b5b77bd92feb7ae85ac8ae490b9d34f00473c64eeae4b8b1d8b14",
+    "15-lost-found.md": "1069039ed1dc7a6103d5a936a68c821165631a2544d8c2a568c25c6f4b5a9d2d",
+    "16-riches-eternity.md": "552cbbf507ba7045d3d13aac618e868f68a9db003fcade8d5ae03edb5f624e1e",
+    "17-faith-kingdom.md": "3e92f6e2beca959cff62fcb0de7e43da7fb178756e5408a12d0a08514c6361aa",
+    "18-prayer-humility.md": "b8ef72da16fbf5b6f17d2c91b8f1b84d73a2265ff1ee90dfc0a290f1851b0892",
+    "19-zacchaeus-entry.md": "4ecb9e8542fb42d56417ce85456bc1689d22ac4d7e686b12682a6c02fc2e7eb8",
+    "20-authority-questions.md": "55f8dd64509dffd0451abd6631e3384d5cd1f97e05ab3a1356b1021e7ae920cb",
+    "21-end-times.md": "e332ea073ba46375465b05181771ea0d502b922df273c5baaa0b8c3f8c057ea4",
+    "22-last-supper.md": "1a4256aa7c6d3e2dcd01b5443abae5e130141ecc0c07098fcaf28db77f6fc6b5",
+    "23-crucifixion.md": "e6f3012e19d6e93f6674d6682d388c07f85a47c437b0b34616b35a09af66e0a0",
+    "24-resurrection-ascension.md": "15b699703df4dc8586d807ca05d944be4059c5371f2bedc39db5b77fda24e7c7"
+  },
+  "assets": {
+    "figures/luke-passion-resurrection.tex": "313950499b9fb57ea076a379b5f44706e30e68663ef1dc889f5203848e67c902",
+    "figures/luke-lost-found.tex": "5be0b50cd3e6e5f98049e9780351f3b82d3753fc1a4300efa4c3ea23fddbaa39",
+    "figures/luke-journey.pdf": "bd924532cbc350a5c9c056b0e80eafdbc0adacd242d39fbf0668b824d59746af",
+    "figures/luke-lost-found.pdf": "dac1696c25bf8595610a78124135d39b02e2ec14d2d97b90940eaf9d08f293ec",
+    "figures/luke-journey.tex": "21dfa6ca51a9ac8bc4f5ceb799d4232ce682f8ddea1409d8a6d5a1bd64c53d8e",
+    "figures/luke-passion-resurrection.pdf": "56641ed14f8c068518048f97744668d8b2c84590b77d603f27e5fe8911faa5e9",
+    "figures/luke-sites-map.pdf": "a4443c5711e66ce8593d73a333de2332623e7eb77ec5357cb4e448f725498510"
+  },
+  "builder_sha256": "c6e7207a5a78ddb2ee7def34df59424a9c15655bf765a83482b847d3389064a6",
+  "template_sha256": "5f01905fdc2762682692e7a6412c934b1619395a254abc8ddacfd0288230582c",
+  "score_unrounded": 9.33,
+  "score_dimensions": [
+    {
+      "name": "Scripture accuracy",
+      "score": 9.1
+    },
+    {
+      "name": "Format consistency",
+      "score": 9.5
+    },
+    {
+      "name": "Layout and production",
+      "score": 9.5
+    },
+    {
+      "name": "Logical structure",
+      "score": 9.3
+    },
+    {
+      "name": "Chapter-specific insights",
+      "score": 9.3
+    },
+    {
+      "name": "Commentary verifiability",
+      "score": 9.0
+    },
+    {
+      "name": "Bilingual completeness",
+      "score": 9.3
+    },
+    {
+      "name": "Citation format",
+      "score": 9.3
+    },
+    {
+      "name": "Usability",
+      "score": 9.5
+    },
+    {
+      "name": "Spiritual spine",
+      "score": 9.5
+    }
+  ]
+}

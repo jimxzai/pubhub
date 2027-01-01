@@ -165,6 +165,10 @@
 %% GRAPHICS AND TIKZ FOR DIAGRAMS
 %% ============================================
 \usepackage{graphicx}
+\usepackage{float}
+\usepackage{needspace}
+\floatplacement{figure}{H}
+\renewcommand{\figurename}{圖}
 \usepackage{tikz}
 \usetikzlibrary{shapes,arrows,positioning,fit,backgrounds,calc,decorations.pathmorphing}
 
@@ -448,74 +452,44 @@ $endif$
 \end{tikzpicture}
 \end{titlepage}
 
-% Map page
+% Key-location schematic, reviewed 2026-12-23. Positions are relative, not survey coordinates.
 \thispagestyle{empty}
 \begin{center}
-\vspace*{0.3cm}
-{\Large\bfseries\color{ChapterBlue} 路加福音重要地點}\\[0.1cm]
-{\normalsize Key Locations in the Gospel of Luke}
-
-\vspace{0.4cm}
-
-\begin{tikzpicture}[scale=0.9]
-  % Background
-  \fill[LandBeige] (0,0) rectangle (10,11);
-
-  % Mediterranean Sea
-  \fill[WaterBlue] (-0.5,0) rectangle (1.5,11);
-  \node[font=\small,color=ChapterBlue,rotate=90] at (0.5,5.5) {Mediterranean Sea};
-
-  % Sea of Galilee
-  \fill[WaterBlue] (6,8) ellipse (0.9 and 1.2);
-  \node[font=\tiny,color=white] at (6,8) {Galilee};
-
-  % Jordan River
-  \draw[WaterBlue,line width=2pt] (6,6.8) .. controls (5.8,5.5) and (6.2,4.5) .. (6,3.5) .. controls (5.8,2.5) .. (6,1.5);
-
-  % Dead Sea
-  \fill[WaterBlue!80!black] (6,0.8) ellipse (0.6 and 0.7);
-
-  % Locations unique to Luke
-  \fill[LukeRed] (2.5,10) circle (0.12);
-  \node[font=\small\bfseries,right,color=LukeRed] at (2.7,10) {Nazareth 拿撒勒};
-  \node[font=\tiny,right,color=TextGray] at (2.7,9.6) {Annunciation (1:26)};
-
-  \fill[LukeRed] (4,1.5) circle (0.12);
-  \node[font=\small\bfseries,left,color=LukeRed] at (3.8,1.5) {Bethlehem 伯利恆};
-  \node[font=\tiny,left,color=TextGray] at (3.8,1.1) {Nativity (2:1-20)};
-
-  \fill[ScriptureGold] (5,7) circle (0.1);
-  \node[font=\tiny,left,color=TextGray] at (4.8,7) {Nain 拿因 (7:11)};
-
-  \fill[ScriptureGold] (7,5) circle (0.1);
-  \node[font=\tiny,right,color=TextGray] at (7.2,5) {Jericho 耶利哥};
-  \node[font=\tiny,right,color=TextGray] at (7.2,4.6) {Zacchaeus (19:1)};
-
-  \fill[ScriptureGold] (5.5,5.5) circle (0.1);
-  \node[font=\tiny,left,color=TextGray] at (5.3,5.5) {Samaria 撒瑪利亞};
-
-  % Jerusalem
-  \fill[red!70!black] (5,3) circle (0.15);
-  \draw[red!70!black,line width=1pt] (5,3) circle (0.25);
-  \node[font=\normalsize\bfseries,left,color=red!70!black] at (4.7,3) {Jerusalem};
-  \node[font=\small,left,color=red!70!black] at (4.7,2.6) {耶路撒冷};
-
-  \fill[ScriptureGold] (8,3.5) circle (0.1);
-  \node[font=\tiny,right,color=TextGray] at (8.2,3.5) {Emmaus 以馬忤斯};
-  \node[font=\tiny,right,color=TextGray] at (8.2,3.1) {(24:13)};
-
-  % Journey to Jerusalem arrow
-  \draw[->,LukeRed,line width=2pt,dashed] (6,7.5) .. controls (5.5,6) and (5.5,4.5) .. (5,3.5);
-  \node[font=\tiny\bfseries,color=LukeRed,rotate=-70] at (5.3,5.5) {Journey 9:51-19:27};
-
-  % Compass
-  \draw[->,very thick,color=ChapterBlue] (9,9.5) -- (9,10.3);
-  \node[font=\small\bfseries,color=ChapterBlue] at (9,10.5) {N};
-
-\end{tikzpicture}
-
-\vspace{0.3cm}
-{\footnotesize\color{LightGray} 「人子來，是要尋找、拯救失喪的人。」— 路加福音 19:10}
+\vspace*{0.2cm}
+{\Large\bfseries\color{ChapterBlue} 路加福音重要地點}\\[3pt]
+{\normalsize Key locations — schematic, not to scale}
+\vspace{0.35cm}
+\begin{tikzpicture}[x=1cm,y=.98cm,
+ every node/.style={font=\fontsize{9}{12}\selectfont},
+ site/.style={circle,fill=ChapterBlue,inner sep=2pt}]
+\fill[LandBeige] (0,0) rectangle (11,10.5);
+\fill[WaterBlue] (0,0) -- (1.5,0) -- (1.7,4) -- (1.9,7) -- (2.2,10.5) -- (0,10.5) -- cycle;
+\node[rotate=90,text=ChapterBlue] at (.75,5.1) {地中海 Mediterranean Sea};
+\fill[WaterBlue] (7.5,8.55) ellipse (.65 and .9);
+\node[align=center,text=ChapterBlue] at (9.35,8.75) {加利利海\\Sea of Galilee};
+\draw[WaterBlue,line width=2pt] (7.5,7.65) .. controls (7.2,6.5) and (7.8,5) .. (7.65,3.8) .. controls (7.5,2.7) and (7.6,2.3) .. (7.7,1.9);
+\node[rotate=90,text=ChapterBlue] at (8.25,4.9) {約但河 Jordan River};
+\fill[WaterBlue!80!black] (7.7,1.05) ellipse (.6 and .9);
+\node[text=ChapterBlue] at (9.25,.9) {死海 Dead Sea};
+\node[site] at (5.15,8.2) {};
+\node[anchor=east,align=right,text=ChapterBlue] at (4.9,8.55) {拿撒勒 Nazareth\\{\footnotesize 1:26；4:16}};
+\node[site] at (5.5,7.3) {};
+\node[anchor=east,text=ChapterBlue] at (5.25,7.15) {拿因 Nain（7:11）};
+\node[text=TextGray,align=center] at (4.8,5.6) {撒瑪利亞地區\\Samaria};
+\node[site] at (7.05,2.9) {};
+\node[anchor=east,align=right,text=ChapterBlue] at (6.8,3.2) {耶利哥 Jericho\\{\footnotesize 18:35；19:1}};
+\node[circle,draw=LukeRed,inner sep=4pt] at (4.8,2.3) {};
+\node[site,fill=LukeRed] at (4.8,2.3) {};
+\node[anchor=east,align=right,text=LukeRed] at (4.5,2.5) {耶路撒冷 Jerusalem\\{\footnotesize 19:28-24:53}};
+\node[site] at (4.65,1.35) {};
+\node[anchor=east,text=ChapterBlue] at (4.4,1.05) {伯利恆 Bethlehem（2:4）};
+\draw[->,ChapterBlue,line width=1pt] (10,9.15)--(10,10);
+\node[text=ChapterBlue] at (10,10.2) {北 N};
+\node[draw=ScriptureGold,rounded corners=2pt,fill=white,text width=9cm,align=left,inner sep=7pt,anchor=north] at (5.5,-.45)
+ {\textbf{以馬忤斯 Emmaus（24:13-35）}\\所在地有不同辨認，本圖不標定遺址或方向。往返關係見正文，不能由一個推定點復原路線。};
+\end{tikzpicture}\par
+\vspace{0.2cm}
+\parbox{.9\textwidth}{\centering\footnotesize\color{TextGray} 地點只示相對位置，不按比例；省略部分城市與地形。\\耶利哥在約但河西側；往耶路撒冷的敘事路標見第九章。}
 \end{center}
 \clearpage
 
@@ -532,7 +506,7 @@ $endif$
 \vspace{0.3cm}
 {\normalsize\bfseries\color{ChapterBlue} John MacArthur 約翰·麥克阿瑟}\\[0.3em]
 \small\color{TextGray}
-教會傳統與不少研究者將路加視為外邦作者；他強調耶穌是全人類的救主。耶穌對「被遺棄者」——外邦人、撒瑪利亞人、婦女、兒童、稅吏、罪人——展現特別的憐憫。路加特別記載耶穌的禱告生活和聖靈的工作。從9:51開始的十章敘述耶穌往耶路撒冷的旅程，強調祂「堅定面向」十字架。\\[0.5em]
+教會傳統與不少研究者將路加視為外邦作者；麥克阿瑟強調耶穌是全人類的救主。耶穌對「被遺棄者」——外邦人、撒瑪利亞人、婦女、兒童、稅吏、罪人——展現特別的憐憫。路加特別記載耶穌的禱告生活和聖靈的工作。從9:51開始的十章敘述耶穌往耶路撒冷的旅程，強調祂「堅定面向」十字架。\\[0.5em]
 {\footnotesize\itshape Church tradition and many scholars identify Luke as a Gentile author. He emphasizes Jesus as the universal Savior and shows compassion for outcasts—Gentiles, Samaritans, women, children, tax collectors, sinners. The journey to Jerusalem (9:51-19:27) stresses Jesus' steady progression toward the cross.}
 \vspace{0.3cm}
 \end{minipage}

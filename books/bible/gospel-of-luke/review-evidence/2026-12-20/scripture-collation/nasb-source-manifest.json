@@ -1,0 +1,334 @@
+[
+  {
+    "chapter": 1,
+    "url": "https://biblehub.com/nasb/luke/1.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "35",
+      "37",
+      "38",
+      "46",
+      "47",
+      "68",
+      "78"
+    ],
+    "sha256": "ea8960f9d633ed8d6184542d0eb6953727faf947f5f6d85903e79a793b731112"
+  },
+  {
+    "chapter": 2,
+    "url": "https://biblehub.com/nasb/luke/2.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "10",
+      "11",
+      "12",
+      "14",
+      "29",
+      "30",
+      "31",
+      "32",
+      "49"
+    ],
+    "sha256": "c23a6f09216b8534c8e65e1ac5c51d875cea28706defa52002c714c8919f26eb"
+  },
+  {
+    "chapter": 3,
+    "url": "https://biblehub.com/nasb/luke/3.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "16",
+      "21",
+      "22"
+    ],
+    "sha256": "83c87a00ff6d941496f3928b99d2400702cf8c80ac7d4c9fe05c273dca6e1bcc"
+  },
+  {
+    "chapter": 4,
+    "url": "https://biblehub.com/nasb/luke/4.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "4",
+      "18",
+      "19",
+      "21"
+    ],
+    "sha256": "c263bd3bdf4d048a91267761d3a060f6c64d2bfffaf836201557e835c8b1cc00"
+  },
+  {
+    "chapter": 5,
+    "url": "https://biblehub.com/nasb/luke/5.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "8",
+      "10",
+      "11",
+      "31",
+      "32"
+    ],
+    "sha256": "035b0db47e230c0dd6207d8962d5d75843670f7890ab980a45a8229faa004e2b"
+  },
+  {
+    "chapter": 6,
+    "url": "https://biblehub.com/nasb/luke/6.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "20",
+      "21",
+      "36",
+      "37",
+      "38",
+      "46",
+      "47",
+      "48"
+    ],
+    "sha256": "4e6f9645e2fa6f926c378a933d21537a2dd5118bd107a72c13b37034aca41d5f"
+  },
+  {
+    "chapter": 7,
+    "url": "https://biblehub.com/nasb/luke/7.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "9",
+      "13",
+      "34",
+      "47"
+    ],
+    "sha256": "2c96497d1bf3273456b3ce4715cf457f9c911758440d11a24076d516fb2d6731"
+  },
+  {
+    "chapter": 8,
+    "url": "https://biblehub.com/nasb/luke/8.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "1",
+      "2",
+      "3",
+      "15",
+      "24",
+      "25",
+      "39",
+      "48"
+    ],
+    "sha256": "0b2b5bd98f9c291b23f33aa9da44e155aef48bd9224267221eb817bdb2adc1ae"
+  },
+  {
+    "chapter": 9,
+    "url": "https://biblehub.com/nasb/luke/9.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "1",
+      "2",
+      "18-20",
+      "23-25",
+      "28-31",
+      "35",
+      "51",
+      "57-62"
+    ],
+    "sha256": "db874db10d6d58293f548d0d73d54c50681c1017bd90f68a9f0f6293dbf79fd5"
+  },
+  {
+    "chapter": 10,
+    "url": "https://biblehub.com/nasb/luke/10.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "2",
+      "33",
+      "37",
+      "41",
+      "42"
+    ],
+    "sha256": "9e3ad3969d87537097a99f6d89b52c31f85786c29bcbb346352873703bcb60e5"
+  },
+  {
+    "chapter": 11,
+    "url": "https://biblehub.com/nasb/luke/11.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "1-4",
+      "9-10",
+      "13",
+      "20",
+      "33"
+    ],
+    "sha256": "fae5f4f2bf4456864772ebe20cb3cb9ee60005255a745e8d46e9d98df35a2642"
+  },
+  {
+    "chapter": 12,
+    "url": "https://biblehub.com/nasb/luke/12.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "15",
+      "20",
+      "24",
+      "32",
+      "37",
+      "48"
+    ],
+    "sha256": "4d415f74ebe4fa95baebab7630f148f28d191d5747ecbabc5711d5b194d1d977"
+  },
+  {
+    "chapter": 13,
+    "url": "https://biblehub.com/nasb/luke/13.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "3",
+      "16",
+      "24",
+      "34"
+    ],
+    "sha256": "f07a42e3b0206707f7cdc1960fdf09b212a2101d71e37b560a587501961aceff"
+  },
+  {
+    "chapter": 14,
+    "url": "https://biblehub.com/nasb/luke/14.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "11",
+      "13-14",
+      "23-24",
+      "26-27",
+      "33"
+    ],
+    "sha256": "74f454e93a098088d48ebaa9eb1f1e8519585dae958c5521dbc1e4a0fff45dc8"
+  },
+  {
+    "chapter": 15,
+    "url": "https://biblehub.com/nasb/luke/15.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "4",
+      "5",
+      "6",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "31",
+      "32"
+    ],
+    "sha256": "aac8ffc79d1a91f45d8838de2c42c921aa0ea614c51f3c3cba92e4a75511df2f"
+  },
+  {
+    "chapter": 16,
+    "url": "https://biblehub.com/nasb/luke/16.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "10",
+      "13",
+      "19-22",
+      "24-26",
+      "31"
+    ],
+    "sha256": "e5148b77a21cb569a877b2e1b300be28edded3a1e5637f0ad149d381b67c9b31"
+  },
+  {
+    "chapter": 17,
+    "url": "https://biblehub.com/nasb/luke/17.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "5-6",
+      "15-19"
+    ],
+    "sha256": "2faa3f66682eb05932f61d9bb4828b15b6325695dbc787583e9e06f05808d7f3"
+  },
+  {
+    "chapter": 18,
+    "url": "https://biblehub.com/nasb/luke/18.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "1",
+      "7-8",
+      "13-14",
+      "27",
+      "41-42"
+    ],
+    "sha256": "dfdc20afd5fe4adcfd5eb013a4d40e896117a2459bd9a95e5d9adc951b0caff9"
+  },
+  {
+    "chapter": 19,
+    "url": "https://biblehub.com/nasb/luke/19.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "5",
+      "9-10",
+      "17",
+      "26",
+      "30-31",
+      "38",
+      "40",
+      "41",
+      "46"
+    ],
+    "sha256": "9a16a008eebf28592bda4d287c31886ed98f5b20f6c2e5e46a323d3a02779f4f"
+  },
+  {
+    "chapter": 20,
+    "url": "https://biblehub.com/nasb/luke/20.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "2-4",
+      "17",
+      "25",
+      "36",
+      "44"
+    ],
+    "sha256": "06e43135f7581948eea196e798e2c2b8168643a47505d9a60252e2fe9a415539"
+  },
+  {
+    "chapter": 21,
+    "url": "https://biblehub.com/nasb/luke/21.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "1-4",
+      "19",
+      "27-28",
+      "33-36"
+    ],
+    "sha256": "4e1b6eb12f743222d5c6430d4f48fac53f471c4a295fd840729900a2bd8f9850"
+  },
+  {
+    "chapter": 22,
+    "url": "https://biblehub.com/nasb/luke/22.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "19",
+      "20",
+      "31-32",
+      "42",
+      "44",
+      "61-62"
+    ],
+    "sha256": "d1b2f3f19a526981e70804e33e8428ca37b184c13bb93c69cc91d5b599645e93"
+  },
+  {
+    "chapter": 23,
+    "url": "https://biblehub.com/nasb/luke/23.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "34",
+      "43",
+      "46",
+      "47"
+    ],
+    "sha256": "2c77a4271e60f0fd7241846d0f81bfca86223118d3d49681c25dd187279f1cee"
+  },
+  {
+    "chapter": 24,
+    "url": "https://biblehub.com/nasb/luke/24.htm",
+    "edition": "NASB 1995",
+    "ranges": [
+      "5-6",
+      "15-16",
+      "30-32",
+      "38-39",
+      "46-47"
+    ],
+    "sha256": "5463a2994e8e7c954fb8053ac1d9c8022edb0acd7b0611a22d21742c1bdf1f60"
+  }
+]

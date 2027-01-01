@@ -6,11 +6,7 @@
 
 中文經文引自出版者所指定的 1919 年傳統和合本；正式出版前，須確認實際版本、標點、發行地區與發行格式。
 
-英文經文引自 NASB 1995。正式版本須載有洛克曼基金會要求的版權聲明：
-
-> Scripture quotations taken from the NASB® (New American Standard Bible®), Copyright © 1960, 1971, 1977, 1995 by The Lockman Foundation. Used by permission. All rights reserved. www.Lockman.org
-
-出版者須另行記錄所引用的 NASB 經節數量，並確認符合引用數量與格式要求。
+英文經文選自 NASB 1995。正文 140 個節號標記，展開範圍後涉及 191 節次。卷首、附錄、重複與散引仍須另計。請依[洛克曼基金會的引用條件及版本聲明](https://www.lockman.org/permission-to-quote-copyright-trademark-information/)核對最終版，並保存適用條款或書面許可。校樣用途與公開下載須分別確認。
 
 ## 注疏與歷史引文
 

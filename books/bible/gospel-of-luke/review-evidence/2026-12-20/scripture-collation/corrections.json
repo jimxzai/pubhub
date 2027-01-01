@@ -1,0 +1,79 @@
+[
+  {
+    "file": "08-parables-miracles.md",
+    "references": "8:29",
+    "before": "鐵鏈和腳鐐捆鎖，他竟把鎖鏈掙斷",
+    "after": "鐵鍊和腳鐐捆鎖，他竟把鎖鍊掙斷",
+    "reason": "FHL unv and local ai-eden CUV agree on 鍊."
+  },
+  {
+    "file": "13-repentance-healing.md",
+    "references": "13:1",
+    "before": "血摻雜在他們祭物中",
+    "after": "血攙雜在他們祭物中",
+    "reason": "FHL unv and local ai-eden CUV agree on 攙."
+  },
+  {
+    "file": "22-last-supper.md",
+    "references": "22:19",
+    "before": "就掰開，遞給他們",
+    "after": "就擘開，遞給他們",
+    "reason": "FHL unv and local ai-eden CUV agree on 擘."
+  },
+  {
+    "file": "24-resurrection-ascension.md",
+    "references": "24:1-2",
+    "before": "香料來到墳墓前，看見石頭",
+    "after": "香料來到墳墓前，^2^看見石頭",
+    "reason": "Restore verse 2 marker without expanding the selection."
+  },
+  {
+    "file": "24-resurrection-ascension.md",
+    "references": "24:30",
+    "before": "祝謝了，掰開，遞給他們",
+    "after": "祝謝了，擘開，遞給他們",
+    "reason": "FHL unv and local ai-eden CUV agree on 擘."
+  },
+  {
+    "file": "21-end-times.md",
+    "references": "21:19",
+    "before": "原文直譯是「得著自己的靈魂（性命）」；NA28作命令語氣 κτήσασθε，另有抄本作未來式 κτήσεσθε（和合本「必保全」）",
+    "after": "原文可譯「得著自己的生命」；有命令式κτήσασθε與未來式κτήσεσθε兩讀法，均為關身語態；NASB 1995採「你們將得著」",
+    "reason": "Distinguish the two readings and identify middle voice without making an unverified NA28-edition claim."
+  },
+  {
+    "file": "21-end-times.md",
+    "references": "21:16-19",
+    "before": "21:19用的動詞是「得著」（κτάομαι），不是被動的「蒙保存」。**忍耐不是無奈地捱過去，是在患難中持守信心到底。**",
+    "after": "21:19的動詞是關身語態，不能誤作主動語態來建立解釋。須連讀21:16-19：門徒可能殉道，卻仍蒙主終極保守。**忍耐是在患難中持守信心，不是賺取救恩，也不是保證肉身免受傷害。**",
+    "reason": "Explain endurance from context, not an active/passive grammatical contrast."
+  },
+  {
+    "file": "19-zacchaeus-entry.md",
+    "references": "19:30",
+    "before": "「從來沒有人騎過」（19:30）合乎古代獻給君王之用的規格；與亞9:9可作經文連結，但路加未直接引用該節",
+    "after": "「從來沒有人騎過」是敘事明記的細節；可與亞9:9連讀，路加未另說它符合固定的王室規格",
+    "reason": "Remove an unsupported historical requirement while retaining the cross-reference."
+  },
+  {
+    "file": "19-zacchaeus-entry.md",
+    "references": "19:40-44",
+    "before": "這與哈巴谷的意象可作連讀；路加沒有明說引用，不能由此排定唯一解釋。此處首先指出：這城若拒絕承認祂是王，連無生命的石頭也要為祂的榮耀作見證，將來更要為這城的罪作見證。",
+    "after": "這與哈巴谷的意象可作連讀，卻不是本節明示的引用。耶穌的回答首先肯定這歡呼應當發出；若進一步連到隨後的哭城與審判，須說明是主題連結。",
+    "reason": "Keep the Habakkuk link as an inference, rather than repeat it as the only meaning."
+  },
+  {
+    "file": "22-last-supper.md",
+    "references": "22:14-20; 24:30,43",
+    "before": "是受難前最後一次、也是最重的一次同席",
+    "after": "是受難前的重要同席；復活後仍有擘餅與在門徒面前進食（24:30、43）",
+    "reason": "Avoid calling the supper the last meal in the Gospel."
+  },
+  {
+    "file": "23-crucifixion.md",
+    "references": "23:40-43",
+    "before": "一生沒有一件可誇行為的強盜，得著應許的憑藉是甚麼？",
+    "after": "承認自己的罪、向主求記念的犯人，得著應許的憑藉是甚麼？",
+    "reason": "The passage does not narrate the condemned man’s entire life."
+  }
+]

@@ -1,0 +1,32 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Songti SC}
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{Ink}{HTML}{173850}
+\definecolor{Gold}{HTML}{B78B3B}
+\definecolor{Pale}{HTML}{F6F2E9}
+\definecolor{Muted}{HTML}{52616C}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,
+box/.style={draw=Ink!25,fill=Pale,rounded corners=3pt,minimum height=1.05cm,align=center,font=\small,inner sep=6pt},
+label/.style={font=\small\bfseries,text=Ink}]
+\node[anchor=west,text=Ink,font=\large\bfseries] at (-.25,5.8) {失而又得：三個比喻，一個邀請};
+\node[anchor=west,text=Muted,font=\small] at (-.25,5.2) {Lost, found, and invited to rejoice};
+\draw[Gold] (-.25,4.8)--(13.1,4.8);
+\node[label] at (1.7,4.35) {失去};\node[label] at (6,4.35) {主動的回應};\node[label] at (10.8,4.35) {尋回之後};
+\node[box,text width=3cm] (a) at (1.7,3.3) {一隻羊\\{\footnotesize 15:4-7}};
+\node[box,text width=3.4cm] (b) at (6,3.3) {牧人去找，直到找著};
+\node[box,text width=3.4cm] (c) at (10.8,3.3) {邀請朋友、鄰舍同歡};
+\node[box,text width=3cm] (d) at (1.7,1.8) {一塊錢\\{\footnotesize 15:8-10}};
+\node[box,text width=3.4cm] (e) at (6,1.8) {婦人點燈、打掃、細找};
+\node[box,text width=3.4cm] (f) at (10.8,1.8) {邀請朋友、鄰舍同歡};
+\node[box,text width=3cm] (g) at (1.7,.3) {兩個兒子\\{\footnotesize 15:11-32}};
+\node[box,text width=3.4cm] (h) at (6,.3) {父親迎接小兒子\\也出來勸大兒子};
+\node[box,text width=3.4cm,draw=Gold,line width=1pt] (i) at (10.8,.3) {筵席已開始\\大兒子肯進去嗎？};
+\foreach \u/\v in {a/b,b/c,d/e,e/f,g/h,h/i}\draw[->,Ink] (\u.east)--(\v.west);
+\node[anchor=west,text=Muted,font=\footnotesize,align=left,text width=13.2cm] at (-.25,-.8)
+ {讀圖起點：有人議論耶穌接待罪人、與他們吃飯（15:1-2）。\\結尾把問題留給聽者：我願意與父一同歡喜嗎？本圖不把失物比例當作人的價值或得救機率。};
+\end{tikzpicture}
+\end{document}

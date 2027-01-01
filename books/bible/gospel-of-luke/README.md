@@ -29,3 +29,9 @@ For a release check, use `LUKE_RELEASE_MODE=release` with the consolidated build
 Run `python3 test-production.py` for missing-source and invalid-rights regression checks. A `CLEARED` ledger row requires an additional `evidence` column naming a nonempty approval file relative to the ledger. Evidence contents must still be reviewed by the publisher.
 
 Run `python3 citation-inventory.py` to reproduce the chapter inventory. Read `PRODUCTION_REVIEW.md` for the latest verified results and remaining editorial decisions.
+
+## Latest editorial review
+
+The 2026-12-23 illustrated review is in `../../../docs/scores/gospel-of-luke-2026-12-23.md`. Current assessment: provisional **9.3/10**; **288-page editorial proof**. The corrected location map and three editable diagrams are documented in `figures/README.md`.
+
+Verification evidence is in `review-evidence/2026-12-23/`: 86 Morgan quotations, 65 MacArthur quotations, the main CUV/NASB selection comparison and the exact PDF audit/hash. Ten Chinese orthographic review units and the existing release gates remain open. The prior December 20 report is preserved for comparison.

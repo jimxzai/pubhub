@@ -1,0 +1,1078 @@
+{
+  "source_url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm",
+  "retrieved": "2026-12-23",
+  "source_html_sha256": "88479e0f24867f137f46d53582840b8b63e29cf74b86ea38f96a5842ead7e87a",
+  "scope": "86 English Morgan quotations in the 24 chapter Historical Commentary sections; punctuation-normalized, ordered fragments within a single lecture; paragraph locations refer to the online edition, not print pages",
+  "normalized_matches": 85,
+  "ocr_normalized_matches": 1,
+  "unresolved": 0,
+  "by_file": {
+    "01-prologue-annunciations.md": 3,
+    "02-nativity.md": 4,
+    "03-preparation.md": 3,
+    "04-temptation-nazareth.md": 4,
+    "05-calling-miracles.md": 3,
+    "06-sabbath-sermon.md": 3,
+    "07-faith-forgiveness.md": 4,
+    "08-parables-miracles.md": 5,
+    "09-transfiguration.md": 5,
+    "10-seventy-samaritan.md": 3,
+    "11-prayer-controversy.md": 4,
+    "12-warnings-watchfulness.md": 3,
+    "13-repentance-healing.md": 4,
+    "14-banquet-cost.md": 4,
+    "15-lost-found.md": 3,
+    "16-riches-eternity.md": 4,
+    "17-faith-kingdom.md": 4,
+    "18-prayer-humility.md": 3,
+    "19-zacchaeus-entry.md": 5,
+    "20-authority-questions.md": 3,
+    "21-end-times.md": 2,
+    "22-last-supper.md": 4,
+    "23-crucifixion.md": 2,
+    "24-resurrection-ascension.md": 4
+  },
+  "quotes": [
+    {
+      "file": "01-prologue-annunciations.md",
+      "quote_number": 1,
+      "quote_sha256": "96ae2a28b9ff14b1c898a505368b2653aaeb3ef2391c8b8fa49d9a26f2a0e494",
+      "lecture": 4,
+      "passage": "1 : 39-56",
+      "paragraphs": [
+        36
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#4"
+    },
+    {
+      "file": "01-prologue-annunciations.md",
+      "quote_number": 2,
+      "quote_sha256": "561876b5e2655da2b2376ff092cd7a9f0d361b3db07f82c244952cb2a0a345c0",
+      "lecture": 4,
+      "passage": "1 : 39-56",
+      "paragraphs": [
+        36
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#4"
+    },
+    {
+      "file": "01-prologue-annunciations.md",
+      "quote_number": 3,
+      "quote_sha256": "fd2c39ccdc3e3ab566b485dc119bc94f4583cbf620957bbbe9bffd4dcf08070f",
+      "lecture": 5,
+      "passage": "1 : 57-80",
+      "paragraphs": [
+        19
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#5"
+    },
+    {
+      "file": "02-nativity.md",
+      "quote_number": 1,
+      "quote_sha256": "8ffba27713ab21893408fab80a00231c56e99f4a50ede42676a095563392edf5",
+      "lecture": 6,
+      "passage": "2 : 1-20",
+      "paragraphs": [
+        13
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#6"
+    },
+    {
+      "file": "02-nativity.md",
+      "quote_number": 2,
+      "quote_sha256": "fe3442a94731378ad5229e8d5219a6b40674d4877e4ff9fcb8b0db2df89b05d6",
+      "lecture": 8,
+      "passage": "2 : 40-52",
+      "paragraphs": [
+        22
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#8"
+    },
+    {
+      "file": "02-nativity.md",
+      "quote_number": 3,
+      "quote_sha256": "5834eb17a04b0166d9a34e4c84135755b1e3987f74d1bb723fd0ce8bf46a62d5",
+      "lecture": 8,
+      "passage": "2 : 40-52",
+      "paragraphs": [
+        32
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#8"
+    },
+    {
+      "file": "02-nativity.md",
+      "quote_number": 4,
+      "quote_sha256": "c9d309d7d2d75d7bdc7cedfd0104284094a50f94cb091f7a1585e106c200014a",
+      "lecture": 8,
+      "passage": "2 : 40-52",
+      "paragraphs": [
+        39
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#8"
+    },
+    {
+      "file": "03-preparation.md",
+      "quote_number": 1,
+      "quote_sha256": "274dbd138c0127120fb2d54fb2e624d9063b55582636416c205baf552a7c8e44",
+      "lecture": 9,
+      "passage": "3 : 1-20",
+      "paragraphs": [
+        15
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#9"
+    },
+    {
+      "file": "03-preparation.md",
+      "quote_number": 2,
+      "quote_sha256": "45c1baddd3dbe8704e8d2634ab071411ab916218b1796ba73193b1569b3ae08f",
+      "lecture": 10,
+      "passage": "3 : 21-38",
+      "paragraphs": [
+        37
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#10"
+    },
+    {
+      "file": "03-preparation.md",
+      "quote_number": 3,
+      "quote_sha256": "c1475955a6f898fa7be17459fbc8dda5564cda9fe59538ee64bf8e628b582144",
+      "lecture": 10,
+      "passage": "3 : 21-38",
+      "paragraphs": [
+        27
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#10"
+    },
+    {
+      "file": "04-temptation-nazareth.md",
+      "quote_number": 1,
+      "quote_sha256": "aa1bba14c11301a586b0409e3a94590ae804c8d1d8e3d25c989f8f420f7d3d86",
+      "lecture": 11,
+      "passage": "4 : 1-13",
+      "paragraphs": [
+        1
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#11"
+    },
+    {
+      "file": "04-temptation-nazareth.md",
+      "quote_number": 2,
+      "quote_sha256": "c9f09cc4aca0e7f973d8f0601eb7e2cc34a3cd8a32d9df8e6aa93d6ccb4701b0",
+      "lecture": 11,
+      "passage": "4 : 1-13",
+      "paragraphs": [
+        45
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#11"
+    },
+    {
+      "file": "04-temptation-nazareth.md",
+      "quote_number": 3,
+      "quote_sha256": "48eb4e78edb7cd537f2ec82b5593455bd8d59584b1b1aaa2b6810fe1843b1f7c",
+      "lecture": 11,
+      "passage": "4 : 1-13",
+      "paragraphs": [
+        41
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#11"
+    },
+    {
+      "file": "04-temptation-nazareth.md",
+      "quote_number": 4,
+      "quote_sha256": "cf920374fb285eb0e251528e795ff7a3d9070d6178baf0aa21c529c5a388e0fc",
+      "lecture": 12,
+      "passage": "4 : 14-30",
+      "paragraphs": [
+        41
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#12"
+    },
+    {
+      "file": "05-calling-miracles.md",
+      "quote_number": 1,
+      "quote_sha256": "a7cd6ded64ce0ed5f21d25fc2aea36a007512ef10b242f106116abd176ef0274",
+      "lecture": 14,
+      "passage": "5 : 1-16",
+      "paragraphs": [
+        3
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#14"
+    },
+    {
+      "file": "05-calling-miracles.md",
+      "quote_number": 2,
+      "quote_sha256": "b5d8a45617220ae0763b9412de555031131db3fc43ca09784505902c76c6f81d",
+      "lecture": 14,
+      "passage": "5 : 1-16",
+      "paragraphs": [
+        35
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#14"
+    },
+    {
+      "file": "05-calling-miracles.md",
+      "quote_number": 3,
+      "quote_sha256": "dcab6f7267d5d6288f38f0912265a477eb4dc03905b99555ad544939fe1a33d5",
+      "lecture": 15,
+      "passage": "5 : 17-28",
+      "paragraphs": [
+        25
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#15"
+    },
+    {
+      "file": "06-sabbath-sermon.md",
+      "quote_number": 1,
+      "quote_sha256": "09b02b118ad566aefff91032f43b315e64840bb745cfd143683f291f425d115c",
+      "lecture": 17,
+      "passage": "6 : 1-11",
+      "paragraphs": [
+        33
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#17"
+    },
+    {
+      "file": "06-sabbath-sermon.md",
+      "quote_number": 2,
+      "quote_sha256": "7b6b7d4238c3ee178fce77c22b24fa16e1cc2adc3dddb883847a2881c38c2a8c",
+      "lecture": 18,
+      "passage": "6 : 12-16",
+      "paragraphs": [
+        18
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#18"
+    },
+    {
+      "file": "06-sabbath-sermon.md",
+      "quote_number": 3,
+      "quote_sha256": "c9e2a0bfa3726cc39678cc0aab59b1b255042981da866ab5b2303efd45132af0",
+      "lecture": 19,
+      "passage": "6 : 17-49",
+      "paragraphs": [
+        1
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#19"
+    },
+    {
+      "file": "07-faith-forgiveness.md",
+      "quote_number": 1,
+      "quote_sha256": "8580cb8feb9d5a3fda315b628170734a2db4c503be11696826a94b024d26084a",
+      "lecture": 20,
+      "passage": "7 : 1-17",
+      "paragraphs": [
+        51
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#20"
+    },
+    {
+      "file": "07-faith-forgiveness.md",
+      "quote_number": 2,
+      "quote_sha256": "f89f68bf6ef486d6a1adbdf055874081630ac99ecc1e6aafcf0f62b3c8ca8ffa",
+      "lecture": 20,
+      "passage": "7 : 1-17",
+      "paragraphs": [
+        42
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#20"
+    },
+    {
+      "file": "07-faith-forgiveness.md",
+      "quote_number": 3,
+      "quote_sha256": "32b1b7abbc59a168fc9dd40bb9d8a0c45ac3725c40d4814154ea3e58a413527c",
+      "lecture": 21,
+      "passage": "7 : 18-35",
+      "paragraphs": [
+        8
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#21"
+    },
+    {
+      "file": "07-faith-forgiveness.md",
+      "quote_number": 4,
+      "quote_sha256": "4d8874b04e7566bd24e36161fc7a4cd2b4aa25159004d9dd0720d89349dc2e00",
+      "lecture": 22,
+      "passage": "7 : 36-50",
+      "paragraphs": [
+        48
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#22"
+    },
+    {
+      "file": "08-parables-miracles.md",
+      "quote_number": 1,
+      "quote_sha256": "906f75d503f656e01627170ce20d9e12ba20478fac1d12e678ada581fe5235c1",
+      "lecture": 23,
+      "passage": "8 : 1-18",
+      "paragraphs": [
+        34
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#23"
+    },
+    {
+      "file": "08-parables-miracles.md",
+      "quote_number": 2,
+      "quote_sha256": "183bd5544c3a4aaa2654bfca7771400f98153a9e1544c8b16be3cac552ebcbea",
+      "lecture": 23,
+      "passage": "8 : 1-18",
+      "paragraphs": [
+        49
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#23"
+    },
+    {
+      "file": "08-parables-miracles.md",
+      "quote_number": 3,
+      "quote_sha256": "1b57da672ddc409c5ecfc9f43052fd4ac3c840f4682cdea71930a7e213f54e60",
+      "lecture": 24,
+      "passage": "8 : 19-39",
+      "paragraphs": [
+        16
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#24"
+    },
+    {
+      "file": "08-parables-miracles.md",
+      "quote_number": 4,
+      "quote_sha256": "3f23db34b2e2c5c354adab485b66517fbaa2602186fcd270267162c9008cb293",
+      "lecture": 24,
+      "passage": "8 : 19-39",
+      "paragraphs": [
+        25
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#24"
+    },
+    {
+      "file": "08-parables-miracles.md",
+      "quote_number": 5,
+      "quote_sha256": "40f0231cd018daf23a2d38e951e731273694d9a5ec2fc0726a1d0bfda0ae1103",
+      "lecture": 25,
+      "passage": "8 : 40-56",
+      "paragraphs": [
+        4
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#25"
+    },
+    {
+      "file": "09-transfiguration.md",
+      "quote_number": 1,
+      "quote_sha256": "400e6fe7dabacb7ad4a5f10d4b84faf810bc2142fa6d118d314363d36b321d67",
+      "lecture": 26,
+      "passage": "9 : 1-17",
+      "paragraphs": [
+        34
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#26"
+    },
+    {
+      "file": "09-transfiguration.md",
+      "quote_number": 2,
+      "quote_sha256": "a5be71ec07ae822cdb220da05610a92d20020ca74c0b0a94ef3af818b10c67b3",
+      "lecture": 27,
+      "passage": "9 : 18-27",
+      "paragraphs": [
+        26
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#27"
+    },
+    {
+      "file": "09-transfiguration.md",
+      "quote_number": 3,
+      "quote_sha256": "1843089305f4024f06e8da685e9e7149caafd129039c4d3d9ff8874ec02a7ddf",
+      "lecture": 28,
+      "passage": "9 : 28-50",
+      "paragraphs": [
+        12,
+        13
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#28"
+    },
+    {
+      "file": "09-transfiguration.md",
+      "quote_number": 4,
+      "quote_sha256": "244d146681e5d2a8060e4ed761a1710fc0aea3060c32d54056fc05ee3d2cb278",
+      "lecture": 28,
+      "passage": "9 : 28-50",
+      "paragraphs": [
+        16
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#28"
+    },
+    {
+      "file": "09-transfiguration.md",
+      "quote_number": 5,
+      "quote_sha256": "e6f653cd069b0d446d47cb79da420efe162c453031e6de1f02ce780755773f4a",
+      "lecture": 29,
+      "passage": "9 : 51-62",
+      "paragraphs": [
+        14
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#29"
+    },
+    {
+      "file": "10-seventy-samaritan.md",
+      "quote_number": 1,
+      "quote_sha256": "271141bbdce0f8eb0048128382fdf8a58f42ef3b26c2e96b0b1d1fe6bcfc3476",
+      "lecture": 31,
+      "passage": "10 : 25-42",
+      "paragraphs": [
+        26
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#31"
+    },
+    {
+      "file": "10-seventy-samaritan.md",
+      "quote_number": 2,
+      "quote_sha256": "d2a81230b303283fdae5fd5e90295738f0ac7ea19967a86083433dc000c2f6c2",
+      "lecture": 31,
+      "passage": "10 : 25-42",
+      "paragraphs": [
+        28
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#31"
+    },
+    {
+      "file": "10-seventy-samaritan.md",
+      "quote_number": 3,
+      "quote_sha256": "7af4c1402449f7fe3b5bc14dff71b4fc9223ab9092b79a6e2d80c90f0b47a333",
+      "lecture": 31,
+      "passage": "10 : 25-42",
+      "paragraphs": [
+        39
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#31"
+    },
+    {
+      "file": "11-prayer-controversy.md",
+      "quote_number": 1,
+      "quote_sha256": "cf87fe3976c9d6d6286f7cab083e6238d92fd73bb98e5c978cbca0ec17809f47",
+      "lecture": 32,
+      "passage": "11 : 1-32",
+      "paragraphs": [
+        13
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#32"
+    },
+    {
+      "file": "11-prayer-controversy.md",
+      "quote_number": 2,
+      "quote_sha256": "64187fa3035253d277b7910821dfe8d23fa3c69fa9d36efa82f87b6ce3d819f5",
+      "lecture": 32,
+      "passage": "11 : 1-32",
+      "paragraphs": [
+        22
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#32"
+    },
+    {
+      "file": "11-prayer-controversy.md",
+      "quote_number": 3,
+      "quote_sha256": "16e08a1285cc6ae41382df2b048da50b07e143b78ebb8e62909ef82c5f0261b4",
+      "lecture": 32,
+      "passage": "11 : 1-32",
+      "paragraphs": [
+        37
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#32"
+    },
+    {
+      "file": "11-prayer-controversy.md",
+      "quote_number": 4,
+      "quote_sha256": "f1958ae6834f2b233cb5fd2672e3c82ed6d6c963dadbadbf7ef36dd8f7008b2a",
+      "lecture": 33,
+      "passage": "11 : 33-52",
+      "paragraphs": [
+        72
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#33"
+    },
+    {
+      "file": "12-warnings-watchfulness.md",
+      "quote_number": 1,
+      "quote_sha256": "197d9d5fc039fd1263baaa0e20eb1ca73fca284b17de73defb1cfbe309bca23d",
+      "lecture": 34,
+      "passage": "11 : 53 - Chapter 12 : 1-21",
+      "paragraphs": [
+        17
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#34"
+    },
+    {
+      "file": "12-warnings-watchfulness.md",
+      "quote_number": 2,
+      "quote_sha256": "93f1d833a4d60f02b8ddd4e113a09bfdb81b02104f8835dab040bcacfe6ede5b",
+      "lecture": 35,
+      "passage": "12 : 22-53",
+      "paragraphs": [
+        30
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#35"
+    },
+    {
+      "file": "12-warnings-watchfulness.md",
+      "quote_number": 3,
+      "quote_sha256": "6b86bbd13d8ebc286ae3b9d37f02c94ae50941a71196736647c582309c56bab6",
+      "lecture": 35,
+      "passage": "12 : 22-53",
+      "paragraphs": [
+        54
+      ],
+      "match": "OCR-normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#35"
+    },
+    {
+      "file": "13-repentance-healing.md",
+      "quote_number": 1,
+      "quote_sha256": "970a13158d5b1263d9169f760dc05ff69446f1172dc36c947b7c122d2c627f1c",
+      "lecture": 36,
+      "passage": "12 : 54 - Chapter 13: 1-9",
+      "paragraphs": [
+        51
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#36"
+    },
+    {
+      "file": "13-repentance-healing.md",
+      "quote_number": 2,
+      "quote_sha256": "b325aedc2cfd3df5a0989f64046dd807b8800c9a79bc09f8c79ab75b861f1e48",
+      "lecture": 37,
+      "passage": "13: 10-21",
+      "paragraphs": [
+        9
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#37"
+    },
+    {
+      "file": "13-repentance-healing.md",
+      "quote_number": 3,
+      "quote_sha256": "88d712c6e461cc325ddd4e376dd8db247a61110ec7e8a9ef08960f721ee159c5",
+      "lecture": 37,
+      "passage": "13: 10-21",
+      "paragraphs": [
+        36
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#37"
+    },
+    {
+      "file": "13-repentance-healing.md",
+      "quote_number": 4,
+      "quote_sha256": "6a9e4ca979b4ee3716aec5d4260ae867f48e2ce6b0ac06f830d64f1377f621ea",
+      "lecture": 38,
+      "passage": "13: 22-35",
+      "paragraphs": [
+        70,
+        72
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#38"
+    },
+    {
+      "file": "14-banquet-cost.md",
+      "quote_number": 1,
+      "quote_sha256": "4a55888764b1b216105a7b805d1991dedb131ca94acacbc07c6413979d2b1d10",
+      "lecture": 39,
+      "passage": "14: 1-24",
+      "paragraphs": [
+        39
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#39"
+    },
+    {
+      "file": "14-banquet-cost.md",
+      "quote_number": 2,
+      "quote_sha256": "41fddbd4b795aaf7ca9369f0bd8c1e1c54d90aeb71a680a24e012e2d34beec01",
+      "lecture": 39,
+      "passage": "14: 1-24",
+      "paragraphs": [
+        58
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#39"
+    },
+    {
+      "file": "14-banquet-cost.md",
+      "quote_number": 3,
+      "quote_sha256": "257402b6f98c27cf54e1e041dc37cd4c25d27745086ef0186f5c34c7e3db6a27",
+      "lecture": 39,
+      "passage": "14: 1-24",
+      "paragraphs": [
+        60
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#39"
+    },
+    {
+      "file": "14-banquet-cost.md",
+      "quote_number": 4,
+      "quote_sha256": "761ad6e1b20a50ea706e34afa82c1e74fcc2f711520e436bcec21e7703f81077",
+      "lecture": 40,
+      "passage": "14: 25 - Chapter 15 : 1-2",
+      "paragraphs": [
+        20
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#40"
+    },
+    {
+      "file": "15-lost-found.md",
+      "quote_number": 1,
+      "quote_sha256": "f7eb71f466674f627da8aab313d9509923c01cb93046b89a85a99781f4a4a5c0",
+      "lecture": 41,
+      "passage": "15 : 3-32",
+      "paragraphs": [
+        20
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#41"
+    },
+    {
+      "file": "15-lost-found.md",
+      "quote_number": 2,
+      "quote_sha256": "713e0c324bd0170880a7b66d650b54566ae6ac104840cb876a0c24db36994515",
+      "lecture": 41,
+      "passage": "15 : 3-32",
+      "paragraphs": [
+        51
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#41"
+    },
+    {
+      "file": "15-lost-found.md",
+      "quote_number": 3,
+      "quote_sha256": "09d7b4554e48693d1b8e5c6aac779701fb94d0a5f0720619f92a8aa48fae8298",
+      "lecture": 41,
+      "passage": "15 : 3-32",
+      "paragraphs": [
+        58
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#41"
+    },
+    {
+      "file": "16-riches-eternity.md",
+      "quote_number": 1,
+      "quote_sha256": "1fcfd6f6cd07ef47f794b3d10d6c87885f3c68dbf736886886c760a6093be4e8",
+      "lecture": 42,
+      "passage": "16 : 1-13",
+      "paragraphs": [
+        21
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#42"
+    },
+    {
+      "file": "16-riches-eternity.md",
+      "quote_number": 2,
+      "quote_sha256": "0fe960355f6e18dd7efa2b53ee48f28c173c0438db29baff5b14121d75087344",
+      "lecture": 42,
+      "passage": "16 : 1-13",
+      "paragraphs": [
+        26
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#42"
+    },
+    {
+      "file": "16-riches-eternity.md",
+      "quote_number": 3,
+      "quote_sha256": "c5bf327adbf6370ad84907cbfb9b762f1b5506f977632d177d9e27ec933cf238",
+      "lecture": 43,
+      "passage": "16 : 14-31",
+      "paragraphs": [
+        52,
+        53
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#43"
+    },
+    {
+      "file": "16-riches-eternity.md",
+      "quote_number": 4,
+      "quote_sha256": "21e4861d29de807bfb77b532e19eaf9b601cbf631331563df1f02b6d2f32fb8d",
+      "lecture": 43,
+      "passage": "16 : 14-31",
+      "paragraphs": [
+        55
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#43"
+    },
+    {
+      "file": "17-faith-kingdom.md",
+      "quote_number": 1,
+      "quote_sha256": "b62fe79889954c0309735303b34526983202035826208bd8733429f7c62f033c",
+      "lecture": 45,
+      "passage": "17 : 11-37",
+      "paragraphs": [
+        12
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#45"
+    },
+    {
+      "file": "17-faith-kingdom.md",
+      "quote_number": 2,
+      "quote_sha256": "86319278d8fc9e9ead96cbf25cfb1ab69f8adfe16384e7d3e72ad37204a9e235",
+      "lecture": 45,
+      "passage": "17 : 11-37",
+      "paragraphs": [
+        19
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#45"
+    },
+    {
+      "file": "17-faith-kingdom.md",
+      "quote_number": 3,
+      "quote_sha256": "968681df8c4ded14b2abf19dde36ec0bff8f2c9ee95dbe26daa56f1912243c29",
+      "lecture": 45,
+      "passage": "17 : 11-37",
+      "paragraphs": [
+        22
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#45"
+    },
+    {
+      "file": "17-faith-kingdom.md",
+      "quote_number": 4,
+      "quote_sha256": "ca23bbe05190efa4dbf72ff886eda1645b9a8b18952a45ff714bcb8e0d8a8469",
+      "lecture": 45,
+      "passage": "17 : 11-37",
+      "paragraphs": [
+        22
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#45"
+    },
+    {
+      "file": "18-prayer-humility.md",
+      "quote_number": 1,
+      "quote_sha256": "9df5d07f4e427e51ac2f00673bef7e841c14572c6c92743246366829feab8cca",
+      "lecture": 46,
+      "passage": "18 : 1-30",
+      "paragraphs": [
+        47
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#46"
+    },
+    {
+      "file": "18-prayer-humility.md",
+      "quote_number": 2,
+      "quote_sha256": "73a354ac88f2a84c9c195b96ca535dead58349450e064cc8099e0027a12ab7b8",
+      "lecture": 46,
+      "passage": "18 : 1-30",
+      "paragraphs": [
+        54
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#46"
+    },
+    {
+      "file": "18-prayer-humility.md",
+      "quote_number": 3,
+      "quote_sha256": "240699d7f5434993433779fbcae705914e5df58adb6082226dacae4406173c3c",
+      "lecture": 46,
+      "passage": "18 : 1-30",
+      "paragraphs": [
+        29
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#46"
+    },
+    {
+      "file": "19-zacchaeus-entry.md",
+      "quote_number": 1,
+      "quote_sha256": "e0d72a04b06d42f5e104616fc4424bafbc20669f44510c597791ca39ee2790c4",
+      "lecture": 47,
+      "passage": "18 : 31 - Chapter 19 : 1-10",
+      "paragraphs": [
+        62
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#47"
+    },
+    {
+      "file": "19-zacchaeus-entry.md",
+      "quote_number": 2,
+      "quote_sha256": "be531854ff98324419aadd818a075bcc48eedf3e645810aca118af694bf9ac29",
+      "lecture": 48,
+      "passage": "19 : 11-28",
+      "paragraphs": [
+        33
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#48"
+    },
+    {
+      "file": "19-zacchaeus-entry.md",
+      "quote_number": 3,
+      "quote_sha256": "2aefb1c672542463981aeb752530f210c978501ffbb51e115eb403425569d575",
+      "lecture": 49,
+      "passage": "19 : 29-48",
+      "paragraphs": [
+        15
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#49"
+    },
+    {
+      "file": "19-zacchaeus-entry.md",
+      "quote_number": 4,
+      "quote_sha256": "28df714c13eddab5c79472163e4b306629d8aea63b9b3b07754d1bebe73bb116",
+      "lecture": 49,
+      "passage": "19 : 29-48",
+      "paragraphs": [
+        47
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#49"
+    },
+    {
+      "file": "19-zacchaeus-entry.md",
+      "quote_number": 5,
+      "quote_sha256": "4694550eac322f53b443855edccb45407be0b73b2bc1cf548cbbf5d867fc4d46",
+      "lecture": 49,
+      "passage": "19 : 29-48",
+      "paragraphs": [
+        55
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#49"
+    },
+    {
+      "file": "20-authority-questions.md",
+      "quote_number": 1,
+      "quote_sha256": "99b841f314eb33daf3c143a3cd6aa8912b88f0c1aa53156b4fc3d8a67f057be4",
+      "lecture": 50,
+      "passage": "20 : 1-18",
+      "paragraphs": [
+        5
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#50"
+    },
+    {
+      "file": "20-authority-questions.md",
+      "quote_number": 2,
+      "quote_sha256": "f0fd023f7a4e6ee169d1f5d7db812802e4b61fc2b60b141c6e0394fed79f8052",
+      "lecture": 50,
+      "passage": "20 : 1-18",
+      "paragraphs": [
+        52
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#50"
+    },
+    {
+      "file": "20-authority-questions.md",
+      "quote_number": 3,
+      "quote_sha256": "240847d7c428804ac425b14459257f4f2f7dd7ac85b4f0f12629a28d1eb53198",
+      "lecture": 51,
+      "passage": "20 : 19-40",
+      "paragraphs": [
+        73
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#51"
+    },
+    {
+      "file": "21-end-times.md",
+      "quote_number": 1,
+      "quote_sha256": "7416f16ebf00068392f9ebfa9096b3b9a5ba9c5d1f06ed2345e860545c3f367a",
+      "lecture": 52,
+      "passage": "20 : 40 - Chapter 21 : 1-4",
+      "paragraphs": [
+        34
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#52"
+    },
+    {
+      "file": "21-end-times.md",
+      "quote_number": 2,
+      "quote_sha256": "5d5b1feebfa641c778fb25943875354418c797bf126e43038332c956a5e596bb",
+      "lecture": 52,
+      "passage": "20 : 40 - Chapter 21 : 1-4",
+      "paragraphs": [
+        33
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#52"
+    },
+    {
+      "file": "22-last-supper.md",
+      "quote_number": 1,
+      "quote_sha256": "46a495ea699fb702635499e356b97fd3b6fe439eda0451b662ffbae1f3a557cb",
+      "lecture": 54,
+      "passage": "22 : 1-23",
+      "paragraphs": [
+        39
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#54"
+    },
+    {
+      "file": "22-last-supper.md",
+      "quote_number": 2,
+      "quote_sha256": "11d042ba727e8d72f01d52e5f48af3c49c899cc2ab6795d669d1fa1b6f80f84a",
+      "lecture": 56,
+      "passage": "22 : 39-65",
+      "paragraphs": [
+        38
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#56"
+    },
+    {
+      "file": "22-last-supper.md",
+      "quote_number": 3,
+      "quote_sha256": "74ebfe6acf5bfbf39255b1082c4052a78755d5972f10d97b4f47fc3fd712f8b4",
+      "lecture": 56,
+      "passage": "22 : 39-65",
+      "paragraphs": [
+        46
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#56"
+    },
+    {
+      "file": "22-last-supper.md",
+      "quote_number": 4,
+      "quote_sha256": "85eb24ebfc3d299e99dd85f50734ee4ee9a6552ed5e8dbd681862dae355f92c9",
+      "lecture": 56,
+      "passage": "22 : 39-65",
+      "paragraphs": [
+        86
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#56"
+    },
+    {
+      "file": "23-crucifixion.md",
+      "quote_number": 1,
+      "quote_sha256": "f3ccd79d7dee7b5cf84f5c44db7c667c9acb1dff646123cb322fbab6e600b5f4",
+      "lecture": 58,
+      "passage": "23 : 1-12",
+      "paragraphs": [
+        38
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#58"
+    },
+    {
+      "file": "23-crucifixion.md",
+      "quote_number": 2,
+      "quote_sha256": "8b271cd1cc06e7ff4e7f43070e5304901fff7677ca4389383ad077cb1f8a20ec",
+      "lecture": 60,
+      "passage": "23 : 26-38",
+      "paragraphs": [
+        42
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#60"
+    },
+    {
+      "file": "24-resurrection-ascension.md",
+      "quote_number": 1,
+      "quote_sha256": "fd0ef826dd2d437893031fe96fb6df8a264d33744241bc96a2cbc6597cfa7113",
+      "lecture": 62,
+      "passage": "24 : 1-32",
+      "paragraphs": [
+        19
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#62"
+    },
+    {
+      "file": "24-resurrection-ascension.md",
+      "quote_number": 2,
+      "quote_sha256": "84df70511e1db49f4734c3a07a15878d3e4f5ce64897d5a0d4f2922e720877cd",
+      "lecture": 62,
+      "passage": "24 : 1-32",
+      "paragraphs": [
+        44
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#62"
+    },
+    {
+      "file": "24-resurrection-ascension.md",
+      "quote_number": 3,
+      "quote_sha256": "e2f011df458a015c4f43f8e946b97c3b2cca3fd182039f586d5625d498e029c2",
+      "lecture": 63,
+      "passage": "24 : 33-53",
+      "paragraphs": [
+        1
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#63"
+    },
+    {
+      "file": "24-resurrection-ascension.md",
+      "quote_number": 4,
+      "quote_sha256": "91bc3598727b0e85696ce38573d7d7d613e61c9f43e5d3ae2cc10382dcdc9f71",
+      "lecture": 63,
+      "passage": "24 : 33-53",
+      "paragraphs": [
+        58
+      ],
+      "match": "normalized",
+      "url": "https://biblenotes.online/resources/commentaries/cmorgan_luke.htm#63"
+    }
+  ],
+  "limitations": [
+    "Not a Chinese-translation audit.",
+    "Not a permissions determination.",
+    "Printed edition and page numbers not verified.",
+    "OCR-normalized match retains the recorded Only. Luke artifact distinction."
+  ]
+}

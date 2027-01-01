@@ -1,0 +1,26 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Songti SC}
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{Ink}{HTML}{173850}
+\definecolor{Gold}{HTML}{B78B3B}
+\definecolor{Pale}{HTML}{F6F2E9}
+\definecolor{Muted}{HTML}{52616C}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,
+card/.style={draw=Ink!35,fill=Pale,rounded corners=3pt,align=center,text width=2.6cm,minimum height=2.25cm,inner sep=6pt,font=\small},
+ref/.style={font=\footnotesize,text=Muted}]
+\node[anchor=west,text=Ink,font=\large\bfseries] at (-1.4,2.25) {從「定意」到進城};
+\node[anchor=west,text=Muted,font=\small] at (-1.4,1.65) {Luke's journey: narrative milestones};
+\draw[Gold,line width=1pt] (-1.4,1.28)--(12.1,1.28);
+\node[card] (a) at (0,0) {\textbf{定意轉向}\\[5pt]耶路撒冷\\[6pt]{\footnotesize 路9:51}};
+\node[card] (b) at (3.5,0) {\textbf{路上教導}\\[5pt]朝向耶路撒冷\\[6pt]{\footnotesize 13:22；17:11}};
+\node[card] (c) at (7,0) {\textbf{經過耶利哥}\\[5pt]醫治、尋找撒該\\[6pt]{\footnotesize 18:35；19:1-10}};
+\node[card] (d) at (10.5,0) {\textbf{上耶路撒冷}\\[5pt]進城、為城哀哭\\[6pt]{\footnotesize 19:28-44}};
+\foreach \u/\v in {a/b,b/c,c/d}\draw[->,Ink,line width=1pt] (\u.east)--(\v.west);
+\node[anchor=west,align=left,text=Muted,text width=13.3cm,font=\footnotesize] at (-1.4,-1.7)
+ {實線箭頭表示敘事推進，不表示連續步行路線、里程或日數。\\9:51的方向把路上的教導與受難、復活連在一起。};
+\end{tikzpicture}
+\end{document}

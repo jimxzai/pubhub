@@ -1,0 +1,29 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Songti SC}
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{Ink}{HTML}{173850}
+\definecolor{Gold}{HTML}{B78B3B}
+\definecolor{Pale}{HTML}{F6F2E9}
+\definecolor{Muted}{HTML}{52616C}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,
+card/.style={draw=Ink!30,fill=Pale,rounded corners=3pt,align=center,text width=3.25cm,minimum height=1.4cm,inner sep=6pt,font=\small}]
+\node[anchor=west,text=Ink,font=\large\bfseries] at (-.1,4.55) {這杯所引向的路};
+\node[anchor=west,text=Muted,font=\small] at (-.1,4) {From the table to resurrection and witness};
+\draw[Gold] (-.1,3.6)--(13.1,3.6);
+\node[card] (a) at (1.85,2.45) {\textbf{逾越節筵席}\\餅、杯與新約\\{\footnotesize 22:14-20}};
+\node[card] (b) at (6.5,2.45) {\textbf{橄欖山禱告}\\順服父的意思\\{\footnotesize 22:39-46}};
+\node[card] (c) at (11.15,2.45) {\textbf{受審}\\公會、彼拉多、希律\\{\footnotesize 22:66-23:25}};
+\node[card] (d) at (11.15,.15) {\textbf{十架與安葬}\\赦免、應許、交託\\{\footnotesize 23:26-56}};
+\node[card] (e) at (6.5,.15) {\textbf{空墳墓}\\婦女聽見復活的信息\\{\footnotesize 24:1-12}};
+\node[card,draw=Gold,line width=1pt] (f) at (1.85,.15) {\textbf{同行與見證}\\顯現、差遣、升天\\{\footnotesize 24:13-53}};
+\draw[->,Ink,line width=1pt] (a.east)--(b.west);\draw[->,Ink,line width=1pt] (b.east)--(c.west);
+\draw[->,Ink,line width=1pt] (c.south)--(d.north);
+\draw[->,Ink,line width=1pt] (d.west)--(e.east);\draw[->,Ink,line width=1pt] (e.west)--(f.east);
+\node[anchor=west,align=left,text=Muted,font=\footnotesize,text width=13.2cm] at (-.1,-1.2)
+ {按箭頭閱讀：上排由左至右，再向下，沿下排由右至左。\\本圖歸納路加22-24章的敘事次序，省略部分事件；不推算各段時數，也不標定受審場所的確切遺址。};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,30 @@
+{
+  "scope": "24 main chapters, English quotation lines in Historical Commentary",
+  "all_preserved": true,
+  "per_chapter": {
+    "01-prologue-annunciations.md": 5,
+    "02-nativity.md": 7,
+    "03-preparation.md": 6,
+    "04-temptation-nazareth.md": 6,
+    "05-calling-miracles.md": 5,
+    "06-sabbath-sermon.md": 5,
+    "07-faith-forgiveness.md": 6,
+    "08-parables-miracles.md": 7,
+    "09-transfiguration.md": 8,
+    "10-seventy-samaritan.md": 6,
+    "11-prayer-controversy.md": 7,
+    "12-warnings-watchfulness.md": 7,
+    "13-repentance-healing.md": 7,
+    "14-banquet-cost.md": 5,
+    "15-lost-found.md": 6,
+    "16-riches-eternity.md": 6,
+    "17-faith-kingdom.md": 7,
+    "18-prayer-humility.md": 5,
+    "19-zacchaeus-entry.md": 11,
+    "20-authority-questions.md": 8,
+    "21-end-times.md": 5,
+    "22-last-supper.md": 7,
+    "23-crucifixion.md": 4,
+    "24-resurrection-ascension.md": 8
+  }
+}

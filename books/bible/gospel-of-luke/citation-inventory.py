@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parent
-print('file\tNASB marked verse occurrences\tNASB verse markers\tMorgan English quote blocks\tMacArthur English quote blocks\thymn titles requiring version review')
+print('file\tNASB marked verse occurrences\tNASB verse markers\tMorgan English quote blocks\tMacArthur English quote blocks\topening hymn for review\tadditional hymn and canticle headings for review')
 total = 0
 expanded_total = 0
 for n in range(1,25):
@@ -23,9 +23,13 @@ for n in range(1,25):
     morgan = section(r'### 摩根[^\n]*')
     mac = section(r'### 麥克阿瑟[^\n]*')
     hymns = section(r'## 詩篇與聖詩[^\n]*')
-    titles = re.findall(r'^### ([A-Za-z][^\n]*)', hymns, re.M)
+    opening = section(r'## 配詩[^\n]*')
+    heading = re.search(r'^> \*\*([^*\n]+)\*\*', opening, re.M)
+    if not heading or not hymns or not nasb or not markers or not morgan or not mac:
+        raise ValueError(f'{path.name}: incomplete source inventory')
+    titles = re.findall(r"^### (?!詩篇)([^\n]+)", hymns, re.M)
     print('\t'.join([path.name, str(len(markers)), ','.join(markers),
         str(len(re.findall(r'^> "', morgan, re.M))),
-        str(len(re.findall(r'^> "', mac, re.M))), '; '.join(titles)]))
+        str(len(re.findall(r'^> "', mac, re.M))), heading[1], '; '.join(titles) or '—']))
 print(f'# NASB main-section marked occurrences: {total}. Excludes unmarked quotes, front/back matter and template repeats; not a release total.')
 print(f'# NASB main-section verse occurrences after expanding ranges: {expanded_total}; partial verses count once. Same exclusions apply.')

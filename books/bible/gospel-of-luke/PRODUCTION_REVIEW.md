@@ -1,3 +1,35 @@
+# Chapter link and inventory review · 2026-12-30
+
+All 24 chapter links in the PDF target CUV and NASB 1995. Text extraction matched the previous 288-page proof on every page after whitespace normalization. [Current PDF and chapter hashes](../../../docs/permissions/2026-12-30/luke-proof.json) supplement the preserved December 23 record. No change to Scripture, commentary or figures was required. The [inventory](citation-inventory.tsv) now separates every opening hymn from later headings and catches the apostrophe in chapter 22. All [rights decisions](rights-ledger.tsv) remain open.
+
+The following reports refer to earlier files.
+
+# Current illustrated publisher review — 2026-12-23
+
+Provisional assessment: **9.3/10** (9.33), using the same ten equally weighted dimensions as the December 20 assessment (9.07, displayed 9.1). Full evidence and row-level limitations: `../../../docs/scores/gospel-of-luke-2026-12-23.md`.
+
+The current proof is **288 pages**. Additions include a corrected location map, a journey diagram in chapter 9, a lost-and-found diagram in chapter 15 and a Passion/resurrection sequence in chapter 22. The figures are native editable vectors; exact or disputed itineraries and sites are not invented.
+
+Checks advanced: all 86 remaining Morgan English quotations matched the identified online source (85 normalized, one OCR-normalized), with lecture/paragraph locators; 65 MacArthur quotations matched their cached source transcripts. Main Scripture comparison: 631 CUV units (621 lexical matches, ten orthographic review units) and 140 NASB 1995 units (all lexical matches). This is not a punctuation/italics audit, a complete quotation tally or rights clearance.
+
+Final PDF automated audit passes across all pages and 24 chapter bookmarks. The build has zero missing-glyph, overfull-box and underfull-box warnings; fonts are embedded. Corrected map and figure pages were visually inspected at readable size. See `review-evidence/2026-12-23/` for the exact artifact hash and limits.
+
+Existing release HOLD/REVIEW entries, independent translation/summary review, accessibility tagging and physical proofing remain open. Previous reports below are retained as historical evidence.
+
+---
+
+# Current publisher review — 2026-12-23
+
+Provisional editorial assessment: **9.07 → 9.13**, both displayed as **9.1/10** on the same ten equal weights. The unrounded mean moved; the displayed tenth did not. Detail is in `../../../docs/scores/gospel-of-luke-2026-12-23.md`. The 2026-12-20 scorecard remains in `../../../docs/scores/gospel-of-luke-2026-12-20.md`. The 9.6 claim further down is historical and is not current verification.
+
+The canonical proof is **286 pages**. SHA-256 `f0a83c63538f413edb190c4f903ef76261549ce52e496bd129f5069e09f2c5b1`. The rebuild logged zero missing-glyph, overfull, and underfull warnings. Rendered-page review was not repeated; PyMuPDF was unavailable.
+
+This pass corrected over-sharp lexical and narrative claims and shortened repeated arguments. Chapter order, version pair, quotations, hymns, and rights statuses are unchanged. Commentary sources were not re-opened. Release remains an editorial proof.
+
+---
+
+The report below is retained as historical evidence, not current verification.
+
 # Consolidated edition production review — 2026-09-21
 
 Canonical artifact: `../../../output/gospel-of-luke-consolidated.pdf`.
