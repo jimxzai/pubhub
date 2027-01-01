@@ -51,7 +51,7 @@ copyright: |
 
   • **John MacArthur** — 逐節解經 (gty.org)
 
-  • **G. Campbell Morgan** — 解經王子 (1909)
+  • **G. Campbell Morgan** — *The Gospel According to John*
 
   **榮耀 = 恩典 + 真理**
 
@@ -71,13 +71,13 @@ copyright: |
 
   This is a study guide with selected CUV 1919 and NASB 1995 Scripture excerpts, not a complete bilingual Gospel of John.
 
-  本版為教會內部贈閱版（非賣品）；公開發行時另行申請 ISBN。
+  本版為編輯校樣，僅供審校。引文、聖詩、插圖及查經筆記仍待核准公開使用。
 
-  中文經文引自《聖經》和合本（1919），屬公有領域。
+  中文經文選自《聖經》和合本（1919），底本及標點待覆核。
 
   Scripture quotations taken from the New American Standard Bible® (NASB®),
   Copyright © 1960, 1971, 1977, 1995 by The Lockman Foundation.
-  Used by permission. www.lockman.org
+  本版引文範圍及授權條件待核。www.Lockman.org
 
   All rights reserved.
 ---

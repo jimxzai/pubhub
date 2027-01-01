@@ -1,18 +1,27 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Deep!70!Sand}{Gold!50!Sand}
-\fill[Gold!90] (6.0,2.55) circle (0.9); \fill[Water] (0,1.4) rectangle (12,2.55);
-\foreach \y in {1.6,1.95,2.3} {\draw[Cream!60,line width=0.5pt,decorate,decoration={snake,amplitude=1pt,segment length=18pt}] (0.5,\y)--(11.5,\y);}
-\fill[Sand!85!Earth] (0,0.95) rectangle (12,1.5);
-% boat
-\fill[Earth] (7.4,2.55) .. controls (8.2,2.2) .. (9.8,2.55) -- (9.4,2.95) -- (7.8,2.95) -- cycle; \draw[Earth,line width=1.2pt] (8.6,2.95)--(8.6,4.2); \fill[Cream] (8.6,4.2) -- (8.6,3.1) -- (9.4,3.1) -- cycle;
-% charcoal fire, fish, bread
-\fill[Earth!70!Navy] (3.2,1.5) ellipse (0.9 and 0.2);
-\foreach \dx in {-0.35,0,0.35} {\fill[JRed!85!Gold] (3.2+\dx,1.6) .. controls (3.1+\dx,2.0) .. (3.2+\dx,2.4) .. controls (3.3+\dx,2.0) .. (3.2+\dx,1.6);}
-\fill[Water!40!Cream] (3.2,2.55) ellipse (0.45 and 0.15); \fill[Sand!70!Earth] (2.2,1.65) ellipse (0.35 and 0.18);
-\person{4.7}{1.5}{1.6}{Cream}{Sand}
-\person{1.2}{1.45}{1.5}{Earth!60!Cream}{Sand}
-\node[text=Navy,font=\small] at (4.6,4.5) {三次否認，三次「你愛我麼？」};
-\sceneclose{你餵養我的羊}{約 21:15-17}
+\sceneopen{Navy}{Gold}
+% Two fires, read across the two chapters.
+\fill[Night] (0,.95) rectangle (6,5.6);
+\fill[Gold] (9.1,2.95) circle (.62);
+\fill[Water] (6,1.5) rectangle (12,2.94);
+\foreach \y in {1.97,2.32,2.63} \draw[Muted] (7,\y)--(11,\y);
+\fill[Earth!40!Navy] (0,.95) rectangle (6,1.6);
+\fill[Sand!70!Earth] (6,.95) rectangle (12,1.6);
+\foreach \x in {3,9}{
+ \fill[Navy] (\x,1.61) ellipse (.88 and .21);
+ \foreach \d in {-.51,-.17,.17,.51} {
+ \fill[Wine] (\x+\d,1.7) circle (.18);
+ \fill[Gold] (\x+\d,1.77) circle (.11);}
+ \person{\x-1.68}{1.49}{2.2}{Wine!62!Stone}{Sand}}
+\person{4.51}{1.49}{2.1}{Stone}{Sand}
+\person{10.55}{1.49}{2.44}{Cream}{Sand}
+\fill[Cream] (9,2.13) ellipse (.45 and .16);
+\fill[Cream] (9.37,2.13)--(9.76,2.34)--(9.76,1.92)--cycle;
+\fill[Gold] (8.04,1.62) ellipse (.32 and .18);
+\draw[Gold] (6,.95)--(6,5.6);
+\node[text=Cream,font=\large] at (3,4.85) {院子裏的否認};
+\node[text=Cream,font=\large] at (9,4.85) {岸上的託付};
+\sceneclose{你餵養我的羊}{約 21:9, 15-17；參 18:18, 25-27}
 \end{document}

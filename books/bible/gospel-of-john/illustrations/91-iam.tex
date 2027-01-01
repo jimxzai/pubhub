@@ -2,13 +2,11 @@
 \input{style}
 \begin{document}
 \sceneopen{Navy}{Deep}
-\foreach \i/\t/\r in {0/生命的糧/6:35,1/世界的光/8:12,2/羊的門/10:9,3/好牧人/10:11,4/復活與生命/11:25,5/道路真理生命/14:6,6/真葡萄樹/15:1} {
- \pgfmathsetmacro\cx{0.95+\i*1.68}
- \draw[Gold,line width=0.8pt] (\cx,3.5) circle (0.62); \fill[Gold!15] (\cx,3.5) circle (0.62);
- \node[text=Navy,font=\bfseries\Large] at (\cx,3.5) {\the\numexpr\i+1\relax};
- \node[text=Cream,font=\scriptsize\bfseries] at (\cx,2.5) {\t}; \node[text=Muted,font=\scriptsize] at (\cx,2.15) {約 \r};}
-\draw[Gold!60,line width=0.6pt] (0.95,3.5)--(11.6,3.5);
-\node[text=Gold,font=\large] at (6,4.9) {{\greekfont ἐγώ εἰμι}　·　我是（出 3:14）};
-\node[text=Muted,font=\small] at (6,1.4) {另有 8:58「還沒有亞伯拉罕，就有了我」};
-\sceneclose{七個「我是」，神自己的名}{約 8:58}
+\node[text=Gold,font=\greekfont\Large] at (6,4.97) {ἐγώ εἰμι};
+\draw[Gold] (6,4.6)--(6,4.28) (3,3.95)--(3,4.28)--(9,4.28)--(9,3.95);
+\foreach \x/\t/\r/\s in {3/有謂語/6:35/我就是生命的糧,9/沒有謂語/8:58/還沒有亞伯拉罕就有了我}{
+ \node[text=Gold,font=\large] at (\x,3.57) {\t};
+ \node[text=Cream,font=\large] at (\x,2.64) {「\s」};
+ \node[text=Muted] at (\x,1.78) {約 \r};}
+\sceneclose{同一句「我是」，怎樣讀？}{約 6:35；8:58}
 \end{document}

@@ -1,15 +1,20 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Night}{Navy}
-\fill[Navy] (0,0.95) rectangle (12,1.5);
-\foreach \x/\h in {1.2/2.3,3.0/2.0,9.6/2.4,11.0/2.0} {\fill[Earth!60!Navy] (\x-0.1,1.5) rectangle (\x+0.1,1.5+\h*0.5); \fill[Leaf!50!Navy] (\x,1.5+\h*0.7) circle (0.75 and 0.6); \fill[Leaf!50!Navy] (\x-0.45,1.5+\h*0.55) circle (0.45);}
-% torches coming
-\foreach \x/\y in {0.7/1.8,1.7/2.0,2.7/1.8,3.7/2.05} {\fill[JRed!80!Gold] (\x+3.6,\y+0.9) .. controls (\x+3.5,\y+1.2) .. (\x+3.6,\y+1.5) .. controls (\x+3.7,\y+1.2) .. (\x+3.6,\y+0.9); \draw[Earth,line width=1.2pt] (\x+3.6,\y)--(\x+3.6,\y+0.9); \fill[Gold!35,opacity=0.3] (\x+3.6,\y+1.1) circle (0.45); \person{\x+3.6}{1.5}{0.7}{Navy!40!Muted}{Sand!60}}
-% Jesus
-\fill[Gold!25,opacity=0.35] (2.9,2.6) circle (1.2);
-\person{2.9}{1.5}{1.9}{Cream}{Sand}
-\node[text=Gold,font=\bfseries\large] at (3.0,4.7) {我就是！};
-\node[text=Muted,font=\small] at (8.4,4.5) {他們就退後，倒在地上};
-\sceneclose{我就是。你們若找我，就讓這些人去罷}{約 18:4-8}
+\sceneopen{Night}{Deep}
+\foreach \x in {.1,1.7,10.8,11.93} {
+ \fill[Earth!55!Navy] (\x-.15,1.2) rectangle (\x+.15,4.37);
+ \fill[Leaf!36!Navy] (\x,4.9) ellipse (1.51 and 1.29);}
+\fill[Navy] (0,.95) rectangle (12,1.59);
+\walker{3.4}{1.5}{2.67}{Cream}
+\foreach \x/\a in {5.85/-73,7.92/-48,9.64/-32} {
+ \begin{scope}[shift={(\x,1.43)},rotate=\a]
+ \person{0}{0}{1.87}{Stone!68!Deep}{Sand}
+ \draw[Sand,very thick] (0,1.03)--(-.46,1.22)--(-.59,1.76);
+ \draw[Gold,line width=2pt] (-.59,1.46)--(-.59,2.29);
+ \fill[Gold,opacity=.16] (-.59,2.5) circle (.58);
+ \fill[Gold] (-.59,2.22) .. controls (-1,2.4) and (-.56,2.61) .. (-.59,2.97)
+ .. controls (-.21,2.43) .. (-.59,2.22);
+ \end{scope}}
+\sceneclose{你們若找我，就讓這些人去罷}{約 18:3-9}
 \end{document}

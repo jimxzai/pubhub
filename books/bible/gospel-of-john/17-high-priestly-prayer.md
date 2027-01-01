@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 大祭司的禱告 (The High Priestly Prayer)
 
-約翰福音 17:1-26
+[約翰福音 17:1-26]{#study-17-prayer}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/17-prayer.pdf){width=100% fig-alt="插圖：耶穌仰望天父，門徒們手連手合而為一（約 17 章）。"}
+![](books/bible/gospel-of-john/illustrations/17-prayer.pdf){width=100% fig-alt="耶穌舉目向父禱告。下方的金線把信徒連在一起，象徵祂所求的合一（約 17:1、20-21）。"}
 
-**經文核對**：[ai-eden.com/bible/john/17](https://www.ai-eden.com/bible/john/17?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/17](https://www.ai-eden.com/bible/john/17?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：「未有世界以先，我同你所有的榮耀」（17:5）——**先存的自證，與 8:58 同一根骨頭。** 只是這一次不是對敵人說，是對父說。 \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-大祭司的禱告，主角是那位在受難前夜為門徒、為歷世歷代信徒代求的主。從祂的角度讀，祂求父榮耀祂，好叫祂榮耀父；祂為屬祂的人祈求合一、成聖與同享榮耀。這禱告顯明祂是那位「長遠活著，替他們祈求」的大祭司——救恩不僅成就在十架，也托住在祂不止息的代求裏。
+讀到二十節，你有沒有聽見主也為你禱告？祂從眼前的門徒，說到那些因門徒的話信祂的人。祂求父叫我們合一，好讓世人從我們中間認出，是父差了子來。
 
 ---
 

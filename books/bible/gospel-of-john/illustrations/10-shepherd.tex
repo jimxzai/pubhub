@@ -1,16 +1,15 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Water!50!Cream}{Leaf!60!Sand}
-\fill[Leaf] (0,0.95) rectangle (12,1.9);
-\fill[Leaf!70!Navy] (0,1.9) .. controls (4,2.6) and (8,2.0) .. (12,2.6) -- (12,0.95) -- (0,0.95) -- cycle;
-% gate
-\draw[Earth,line width=3pt] (6.6,1.4)--(6.6,3.3)--(8.8,3.3)--(8.8,1.4);
-\draw[Earth,line width=1.4pt] (7.0,3.3)--(7.0,1.4) (7.5,3.3)--(7.5,1.4) (8.0,3.3)--(8.0,1.4) (8.4,3.3)--(8.4,1.4);
-% shepherd
-\person{4.6}{1.4}{2.0}{Cream}{Sand}
-\draw[Earth,line width=1.6pt] (4.95,1.4)--(4.95,3.5); \draw[Earth,line width=1.6pt] (4.95,3.5) arc (180:0:0.17);
-% sheep
-\foreach \x/\y in {1.2/1.3,2.1/1.55,3.2/1.2,5.8/1.25,9.6/1.4,10.6/1.6} {\fill[Cream] (\x,\y+0.2) ellipse (0.42 and 0.26); \fill[Navy!70] (\x+0.4,\y+0.28) circle (0.13); \draw[Navy!70,line width=1pt] (\x-0.2,\y)--(\x-0.2,\y-0.15) (\x+0.15,\y)--(\x+0.15,\y-0.15);}
-\sceneclose{好牧人為羊捨命}{約 10:11}
+\sceneopen{Water!58!Cream}{Sand}
+\hills{Leaf!60!Stone}{Leaf!70!Navy}
+\foreach \x in {.66,2.62} \draw[Earth,line width=5pt] (\x,1.6)--(\x,3.97);
+\draw[Earth,line width=5pt] (.53,3.97)--(2.76,3.97);
+\foreach \x/\y in {1.69/1.68,3.3/1.45,4.83/1.63,6.3/1.89,7.88/2.01} {
+ \draw[Navy,very thick] (\x-.23,\y)--++(0,.25) (\x+.21,\y)--++(0,.25);
+ \fill[Cream] (\x,\y+.42) ellipse (.54 and .34);
+ \fill[Navy] (\x+.49,\y+.51) ellipse (.16 and .21);}
+\walker{9.99}{1.87}{2.42}{Cream}
+\draw[Earth,line width=2pt] (10.66,1.85)--(10.66,4.17) arc (180:0:.22);
+\sceneclose{羊也跟著他，因為認得他的聲音}{約 10:4}
 \end{document}

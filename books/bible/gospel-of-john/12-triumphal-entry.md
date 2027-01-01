@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 榮耀進城與一粒麥子 (Triumphal Entry and the Grain of Wheat)
 
-約翰福音 12:1-50
+[約翰福音 12:1-50]{#study-12-wheat}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/12-wheat.pdf){width=100% fig-alt="插圖：左邊是進城歡呼的棕樹枝，右邊是落地的一粒麥子與長出的麥穗（約 12:12-24）。"}
+![](books/bible/gospel-of-john/illustrations/12-wheat.pdf){width=100% fig-alt="並讀兩段。左邊是迎接耶穌的棕樹枝，右邊用一粒麥子落地長出麥穗，畫出祂的比喻（約 12:12-13、24）。"}
 
-**經文核對**：[ai-eden.com/bible/john/12](https://www.ai-eden.com/bible/john/12?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/12](https://www.ai-eden.com/bible/john/12?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：「人子得榮耀的時候到了」（12:23）——二章「我的時候還沒有到」，到這裏到了。**祂所說的榮耀，是一粒麥子落在地裏死了。** \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-榮耀進城與一粒麥子的教訓，焦點不在群眾揮舞的棕樹枝，也不在門徒對「時候」的困惑，而在那位騎著驢駒謙卑進城、隨後宣告「人子得榮耀的時候到了」的主。從祂的角度讀，撒迦利亞的預言「你的王來到你這裏……騎著驢」在祂身上應驗——祂不是群眾期待的政治彌賽亞，卻甘願如一粒麥子落在地裏死了，好結出許多子粒。祂被舉起來，不是羞辱的終點，而是要吸引萬人來歸祂的起點。
+城門口，眾人舉起棕樹枝迎接王。等到耶穌自己講得榮耀的時候，祂要人看一粒落在地裏的麥子。從歡呼聲讀到那塊土地，你看見這位王怎樣把生命給人嗎（12:13、23-24、32-33）？
 
 ---
 

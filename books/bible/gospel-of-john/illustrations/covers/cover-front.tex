@@ -5,6 +5,8 @@
 \path (0,0) rectangle (7,10);
 \glassground
 % ---------- window scene ----------
+\IfFileExists{../art/cover-front-window.jpg}{\begin{scope}\clip \archpath;
+\node[inner sep=0] at (3.5,6.5) {\includegraphics[width=5.9in]{../art/cover-front-window.jpg}};\end{scope}}{
 \begin{scope}
 \clip \archpath;
 \fill[SkyA] (0,3) rectangle (7,10);
@@ -57,6 +59,7 @@
 \foreach \x/\h in {0.9/0.0,1.15/0.1,5.85/0.1,6.1/0.0} {\draw[GGoldD,line width=1.6pt] (\x,3.4) -- (\x+0.05,{4.2+\h});
  \foreach \k in {0,1,2,3} {\filldraw[fill=GGold,draw=Lead,line width=0.8pt] (\x+0.0,{4.1+\h+\k*0.17}) ellipse (0.05 and 0.1); \filldraw[fill=GGold,draw=Lead,line width=0.8pt] (\x+0.1,{4.18+\h+\k*0.17}) ellipse (0.05 and 0.1);}}
 \end{scope}
+}
 \archborder{\archpath}
 % ---------- text zone ----------
 \node[text=GGold,font=\bfseries\small,rotate=63] at (0.52,8.7) {Soli Deo Gloria};

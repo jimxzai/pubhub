@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 好牧人 (The Good Shepherd)
 
-約翰福音 10:1-42
+[約翰福音 10:1-42]{#study-10-shepherd}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/10-shepherd.pdf){width=100% fig-alt="插圖：好牧人帶著羊群，旁邊是羊圈的門（約 10:1-18）。"}
+![](books/bible/gospel-of-john/illustrations/10-shepherd.pdf){width=100% fig-alt="牧人走在羊群前頭，羊認得他的聲音，跟著他走出羊圈（約 10:3-4）。"}
 
-**經文核對**：[ai-eden.com/bible/john/10](https://www.ai-eden.com/bible/john/10?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/10](https://www.ai-eden.com/bible/john/10?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：兩個「我是」：羊的門（10:7, 9）、好牧人（10:11, 14）。收在「我與父原為一」（10:30）——**猶太人又拿石頭**（10:31）。 \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-好牧人的講論，主角不是迷失的羊，而是那位「為羊捨命」的牧人。從祂的角度讀，祂既是羊圈的門——進入救恩的唯一入口，也是認得羊、羊也認得祂聲音的牧人。雇工見狼來就逃跑，祂卻甘心捨命，又有權柄取回來；以西結所應許那位大衛子孫的好牧人，如今親自來牧養。
+門開了，羊憑甚麼知道該跟誰走？羊認得牧人的聲音。等到狼來，雇工逃走，好牧人卻為羊捨命。那呼喚我們的聲音，原來屬於這樣一位牧人（10:3-5、11-15）。
 
 ---
 

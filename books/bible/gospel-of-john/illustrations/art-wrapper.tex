@@ -1,0 +1,11 @@
+% Painted-art scene: compose a generated image with the vector caption strip (live type, same hook/ref as the vector scene).
+% Expects \artfile \hook \refc (see build.sh). 3:2 art at 12 cm wide; the middle 58% of its height is visible.
+\documentclass[tikz,border=0pt]{standalone}
+\input{style}
+\begin{document}
+\sceneopen{Navy}{Navy}
+\begin{scope}\clip (0,0.95) rectangle (12,5.6);
+\node[inner sep=0] at (6,3.275) {\includegraphics[width=12cm]{\artfile}};
+\end{scope}
+\sceneclose{\hook}{\refc}
+\end{document}

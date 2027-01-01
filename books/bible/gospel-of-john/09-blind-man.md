@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 醫好生來瞎眼的 (Healing the Man Born Blind)
 
-約翰福音 9:1-41
+[約翰福音 9:1-41]{#study-09-blind}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/09-blind.pdf){width=100% fig-alt="插圖：一隻睜開的眼睛，生來瞎眼的人在西羅亞池旁（約 9:1-25）。"}
+![](books/bible/gospel-of-john/illustrations/09-blind.pdf){width=100% fig-alt="閉眼與睜眼並列，呼應那人從前眼瞎、如今看見的見證（約 9:25）。"}
 
-**經文核對**：[ai-eden.com/bible/john/9](https://www.ai-eden.com/bible/john/9?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/9](https://www.ai-eden.com/bible/john/9?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：**得醫治的瞎子也說了 ἐγώ εἰμι**——和合本譯作「**是我**」（9:9）。人的版本：承認自己的身分（我就是那個人）。主的版本：宣告神的名。**同樣兩個字，兩個世界。** 全章的「我是」則在 9:5：「我在世上的時候，是世上的光。」 \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-醫好生來瞎眼的人，焦點不在「誰犯了罪」的爭辯，而在那位說「我在世上的時候，是世上的光」的主。從祂的角度讀，肉眼的開啟是記號，真正的神蹟是那人從「不知道祂是誰」到俯伏敬拜「主啊，我信」。自以為看得見的法利賽人反成了瞎眼，因為他們不認得站在面前的光。
+這人洗了眼睛，回來就看見了。可是在三十五節，耶穌又去找他。這一次，主問的是信。把第七節和第三十八節並讀，你看見他怎樣從開眼走到俯伏敬拜嗎？
 
 ---
 

@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 聖靈的工作 (The Work of the Holy Spirit)
 
-約翰福音 16:1-33
+[約翰福音 16:1-33]{#study-16-spirit}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/16-spirit.pdf){width=100% fig-alt="插圖：鴿子降下，火焰落在門徒頭上，象徵保惠師聖靈（約 14-16 章）。"}
+![](books/bible/gospel-of-john/illustrations/16-spirit.pdf){width=100% fig-alt="借用約 1:32 的鴿子象徵聖靈。下方是門徒。耶穌應許真理的聖靈要引導他們、榮耀祂（約 16:13-14）。"}
 
-**經文核對**：[ai-eden.com/bible/john/16](https://www.ai-eden.com/bible/john/16?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/16](https://www.ai-eden.com/bible/john/16?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：「我去是與你們有益的」（16:7）——**保惠師接續「我是」的同在。** 那位說「我是」的走了，那位「另一位保惠師」住下來。 \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-耶穌即將離世，卻對門徒說「我去是對你們有益的」——焦點不在祂的離去帶來的失落，而在那位差保惠師來的主自己。祂應許聖靈要引導門徒進入一切真理、又要榮耀基督；祂也應許憂愁必要變為喜樂。這一切安慰的根源，都在祂最後的宣告裏：「你們要放心，我已經勝了世界。」
+聽見主說要去，門徒滿心憂愁。耶穌卻請他們看祂離去以後，保惠師要做甚麼。讀十三至十五節，聖靈把誰的話告訴門徒？祂要榮耀誰？
 
 ---
 

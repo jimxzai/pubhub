@@ -1,8 +1,8 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Night}{Deep}
-\stars{1/5.2/0.8,3/4.9/0.8,9/5.2/1,10.8/4.8/0.8}
+\sceneopen{Deep}{Water!55!Stone}
+\hills{Leaf!75!Stone}{Earth!85!Sand}
 \fill[Stone!50!Earth] (0,0.95) rectangle (12,1.5);
 \fill[Stone!60!Navy] (5.2,1.5) .. controls (5.2,5.4) and (11.5,5.4) .. (11.5,1.5) -- cycle;
 \fill[Navy] (6.6,1.5) .. controls (6.6,3.9) and (10.1,3.9) .. (10.1,1.5) -- cycle;
@@ -13,7 +13,7 @@
 \fill[Cream] (8.35,1.5) ellipse (0.45 and 0.12); \filldraw[fill=Cream,draw=Muted] (7.95,1.5) -- (8.75,1.5) -- (8.65,2.9) -- (8.05,2.9) -- cycle; \filldraw[fill=Cream,draw=Muted] (8.35,3.1) circle (0.28);
 \foreach \y in {1.8,2.1,2.4,2.7} {\draw[Muted,line width=0.4pt] (8.0,\y)--(8.7,\y+0.1);}
 \person{2.6}{1.5}{1.8}{Cream}{Sand}
-\draw[Gold,line width=1pt] (2.9,2.8)--(3.6,3.3);
-\node[text=Gold,font=\bfseries\large] at (3.1,4.1) {拉撒路，出來！};
-\sceneclose{復活在我，生命也在我}{約 11:25, 43}
+\draw[Sand,line width=2pt] (2.75,2.5)--(3.6,3.3);
+\draw[Stone,thick] (8.09,3.12)--(8.61,3.16);
+\sceneclose{拉撒路出來！}{約 11:43-44}
 \end{document}

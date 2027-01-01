@@ -12,7 +12,7 @@
   "build": {
     "script": "../../../scripts/build-gospel-consolidated.sh",
     "template": "../../../templates/pdf/gospel-of-john.latex",
-    "last_recorded_pages": 327,
+    "last_recorded_pages": 328,
     "page_count_is_release_locked": false
   },
   "required_source_files": [

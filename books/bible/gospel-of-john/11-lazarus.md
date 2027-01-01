@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 拉撒路復活 (The Raising of Lazarus)
 
-約翰福音 11:1-57
+[約翰福音 11:1-57]{#study-11-lazarus}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/11-lazarus.pdf){width=100% fig-alt="插圖：墳墓的石頭移開，裹著殮布的拉撒路走出來，耶穌呼喊他（約 11:38-44）。"}
+![](books/bible/gospel-of-john/illustrations/11-lazarus.pdf){width=100% fig-alt="石頭已挪開。耶穌呼喚拉撒路，拉撒路裹著布從墳墓出來（約 11:43-44）。"}
 
-**經文核對**：[ai-eden.com/bible/john/11](https://www.ai-eden.com/bible/john/11?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/11](https://www.ai-eden.com/bible/john/11?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：「復活在我，生命也在我」（11:25）——**這句話不是在墳前說的**：祂還沒進村子，在馬大迎接祂的地方就說了（11:30）；說完，才走到墳墓前（11:38）把話兌現。**先立宣告，後行神蹟。** \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-拉撒路從墳墓裏出來，焦點不在死了四天的拉撒路，而在那位宣告「復活在我，生命也在我」的主。從他的角度讀，馬大盼望的是末日的復活，耶穌卻把盼望聚焦於他自己的位格——信他的人雖然死了，也必復活。這第七個、也是最大的神蹟，預示他自己的復活，也成了他被釘十字架的導火線：賜生命的，將要為眾人捨命。
+墳前有兩道吩咐。主先呼喚拉撒路，接著要旁人替他解開裹布。讀到四十五至五十三節，故事忽然轉了方向。叫死人得生命的那一位，竟成了他們定意要殺的人。
 
 ---
 

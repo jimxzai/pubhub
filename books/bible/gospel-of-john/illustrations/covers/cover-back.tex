@@ -4,6 +4,8 @@
 \begin{tikzpicture}[x=1in,y=1in,line cap=round,line join=round]
 \path (0,0) rectangle (7,10);
 \glassground
+\IfFileExists{../art/cover-back-window.jpg}{\begin{scope}\clip \archpathB;
+\node[inner sep=0] at (3.5,7.4) {\includegraphics[width=5.9in]{../art/cover-back-window.jpg}};\end{scope}}{
 \begin{scope}
 \clip \archpathB;
 \fill[SkyA] (0,5) rectangle (7,10);
@@ -43,6 +45,7 @@
 \filldraw[fill=GCream,draw=Lead,line width=1.1pt] (-0.5,0) -- (-0.8,-0.1) -- (-0.7,0.06) -- (-0.82,0.15) -- (-0.5,0.08) -- cycle;
 \end{scope}
 \end{scope}
+}
 \archborder{\archpathB}
 \node[text=GGold,font=\bfseries\small,rotate=63] at (0.52,8.9) {Soli Deo Gloria};
 \node[text=GGold,font=\bfseries\small,rotate=-63] at (6.48,8.9) {唯獨榮耀神};

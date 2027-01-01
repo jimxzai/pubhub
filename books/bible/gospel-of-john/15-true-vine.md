@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 真葡萄樹 (The True Vine)
 
-約翰福音 15:1-27
+[約翰福音 15:1-27]{#study-15-vine}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/15-vine.pdf){width=100% fig-alt="插圖：葡萄樹與結滿果子的枝子（約 15:1-8）。"}
+![](books/bible/gospel-of-john/illustrations/15-vine.pdf){width=100% fig-alt="比喻圖。結著葡萄的枝子都連在同一株葡萄樹上（約 15:1-5）。"}
 
-**經文核對**：[ai-eden.com/bible/john/15](https://www.ai-eden.com/bible/john/15?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/15](https://www.ai-eden.com/bible/john/15?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：表述式第七（摩根數的第八，也是最後一個）。「離了我，你們就不能做甚麼」（15:5）——**枝子的責任從來不是擠出果子，是不離開樹。** \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-「我是真葡萄樹」——這是約翰福音七個「我是」宣告中最後一個，也是最貼身的一個：祂不只指示方向，更要求生命與祂聯合。焦點不在枝子如何努力結果，而在那位說「離了我，你們就不能做甚麼」的主——常在祂裏面，祂自己的生命，就會透過我們結出果子。
+從一串葡萄沿著枝子往回看，生命從哪裏來？主說到常在祂裏面，隨即說到常在祂的愛裏。讀到十二節，這愛便有了可以實行的事，叫我們照祂愛我們的樣式彼此相愛（15:4-5、9-12）。
 
 ---
 

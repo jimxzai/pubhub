@@ -1,0 +1,426 @@
+{
+ "style": "Painted devotional book illustration in the manner of rich stained-glass colour: deep navy and gold with one wine-red accent, soft painterly texture, reverent and dignified. Wide landscape composition. Faces small, turned away or in shadow; no portrait close-ups. Absolutely no text, letters, numbers, writing, signature or watermark anywhere in the image.",
+ "frame": "Landscape 3:2. Keep the action in the central 55% of the height, with quiet space above and below. The caption sits outside the cropped scene.",
+ "scenes": [
+  {
+   "id": "01-prologue",
+   "chapter": "01-prologue.md",
+   "passage": "約 1:1-14",
+   "takeaway": "The Word is light in the darkness and 'tabernacled' among us.",
+   "mustShow": [
+    "radiant light breaking into darkness",
+    "a simple tent glowing from within (v.14 'dwelt' = pitched a tent)"
+   ],
+   "mustNotShow": [
+    "a nativity manger or stable (not in John)",
+    "any depiction of the Word's face"
+   ],
+   "note": "symbolic: light + tent",
+   "slot": "art/01-prologue.jpg",
+   "title": "道成肉身"
+  },
+  {
+   "id": "01b-disciples",
+   "chapter": "01b-first-disciples.md",
+   "passage": "約 1:35-37",
+   "takeaway": "Two disciples follow Jesus after hearing John's witness.",
+   "mustShow": [
+    "John pointing toward Jesus walking away",
+    "two disciples following Jesus",
+    "a river bank"
+   ],
+   "mustNotShow": [
+    "the baptism",
+    "a physical lamb or a dove"
+   ],
+   "note": "the gesture is an illustration of the witness",
+   "slot": "art/01b-disciples.jpg",
+   "title": "兩人跟從"
+  },
+  {
+   "id": "02-cana",
+   "chapter": "02-cana-wedding.md",
+   "passage": "約 2:6-10",
+   "takeaway": "The servants know the source of the wine.",
+   "mustShow": [
+    "six large jars filled to the brim with water on the left",
+    "one cup of wine on the right"
+   ],
+   "mustNotShow": [
+    "a gradual change jar by jar",
+    "extra jars"
+   ],
+   "note": "paired details from two moments",
+   "slot": "art/02-cana.jpg",
+   "title": "迦拿婚宴"
+  },
+  {
+   "id": "03-nicodemus",
+   "chapter": "03-nicodemus.md",
+   "passage": "約 3:1-8",
+   "takeaway": "Nicodemus comes by night and hears Jesus speak about the wind.",
+   "mustShow": [
+    "night",
+    "two men",
+    "a lantern",
+    "the suggestion of wind"
+   ],
+   "mustNotShow": [
+    "daylight",
+    "a rooftop presented as fact"
+   ],
+   "note": "lamp and doorway are imagined, wind evokes verse 8",
+   "slot": "art/03-nicodemus.jpg",
+   "title": "夜訪耶穌"
+  },
+  {
+   "id": "04-well",
+   "chapter": "04-samaritan-woman.md",
+   "passage": "約 4:28-30",
+   "takeaway": "The woman leaves her jar to invite the town to meet Jesus.",
+   "mustShow": [
+    "a jar left at the well in the foreground",
+    "a woman walking towards the distant town"
+   ],
+   "mustNotShow": [
+    "a jar in her hand",
+    "an imagined account of her motives"
+   ],
+   "note": "focus on the departure",
+   "slot": "art/04-well.jpg",
+   "title": "井旁的水罐"
+  },
+  {
+   "id": "04b-nobleman",
+   "chapter": "04b-nobleman-son.md",
+   "passage": "約 4:46-54",
+   "takeaway": "Jesus speaks in Cana at the hour the fever leaves the son in Capernaum.",
+   "mustShow": [
+    "paired views at the same hour",
+    "Jesus speaking to the father on the left",
+    "a child recovering on the right"
+   ],
+   "mustNotShow": [
+    "Jesus at the bedside",
+    "the father at home",
+    "a modern clock"
+   ],
+   "note": "simultaneous scenes, the father learns the time later on the road",
+   "slot": "art/04b-nobleman.jpg",
+   "title": "大臣之子"
+  },
+  {
+   "id": "05-bethesda",
+   "chapter": "05-bethesda.md",
+   "passage": "約 5:5-10",
+   "takeaway": "The man who lay on a mat now carries it.",
+   "mustShow": [
+    "two distinct panels",
+    "the same woven mat under a man on the left and in his arms as he walks on the right",
+    "a pool"
+   ],
+   "mustNotShow": [
+    "an angel",
+    "an empty-handed figure"
+   ],
+   "note": "before and after",
+   "slot": "art/05-bethesda.jpg",
+   "title": "拿起褥子"
+  },
+  {
+   "id": "06-bread",
+   "chapter": "06-bread-of-life.md",
+   "passage": "約 6:9-13, 35",
+   "takeaway": "The five loaves and two fish and the fragments after the crowd has eaten.",
+   "mustShow": [
+    "exactly five barley loaves and two fish on the left",
+    "exactly twelve filled baskets in three rows of four on the right"
+   ],
+   "mustNotShow": [
+    "extra food outside the baskets on the right"
+   ],
+   "note": "paired details before and after the meal",
+   "slot": "art/06-bread.jpg",
+   "title": "五餅二魚"
+  },
+  {
+   "id": "07-tabernacles",
+   "chapter": "07-feast-tabernacles.md",
+   "passage": "約 7:37-39",
+   "takeaway": "Jesus stands and calls the thirsty to come to him.",
+   "mustShow": [
+    "Jesus standing to speak",
+    "listeners",
+    "temple court"
+   ],
+   "mustNotShow": [
+    "a water ceremony",
+    "a jug in his hand"
+   ],
+   "note": "festival setting, no ritual reconstruction",
+   "slot": "art/07-tabernacles.jpg",
+   "title": "節期的呼聲"
+  },
+  {
+   "id": "08-light",
+   "chapter": "08-light-of-world.md",
+   "passage": "約 8:12",
+   "takeaway": "The one following Jesus walks in light.",
+   "mustShow": [
+    "a traveller following Jesus along a bright path in the darkness"
+   ],
+   "mustNotShow": [
+    "a lampstand presented as part of the scene"
+   ],
+   "note": "symbolic path and light",
+   "slot": "art/08-light.jpg",
+   "title": "世界的光"
+  },
+  {
+   "id": "09-blind",
+   "chapter": "09-blind-man.md",
+   "passage": "約 9:25",
+   "takeaway": "The man's testimony contrasts blindness with restored sight.",
+   "mustShow": [
+    "a closed eye at left",
+    "an open eye at right"
+   ],
+   "mustNotShow": [
+    "a magical sparkle",
+    "injury"
+   ],
+   "note": "symbolic before and after",
+   "slot": "art/09-blind.jpg",
+   "title": "如今能看見"
+  },
+  {
+   "id": "10-shepherd",
+   "chapter": "10-good-shepherd.md",
+   "passage": "約 10:4",
+   "takeaway": "The sheep know the shepherd's voice and follow.",
+   "mustShow": [
+    "open gate",
+    "shepherd in front",
+    "sheep walking in the same direction behind him"
+   ],
+   "mustNotShow": [
+    "a lamb carried on his shoulders",
+    "a closed gate"
+   ],
+   "note": "parable",
+   "slot": "art/10-shepherd.jpg",
+   "title": "好牧人"
+  },
+  {
+   "id": "11-lazarus",
+   "chapter": "11-lazarus.md",
+   "passage": "約 11:43-44",
+   "takeaway": "Lazarus comes out still wrapped.",
+   "mustShow": [
+    "Jesus calling",
+    "open tomb",
+    "stone aside",
+    "Lazarus with face and limbs wrapped"
+   ],
+   "mustNotShow": [
+    "unbound Lazarus",
+    "night sky"
+   ],
+   "note": "focus on the moment before unbinding",
+   "slot": "art/11-lazarus.jpg",
+   "title": "拉撒路出來"
+  },
+  {
+   "id": "12-wheat",
+   "chapter": "12-triumphal-entry.md",
+   "passage": "約 12:12-13, 24",
+   "takeaway": "The palms of welcome and the grain that falls and bears fruit.",
+   "mustShow": [
+    "palm branches on left",
+    "a grain falling to the soil and ears of wheat on right"
+   ],
+   "mustNotShow": [
+    "a crown",
+    "a horse"
+   ],
+   "note": "paired scene and metaphor",
+   "slot": "art/12-wheat.jpg",
+   "title": "一粒麥子"
+  },
+  {
+   "id": "13-feet",
+   "chapter": "13-washing-feet.md",
+   "passage": "約 13:4-5, 14",
+   "takeaway": "The teacher washes a disciple's feet.",
+   "mustShow": [
+    "a towel at his waist",
+    "one disciple seated",
+    "two feet connected to the legs",
+    "a hand reaching a foot in the basin"
+   ],
+   "mustNotShow": [
+    "extra feet",
+    "a formal altar"
+   ],
+   "note": "close detail of the washing",
+   "slot": "art/13-feet.jpg",
+   "title": "洗門徒的腳"
+  },
+  {
+   "id": "14-way",
+   "chapter": "14-way-truth-life.md",
+   "passage": "約 14:1-6",
+   "takeaway": "Jesus speaks about his Father's house and the way.",
+   "mustShow": [
+    "one path leading to a house with many lit windows",
+    "a traveller"
+   ],
+   "mustNotShow": [
+    "a depiction of the Father",
+    "a literal map of heaven"
+   ],
+   "note": "symbol",
+   "slot": "art/14-way.jpg",
+   "title": "父家的路"
+  },
+  {
+   "id": "15-vine",
+   "chapter": "15-true-vine.md",
+   "passage": "約 15:1-5",
+   "takeaway": "The branches bear fruit while connected to the vine.",
+   "mustShow": [
+    "one vine",
+    "branches connected to the stem",
+    "grapes attached to the branches"
+   ],
+   "mustNotShow": [
+    "floating grapes",
+    "a tree of life"
+   ],
+   "note": "vine metaphor",
+   "slot": "art/15-vine.jpg",
+   "title": "真葡萄樹"
+  },
+  {
+   "id": "16-spirit",
+   "chapter": "16-holy-spirit.md",
+   "passage": "約 16:13-14",
+   "takeaway": "The Spirit of truth will glorify Jesus.",
+   "mustShow": [
+    "a white dove above a group of disciples"
+   ],
+   "mustNotShow": [
+    "flames on heads",
+    "rushing wind"
+   ],
+   "note": "the dove borrows the image of John 1:32",
+   "slot": "art/16-spirit.jpg",
+   "title": "保惠師"
+  },
+  {
+   "id": "17-prayer",
+   "chapter": "17-high-priestly-prayer.md",
+   "passage": "約 17:1, 20-21",
+   "takeaway": "Jesus prays for unity among those who believe.",
+   "mustShow": [
+    "Jesus looking up",
+    "believers linked below"
+   ],
+   "mustNotShow": [
+    "a depiction of the Father"
+   ],
+   "note": "the line connecting the believers symbolizes unity",
+   "slot": "art/17-prayer.jpg",
+   "title": "合一的禱告"
+  },
+  {
+   "id": "18-garden",
+   "chapter": "18-arrest-trial.md",
+   "passage": "約 18:3-9",
+   "takeaway": "Jesus steps forward and the arresting party falls back.",
+   "mustShow": [
+    "a garden at night",
+    "torch bearers falling backwards",
+    "Jesus standing"
+   ],
+   "mustNotShow": [
+    "Judas kissing Jesus",
+    "violence"
+   ],
+   "note": "the garden remains unnamed in John",
+   "slot": "art/18-garden.jpg",
+   "title": "園中被捕"
+  },
+  {
+   "id": "19-cross",
+   "chapter": "19-crucifixion.md",
+   "passage": "約 19:17-19, 25-30",
+   "takeaway": "Three crosses with the inscription above the central cross.",
+   "mustShow": [
+    "three crosses on a hill",
+    "a plaque above the central cross",
+    "people standing nearby",
+    "plain sky"
+   ],
+   "mustNotShow": [
+    "darkness or stars",
+    "graphic injury",
+    "readable writing"
+   ],
+   "note": "the plaque is indicated without lettering",
+   "slot": "art/19-cross.jpg",
+   "title": "十字架"
+  },
+  {
+   "id": "20-tomb",
+   "chapter": "20-resurrection.md",
+   "passage": "約 20:14-16",
+   "takeaway": "Jesus calls Mary by name and she turns to him.",
+   "mustShow": [
+    "open tomb to the left",
+    "Mary Magdalene turning to face Jesus on the right"
+   ],
+   "mustNotShow": [
+    "guards",
+    "multiple moments in one scene"
+   ],
+   "note": "the moment of recognition",
+   "slot": "art/20-tomb.jpg",
+   "title": "馬利亞回頭"
+  },
+  {
+   "id": "21-shore",
+   "chapter": "21-epilogue.md",
+   "passage": "約 21:9, 15-17；參 18:18, 25-27",
+   "takeaway": "Two charcoal fires recall Peter's denial and the shepherd's commission.",
+   "mustShow": [
+    "paired scenes",
+    "the courtyard at night on the left",
+    "the same Peter by the shore with Jesus at dawn on the right",
+    "charcoal fires in both",
+    "bread and fish on the right"
+   ],
+   "mustNotShow": [
+    "a rooster by the shore",
+    "Peter walking on water"
+   ],
+   "note": "editorial juxtaposition of chapters 18 and 21, commission after breakfast",
+   "slot": "art/21-shore.jpg",
+   "title": "兩處炭火"
+  }
+ ],
+ "covers": [
+  {
+   "id": "cover-front",
+   "slot": "art/cover-front-window.jpg",
+   "size": "1024x1536",
+   "prompt": "Gothic pointed-arch stained-glass window composition, portrait, filling the frame edge to edge with no border or frame. A great radiant sun at the top (the Word as light); a white dove descending at left; below it a true grapevine with red grape clusters and green leaves spreading across the middle; at the foot a river of living water flowing out to the viewer between green hills; golden wheat stalks at both lower corners. Thick dark lead lines between jewel-coloured glass panes. No text, no letters, no figures with faces."
+  },
+  {
+   "id": "cover-back",
+   "slot": "art/cover-back-window.jpg",
+   "size": "1024x1536",
+   "prompt": "Gothic pointed-arch stained-glass window composition, portrait, filling the frame edge to edge with no border or frame. A tall golden cross with a red inner line standing before a great rising sun with radiating amber and orange rays; at lower right an empty rock tomb with a round stone rolled aside and a white cloth on the ground; white lilies at lower left; a white dove flying at upper left. Thick dark lead lines between jewel-coloured glass panes. No text, no letters, no figures with faces."
+  }
+ ]
+}

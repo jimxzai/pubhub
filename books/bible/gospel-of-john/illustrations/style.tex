@@ -47,3 +47,18 @@
 \fill[#4] (-0.07,0) rectangle (0.07,1.9); \fill[#4] (-0.5,1.35) rectangle (0.5,1.49);\end{scope}}
 % ray burst: x y r1 r2 n colour
 \newcommand{\rays}[6]{\foreach \a in {0,...,#5} {\draw[#6,line width=0.8pt] ($(#1,#2)+({360/(#5+1)*\a}:#3)$) -- ($(#1,#2)+({360/(#5+1)*\a}:#4)$);}}
+% A walking figure faces right. Mirror the scope for the opposite direction.
+\newcommand{\walker}[4]{\begin{scope}[shift={(#1,#2)},scale=#3]
+\draw[Sand,line width=2pt] (-.12,.26)--(-.24,.06)--(-.19,.06) (.1,.26)--(.21,.04)--(.28,.04);
+\fill[#4] (-.11,.82) .. controls (-.2,.73) and (-.1,.5) .. (-.32,.18)
+ -- (.23,.15) -- (.13,.72) -- (.05,.83) -- cycle;
+\fill[Navy,opacity=.2] (-.11,.72)--(-.26,.2)--(.03,.18)--cycle;
+\fill[Sand] (0,.94) circle (.14);
+\fill[#4] (.12,1) .. controls (.02,1.18) and (-.19,1.09) .. (-.17,.85) -- (-.22,.68) -- (-.04,.78) -- (-.02,.98) -- cycle;
+\draw[Sand,line width=1.6pt] (-.04,.71)--(.07,.52)--(.26,.58);
+\end{scope}}
+% Distant layers, kept below the action.
+\newcommand{\hills}[2]{%
+\fill[#1] (0,3.6) .. controls (3,4.6) and (5,1.9) .. (8,3.2)
+ .. controls (10,4.2) .. (12,3.6) |- (0,.95) -- cycle;
+\fill[#2] (0,2.4) .. controls (4,1.7) and (9,3.6) .. (12,2.8) |- (0,.95) -- cycle;}

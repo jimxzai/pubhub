@@ -35,6 +35,11 @@ class PublicationTests(unittest.TestCase):
     def test_valid_sources(self):
         self.assertEqual(self.run_case(), 0)
 
+    def test_scripture_links_match_chapter_and_edition(self):
+        for name in validator.STUDY_FILES:
+            expected = f'https://www.ai-eden.com/bible/john/{int(name[:2])}?t=CUV,NASB1995&cols=2'
+            self.assertEqual(self.sources[name].count(expected), 1, name)
+
     def test_translation_drift(self):
         self.assertEqual(self.run_case(lambda m, s: m['translation_policy'].update(english='NASB 2020')), 1)
 

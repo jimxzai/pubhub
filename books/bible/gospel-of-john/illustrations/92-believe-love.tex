@@ -2,12 +2,13 @@
 \input{style}
 \begin{document}
 \sceneopen{Navy}{Deep}
-% three pillars: believe / love / command
-\foreach \x/\big/\t/\sub in {2.2/98/信 {\greekfont\mdseries πιστεύω}/動詞「信」98 次；名詞「信心」0 次,6.0/57/愛 {\greekfont\mdseries ἀγαπάω ἀγάπη φιλέω}/37＋7＋13：愛是動詞，也是名詞,9.8/10/命令 {\greekfont\mdseries ἐντολή}/耶穌給門徒的五次：彼此相愛} {
- \fill[Navy!80!Deep] (\x-1.65,1.75) rectangle (\x+1.65,5.0); \draw[Gold,line width=0.8pt] (\x-1.65,1.75) rectangle (\x+1.65,5.0);
- \node[text=Gold,font=\bfseries\fontsize{34}{34}\selectfont] at (\x,4.2) {\big};
- \node[text=Cream,font=\bfseries\small] at (\x,3.4) {\t};
- \node[text=Muted,font=\scriptsize,text width=3.1cm,align=center] at (\x,2.5) {\sub};}
-\node[text=Gold!80,font=\scriptsize] at (6,1.4) {盼望：名詞 0 次、動詞 1 次（5:45）——約翰的盼望是應許：「必再來接你們」（14:3）};
-\sceneclose{信、愛、命令：約翰福音的三條線}{SBLGNT 詞目計數}
+\node[text=Gold,font=\large] at (6,4.95) {「命令」出現十次，誰下的命令？};
+\foreach \x/\w/\c/\n in {.7/5.3/Gold/5,6/4.24/Muted/4,10.24/1.06/Stone/1} {
+ \fill[\c] (\x,3.01) rectangle ++(\w,1.19);
+ \node[text=Navy,font=\bfseries\Large] at (\x+\w/2,3.61) {\n};}
+\foreach \x in {1,...,9} \draw[Navy] (.7+\x*1.06,3.01)--++(0,.2);
+\foreach \x/\t in {3.35/耶穌給門徒,8.12/父給子,10.77/祭司長等}
+ \node[text=Cream] at (\x,2.44) {\t};
+\node[text=Muted] at (6,1.61) {同一節兩次出現，說的是誰的命令？（15:10）};
+\sceneclose{約翰福音的命令}{SBLGNT · 詞目計數}
 \end{document}

@@ -1,3 +1,9 @@
+# Follow-up review · 2026-12-30
+
+The [release checklist](RELEASE-CHECKLIST.md) identifies the current proof. The chapter 19 summary now links the argument to John 19:28–30 and identifies the section of GTY B150401. The blanket claims about hymn status, permissions and the Morgan edition have been removed. The [quotation inventory](../../../docs/permissions/2026-12-30/gospel-locators.tsv) includes the quotation in 04b outside the usual heading. See the [rights ledger](RIGHTS-AND-CITATION-LEDGER.md).
+
+The following review refers to the earlier proof.
+
 # Gospel of John Deep Study — Edition 4.0 audit
 
 Date: 2026-09-21. Scripture versions remain CUV 1919 and NASB 1995.

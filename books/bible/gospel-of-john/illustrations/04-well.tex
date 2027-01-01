@@ -1,21 +1,27 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Water!40!Cream}{Sand}
-\fill[Gold!90] (9.6,4.6) circle (0.55); \rays{9.6}{4.6}{0.7}{1.1}{15}{Gold!70}
-\node[text=Earth,font=\small] at (7.7,4.75) {第六時};
-\fill[Sand!70!Earth] (0,0.95) rectangle (12,1.8);
-% well
-\filldraw[fill=Stone,draw=Earth] (4.7,1.4) rectangle (6.9,2.2);
-\fill[Navy!80] (4.9,2.2) ellipse (0.9 and 0.2); \filldraw[fill=Stone!85,draw=Earth] (4.7,2.2) ellipse (1.1 and 0.25); \fill[Water!70!Navy] (5.8,2.2) ellipse (0.85 and 0.17);
-\draw[Earth,line width=1pt] (4.9,2.2)--(4.9,3.2)--(6.7,3.2)--(6.7,2.2);
-% woman with jar
-\person{2.8}{1.5}{1.6}{Wine!60!Cream}{Sand}
-\filldraw[fill=Stone,draw=Earth] (3.15,2.25) .. controls (3.0,2.55) .. (3.15,2.8) -- (3.45,2.8) .. controls (3.6,2.55) .. (3.45,2.25) -- cycle;
-% Jesus seated
-\fill[Cream] (8.0,1.5) -- (8.45,1.5) -- (8.45,2.15) -- (7.75,2.15) -- cycle; \fill[Cream] (8.0,2.2) rectangle (8.35,2.65); \fill[Sand] (8.17,2.85) circle (0.17);
-\fill[Water!80] (6.1,0.95) circle (0.001);
-\draw[Water,line width=1.4pt,->] (6.9,3.8) .. controls (7.4,3.2) .. (7.7,3.05);
-\node[text=Navy!70,font=\small] at (6.3,4.1) {活水，在人裏面湧出};
-\sceneclose{正午井邊，活水湧到永生}{約 4:1-26}
+\sceneopen{Water!65!Cream}{Sand}
+\fill[Cream] (7.9,4.7) circle (.55);
+\hills{Leaf!45!Stone}{Earth!50!Sand}
+\fill[Sand] (0,.95) rectangle (12,1.97);
+% Distant town
+\foreach \x/\h in {9/.65,9.5/1,10.15/.8,10.7/1.2,11.23/.54} {
+ \fill[Cream!75!Sand] (\x,2.87) rectangle ++(.54,\h);
+ \fill[Earth] (\x+.17,3.01) rectangle ++(.13,.24);}
+\fill[Sand!65!Cream] (5,.95)--(10.34,2.9)--(10.05,2.9)--(2.1,.95)--cycle;
+\filldraw[fill=Stone,draw=Earth] (.48,1.63) rectangle (3.15,2.6);
+\draw[Earth] (.48,2.12)--(3.15,2.12) (1.45,1.63)--(1.45,2.12) (2.05,2.12)--(2.05,2.6);
+\filldraw[fill=Stone!60!Cream,draw=Earth] (1.815,2.6) ellipse (1.335 and .32);
+\fill[Deep] (1.815,2.6) ellipse (1.05 and .19);
+\draw[Earth,very thick] (.69,2.59)--(.69,4)--(2.9,4)--(2.9,2.59);
+\draw[Earth] (1.83,4)--(1.83,2.57);
+% Discarded jar, same wine accent as the traveller's robe
+\fill[Earth!25!Sand] (4.2,1.33) ellipse (.95 and .12);
+\draw[Wine,line width=2.8pt] (4,2.44) .. controls (3.33,2.73) and (3.27,1.98) .. (3.85,1.93);
+\fill[Wine] (3.85,1.35) .. controls (3.42,2.2) and (3.81,2.25) .. (4,2.43) -- (3.95,2.78)--(4.55,2.78)--(4.5,2.43)
+ .. controls (4.69,2.25) and (5.08,2.2) .. (4.65,1.35) -- cycle;
+\draw[Sand] (3.72,1.98)--(4.78,1.98) (3.72,1.89)--(4.78,1.89);
+\walker{7.55}{2.02}{1.58}{Wine}
+\sceneclose{她留下水罐，往城裏去}{約 4:28-30}
 \end{document}

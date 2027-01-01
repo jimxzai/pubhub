@@ -1,13 +1,21 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Water!60!Navy}{Leaf!70!Sand}
-\fill[Leaf!70!Earth] (0,0.95) rectangle (12,1.6);
-\foreach \i in {0,...,4} {\fill[Sand!70!Earth] (1.5+\i*1.0,2.3) ellipse (0.45 and 0.28); \draw[Earth,line width=0.4pt] (1.3+\i*1.0,2.3)--(1.7+\i*1.0,2.3);}
-\foreach \i in {0,1} {\fill[Water!40!Cream] (7.0+\i*1.5,2.3) ellipse (0.55 and 0.2); \fill[Water!40!Cream] (7.55+\i*1.5,2.3) -- (7.9+\i*1.5,2.5) -- (7.9+\i*1.5,2.1) -- cycle; \fill[Navy] (6.8+\i*1.5,2.34) circle (0.03);}
-\filldraw[fill=Earth!70,draw=Earth] (0.8,1.6) -- (11.0,1.6) -- (10.6,2.0) -- (1.2,2.0) -- cycle;
-% twelve baskets
-\foreach \i in {0,...,11} {\fill[Sand!60!Earth] (0.9+\i*0.9,1.15) -- (1.3+\i*0.9,1.15) -- (1.25+\i*0.9,1.45) -- (0.95+\i*0.9,1.45) -- cycle;}
-\node[text=Navy,font=\small] at (6,3.5) {男人約有五千，都吃飽了，剩下十二籃};
-\sceneclose{我就是生命的糧}{約 6:1-35}
+\sceneopen{Navy}{Deep}
+\foreach \x in {1.12,2.75,4.38,1.93,3.56} {
+ \pgfmathsetmacro{\y}{\x==1.93 || \x==3.56 ? 3.34 : 4.42}
+ \shade[inner color=Sand,outer color=Gold] (\x,\y) ellipse (.71 and .45);
+ \foreach \d in {-.23,0,.23} \draw[Earth] (\x+\d-.1,\y-.2)--++(.2,.4);}
+\foreach \x in {1.35,3.78} {
+ \fill[Muted] (\x,2.03) ellipse (.91 and .34);
+ \fill[Muted] (\x+.7,2.03)--++(.68,.4)--++(0,-.8)--cycle;
+ \fill[Navy] (\x-.54,2.1) circle (.055);
+ \draw[Deep] (\x-.32,2.27) .. controls (\x-.14,2.04) .. (\x-.32,1.79);}
+\draw[Gold,->,very thick] (5.45,3.28)--(6.42,3.28);
+\foreach \x in {7.16,8.44,9.72,11} \foreach \y in {1.55,2.77,3.99} {
+ \draw[Sand,thick] (\x-.42,\y+.63) .. controls (\x-.42,\y+1.27) and (\x+.42,\y+1.27) .. (\x+.42,\y+.63);
+ \foreach \d in {-.3,0,.3} \fill[Cream] (\x+\d,\y+.6) circle (.18);
+ \fill[Gold] (\x-.37,\y)--++(.74,0)--++(.15,.62)--++(-1.04,0)--cycle;
+ \draw[Earth] (\x-.41,\y+.17)--++(.82,0) (\x-.46,\y+.4)--++(.92,0);}
+\sceneclose{我就是生命的糧}{約 6:9-13, 35}
 \end{document}

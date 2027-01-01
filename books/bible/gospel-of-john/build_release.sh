@@ -11,6 +11,8 @@ python3 "$BOOK_ROOT/validate_publication.py"
 if [[ "${1:-}" == "--publish" ]]; then
   python3 "$BOOK_ROOT/check_signoffs.py"
 fi
+# The template resolves the stained-glass covers from the repository root.
+cd "$REPO_ROOT"
 BOOK_PUB_SKIP_VALIDATOR=1 bash "$REPO_ROOT/scripts/build-gospel-consolidated.sh"
 python3 "$BOOK_ROOT/verify_pdf.py" \
   "$REPO_ROOT/output/gospel-of-john-consolidated.pdf" \

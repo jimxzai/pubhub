@@ -1,21 +1,24 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Night}{Deep!60!Gold}
-\fill[Earth!80!Navy] (0,0.95) rectangle (12,1.7);
-\fill[Gold!30,opacity=0.3] (6,3.3) circle (2.4);
-% table lamp
-\fill[Gold] (6,4.6) circle (0.16);
-% basin
-\filldraw[fill=Stone,draw=Earth] (4.6,1.7) -- (7.4,1.7) -- (7.1,2.2) -- (4.9,2.2) -- cycle; \fill[Water] (6,2.2) ellipse (1.1 and 0.2); \draw[Stone!70,line width=1pt] (4.9,2.2) .. controls (6,1.9) .. (7.1,2.2);
-% feet
-\foreach \x in {5.6,6.1,6.55} {\fill[Sand] (\x,2.28) ellipse (0.14 and 0.25);}
-% Jesus kneeling, towel
-\fill[Cream] (3.0,1.7) -- (4.5,1.7) -- (4.2,2.9) -- (3.2,2.9) -- cycle; \fill[Sand] (4.15,3.15) circle (0.22);
-\fill[Gold] (3.0,2.45) rectangle (4.4,2.6);
-\draw[Cream,line width=1.4pt] (4.3,2.5)--(5.0,2.35);
-% disciple seated
-\fill[Muted!60!Earth] (7.8,1.7) rectangle (9.0,3.0); \fill[Sand] (8.4,3.3) circle (0.24);
-\node[text=Gold,font=\small] at (9.6,4.4) {愛他們到底};
-\sceneclose{尚且洗你們的腳，你們也當彼此洗腳}{約 13:14}
+\sceneopen{Night}{Deep}
+% Detail at basin height
+\fill[Gold,opacity=.08] (6,2.58) circle (3.98);
+\fill[Earth!60!Navy] (0,.95) rectangle (12,1.8);
+\fill[Earth] (8.08,2.19) rectangle (12,3.36);
+\fill[Gold] (8,3.25) rectangle (12,3.41);
+\fill[Stone] (4,2.14) .. controls (4.51,.97) and (7.49,.97) .. (8,2.14)--cycle;
+\filldraw[fill=Water,draw=Muted,thick] (6,2.14) ellipse (2 and .35);
+\draw[Sand,line width=10pt] (9.45,3.8)--(7.92,3.53)--(7.48,2.12)--(6.93,2.04);
+\draw[Sand!83!Earth,line width=10pt] (8.84,3.68)--(6.92,3.43)--(6.36,2.32)--(5.74,2.24);
+\fill[Water!70!Deep] (7.13,3.08)--(7.5,3.91)--(8.53,4.07)--(8.88,5.6)--(10.52,5.6)--(10.45,3.42)--cycle;
+\fill[Cream] (1.31,1.63)--(2.12,2.1) .. controls (2.22,3.15) and (2.8,3.95) .. (3.92,4.12)
+ -- (4.51,3.62)--(3.35,2.26) .. controls (4.29,2.16) and (4.37,1.64) .. (3.96,1.61)--cycle;
+\fill[Sand] (4.38,4.26) circle (.42);
+\fill[Earth] (3.91,4.06) .. controls (3.7,4.82) and (4.56,5.09) .. (4.86,4.37)--(4.41,4.49)--(4.22,4.02)--cycle;
+\draw[Gold,line width=5pt] (2.41,2.96)--(3.45,2.48)--(3.5,1.54);
+\draw[Cream,line width=11pt] (3.7,3.66)--(4.35,2.76)--(5.15,2.41);
+\draw[Sand,line width=5pt] (5.18,2.4)--(5.71,2.22);
+\draw[Cream] (5.3,2.02) .. controls (6,1.92) .. (6.69,2.02);
+\sceneclose{你們也當彼此洗腳}{約 13:4-5, 14}
 \end{document}

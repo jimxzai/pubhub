@@ -1,15 +1,26 @@
 \documentclass[tikz,border=0pt]{standalone}
 \input{style}
 \begin{document}
-\sceneopen{Stone!50!Navy}{Stone!60}
-\fill[Stone!55!Earth] (0,0.95) rectangle (12,1.5);
-\foreach \i in {0,...,4} {\filldraw[fill=Stone!75,draw=Earth] (1+\i*1.45,1.5) rectangle (1.2+\i*1.45,3.6); \filldraw[fill=Stone!65,draw=Earth] (0.9+\i*1.45,3.6) rectangle (1.3+\i*1.45,3.75);}
-\draw[Earth,line width=1pt] (0.9,3.75) -- (8.3,3.75);
-\fill[Water] (1.1,0.95) rectangle (8.2,1.5); \draw[Cream!70,line width=0.5pt,decorate,decoration={snake,amplitude=1pt,segment length=14pt}] (1.3,1.2)--(8,1.2);
-\node[text=Cream,font=\small] at (4.6,4.3) {五處廊子，無數病人};
-% mat and the healed man walking
-\fill[Sand!70!Earth,rotate=-18] (9.2,1.9) rectangle (10.8,2.1);
-\person{10.0}{1.5}{1.7}{Earth!50!Cream}{Sand}
-\draw[Gold,->,line width=1pt] (9.2,3.5)--(11.2,3.5); \node[text=Gold,font=\small] at (10.2,3.8) {拿你的褥子走};
-\sceneclose{三十八年，一句話，站起來}{約 5:1-9}
+\sceneopen{Deep}{Stone}
+\fill[Water!70!Deep] (0,.95) rectangle (5.97,1.78);
+\foreach \x in {.3,1.95,3.6,5.25} {
+ \fill[Stone] (\x,1.78) rectangle ++(.24,2.65);
+ \fill[Sand] (\x-.08,4.43) rectangle ++(.4,.17);}
+\draw[Sand,line width=3pt] (0,4.7)--(5.95,4.7);
+\draw[Muted] (.5,1.38)--(2.6,1.38) (3.3,1.53)--(5,1.53);
+\fill[Deep] (6,.95) rectangle (12,1.75);
+\draw[Gold] (6,1.1)--(6,5.42);
+\newcommand{\mat}{\fill[Gold] (0,0) rectangle (3.8,.35);
+ \foreach \x in {.1,.24,...,3.75} \draw[Earth] (\x,0)--(\x,.35);
+ \draw[Cream] (0,.07)--(3.8,.07) (0,.28)--(3.8,.28);}
+\begin{scope}[shift={(1,1.82)}]\mat\end{scope}
+\fill[Sand] (1.53,2.49) circle (.27);
+\fill[Navy] (1.8,2.18)--(1.93,2.68)--(3.4,2.56)--(4.51,2.18)--cycle;
+\walker{9.1}{1.46}{2.75}{Navy}
+\begin{scope}[shift={(7,2.02)},rotate=19]\mat
+\filldraw[fill=Sand,draw=Earth] (3.8,.17) circle (.18);
+\draw[Earth] (3.8,.17) circle (.08);
+\end{scope}
+\draw[Sand,line width=3pt] (9,3.23)--(9.2,2.82)--(9.59,3.07);
+\sceneclose{三十八年後，他拿起了褥子}{約 5:5-10}
 \end{document}

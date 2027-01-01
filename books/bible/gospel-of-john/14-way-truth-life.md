@@ -8,11 +8,11 @@ publisher: 三書精讀出版系統
 
 # 道路、真理、生命 (The Way, the Truth, and the Life)
 
-約翰福音 14:1-31
+[約翰福音 14:1-31]{#study-14-way}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/14-way.pdf){width=100% fig-alt="插圖：一條路通向有許多住處的父的家（約 14:1-6）。"}
+![](books/bible/gospel-of-john/illustrations/14-way.pdf){width=100% fig-alt="象徵圖。一人沿著路走向亮著許多窗戶的房屋，呼應父家與道路的應許（約 14:1-6）。"}
 
-**經文核對**：[ai-eden.com/bible/john/14](https://www.ai-eden.com/bible/john/14?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/14](https://www.ai-eden.com/bible/john/14?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
@@ -20,7 +20,7 @@ publisher: 三書精讀出版系統
 > **「我是」座標**：「我就是道路、真理、生命」（14:6）——表述式第六。配上 14:9「人看見了我，就是看見了父」：**這句話若不是神說的，就是瘋話。** \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-馬可樓上，門徒滿心憂愁又困惑重重——彼得問要往哪裏去，多馬說不知道那條路，腓力求把父顯給他們看。耶穌沒有先解釋方法或給出地圖，而是把一切問題都指向自己：「我就是道路、真理、生命。」焦點不在門徒的困惑，而在那位正要為他們預備地方、又應許再來接他們回家的主——祂自己，就是答案。
+多馬連主往哪裏去都不知道，怎能認得路呢？耶穌的回答把路和同行的人連在一起。那位要去為門徒預備地方的主，應許再來接他們到自己那裏（14:2-6）。
 
 ---
 

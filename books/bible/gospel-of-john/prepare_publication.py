@@ -7,6 +7,7 @@ import io
 import json
 import re
 from pathlib import Path
+from picture_index import print_index
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[2]
@@ -25,6 +26,10 @@ def generate(output):
     start = template.index('\\section*{舊約 Old Testament}', template.index('%% APPENDIX A:'))
     end = template.index('\\noindent 以下一表為編者所選', start)
     template = template[:start] + buffer.getvalue() + '\n\\pagebreak\n\n' + template[end:]
+    before_toc = r'\cleardoublepage' + '\n\n% Table of contents'
+    if template.count(before_toc) != 1:
+        raise ValueError('Expected a single blank verso before the table of contents')
+    template = template.replace(before_toc, print_index() + '\n\n% Table of contents')
     rows = []
     for name in manifest['required_source_files']:
         text = (ROOT / name).read_text()

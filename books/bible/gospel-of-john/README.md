@@ -1,8 +1,8 @@
 # 約翰福音研讀 (Gospel of John Deep Study)
 
-**狀態**：⚠️ 編輯與出版驗證中（最近建置：327 頁；排版閘門已清，權利與編輯核驗待清）
+**狀態**：⚠️ 編輯與出版驗證中（最近建置：328 頁；排版閘門已清，權利與編輯核驗待清）
 **版本**：4.0 — 十一節房規版／NASB 1995
-**最近更新**：2026-09-20
+**最近更新**：2026-12-29
 
 ---
 
@@ -12,7 +12,7 @@
 
 - **老弟兄（CCIC 週四查經班）** — 第一手查經教導（未出版之班內筆記）
 - **John MacArthur** — 逐節解經講道（gty.org，講章編號 43-2 至 43-116）
-- **G. Campbell Morgan** — *The Gospel According to John*（1909）
+- **G. Campbell Morgan** — *The Gospel According to John*（所用版本待查）
 
 **核心框架**：榮耀 = 恩典 + 真理。七個神蹟（works）彰顯恩典，七個「我是」（words）彰顯真理——兆頭是圖畫，「我是」是圖畫下面的說明文字。
 
@@ -20,9 +20,45 @@
 
 ---
 
+## 看圖讀經
+
+翻到 PDF 第 8 頁，或打開 HTML、EPUB 卷首的「看圖讀經」。點選一幅圖就能讀到對應的研讀，再從經文範圍旁的「返回插圖索引」回到原處。紙本讀者可按圖下的正文頁碼翻閱。第一章和第四章各分兩篇，全書共二十三篇。
+
+先看 [畢士大池](illustrations/05-bethesda.png)。同一張褥子，先托著人，後來讓人拿著走。遮住圖說，再讀約 5:8-10。人已經能走了，旁人卻問起甚麼？插圖交代變化，經文帶出安息日的爭議。
+
+這次沿用 [2025 年的讀經筆記](../../../daily-notes/published/2025-01-09.md) 所提的兩條線，也採用 [路加福音的圖解經驗](../../../docs/scores/gospel-of-luke-2026-12-23.md) 和 [啟示錄的校圖經驗](../../../docs/scores/revelation-2026-12-27.md)。取樣跨兩年，詳見 [圖文工作回顧](../../../docs/illustration-workflow-review-2026-12-27.md)。
+
+| 校讀時發現的問題 | 本版的處理 |
+|---|---|
+| 只比對相同句子，漏掉二十三篇開場相似的語氣 | 把開場連起來讀，從各段獨有的動作或問題入手。開場段落合計由 3,384 字元減至 1,747 字元，含標點及原稿標記。 |
+| 圖說寫對了，畫面卻可能少了動作 | 對照 [圖文編修指引](../../../.agents/skills/illustrate-book/SKILL.md)，核對二十三幅章首插圖及三幅導讀圖。約 4:50-53 兩地同時發生的事並列，父親在路上才知道時辰。 |
+| 紙本已改，電子書仍可能保留舊圖 | 原有 HTML 與 EPUB 的第十六、十九章圖檔落後。新版核對全部二十六幅圖的檔案、次序與替代文字，另保留地圖。 |
+
+## 校讀記錄
+
+第二十一章把兩處炭火並排。彼得在院裏否認是主的門徒，在岸上卻三次聽見主把羊交託給他。詩篇一一八篇的解說也已更正。按[使徒行傳 4:10–11](https://www.churchofjesuschrist.org/study/scriptures/nt/acts/4?id=p10&lang=zho)，彼得說那塊被棄的石頭是耶穌。
+
+本次對照和合本，修正[約 2:16](https://zh.wikisource.org/zh-hant/聖經_%28和合本%29/約翰福音)「當作買賣」、[約 19:2](https://divinerevelations.info/dbs/Chinese/Bible/Classic/CUV/b5/joh/19.htm)「編作冠冕」及[詩 118:23](https://www.bible.com/zh-TW/bible/1579/PSA.118.官話和合譯本)「看為希奇」。其餘「做」字逐處核對後保留。中英選摘範圍仍有二十一項待編輯審閱。
+
 ## 建置
 
-數位閱讀校樣：先完成 PDF 建置，再執行 `python3 build_digital.py`。
+插圖採用可編輯的 TikZ。更換畫面時，一併核對章內的替代文字與 [場景記錄](illustrations/scenes.json)。從倉庫根目錄執行下列指令，先建圖，再建書。
+
+```bash
+book=books/bible/gospel-of-john
+python3 "$book/illustrations/gen-prompts.py"
+bash "$book/illustrations/build.sh"
+python3 scripts/check-figures.py "$book" --list
+bash "$book/build_release.sh"
+python3 "$book/build_digital.py"
+python3 "$book/verify_picture_index.py"
+python3 .agents/skills/illustrate-book/scripts/proof_digital.py \
+  output/gospel-of-john-consolidated.md \
+  "$book/digital/gospel-of-john-consolidated.html" \
+  "$book/digital/gospel-of-john-consolidated.epub"
+```
+
+先完成 PDF 建置，再執行 `python3 build_digital.py`。校圖程式 `verify_picture_index.py` 需要 PyMuPDF，會核對三種格式的圖像、經文範圍和來回連結，另查 PDF 正文頁碼。
 產物位於 `digital/`，包含 EPUB 3 及自足的 HTML；保留正文、九個附錄與附文字說明的地圖。
 仍需閱讀器及螢幕閱讀器實測，不能據此宣稱通過無障礙認證。
 

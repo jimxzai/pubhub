@@ -8,19 +8,19 @@ publisher: 三書精讀出版系統
 
 # 住棚節的講論 (Teaching at the Feast of Tabernacles)
 
-約翰福音 7:1-52
+[約翰福音 7:1-52]{#study-07-tabernacles}　[返回插圖索引](#john-scenes)
 
-![](books/bible/gospel-of-john/illustrations/07-tabernacles.pdf){width=100% fig-alt="插圖：水罐倒出水，旁邊是住棚節的棕樹枝（約 7:37-38）。"}
+![](books/bible/gospel-of-john/illustrations/07-tabernacles.pdf){width=100% fig-alt="住棚節末日，耶穌站在眾人中間，高聲呼喚口渴的人到祂這裏來喝（約 7:37-39）。"}
 
-**經文核對**：[ai-eden.com/bible/john/7](https://www.ai-eden.com/bible/john/7?t=CUV,NASB&cols=2)
+**經文核對**：[ai-eden.com/bible/john/7](https://www.ai-eden.com/bible/john/7?t=CUV,NASB1995&cols=2)
 
 ## 基督焦點 (Christ at the Center)
 
 > **本章鑰詞：江河 Rivers** \
-> **「我是」座標**：住棚節澆水禮的成全：「人若渴了，可以到我這裏來喝」（7:37-38）。四章給一個婦人的活水，在這裏向全城喊出來。 \
+> **「我是」座標**：住棚節末日的呼聲：「人若渴了，可以到我這裏來喝」（7:37-38）。四章給一個婦人的活水，在這裏向全城喊出來。 \
 > （全書骨幹見卷首《「我是」——全書的骨幹》）
 
-住棚節的爭論，主角不是弟兄們的催逼、群眾的紛紜議論，也不是法利賽人的傲慢，而是那位在節期最隆重的一天站起來、高聲呼喊「人若渴了，到我這裏來喝」的主。取水儀式年年紀念曠野磐石出水，所指向的正是祂——那賜下活水、叫信祂的人心中湧流江河的基督。祂不按弟兄的時間表行動，只等候父所定的「時候」；祂的話語甚至使奉命捉拿祂的差役無言以對：「從來沒有人像他這樣講話的！」
+井旁，耶穌向一個婦人要水喝。如今祂站在過節的人中間，招呼一切口渴的人來喝。活水從誰腹中流出來？約翰特意停下來，告訴我們主所說的是聖靈（4:7、7:37-39）。
 
 ---
 
