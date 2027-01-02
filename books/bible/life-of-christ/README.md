@@ -1,3 +1,8 @@
+> **狀態：此版為早期草稿，已由 [`../gospel-harmony/`](../gospel-harmony/) 取代。**
+> 福音合參（44 站、和合本＋NASB 1995、11 節房規、經三輪獨立審閱）是本書的定稿來源；
+> 禮儀誦讀版 PDF 由 `scripts/build-gospel-harmony-liturgical.sh` 自福音合參建置。
+> 本目錄保留作參考，不再擴寫，也不單獨出版。
+
 # 耶穌基督完整生平 — 禮儀誦讀版
 ## The Complete Life of Jesus Christ — Liturgical Lectionary Edition
 
