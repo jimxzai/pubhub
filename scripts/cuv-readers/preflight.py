@@ -20,18 +20,23 @@ with TemporaryDirectory() as folder:
         (tmp/rel).parent.mkdir(exist_ok=True,parents=True)
         (tmp/rel).write_text(run(repo,'git','show',rev+':'+rel))
     before=json.loads((tmp/catalog).read_text())['volumes']
+    before_by_slug={old['slug']:old for old in before}
     args=[]
     for k in books:args.extend([k+suffix,str(out/'pdf'/(k+'.pdf'))])
     run(repo,'node','scripts/upload-bible-study.mjs','--dry-run','--manifest',str(tmp/'dry.json'),*args)
     manifest=json.loads((tmp/'dry.json').read_text())
     assert manifest['dryRun'] and len(manifest['releases'])==10
     metadata=[]
+    target_slugs=set()
     for r,row,k in zip(manifest['releases'],qa['books'],books):
         b=books[k]
         assert k==row['book'] and r['slug']==k+suffix
         assert r['sha256']==row['sha256']==hashlib.sha256(Path(r.pop('sourcePath')).read_bytes()).hexdigest()
         assert r['sizeBytes']==row['bytes'] and r['pages']==row['pages']
-        assert not any(old['slug']==r['slug'] for old in before)
+        target_slugs.add(r['slug'])
+        if r['slug'] in before_by_slug:
+            old=before_by_slug[r['slug']]
+            assert old.get('bookId')==k and old.get('edition'), f"Refusing to overwrite non-alternate entry {r['slug']}"
         assert sum(old.get('bookId')==k and not old.get('edition') for old in before)==1
         item=dict(slug=r['slug'],bookId=k,edition=dict(en='CUV reading guide',zh='和合本選讀',es='Guía de lectura CUV'),
             title=dict(en=b['en']+' reading guide',zh=b['cn']+'選讀 · '+b['sub'],es='Guía de lectura de '+names[k]),
@@ -47,8 +52,12 @@ with TemporaryDirectory() as folder:
     test.write_text(json.dumps(manifest))
     change=json.loads(run(tmp,'node','scripts/import-bible-study.mjs',str(test),'--write'))
     after=json.loads((tmp/catalog).read_text())['volumes']
-    assert after[:len(before)]==before and len(after)==len(before)+10 and all(c['before'] is None for c in change['changes'])
+    added=sum(s not in before_by_slug for s in target_slugs)
+    updated=len(target_slugs)-added
+    assert len(after)==len(before)+added
+    assert [v for v in after if v['slug'] not in target_slugs]==[v for v in before if v['slug'] not in target_slugs]
+    assert len(change['changes'])==10 and all((c['before'] is None)==(c['slug'] not in before_by_slug) for c in change['changes'])
     validation=run(tmp,'node','scripts/verify-study-catalog.mjs').strip()
-    print('Private simulation:',validation)
-    info=dict(dryRun=True,snapshot=rev,existing=len(before),unchanged=True,simulated=validation,candidates=metadata)
+    print(f'Private simulation (added={added}, updated={updated}):',validation)
+    info=dict(dryRun=True,snapshot=rev,existing=len(before),added=added,updated=updated,otherUnchanged=True,simulated=validation,candidates=metadata)
     (out/'catalog-check.json').write_text(json.dumps(info,ensure_ascii=False,indent=2))

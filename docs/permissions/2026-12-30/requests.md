@@ -1,6 +1,6 @@
 # Permission requests · unsent drafts
 
-Use the schedules for internal review. Before sending, select the relevant title and source lines, confirm the publisher’s name and contact information, and complete the totals requested by the recipient. Keep internal hashes, account details and other parties’ correspondence private.
+Use [schedules.md](schedules.md) (and the backing [history-scan.tsv](history-scan.tsv) and [gospel-locators.tsv](gospel-locators.tsv)) for internal review. Before sending, select the relevant title and source lines, confirm the publisher’s name and contact information, and complete the totals requested by the recipient. Keep internal hashes, account details and other parties’ correspondence private.
 
 ## NASB 1995 · The Lockman Foundation
 
