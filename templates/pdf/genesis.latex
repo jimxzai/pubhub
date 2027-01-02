@@ -265,6 +265,10 @@
 \@ifundefined{c@none}{\newcounter{none}}{}
 \makeatother
 
+% Smaller font and tighter padding inside tables to prevent narrow-column overfulls
+\AtBeginEnvironment{longtable}{\footnotesize\setlength{\tabcolsep}{4pt}}
+\hyphenation{pro-to-evan-ge-li-um}
+
 % Style table rules
 \renewcommand{\toprule}{\hline\hline}
 \renewcommand{\midrule}{\hline}
